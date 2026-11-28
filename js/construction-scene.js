@@ -10,6 +10,7 @@ import { campusConnections, campusPriority } from './campus-graph.js';
 import { featuredEdition, projectMints } from './version-mints.js';
 import { mintArtworkPath, supporterPriceLabel } from './progress-feed.js';
 import { HISTORICAL_MAPS } from './historical-maps.js';
+import { sprintSignText } from './base-sprint.js';
 import { buildVoyagerSpaceport } from './voyager-spaceport.js';
 import { VOYAGER_REPOSITORY } from './voyager-traffic.js';
 
@@ -302,6 +303,8 @@ export class ConstructionScene {
         const plan = sitePlanSprite(site); plan.position.set(-structure.width / 2 - 16, 13, 18);
         plan.userData.index = site.index; this.targets.push(plan); campus.add(plan);
         const crown = textSprite(site.project.milestone, tint, 62); crown.position.set(aside, roof + 15, 0); campus.add(crown);
+        const sprintSign = sprintSignText(site.project.repository);
+        if (sprintSign) { const base = textSprite(sprintSign, '#8fb4ff', 54); base.position.set(aside, roof + 26, 0); campus.add(base); }
         const featured = featuredEdition(site, feed);
         const editions = projectMints(site, feed).sort((a, b) => (b.tag === featured?.tag) - (a.tag === featured?.tag));
         editions.forEach((version, index) => {

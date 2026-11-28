@@ -22,9 +22,11 @@ import { publicRepository } from './project-campus.js';
 import { planningEntityKey, renderHumanPriorities } from './revival-plans.js';
 import { siteAddress, resolveSiteAddress, siteForCard } from './site-links.js';
 import { mountVoyagerTraffic } from './voyager-traffic.js';
+import { renderBaseSprint } from './base-sprint.js';
 
 const $ = selector => document.querySelector(selector);
 $('#human-priorities').innerHTML = renderHumanPriorities();
+$('#base-sprint').innerHTML = renderBaseSprint();
 const tabs = [...document.querySelectorAll('[data-tab]')];
 const reducedQuery = matchMedia('(prefers-reduced-motion: reduce)');
 const state = { tab: 'flight', query: '', view: '', page: 0, reduced: reducedQuery.matches || navigator.connection?.saveData || false, list: reducedQuery.matches || matchMedia('(max-width: 620px)').matches || navigator.connection?.saveData || false, project: { items: [], views: [] } };
@@ -146,6 +148,15 @@ document.addEventListener('click', event => {
   if (index < 0) { notify('This destination is not in the current filtered route. Clear route filters to visit it.'); return; }
   chartSite(index);
   $('#human-priorities-panel').open = false;
+});
+$('#base-sprint').addEventListener('click', event => {
+  const button = event.target.closest('[data-recall-site]');
+  if (!button) return;
+  selectTab('flight');
+  const index = flightSites.findIndex(site => site.project?.repository?.toLowerCase() === button.dataset.recallSite.toLowerCase());
+  if (index < 0) { notify('This project is not in the current filtered route. Clear route filters to visit it.'); return; }
+  chartSite(index);
+  $('#base-sprint-panel').open = false;
 });
 $('#project-recall').addEventListener('click', event => {
   const button = event.target.closest('[data-recall-site]');
@@ -569,7 +580,6 @@ async function refreshProject() {
     else state.view='';
     $('#sync-status').textContent=`LAST SYNCED ${new Date(project.exportedAt).toLocaleString(undefined,{dateStyle:'medium',timeStyle:'short'})} · checked ${new Date().toLocaleTimeString(undefined,{hour:'2-digit',minute:'2-digit'})}`;
     $('#sync-status').title=`${snapshotFreshness(project.exportedAt)}. Last synced means last changed export, not last poll. Source export is scheduled hourly when its read secret is available; this page checks every five minutes while visible.`;
-    $('#project-readme').innerHTML=markdown(state.project.readme);
     if (changed) render();
     applySiteAddress();
   } catch(error){

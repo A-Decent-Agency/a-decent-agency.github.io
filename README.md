@@ -4,6 +4,21 @@
 
 Plain HTML, CSS, and browser ES modules. No framework, bundler, build step, account, database, or application server. Apache-2.0.
 
+## Base sprint (2026-11-28)
+
+Every Decent app now runs on **Base (8453)**; other chains are retired history.
+The control room's **This sprint** panel, the `BASE · 8453` chip, campus side
+panels and blue campus roof signs come from one reviewed module,
+`js/base-sprint.js`. It lists the shared Ommm v1 token and DLang pools, plus
+DecentEscrowV1, DecentSubscriptionsV1 and DecentAirdropV1. Each contract links
+to BaseScan, Sourcify and its PR. On 2026-11-28, every listed address had Base
+bytecode, a BaseScan verified source and a Sourcify exact match. The module also
+lists Base-only docs PRs and retired Ommm prototypes. In-progress work is labelled
+**not live**: Market #93, Canopy #78, Canopy Supporter blips, the Busking
+self-minter (#404), ArtFi #65 and the tentative DLang voice week. This is a dated
+snapshot, not a live chain index. To change it, edit `js/base-sprint.js` and run
+`node --test`.
+
 ## Decent Voyager launch tower
 
 Voyager now has a **battle spaceport**: silver runway and approach lights,
@@ -87,7 +102,8 @@ BabelBet towers distinct scopes, worker responsibilities and public acceptance
 jobs. Pilgrimages is a **Base V1 build**: versioned contracts, organizer-approved
 rewards, an optional-location journey, shared Decent Head/wallet/IPFS, admin and
 personal ankhs, opt-in radio, bunny-hop onboarding and an optional server-side
-helper. Legacy Optimism obligations require reconciliation before migration.
+helper. Base is the current chain; the old Polygon version is retired, and its
+legacy obligations require reconciliation before any migration.
 Source verification does not promise warning-free wallet simulation.
 
 BabelBet is **preparation only**: update the shared experience and contributor
