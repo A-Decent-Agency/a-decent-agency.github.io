@@ -28,3 +28,12 @@ test('campus side panels and roof signs show only the sprint work for that repos
   assert.match(sprintSignText('TheJollyLaMa/ArtFi'), /DEPLOYING/);
   assert.equal(sprintSignText('TheJollyLaMa/JollySandbox'), '');
 });
+
+test('merged creator work no longer appears as draft or falsely becomes a verified deployment', () => {
+  const canopy = renderSprintBrief('TheJollyLaMa/DecentCanopy');
+  assert.match(canopy, /MERGED SOURCE \/ ACCEPTANCE SEPARATE/);
+  assert.match(canopy, /DecentCanopy\/pull\/95/);
+  assert.doesNotMatch(canopy, /DRAFT PR|No public PR yet|LIVE ON BASE/);
+  assert.match(sprintSignText('TheJollyLaMa/DecentCanopy'), /MERGED SOURCE/);
+  assert.match(renderSprintBrief('TheJollyLaMa/ArtFi'), /DEPLOYING \/ NOT LIVE/);
+});

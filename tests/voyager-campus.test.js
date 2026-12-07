@@ -35,7 +35,7 @@ test('Voyager has one launch tower and one receipt-backed floor, not twenty deli
   assert.equal(model.versions[0].tokenId, '80');
   assert.match(model.basis, /art direction|proposed/);
   const identity = itemIdentity({ repository, fields: { Kind: 'Task' } });
-  assert.match(identity.artwork.url, /\/[a-f0-9]{40}\/src\/assets\/brand\/voyager-disc.png$/);
+  assert.equal(identity.artwork.url, 'assets/ens-projects/voyager-avatar.webp');
 });
 
 test('Voyager front/back images and sidepanel buy actions use corrected token 80 listing 19', () => {

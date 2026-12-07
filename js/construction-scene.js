@@ -420,7 +420,7 @@ export class ConstructionScene {
         const exit = textSprite(`${site.index + 1} / ${site.title}  >>`, tint, 48);
         exit.position.copy(from).add(new THREE.Vector3(0, 10, 0)); this.group.add(exit);
         const identity = siteIdentity(site);
-        const mural = PROJECT_MURALS[site.project.repository];
+        const mural = site.project.entityId ? null : PROJECT_MURALS[site.project.repository];
         if (identity.artwork) {
           const textureURL = identity.artwork.url.endsWith('.svg') && mural ? mural.url : identity.artwork.url;
           new THREE.TextureLoader().load(textureURL, texture => {
@@ -435,8 +435,10 @@ export class ConstructionScene {
         if (mural) new THREE.TextureLoader().load(mural.url, texture => {
           if (!campus.parent) { texture.dispose(); return; }
           texture.colorSpace = THREE.SRGBColorSpace;
-          const poster = new THREE.Mesh(new THREE.PlaneGeometry(22, 16), new THREE.MeshBasicMaterial({ map: texture, side: THREE.DoubleSide }));
-          poster.position.set(0, 10, 30); campus.add(poster); this.invalidate();
+          const height = Math.min(10, 28 * texture.image.height / texture.image.width);
+          const poster = new THREE.Mesh(new THREE.PlaneGeometry(28, height), new THREE.MeshBasicMaterial({ map: texture, side: THREE.DoubleSide }));
+          poster.name = 'published-ens-mural';
+          poster.position.set(0, 7.5, 31.5); campus.add(poster); this.invalidate();
         }, undefined, () => {
           if (campus.parent) this.container.dispatchEvent(new CustomEvent('artworkerror', { detail: `${site.title}: mural unavailable; project sign retained.` }));
         });

@@ -1,3 +1,5 @@
+import { ENS_PUBLICATION } from './ens-publication.js';
+
 // Curated public identities, not a name/keyword classifier. Revisions pin artwork provenance.
 const entries = [
   ['canopy', 'DecentCanopy', 'CN', '#74dfb4', '9a8777e8f0e7dbfaa65352b0f00fd5fbce5d7d99',
@@ -42,26 +44,47 @@ const identities = entries.map(([id, name, monogram, color, revision, path, desc
   };
 });
 
-export const ENS_ARTWORK_OBSERVATION = {
-  observedAt: '2026-10-25',
-  source: 'Ethereum mainnet resolver avatar text records, read-only public RPC',
-  records: {
-    'decentagency.eth': 'https://euc.li/decentagency.eth',
-    'decentcanopy.eth': 'https://euc.li/decentcanopy.eth',
-    'decentbusking.decentagency.eth': 'https://euc.li/decentbusking.decentagency.eth',
-    'decenthead.decentagency.eth': 'ipfs://bafybeie6yd4kiyr7amfkmoop56xtc6wuz46hwizv6wkkvoaw3fqcdkk5xm/img/ens/head-avatar.png',
-    'decentmarket.decentagency.eth': 'ipfs://bafybeieu4ypnyluhjokrpjyjcr6rcguwokvawsgrq7qqcaa264vc2qqt34/img/ens/market-avatar.png',
-  },
-};
+export { ENS_PUBLICATION };
+export const PROJECT_MURALS = {};
+export const PUBLISHED_PROJECTS = ENS_PUBLICATION.projects.filter(project => project.repository);
+const donor = `https://github.com/TheJollyLaMa/DecentCanopy/blob/${ENS_PUBLICATION.revision}`;
+for (const project of PUBLISHED_PROJECTS) {
+  const profile = ENS_PUBLICATION.profiles[project.names[0]];
+  const existing = identities.find(identity => identity.repository === project.repository);
+  const artwork = {
+    url: profile.artwork.avatar.local, alt: `${project.name}: published ENS avatar`,
+    description: 'Approved ENS artwork, resized WebP preview',
+    provenance: {
+      sourceUrl: `${donor}/${profile.artwork.avatar.local}`, evidenceUrl: ENS_PUBLICATION.source,
+      revision: ENS_PUBLICATION.revision, verifiedAt: ENS_PUBLICATION.verifiedAt, visibility: 'public',
+      attribution: 'The Jolly LaMa / A Decent Agency', license: 'CC-BY-4.0',
+      licenseUrl: `${donor}/LICENSES/CC-BY-4.0.txt`, modified: true,
+    },
+  };
+  if (existing) existing.artwork = artwork;
+  else identities.push({
+    id: project.id, name: project.name, repository: project.repository,
+    repositoryUrl: `https://github.com/${project.repository}`, portfolioId: '',
+    fallback: { monogram: project.name.replace(/[^a-z0-9]/gi, '').slice(0, 2).toUpperCase(),
+      color: '#71e6d0', description: 'Local wayfinding badge, not an official logo' },
+    artwork,
+  });
+  PROJECT_MURALS[project.repository] = {
+    url: profile.artwork.header.local, alt: `${project.name}: published ENS banner`,
+    source: `${donor}/${profile.artwork.header.local}`, license: artwork.provenance.licenseUrl, modified: true,
+  };
+}
 
-export const PROJECT_MURALS = {
-  'TheJollyLaMa/DecentBusking': {
-    url: 'https://raw.githubusercontent.com/TheJollyLaMa/DecentBusking/93274c8a37c15b32857551db1dd1e7ee3909b0b0/img/D_Busker.jpeg',
-    alt: 'DecentBusking project artwork: the busker',
-    source: 'https://github.com/TheJollyLaMa/DecentBusking/blob/93274c8a37c15b32857551db1dd1e7ee3909b0b0/img/D_Busker.jpeg',
-    license: 'https://github.com/TheJollyLaMa/DecentBusking/blob/93274c8a37c15b32857551db1dd1e7ee3909b0b0/LICENSES/CC-BY-4.0.txt',
-  },
-};
+export function publishedENS(project) {
+  if (!project || project.entityId || privateItem(project)) return null;
+  const repository = repositoryFrom(project.repository);
+  if (repository === 'thejollylama/decentagency') return structuredClone({
+    repository: project.repository, name: 'A Decent Agency', names: [ENS_PUBLICATION.parent],
+    profile: ENS_PUBLICATION.profiles[ENS_PUBLICATION.parent],
+  });
+  const entry = PUBLISHED_PROJECTS.find(entry => entry.repository.toLowerCase() === repository);
+  return entry ? structuredClone({ ...entry, profile: ENS_PUBLICATION.profiles[entry.names[0]] }) : null;
+}
 
 function repositoryFrom(value) {
   if (typeof value !== 'string') return null;
@@ -86,7 +109,7 @@ function publicProject(item) {
     associationEvidence: { itemId: item.id || '', repositoryUrl: linked.repositoryUrl, source: 'repository-reference' } };
   // Only these reviewed portfolio IDs may supply a draft association. A mention in arbitrary notes is not ownership.
   if (item.fields?.Kind !== 'Portfolio' || typeof item.body !== 'string') return null;
-  const identity = identities.find(identity => identity.portfolioId === item.id &&
+  const identity = identities.find(identity => identity.portfolioId && identity.portfolioId === item.id &&
     new RegExp(`https://github\\.com/${identity.repository}(?=[\\s/#)?]|$)`, 'i').test(item.body));
   return identity ? { ...structuredClone(identity), association: 'Reviewed public portfolio ID and repository link',
     associationEvidence: { itemId: item.id, repositoryUrl: identity.repositoryUrl, source: 'reviewed-portfolio' } } : null;

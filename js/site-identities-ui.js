@@ -34,7 +34,7 @@ export function mountSiteIdentity(container, site, { active = false } = {}) {
       link.rel = 'noopener noreferrer';
       card.append(badge, link);
       const credit = document.createElement('small');
-      credit.textContent = `${project.association}. ${project.artwork.description}. Artwork: ${project.artwork.provenance.attribution}, CC BY 4.0 (unmodified).`;
+      credit.textContent = `${project.association}. ${project.artwork.description}. Artwork: ${project.artwork.provenance.attribution}, CC BY 4.0 (${project.artwork.provenance.modified ? 'resized / WebP' : 'unmodified'}).`;
       const source = document.createElement('a');
       source.href = project.artwork.provenance.sourceUrl;
       source.textContent = 'Artwork source';

@@ -3,6 +3,7 @@ import { LEVEL_HEIGHT, SATELLITE_WIDTH } from './project-campus.js';
 import { buildCivicLandmark } from './civic-landmarks.js';
 import { buildTrainingLandmark } from './training-landmark.js';
 import { buildWidgetLandmark } from './widget-landmarks.js';
+import { PROJECT_MURALS } from './site-identities.js';
 
 function block(group, x, y, z, w, h, d, color, glass = false) {
   group.userData.buildingBlocks.push({ x, y: y + h / 2, z, w, h, d, color, glass });
@@ -85,6 +86,31 @@ function buildSkeleton(group, model, color) {
     block(group, x, 1.2, z, size + 3, .6, size + 3, '#d0c8ae');
     skeletonBox(group, x, 1.8, z, size, height, size * .8, Math.min(8, structure.bays), Math.min(8, structure.cladBays), structure.finished, color);
     if (structure.finished) block(group, x, 1.8 + height, z, size * .6, 2, size * .5, color);
+  }
+}
+function buildPromenade(group, width, color, mural) {
+  block(group, 0, 1, 39, width + 24, .65, 24, '#263c4c');
+  block(group, 0, 1.7, 47, width + 24, .15, 1, '#71e6d0');
+  block(group, 0, 1.7, 33, width + 24, .15, 1, color);
+  for (const side of [-1, 1]) {
+    const x = side * (width / 2 + 6);
+    block(group, x, 1.7, 39, 8, .8, 10, '#b9cbd0');
+    block(group, x, 2.5, 39, 6, 7, 7, '#6db9c8', true);
+    block(group, x, 9.5, 39, 9, .6, 10, color);
+    block(group, x, 2.5, 43, 6, .6, 1.5, '#e6d8be');
+    for (const z of [30, 49]) {
+      block(group, x + side * 5, 1.7, z, .5, 9, .5, '#afc7d5');
+      block(group, x + side * 5, 10.7, z, 2.5, .6, 2.5, '#96fff0');
+    }
+    if (mural) block(group, side * 14.6, 1.7, 31, .8, 11, 1, color);
+  }
+  if (mural) {
+    block(group, 0, 2.5, 31, 28.4, 10, .8, '#142535');
+    block(group, 0, 12.5, 31, 30, .6, 1.5, '#96fff0');
+  }
+  block(group, 0, 1.7, 36, 28, .5, 3, '#9aafbc');
+  for (let x = -width / 2; x <= width / 2; x += 6) {
+    block(group, x, 1.75, 44, 2, .1, 2, '#8cb7c6');
   }
 }
 export function buildCampus(group, site, model) {
@@ -225,5 +251,7 @@ export function buildCampus(group, site, model) {
   } else {
     for (const x of [-width / 2, 0, width / 2]) tree(group, x, -19, .8);
   }
+  // Decorative civic frontage, independent of completed-issue bays and mint-receipt floors.
+  if (!site.project?.entityId) buildPromenade(group, width, color, PROJECT_MURALS[site.project?.repository]);
   batchBlocks(group);
 }

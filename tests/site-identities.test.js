@@ -1,7 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { itemIdentity, siteIdentity, isSafeArtworkUrl } from '../js/site-identities.js';
+import { createHash } from 'node:crypto';
+import { itemIdentity, siteIdentity, isSafeArtworkUrl, publishedENS, ENS_PUBLICATION } from '../js/site-identities.js';
+import { renderCampusDetails } from '../js/campus-details.js';
 import { mountSiteIdentity, MAX_SITE_IMAGES } from '../js/site-identities-ui.js';
 import { constructionSites } from '../js/construction-model.js';
 
@@ -17,7 +19,7 @@ test('exact public repository identities provide pinned artwork, source, license
     assert.equal(identity.kind, 'repository');
     assert.equal(identity.label, name);
     assert.ok(isSafeArtworkUrl(identity.artwork.url));
-    assert.match(identity.artwork.url, /^https:\/\/raw\.githubusercontent\.com\/TheJollyLaMa\/[^/]+\/[a-f0-9]{40}\//);
+    assert.match(identity.artwork.url, /^assets\/ens-projects\/[a-z0-9-]+-avatar\.webp$/);
     assert.equal(identity.artwork.provenance.visibility, 'public');
     assert.equal(identity.artwork.provenance.license, 'CC-BY-4.0');
     assert.match(identity.artwork.provenance.sourceUrl, /\/blob\/[a-f0-9]{40}\//);
@@ -25,7 +27,30 @@ test('exact public repository identities provide pinned artwork, source, license
     badges.add(identity.fallback.monogram);
   }
   assert.equal(badges.size, 5);
-  assert.match(itemIdentity(item('TheJollyLaMa/DecentMarket')).artwork.description, /not proof of published ENS/);
+  assert.match(itemIdentity(item('TheJollyLaMa/DecentMarket')).artwork.description, /Approved ENS artwork/);
+});
+
+test('published ENS art matches exact local bytes and retains all names without borrowing router identity', async () => {
+  for (const profile of Object.values(ENS_PUBLICATION.profiles)) for (const art of Object.values(profile.artwork)) {
+    const bytes = await readFile(new URL(`../${art.local}`, import.meta.url));
+    assert.equal(createHash('sha256').update(bytes).digest('hex'), art.previewSha256);
+  }
+  const calendar = publishedENS({ repository: 'thejollylama/decentcalendar' });
+  assert.deepEqual(calendar.names, ['decentcalendar.decentagency.eth', 'dcal.decentagency.eth']);
+  assert.equal(publishedENS({ repository: 'TheJollyLaMa/ArtFi', entityId: 'decent-settlements-router' }), null);
+  assert.equal(publishedENS({ repository: 'TheJollyLaMa/DecentCanopy', private: true }), null);
+  assert.equal(publishedENS({ repository: 'someone/DecentCalendar' }), null);
+  const parent = publishedENS({ repository: 'TheJollyLaMa/DecentAgency' });
+  assert.deepEqual(parent.profile.artwork, {});
+  assert.ok(parent.profile.records['addr(Base)']);
+  assert.equal(itemIdentity(item('', { id: '', fields: { Kind: 'Portfolio' },
+    body: 'https://github.com/A-Decent-Agency/DMTv' })).projects.length, 0);
+  const html = renderCampusDetails({ type: 'repository', items: [], project: { repository: 'TheJollyLaMa/DecentCalendar' } });
+  assert.match(html, /View the ENS tree/);
+  assert.match(html, /Dated snapshot, not live synchronization/);
+  for (const key of ['contenthash', 'supporter', 'url', 'addr(Base)']) assert.ok(html.includes(calendar.profile.records[key]));
+  const router = renderCampusDetails({ type: 'infrastructure', items: [], project: { repository: 'TheJollyLaMa/ArtFi', entityId: 'decent-settlements-router' } });
+  assert.doesNotMatch(router, /Published ENS identity|decentlending-avatar|decentlending-header/);
 });
 
 test('only exact GitHub repository or issue/PR URLs qualify; lookalikes are rejected', () => {

@@ -3,3 +3,13 @@
 .site-identity-project small { flex-basis: 100%; }
 .site-identity-project img { width: 4rem; height: 4rem; object-fit: contain; }
 .site-identity-badge { display: inline-grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: .5rem; color: #142130; font-weight: 700; }
+.campus-ens { border: 1px solid #71e6d04d; padding: 14px; border-radius: 14px; background: linear-gradient(145deg, #183840, #211c32); margin-bottom: 20px; min-width: 0; }
+.campus-ens h4, .campus-ens code { overflow-wrap: anywhere; }
+.campus-ens nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
+.campus-ens nav a { display: inline-block; padding: 8px 10px; background: #10252e; border: 1px solid #71e6d070; border-radius: 6px; color: #b0fff0; }
+.campus-ens .campus-ens-hero { position: relative; margin-top: 0; }
+.campus-ens-hero > img:first-child { aspect-ratio: 3 / 1; max-height: none; object-fit: contain; background: #111b28; }
+.campus-ens-hero > img.campus-ens-avatar { width: 64px; height: 64px; margin: -34px 0 8px 12px; position: relative; border: 3px solid #b0fff0; border-radius: 50%; background: #142535; object-fit: cover; }
+.campus-ens-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(90px, 1fr)); gap: 12px; margin: 16px 0; }
+.campus-ens-grid a { display: grid; justify-items: center; align-content: start; gap: 8px; padding: 10px; border-radius: 9px; background: #19313a; color: #b0fff0; text-align: center; overflow-wrap: anywhere; font-size: 11px; }
+.campus-ens-grid img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; }
