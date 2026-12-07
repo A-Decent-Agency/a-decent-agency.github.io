@@ -20,7 +20,11 @@ const campuses = [
 try {
   const page = await browser.newPage({ viewport: { width: 1440, height: 1100 } });
   const errors = [];
+  const failedArt = [];
   page.on('pageerror', error => errors.push(error.message));
+  page.on('response', response => {
+    if (/\/(?:assets\/ens-projects|data\/mint-art)\//.test(response.url()) && !response.ok()) failedArt.push(response.url());
+  });
   await page.goto(base);
   await page.waitForSelector('#flight-destination option[value="project:a-decent-agency/dvert"]', { state: 'attached' });
   await page.waitForSelector('#scene canvas:visible');
@@ -82,6 +86,29 @@ try {
     assert.equal(await widget.locator('a[href*="CLONE_AND_ADAPT.md"]').count(), 1);
     assert.equal(await widget.locator('[data-mint-checkout]').count(), 1, 'support action reuses observed approved storefront');
   }
+  const published = await page.evaluate(async () => {
+    const { ENS_PUBLICATION } = await import('./js/ens-publication.js');
+    return ENS_PUBLICATION.projects.filter(project => project.repository).map(project => ({
+      ...project, records: ENS_PUBLICATION.profiles[project.names[0]].records,
+    }));
+  });
+  for (const project of published) {
+    await page.locator('#flight-destination').selectOption(`project:${project.repository.toLowerCase()}`);
+    const panel = page.locator('.campus-ens');
+    await panel.locator('details').evaluate(details => { details.open = true; });
+    assert.match(await panel.innerText(), /Dated snapshot, not live synchronization/);
+    for (const key of ['contenthash', 'supporter', 'addr(Base)']) {
+      if (project.records[key]) assert.ok((await panel.innerText()).includes(project.records[key]), `${project.name}: exact ${key}`);
+    }
+    if (project.records.url) assert.equal(await panel.getByRole('link', { name: 'Website / GitHub Pages', exact: false }).getAttribute('href'), project.records.url);
+    await panel.locator('img').first().scrollIntoViewIfNeeded();
+    await page.waitForFunction(() => [...document.querySelectorAll('.campus-ens img')].every(image => image.complete && image.naturalWidth > 0));
+  }
+  await page.locator('#flight-destination').selectOption('project:a-decent-agency/a-decent-agency.github.io');
+  await page.locator('.campus-ens-family summary').click();
+  assert.equal(await page.locator('.campus-ens-grid a').count(), 38);
+  await page.locator('#flight-site').screenshot({ path: `${shots}/ens-district-panel.png` });
+  assert.deepEqual(failedArt, [], 'all requested ENS and existing Supporter artwork loads');
   const before = await page.locator('#flight-site-title').innerText();
   await page.locator('#flight-panel-toggle').click();
   await page.locator('#flight-site').waitFor({ state: 'hidden' });
@@ -95,9 +122,12 @@ try {
     await mobile.locator('#flight-destination').selectOption('project:thejollylama/bignuten_vanilla');
     assert.match(await mobile.locator('.campus-art-brief').innerText(), /Training & nutrition campus/);
     assert.equal(await mobile.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+    await mobile.locator('.campus-ens').screenshot({ path: `${shots}/ens-mobile-${width}.png` });
     await mobile.close();
   }
-  console.log(JSON.stringify({ result: 'PASS', projects: destinations.length, geometry, mobile: [375, 320], evidenceUnchanged: true, pageErrors: errors }, null, 2));
+  console.log(JSON.stringify({ result: 'PASS', projects: destinations.length, ensPanels: published.length,
+    supporterRecords: published.filter(project => project.records.supporter).length,
+    geometry, mobile: [375, 320], evidenceUnchanged: true, pageErrors: errors, failedArt }, null, 2));
 } finally {
   await browser.close();
 }

@@ -8,6 +8,7 @@ const pr = (repository, number, title) => ({ repository, number, title, url: gh(
 
 export const BASE_SPRINT = Object.freeze({
   checkedAt: '2026-11-28',
+  workCheckedAt: '2026-12-07',
   summary: 'Every Decent app now runs on Base. Other chains are retired and kept as history only.',
   contracts: [
     { name: 'Ommm v1', role: 'Shared USDC-backed reward token for every Decent app', address: '0xD3244Ac3552e983bdf2b9DD5c0FE51410447b778',
@@ -43,13 +44,15 @@ export const BASE_SPRINT = Object.freeze({
     pr('TheJollyLaMa/DecentEscrow', 4, 'Base-only docs'), pr('TheJollyLaMa/DecentSubscriptions', 5, 'Base-only docs'),
     pr('TheJollyLaMa/DecentAirdrop', 6, 'Point Ommm at shared Base v1'), pr('TheJollyLaMa/DLang', 11, 'Point Ommm at shared Base v1'),
   ],
-  inProgress: [
-    { label: 'Creator Supporter minter', repository: 'TheJollyLaMa/DecentMarket', state: 'Draft PR', url: gh('TheJollyLaMa/DecentMarket', 'pull', 93), ref: 'DecentMarket #93',
+  merged: [
+    { label: 'Creator Supporter minter', repository: 'TheJollyLaMa/DecentMarket', state: 'Merged source', url: gh('TheJollyLaMa/DecentMarket', 'pull', 93), ref: 'DecentMarket #93',
       detail: 'A minter sidecar on the existing DecentNFT v0.2 Supporter collection 0xe63EC9f8228720bAAC2fD528C0A6d06B3Dc5439B. One collection, no migration.' },
-    { label: 'First Project campaign', repository: 'TheJollyLaMa/DecentCanopy', state: 'Draft PR', url: gh('TheJollyLaMa/DecentCanopy', 'pull', 78), ref: 'DecentCanopy #78',
+    { label: 'First Project campaign', repository: 'TheJollyLaMa/DecentCanopy', state: 'Merged source', url: gh('TheJollyLaMa/DecentCanopy', 'pull', 78), ref: 'DecentCanopy #78',
       detail: 'Twelve registrations at $5 Base USDC each, plus admin and creator DCal ankh menus.' },
-    { label: 'Supporter blips on the Canopy map', repository: 'TheJollyLaMa/DecentCanopy', state: 'In progress', url: 'https://github.com/TheJollyLaMa/DecentCanopy', ref: 'No public PR yet',
-      detail: 'Supporter activity shown as blips on the Canopy map.' },
+    { label: 'Creator trees, Supporter cards and ledger layer', repository: 'TheJollyLaMa/DecentCanopy', state: 'Merged source', url: gh('TheJollyLaMa/DecentCanopy', 'pull', 95), ref: 'DecentCanopy #95',
+      detail: 'Native creator/project cards, edition discovery and ledger views. Publication, minting and settlement retain their separate authorization and receipt checks.' },
+  ],
+  inProgress: [
     { label: 'Busking collective self-minter', repository: 'TheJollyLaMa/DecentBusking', state: 'Open issue', url: gh('TheJollyLaMa/DecentBusking', 'issues', 404), ref: 'Refs DecentBusking #404',
       detail: 'Temporary minter roles, authority delegation and succession recovery for the collective.' },
     { label: 'Ommm settlement funding adapter', repository: 'TheJollyLaMa/ArtFi', state: 'Deploying', url: gh('TheJollyLaMa/ArtFi', 'pull', 65), ref: 'ArtFi #65',
@@ -69,17 +72,19 @@ export function sprintForRepository(repository = '') {
   return {
     contracts: BASE_SPRINT.contracts.filter(contract => contract.repositories.some(entry => same(entry, repository))),
     docs: BASE_SPRINT.docs.filter(entry => same(entry.repository, repository)),
+    merged: BASE_SPRINT.merged.filter(entry => same(entry.repository, repository)),
     inProgress: BASE_SPRINT.inProgress.filter(entry => same(entry.repository, repository)),
   };
 }
 
 // Short 3D campus sign; contracts first, then in-progress work. Empty when the repo has no sprint work.
 export function sprintSignText(repository) {
-  const { contracts, inProgress } = sprintForRepository(repository);
+  const { contracts, inProgress, merged } = sprintForRepository(repository);
   const own = contracts.filter(contract => same(contract.repositories[0], repository));
   if (own.length) return `BASE ${BASE_CHAIN.id} / ${own[0].name.toUpperCase()}${own.length > 1 ? ` + ${own.length - 1} POOLS` : ''} LIVE / VERIFIED`;
   if (contracts.length) return `BASE ${BASE_CHAIN.id} / USES ${contracts.map(contract => contract.name.toUpperCase()).join(' + ')}`;
   if (inProgress.length) return `BASE ${BASE_CHAIN.id} / ${inProgress[0].label.toUpperCase()} / ${inProgress[0].state.toUpperCase()}`;
+  if (merged.length) return `BASE ${BASE_CHAIN.id} / ${merged[0].label.toUpperCase()} / MERGED SOURCE`;
   return '';
 }
 
@@ -95,8 +100,8 @@ function contractCard(contract, { visit = true } = {}) {
     ${visit ? `<button type="button" data-recall-site="${esc(contract.repositories[0])}">Visit campus</button>` : ''}
   </article>`;
 }
-function workCard(entry, { visit = true } = {}) {
-  return `<article class="sprint-work"><small class="sprint-chip" data-kind="scaffold">${esc(entry.state.toUpperCase())} / NOT LIVE</small>
+function workCard(entry, { visit = true, merged = false } = {}) {
+  return `<article class="sprint-work"><small class="sprint-chip" data-kind="${merged ? 'source' : 'scaffold'}">${esc(entry.state.toUpperCase())} / ${merged ? 'ACCEPTANCE SEPARATE' : 'NOT LIVE'}</small>
     <h4>${esc(entry.label)}</h4><p>${esc(entry.detail)}</p><p>${link(entry.url, entry.ref)}</p>
     ${visit ? `<button type="button" data-recall-site="${esc(entry.repository)}">Visit campus</button>` : ''}</article>`;
 }
@@ -112,6 +117,8 @@ export function renderBaseSprint() {
     <div class="sprint-grid">${BASE_SPRINT.contracts.map(contract => contractCard(contract)).join('')}</div>
     <h4 class="sprint-heading">Docs moved to Base-only</h4>
     <p class="sprint-docs">${BASE_SPRINT.docs.map(entry => `<a class="sprint-pill" href="${esc(entry.url)}" target="_blank" rel="noopener noreferrer">${esc(repoName(entry.repository))} #${entry.number}</a>`).join('')}</p>
+    <h4 class="sprint-heading">Merged source / reviewed ${esc(BASE_SPRINT.workCheckedAt)}</h4>
+    <div class="sprint-grid">${BASE_SPRINT.merged.map(entry => workCard(entry, { merged: true })).join('')}</div>
     <h4 class="sprint-heading">On the scaffold</h4>
     <div class="sprint-grid">${BASE_SPRINT.inProgress.map(entry => workCard(entry)).join('')}</div>
     <h4 class="sprint-heading">Retired / history only</h4>
@@ -121,11 +128,12 @@ export function renderBaseSprint() {
 }
 
 export function renderSprintBrief(repository) {
-  const { contracts, docs, inProgress } = sprintForRepository(repository);
-  if (!contracts.length && !docs.length && !inProgress.length) return '';
+  const { contracts, docs, inProgress, merged } = sprintForRepository(repository);
+  if (!contracts.length && !docs.length && !inProgress.length && !merged.length) return '';
   return `<section class="campus-art-brief base-sprint-brief" aria-label="Base sprint"><span class="eyebrow"><span class="base-dot" aria-hidden="true"></span>BASE SPRINT / ${esc(BASE_SPRINT.checkedAt)}</span>
-    <p>This app runs on Base (${BASE_CHAIN.id}). Older chains are history only. This is newer than the curated review below.</p>
+    <p>This app runs on Base (${BASE_CHAIN.id}). Older chains are history only. Contract checks: ${esc(BASE_SPRINT.checkedAt)}. Source-work review: ${esc(BASE_SPRINT.workCheckedAt)}; merged does not establish deployment or acceptance.</p>
     ${contracts.map(contract => contractCard(contract, { visit: false })).join('')}
+    ${merged.map(entry => workCard(entry, { visit: false, merged: true })).join('')}
     ${inProgress.map(entry => workCard(entry, { visit: false })).join('')}
     ${docs.length ? `<p class="sprint-docs">${docs.map(entry => `<a class="sprint-pill" href="${esc(entry.url)}" target="_blank" rel="noopener noreferrer">#${entry.number} ${esc(entry.title)}</a>`).join('')}</p>` : ''}
   </section>`;

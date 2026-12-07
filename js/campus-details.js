@@ -3,7 +3,7 @@ import { campusStructure, projectSites } from './project-campus.js';
 import { campusConnections } from './campus-graph.js';
 import { CANOPY } from './canopy-registry.js';
 import { canopyCity } from './canopy-city.js';
-import { ENS_ARTWORK_OBSERVATION, PROJECT_MURALS } from './site-identities.js';
+import { ENS_PUBLICATION, publishedENS, PROJECT_MURALS } from './site-identities.js';
 import { renderSupportCallout, renderVersionMints } from './version-mints.js';
 import { campusArt } from './campus-art.js';
 import { renderWidgetProject, widgetProject } from './widget-projects.js';
@@ -36,16 +36,14 @@ export function renderCampusDetails(site, feed, recall = null, allSites = []) {
     <a href="https://basescan.org/address/0xCa55A59BD2c15D0F11Ae5f7e7E96Bb58eb0B7DE5#events" target="_blank" rel="noopener noreferrer">Base reward events ↗</a></p></section>` : '';
   const art = campusArt(site.project);
   const identity = CANOPY.projects.find(project => !project.entityId && project.repository.toLowerCase() === repository.toLowerCase());
-  const avatarRecord = ENS_ARTWORK_OBSERVATION.records[identity?.ens];
-  const mural = PROJECT_MURALS[repository];
+  const published = publishedENS(site.project);
   const sites = allSites.length ? allSites : projectSites(site.items, { includeContext: true });
   const connections = campusConnections(sites, feed).filter(edge => edge.from === site.id || edge.to === site.id);
   const siteName = id => sites.find(site => site.id === id)?.title || id;
   const link = (url, label) => `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)} ↗</a>`;
-  return `${art ? `<section class="campus-art-brief"><span class="eyebrow">CITY LANDMARK</span><h4>${esc(art.name)}</h4><p>${esc(art.description)}</p><small>Art direction only / not a physical facility, feature delivery, legal protection or funding claim. Issue structures and receipt-backed floors retain their separate evidence rules.</small></section>` : ''}${spaceport}${renderSprintBrief(repository)}${widgetProject(site.project) ? '' : renderSupportCallout(site, feed)}${renderWidgetProject(site, feed)}${renderReviewedBrief(site.project)}${renderRepositoryWork(recall, repository)}<details class="campus-editions"><summary>Supporter editions / receipt-backed evidence</summary>${renderVersionMints(site, feed)}</details><div class="campus-stage">${esc(model.label)}</div><details><summary>Architecture / evidence rules</summary><p>${esc(model.basis)}</p></details>
-    ${identity?.ens ? `<p>Recorded ENS identity: <b>${esc(identity.ens)}</b>.</p>` : ''}
-    ${avatarRecord ? `<details><summary>ENS artwork provenance / observed ${ENS_ARTWORK_OBSERVATION.observedAt}</summary><p>${esc(avatarRecord)}. Mainnet avatar text read without a wallet connection. Project-owned, commit-pinned artwork is displayed instead of following mutable avatar-service URLs automatically.</p></details>` : ''}
-    ${mural ? `<figure class="campus-mural"><img src="${esc(mural.url)}" alt="${esc(mural.alt)}" loading="lazy" referrerpolicy="no-referrer" data-project-mural><figcaption>${link(mural.source, 'Project artwork')} · The Jolly LaMa / A Decent Agency · ${link(mural.license, 'CC BY 4.0')} (unmodified)</figcaption></figure>` : ''}
+  return `${published ? renderPublishedIdentity(published, link) : ''}${art ? `<section class="campus-art-brief"><span class="eyebrow">CITY LANDMARK</span><h4>${esc(art.name)}</h4><p>${esc(art.description)}</p><small>Art direction only / not a physical facility, feature delivery, legal protection or funding claim. Issue structures and receipt-backed floors retain their separate evidence rules.</small></section>` : ''}${spaceport}${renderSprintBrief(repository)}${widgetProject(site.project) ? '' : renderSupportCallout(site, feed)}${renderWidgetProject(site, feed)}${renderReviewedBrief(site.project)}${renderRepositoryWork(recall, repository)}<details class="campus-editions"><summary>Supporter editions / receipt-backed evidence</summary>${renderVersionMints(site, feed)}</details><div class="campus-stage">${esc(model.label)}</div><details><summary>Architecture / evidence rules</summary><p>${esc(model.basis)}</p></details>
+    ${!published && identity?.ens ? `<p>Recorded ENS identity: <b>${esc(identity.ens)}</b>. No newer ENS readback is bundled for this identity.</p>` : ''}
+    ${['TheJollyLaMa/DecentAgency', 'A-Decent-Agency/a-decent-agency.github.io'].includes(repository) ? renderENSFamily(link) : ''}
     <p>${link(`https://github.com/${repository}`, 'Repository')} · ${link(`https://github.com/${repository}/issues`, 'Issues and next work')}</p>
     <p>${model.codeBytes == null ? 'Public code-size observation unavailable; neutral footprint retained.' : `${model.codeBytes.toLocaleString()} public language bytes (GitHub Linguist), not lines of code, effort or value.`}</p>
     ${renderIssueSkeleton(model, repository, link)}
@@ -68,6 +66,40 @@ export function renderCampusDetails(site, feed, recall = null, allSites = []) {
       <ul>${connections.map(connection => `<li><b>${esc(connection.kind || 'integration')} / ${esc(connection.state || 'recorded')}</b> ${esc(connection.label)}<small>${esc(siteName(connection.from))} → ${esc(siteName(connection.to))}</small>
         ${(connection.evidence || (connection.url ? [{ url: connection.url, label: 'Source' }] : [])).map(entry => link(entry.url, entry.label)).join(' · ')}
         ${connection.nextTest ? `<p>Next test: ${esc(connection.nextTest)}</p>` : ''}</li>`).join('') || '<li>No public integration path recorded in this feed.</li>'}</ul></details>`;
+}
+
+function renderPublishedIdentity(project, link) {
+  const { records, artwork } = project.profile, mural = PROJECT_MURALS[project.repository];
+  const ens = project.names[0];
+  return `<section class="campus-ens" aria-label="Published ENS identity">
+    ${mural ? `<figure class="campus-mural campus-ens-hero"><img src="${esc(mural.url)}" alt="${esc(mural.alt)}" loading="lazy" data-project-mural>
+      <img class="campus-ens-avatar" src="${esc(artwork.avatar.local)}" alt="${esc(project.name)} ENS avatar" loading="lazy" data-project-mural>
+      <figcaption>The Jolly LaMa / A Decent Agency · ${link(mural.source, 'Artwork source')} · ${link(mural.license, 'CC BY 4.0')} (resized / WebP)</figcaption></figure>` : ''}
+    <span class="eyebrow">PUBLISHED ENS IDENTITY</span>
+    <h4>${project.names.map(name => link(`https://explorer.ens.domains/${name}`, name)).join(' · ')}</h4>
+    <small>Readback ${esc(ENS_PUBLICATION.verifiedAt.slice(0, 10))} / Ethereum block ${ENS_PUBLICATION.verifiedBlock}. Dated snapshot, not live synchronization.</small>
+    ${records.description ? `<p>${esc(records.description)}</p>` : ''}
+    <nav aria-label="Project destinations">${records.url ? link(records.url, 'Website / GitHub Pages') : ''}
+      ${records.contenthash ? link(`https://${ens}.limo/`, 'ENS / IPFS website') : ''}
+      ${link(`https://explorer.ens.domains/${ens}/records`, 'ENS records')}
+      ${link('https://explorer.ens.domains/decentagency.eth/subnames', 'View the ENS tree')}</nav>
+    <details><summary>Published records and evidence</summary>
+      ${records['com.github'] ? `<p>Repository ${link(`https://github.com/${records['com.github']}`, records['com.github'])}</p>` : ''}
+      ${records.contenthash ? `<p>Contenthash <code>${esc(records.contenthash)}</code></p>` : '<p>No website contenthash was included in this publication.</p>'}
+      ${records.supporter ? `<p>Supporter / Base <code>${esc(records.supporter)}</code></p>` : '<p>No Supporter record was included in this publication.</p>'}
+      ${records['addr(Base)'] ? `<p>Base address ${link(`https://basescan.org/address/${records['addr(Base)']}`, records['addr(Base)'])}</p>` : ''}
+      ${records.avatar ? `<p>Avatar <code>${esc(records.avatar)}</code></p>` : ''}
+      ${records.header ? `<p>Banner <code>${esc(records.header)}</code></p>` : ''}
+      <p>${link(ENS_PUBLICATION.source, 'Public readback and transaction evidence')}</p>
+      <small>Namespace and payment routing only; no creator ownership, mint permission, stock or delivery is inferred.</small></details></section>`;
+}
+
+function renderENSFamily(link) {
+  return `<details class="campus-ens-family"><summary>ENS district / ${ENS_PUBLICATION.projects.length} project identities</summary>
+    <p>Approved namespace artwork, including future development plots. These are not delivered buildings or claims of repository ownership.</p>
+    <p>${link('https://explorer.ens.domains/decentagency.eth/subnames', 'View the ENS tree')} · Readback ${esc(ENS_PUBLICATION.verifiedAt.slice(0, 10))}</p>
+    <div class="campus-ens-grid">${ENS_PUBLICATION.projects.flatMap(project => project.names.map(name =>
+      `<a href="https://explorer.ens.domains/${esc(name)}" target="_blank" rel="noopener noreferrer"><img src="${esc(ENS_PUBLICATION.profiles[name].artwork.avatar.local)}" alt="" loading="lazy" data-project-mural><span>${esc(name.split('.')[0])}</span></a>`)).join('')}</div></details>`;
 }
 
 function renderIssueSkeleton(model, repository, link) {

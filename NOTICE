@@ -17,6 +17,16 @@ Third-party software loaded at runtime (not vendored):
 
 This NOTICE is informational and does not modify the Apache-2.0 license.
 
+Approved ENS district artwork and public record snapshot:
+- The Jolly LaMa / A Decent Agency, CC BY 4.0 artwork.
+  DecentCanopy revision 9fa42973c28148e60e310f41e85880b3940b9a5d,
+  data/ens-publication.json and assets/ens-projects/ (resized WebP previews).
+  Original IPFS URIs, source/preview checksums and dated Ethereum evidence
+  remain in js/ens-publication.js. No original metadata or records changed.
+  Donor NOTICE retained in assets/ens-projects/NOTICE.
+  https://github.com/TheJollyLaMa/DecentCanopy
+  https://creativecommons.org/licenses/by/4.0/
+
 Voyager spaceport Mandelblum artwork:
 - The Jolly LaMa / A Decent Agency, CC BY 4.0.
   DecentVoyager revision fdac2a68dd587ec82ebca43eab59f154946209ea,

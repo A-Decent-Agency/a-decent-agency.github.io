@@ -4,6 +4,38 @@
 
 Plain HTML, CSS, and browser ES modules. No framework, bundler, build step, account, database, or application server. Apache-2.0.
 
+## ENS district refresh (2026-12-07)
+
+Campus signs and framed promenade murals reuse the approved ENS avatars/banners
+from Canopy PR #100, with checksum-verified local WebP previews. Sidepanels show
+the published description, Pages destination, IPFS contenthash, Base payment
+address and Supporter record where present, plus the ENS Explorer tree.
+The Agency/Office district gallery includes all 38 published subnames across
+31 project identities; 24 have exact public repository bindings. Artwork-only
+future identities do not invent repositories, delivered features or mint rights.
+The independent ArtFi router does not inherit the lending project's artwork.
+
+The snapshot is the December 7 Ethereum readback, not live synchronization.
+Canopy's subsequent contenthash signature remains a separate operation; this
+display does not preemptively claim an unsigned update. Pages URLs are unchanged.
+Glass kiosks, lighting strips and promenade framing are decorative, batched
+geometry. Actual closed issues, outlined proposals and receipt-backed floors
+retain their existing separate evidence rules.
+
+Reuse decision: adapt Canopy's `data/ens-publication.json`,
+`assets/ens-projects/` and `scripts/project-ens.js` presentation boundaries at
+`9fa42973c28148e60e310f41e85880b3940b9a5d`, rather than add another live resolver
+or copy creator authorization. Keep the Office's existing identity allowlist,
+campus batching and failure notices. Attribution and resized-preview status are
+preserved in NOTICE and the panels. Deliberately refresh with:
+
+```sh
+node scripts/import-ens-publication.mjs /path/to/reviewed/Canopy EXACT_PUBLIC_COMMIT
+node scripts/import-canopy-map.mjs /path/to/reviewed/Canopy EXACT_PUBLIC_COMMIT
+npm test
+node scripts/verify-city-art.mjs
+```
+
 ## Base sprint (2026-11-28)
 
 Every Decent app now runs on **Base (8453)**; other chains are retired history.
@@ -13,10 +45,12 @@ panels and blue campus roof signs come from one reviewed module,
 DecentEscrowV1, DecentSubscriptionsV1 and DecentAirdropV1. Each contract links
 to BaseScan, Sourcify and its PR. On 2026-11-28, every listed address had Base
 bytecode, a BaseScan verified source and a Sourcify exact match. The module also
-lists Base-only docs PRs and retired Ommm prototypes. In-progress work is labelled
-**not live**: Market #93, Canopy #78, Canopy Supporter blips, the Busking
-self-minter (#404), ArtFi #65 and the tentative DLang voice week. This is a dated
-snapshot, not a live chain index. To change it, edit `js/base-sprint.js` and run
+lists Base-only docs PRs and retired Ommm prototypes. The December 7 source review
+moves Market #93 and Canopy #78/#95 to **merged source / acceptance separate**.
+The Busking self-minter (#404), ArtFi #65 and tentative DLang voice week remain
+**not live**. This does not re-date the November 28 contract checks or turn source
+merges into verified deployments. This is a dated snapshot, not a live chain index.
+To change it, edit `js/base-sprint.js` and run
 `node --test`.
 
 ## Decent Voyager launch tower
@@ -409,7 +443,7 @@ Playwright available (`PLAYWRIGHT_MODULE` may point to an existing installation)
 
 The public Canopy map is imported from `data/agency-map.json` at `b181f641ae778a4abe59df352fb17ab88b9168ec`, with 31 public project references and all 30 public-endpoint relationships, their independent entity IDs, types/evidence/caveats and dated briefs preserved. The four approved ENS websites have public transaction/artwork evidence. Calendar v0.1.0 has token 77 / listing 7, corrected Pilgrimages v0.1.1 token 78 / listing 8, and Canopy v0.1.0 token 79 / listing 9, each independently verified and published at 10 USDC with 1,000 initial editions. The Office reuses its existing generic edition galleries, checksum-verified art cache and 3D billboards; checkout accepts both legacy implicit 10-USDC URLs and matching explicit prices, rejecting mismatches and duplicate parameters. Optional development support does not certify booking settlement, journey activation or production readiness. Stock is a dated observation, rechecked at checkout. Frozen art/metadata and existing pre-mint ENS snapshots remain unchanged. Proposed links are dashed; observed/reported history is not upgraded into a tested integration. The unfiltered route includes contextual public project sites so these endpoints remain visible; they do not create synthetic board tasks. Filtered routes include only actual matching cards. Private graph endpoints are not reconstructed. To deliberately review/import a newer public registry, run `node scripts/import-canopy-map.mjs /path/to/reviewed/Canopy-checkout`; this is not an automatic whole-library scan.
 
-Sidepanels immediately show bounded pinned project artwork with source/license credit. Canopy uses its full ENS avatar, Head/Market their project-owned ENS artwork, and Busking its hat plus original busker mural (also on its 3D stage). Public Ethereum mainnet avatar text records were read without a wallet connection on 2026-10-25: Head/Market point to IPFS images; Agency/Canopy/Busking point to mutable avatar-service URLs. The UI records this provenance and uses reviewed immutable repository artwork rather than automatically following arbitrary services or assuming prepared ENS metadata is live. No ENS writes occur.
+Sidepanels show approved local ENS previews with source/license credit and resized-WebP attribution. The December 7 readback replaces the old October avatar-service observations for the explicitly matched projects. Original IPFS image URIs and public transaction evidence remain inspectable. The Office neither follows arbitrary mutable artwork URLs nor writes ENS records.
 
 Project detail disclosures adapt DecentCanopy's provenance-first card pattern (`scripts/agency-map.js` at `6a45fff8620f289028538309efa36d754756b4c2`: readiness, evidence, connections) rather than copying its application-specific treasury or creator-auth logic. The existing Office dock remains responsible for source cards and dependencies. Receiving-app validation covers exact card partition/privacy, six architectural landmarks, refreshed release signs, unavailable observations and desktop/mobile flight behavior.
 
@@ -510,7 +544,7 @@ backlog is not drawn as a busy build. Blocked sites carry restricted-access
 status; Done retires cranes, but does not independently prove deployment. These
 are visual planning proxies, not workforce, monetary, effort, or completion
 measurements. Construction scaffolds, signs, route gates and the ship are generated
-locally; the five reviewed project campuses also load pinned public artwork from
+locally; explicitly matched project campuses also load reviewed local ENS artwork from
 the existing identity registry. No private identities or arbitrary remote images
 are inferred. Failed artwork retains a project sign and surfaces a notice.
 
