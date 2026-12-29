@@ -74,7 +74,7 @@ try {
   await page.goto(url);
   await page.waitForSelector('#labels .sign', { timeout: 15000 });
   assert.equal(await page.locator('#motion').getAttribute('aria-pressed'), 'false');
-  const { streets, blocks } = await page.evaluate(async () => (await fetch('/pilot')).json());
+  const { streets, blocks, neighborhoods } = await page.evaluate(async () => (await fetch('/pilot')).json());
   const projects = streets.flatMap(street => street.projects);
   assert.equal(await page.locator('#labels .sign').count(), streets.length);
   assert.equal(await page.locator('#labels .project:visible').count(), projects.length);
@@ -87,6 +87,7 @@ try {
     assert.equal(await page.locator('#edition').isVisible(), !!project.edition);
     if (project.edition) assert.equal(await page.locator('#edition').getAttribute('href'), project.edition.receipt);
     assert.equal(new URL(await page.locator('#details').getAttribute('href')).searchParams.get('entity'), project.id);
+    assert.equal(await page.locator('#design-error').textContent(), block.starter ? 'Starter design · Try a design to make it yours' : '');
     await page.locator('dialog form button').click();
   }
   const exhibit = projects.find(p => p.edition);
@@ -151,6 +152,32 @@ try {
   await page.locator('#exit-studio').click();
   assert.equal(await readFile(new URL(`../${block.file}`, import.meta.url), 'utf8'), block.source);
 
+  const newest = streets.at(-1), hood = neighborhoods[newest.id];
+  const designStreet = page.getByRole('button', { name: `Design neighborhood · ${newest.name} Street` });
+  await page.locator('#fit').click();
+  await page.getByRole('button', { name: `${newest.name} Street` }).click();
+  await designStreet.click();
+  assert.equal(await page.locator('#hood-file').getAttribute('href'), hood.editor);
+  assert.equal(await page.locator('#ground').inputValue(), hood.design.ground);
+  await page.locator('#ground').selectOption('island');
+  await page.locator('#centerpiece').selectOption('crystal');
+  const look = JSON.stringify({ ...hood.design, ground: 'island', centerpiece: 'crystal' }, null, 2) + '\n';
+  const [saved] = await Promise.all([page.waitForEvent('download'), page.locator('#hood-save').click()]);
+  assert.equal(saved.suggestedFilename(), hood.file.split('/').pop());
+  assert.equal(await readFile(await saved.path(), 'utf8'), look);
+  await saved.delete();
+  await page.locator('#hood-brief').click();
+  assert.ok((await page.evaluate(() => navigator.clipboard.readText())).includes(JSON.stringify(JSON.parse(look))));
+  await page.keyboard.press('Escape');
+  assert.equal(await page.locator('#hood').isVisible(), false);
+  await page.reload();
+  await designStreet.click();
+  assert.equal(await page.locator('#ground').inputValue(), 'island');
+  await page.locator('#hood-restore').click();
+  assert.equal(await page.locator('#ground').inputValue(), hood.design.ground);
+  await page.locator('#exit-hood').click();
+  assert.equal(await readFile(new URL(`../${hood.file}`, import.meta.url), 'utf8'), hood.source);
+
   let prior = [];
   for (const count of [1, 4, 7, 10, 20]) {
     await page.goto(`${url}?growth=${count}`);
@@ -183,7 +210,7 @@ try {
   await page.locator('#labels button[title*="unavailable"]').first().waitFor({ state: 'attached' });
   await checkLabels(page);
   assert.equal(await page.locator('#labels .sign:visible').count(), streets.length);
-  assert.equal(await page.locator('#labels .project:visible').count(), projects.length);
+  // Phone overviews keep every street sign; building chips may yield until a street is visited.
   for (const street of streets) {
     await page.locator('#fit').click();
     await page.getByRole('button', { name: `${street.name} Street` }).click();
@@ -201,7 +228,7 @@ try {
   assert.equal(await page.locator('#edit').getAttribute('href'), block.editor);
   assert.equal(await page.locator('#preview').isVisible(), false);
   assert.deepEqual(errors, []);
-  console.log(`${projects.length} projects; canvas targets, mobile labels, draft recovery, handoff, import/export, 20 lots and renderer fallback passed.`);
+  console.log(`${projects.length} projects; canvas targets, mobile labels, draft recovery, handoff, import/export, neighborhoods, 20 lots and renderer fallback passed.`);
 } finally {
   await browser.close();
 }

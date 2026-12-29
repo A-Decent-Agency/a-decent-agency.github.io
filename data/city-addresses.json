@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "streets": [
+    {
+      "id": "decent-creator:0x405bb3cdf23833bb27bad6629b7cd4f01688235f",
+      "slot": 0,
+      "neighborhood": "neighborhoods/withinthevacuum.json",
+      "projects": [
+        {
+          "id": "decent-project:0x405bb3cdf23833bb27bad6629b7cd4f01688235f:c3ca1e7b-28e0-4a72-be70-10e04a5354ec",
+          "slot": 0,
+          "block": "blocks/w8w-mandala.json"
+        }
+      ]
+    },
+    {
+      "id": "decent-creator:0xe4fa0660aa101c000afd65fec97aa7ec7a544533",
+      "slot": 1,
+      "neighborhood": "neighborhoods/joseph-goats.json",
+      "projects": [
+        {
+          "id": "decent-project:0xe4fa0660aa101c000afd65fec97aa7ec7a544533:2a3501b7-4f19-4b34-8442-73dfd1e952ee",
+          "slot": 0,
+          "block": "blocks/impact-concerts.json"
+        }
+      ]
+    },
+    {
+      "id": "decent-creator:0x807061df657a7697c04045da7d16d941861caabc",
+      "slot": 2,
+      "neighborhood": "neighborhoods/thejollylama.json",
+      "projects": [
+        {
+          "id": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:0e78af11-6bb7-4907-aeb4-23f6ce3ed0e6",
+          "slot": 0,
+          "block": "blocks/decent-canopy.json"
+        },
+        {
+          "id": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:cd695985-650e-472e-8f3b-64cbb9a7f682",
+          "slot": 1,
+          "block": "blocks/decent-busking.json"
+        },
+        {
+          "id": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:bb15e18e-41de-4f79-9479-9ebcc3e5e467",
+          "slot": 2,
+          "block": "blocks/green-tea-party.json"
+        },
+        {
+          "id": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:b5053fb2-dfa8-4716-a53f-d7c8376daf6b",
+          "slot": 3,
+          "block": "blocks/big-nuten.json"
+        },
+        {
+          "id": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:28377fac-88b3-46a0-8d04-5939caf3868e",
+          "slot": 4,
+          "block": "blocks/artfi.json"
+        },
+        {
+          "id": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:606f2aed-eb5b-40bb-841f-1abadca8f811",
+          "slot": 5,
+          "block": "blocks/qart-code.json"
+        },
+        {
+          "id": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:d7b0625b-6c51-4e32-acfc-9fb8491e1b01",
+          "slot": 6,
+          "block": "blocks/green-tea-hut.json"
+        },
+        {
+          "id": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:office-dlang",
+          "slot": 7,
+          "block": "blocks/dlang.json"
+        }
+      ]
+    },
+    {
+      "id": "decent-creator:0x476e2651bf97de8a26e4a05a9c8e00a6efa1390c",
+      "slot": 3,
+      "neighborhood": "neighborhoods/bertux.json",
+      "projects": [
+        {
+          "id": "decent-project:0x476e2651bf97de8a26e4a05a9c8e00a6efa1390c:aebefcea-6bfd-41b1-8d8e-6c0a033f0c23",
+          "slot": 0,
+          "block": "blocks/good-name-service.json"
+        }
+      ]
+    },
+    {
+      "id": "decent-creator:0x6543c99d0e073c140fd08a741c6cfdcd1449da94",
+      "slot": 4,
+      "neighborhood": "neighborhoods/gustavito.json",
+      "projects": [
+        {
+          "id": "decent-project:0x6543c99d0e073c140fd08a741c6cfdcd1449da94:6053e615-2080-4a85-bd96-1c03735d1844",
+          "slot": 0,
+          "block": "blocks/regen-good-roots.json"
+        }
+      ]
+    }
+  ]
+}

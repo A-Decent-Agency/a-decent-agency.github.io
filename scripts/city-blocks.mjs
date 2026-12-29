@@ -1,45 +1,39 @@
-import { readFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { parseDesign } from '../js/block-design.js';
+import { parseDesign, parseNeighborhood } from '../js/block-design.js';
 
-// Bind the pinned pilot lots outside the editable artwork. Titles and repository names can change.
-const lots = new Map([
-  ['c3ca1e7b-28e0-4a72-be70-10e04a5354ec', 'w8w-mandala'],
-  ['2a3501b7-4f19-4b34-8442-73dfd1e952ee', 'impact-concerts'],
-  ['aebefcea-6bfd-41b1-8d8e-6c0a033f0c23', 'good-name-service'],
-  ['0e78af11-6bb7-4907-aeb4-23f6ce3ed0e6', 'decent-canopy'],
-  ['cd695985-650e-472e-8f3b-64cbb9a7f682', 'decent-busking'],
-  ['bb15e18e-41de-4f79-9479-9ebcc3e5e467', 'green-tea-party'],
-  ['b5053fb2-dfa8-4716-a53f-d7c8376daf6b', 'big-nuten'],
-  ['28377fac-88b3-46a0-8d04-5939caf3868e', 'artfi'],
-  ['606f2aed-eb5b-40bb-841f-1abadca8f811', 'qart-code'],
-  ['d7b0625b-6c51-4e32-acfc-9fb8491e1b01', 'green-tea-hut'],
-  ['office-dlang', 'dlang']
-]);
+// The address book binds identities to files. Titles and repository names can change.
+const DESIGN_FILE = /^(blocks|neighborhoods)\/[a-z0-9]+(?:-[a-z0-9]+)*\.json$/;
 
-export function blockFile(key) {
-  const slug = lots.get(key);
-  if (!slug) throw new Error(`No pilot lot assigned to ${key}`);
-  return `blocks/${slug}.json`;
+function designPath(file) {
+  if (typeof file !== 'string' || !DESIGN_FILE.test(file)) throw new Error(`Not a City design file: ${file}`);
+  return fileURLToPath(new URL(`../${file}`, import.meta.url));
 }
 
-export const pilotKeys = [...lots.keys()];
+export const designExists = file => existsSync(designPath(file));
 
-export function readBlock(key, published) {
-  const file = blockFile(key);
-  const path = fileURLToPath(new URL(`../${file}`, import.meta.url));
+// Issue a starter with each new address so every creator can open and edit a real file.
+export function issueStarter(file, design) {
+  const path = designPath(file);
+  mkdirSync(dirname(path), { recursive: true });
+  try {
+    writeFileSync(path, `${JSON.stringify(design, null, 2)}\n`, { flag: 'wx' });
+    return true;
+  } catch (error) {
+    if (error.code === 'EEXIST') return false;
+    throw error;
+  }
+}
+
+export function readDesign(file, published) {
+  const path = designPath(file);
+  const parse = file.startsWith('neighborhoods/') ? parseNeighborhood : parseDesign;
   const editor = `vscode://file${path.split('/').map(encodeURIComponent).join('/')}:1`;
   const github = published.has(file) ? `https://github.com/A-Decent-Agency/a-decent-agency.github.io/edit/main/${file}` : null;
-  let source;
+  const source = readFileSync(path, 'utf8');
   try {
-    source = readFileSync(path, 'utf8');
-  } catch (error) {
-    if (error.code !== 'ENOENT') throw error;
-    const garden = { motif: 'garden', accent: '#79efbe', parts: [] };
-    return { file, github, source: JSON.stringify(garden, null, 2), design: garden, error: `Missing ${file}` };
-  }
-  try {
-    return { file, editor, github, source, design: parseDesign(source) };
+    return { file, editor, github, source, design: parse(source) };
   } catch (error) {
     return { file, editor, github, source, error: error.message };
   }

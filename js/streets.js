@@ -4,6 +4,15 @@ import { angleOffsets } from './project-campus.js';
 export const MAX_PROJECTS = 20;
 const pilot = [[-156, 45, -Math.PI/2], [0, 132, Math.PI], [0, -39, 0], [156, 45, Math.PI/2]];
 const tints = ['#83e5e2', '#ff987e', '#85e8b2', '#cfabff', '#ffc979', '#ef9ad2'];
+export const streetTint = slot => tints[slot % tints.length];
+
+// Rehearse growth on the first free north-facing frontier address, clear of real streets.
+export function practiceSlot(streets) {
+  const taken = new Set(streets.map(street => street.slot));
+  let slot = pilot.length;
+  while (taken.has(slot)) slot += 8;
+  return slot;
+}
 
 function anchor(slot) {
   if (slot < pilot.length) return pilot[slot];
@@ -33,6 +42,8 @@ export function courts(projects, capacity, bearing = 0) {
     const { x, z, lots } = plan[court];
     lots.push({ ...project, angle, x: x + 41*Math.sin(angle), z: z - 41*Math.cos(angle) });
   }
+  // A creator who has not published a project yet still owns the home court.
+  if (!plan.length) plan.push({ x: 0, z: 0, parent: -1, lots: [] });
   return plan;
 }
 
@@ -61,7 +72,7 @@ export function cityPlan(streets, capacity, pins = streets) {
   return assign(streets, pins).map(street => {
     const [x, z, bearing] = anchor(street.slot);
     const projects = assign(street.projects, byCreator.get(street.id) || []);
-    return { ...street, x, z, tint: tints[street.slot % tints.length], projects,
+    return { ...street, x, z, tint: streetTint(street.slot), projects,
       courts: courts(projects, capacity, bearing) };
   });
 }

@@ -23,20 +23,30 @@ With the preview running, `node scripts/verify-city-blocks.mjs` uses Playwright
 - The toolbar targets a named Canopy tab with the selected creator or project.
   Zooming past the overview navigates in place; use Back to return. This is the
   City side only. The Pages entry point and Canopy are unchanged.
-- **Try growth** adds a fictional fifth street in this browser only. Compare
+- **✎ under a street sign** opens the neighborhood studio: ground, centerpiece
+  and accent for that street's courts. It saves and hands off like the block
+  studio ([design guide](./blocks/README.md#design-your-streets-neighborhood)).
+- **Try growth** adds a fictional practice street in this browser only, on the
+  next free north-facing frontier address. Compare
   `?growth=1`, `4`, `7`, `10` and `20`: each three-lot court keeps its addresses
   when a new fork opens. Practice lots have no Canopy entity or repository links.
 
-The server verifies the fixed Canopy `1151e743` snapshot with `verifyPublicIndex`.
+**Every verified Canopy creator gets a street.** On a request, at most once a
+minute, the server reads Canopy `main` and verifies its signed creator index with
+`verifyPublicIndex`, pinned to that one commit. If GitHub is unreachable it keeps
+the last City (or uses the bridge worktree's `origin/main`) and says so in the
+status line. Newcomers join [`data/city-addresses.json`](./data/city-addresses.json)
+at the next addresses, in order of first publication, with starter files in
+`neighborhoods/` and `blocks/`. A creator's address is never reissued. A
+withdrawn project's lot and file stay reserved until that creator needs the lot
+again. The server writes these files into this worktree; commit them with the change.
 Selection and art use canonical project IDs, not names or shared repositories.
 The Office progress snapshot drives `campusStructure` and `buildCampus`; City
 replaces the highway promenade with a smaller frontage to keep cars clear.
-Street portraits, banners and sculptures are not completion evidence.
-The layout reserves branch positions ahead of time and uses supplied slot pins
-for reordered or withdrawn identities. It is not a live address ledger.
+Street portraits, banners, sculptures and starter designs are not completion evidence.
 
-**Private fixture, not City authorization.** Do not publish it. A live bridge
-needs explicit City opt-in, withdrawal handling and persistent assignments.
+**Private preview.** Do not publish it. Joining the Canopy is the City opt-in.
+Hosting the City and accepting creators' design changes are separate decisions.
 Public paths do not establish collaborations or invitations.
 
 ## ENS district refresh (2026-12-07)

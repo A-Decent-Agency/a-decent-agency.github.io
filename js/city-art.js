@@ -139,16 +139,18 @@ export function sculpture({ motif, accent, parts }) {
   return art;
 }
 
+export function discard(parent, old) {
+  parent.remove(old);
+  old.traverse(object => {
+    object.geometry?.dispose();
+    object.material?.dispose();
+    if (object.isInstancedMesh) object.dispose();
+  });
+}
+
 export function replaceArt(group, old, design) {
   const next = sculpture(design);
-  if (old) {
-    group.remove(old);
-    old.traverse(object => {
-      object.geometry?.dispose();
-      object.material?.dispose();
-      if (object.isInstancedMesh) object.dispose();
-    });
-  }
+  if (old) discard(group, old);
   group.add(next);
   return next;
 }
@@ -231,18 +233,70 @@ export function boulevard(scene, path, sx, sz) {
   }
 }
 
-export function courtGreen(scene, x, z, color, single) {
+// Creator-chosen grounds keep the road ring, lot radius and the three entrances unchanged.
+const grounds = {
+  meadow: { edge: '#20374b', lawn: '#407864', curb: '#b7c2ad', walk: '#c8b995', bed: '#478877',
+    crowns: [leaf, '#44957b', '#8dbd72', '#35997e'], trees: single => single ? 12 : 6 },
+  grove: { edge: '#1b3040', lawn: '#2d6450', curb: '#a6b89f', walk: '#b6a785', bed: '#357659',
+    crowns: ['#2f8a5b', '#3fa06a', '#5cb877', '#257a55'], trees: () => 12 },
+  plaza: { edge: '#2c3447', lawn: '#9b917f', curb: '#e1d6bf', walk: '#d2c4a4', bed: '#b4a88e',
+    crowns: [leaf, '#8dbd72'], trees: () => 4 },
+  island: { edge: '#2b83b4', lawn: '#d8c28c', curb: '#f0e4bb', walk: '#e2cf98', bed: '#5ea37a',
+    crowns: ['#5cc28a', '#7fd39a', '#43a874'], trees: single => single ? 8 : 4, shore: 57 },
+  dunes: { edge: '#59452f', lawn: '#c99f68', curb: '#e9d4a5', walk: '#dcc08a', bed: '#b38c57',
+    crowns: ['#6fa86b', '#8fbf73'], trees: () => 4 }
+};
+
+function centerpiece(group, kind, accent) {
+  cylinder(group, accent, 0, 2.5, 0, 9, .3);
+  if (kind === 'fountain') {
+    cylinder(group, '#d6e6ea', 0, 5, 0, 1.4, 5);
+    cylinder(group, '#d6e6ea', 0, 7.6, 0, 4.6, .6);
+    solid(group, new T.ConeGeometry(1.3, 4, 12), '#bff4ff', 0, 10, 0);
+  } else if (kind === 'tree') {
+    cylinder(group, '#7a5843', 0, 7.5, 0, 1.3, 10);
+    for (const [cx, cy, cz, r, tint] of [[0, 16, 0, 6, leaf], [-3, 13, 2, 4.5, '#44957b'], [3, 13.5, -2, 4.5, '#8dbd72']]) {
+      solid(group, new T.IcosahedronGeometry(r), tint, cx, cy, cz);
+    }
+    repeat(group, new T.SphereGeometry(.8, 8, 6), 8, (blossom, i) => {
+      const a = i*Math.PI/4;
+      blossom.position.set(Math.sin(a)*5, 15 + i%2*2, Math.cos(a)*5);
+      return accent;
+    });
+  } else if (kind === 'crystal') {
+    cylinder(group, dark, 0, 4.5, 0, .6, 4);
+    solid(group, new T.OctahedronGeometry(4.5), accent, 0, 11, 0);
+    ring(group, gold, 0, 11, 0, 6.5, .35).rotation.x = Math.PI/2;
+  } else if (kind === 'stage') {
+    cylinder(group, '#3b4a63', 0, 3.3, 0, 8.4, 1.4);
+    ring(group, accent, 0, 4, -2, 6.5, .7, Math.PI);
+    for (const side of [-6, 6]) solid(group, new T.SphereGeometry(1, 10, 8), gold, side, 5, 3);
+  } else if (kind === 'fire') {
+    repeat(group, new T.IcosahedronGeometry(1.1), 10, (stone, i) => {
+      const a = i*Math.PI/5;
+      stone.position.set(Math.sin(a)*4.5, 3.2, Math.cos(a)*4.5);
+      return '#8b8f99';
+    });
+    for (const [h, r, tint] of [[7, 2.6, '#ff8a3d'], [5, 1.8, '#ffd36b'], [3.4, 1.1, accent]]) {
+      solid(group, new T.ConeGeometry(r, h, 10), tint, 0, 2.7 + h/2, 0);
+    }
+  }
+}
+
+export function courtGreen(scene, x, z, look, single) {
+  const ground = grounds[look.ground] ?? grounds.meadow, accent = look.accent;
   const group = new T.Group();
   group.position.set(x, 0, z);
   scene.add(group);
-  cylinder(group, '#20374b', 0, -3, 0, 66, 5);
-  cylinder(group, '#407864', 0, 0, 0, 65, 1);
-  cylinder(group, '#b7c2ad', 0, .7, 0, 30, .5);
+  cylinder(group, ground.edge, 0, -3, 0, 66, 5);
+  if (ground.shore) cylinder(group, ground.edge, 0, -.18, 0, 66, .5);
+  cylinder(group, ground.lawn, 0, 0, 0, ground.shore ?? 65, 1);
+  cylinder(group, ground.curb, 0, .7, 0, 30, .5);
   cylinder(group, '#354255', 0, 1, 0, 27, .5);
-  cylinder(group, '#c8b995', 0, 1.35, 0, 17.5, .5);
-  cylinder(group, '#478877', 0, 1.6, 0, 16, .6);
+  cylinder(group, ground.walk, 0, 1.35, 0, 17.5, .5);
+  cylinder(group, ground.bed, 0, 1.6, 0, 16, .6);
   cylinder(group, '#243f55', 0, 2, 0, 10, 1);
-  cylinder(group, color, 0, 2.5, 0, 9, .3);
+  centerpiece(group, look.centerpiece, accent);
   repeat(group, new T.BoxGeometry(2, .1, .5), 36, (stripe, i) => {
     const a = i*Math.PI/18;
     stripe.position.set(Math.sin(a)*22, 1.3, Math.cos(a)*22);
@@ -252,13 +306,13 @@ export function courtGreen(scene, x, z, color, single) {
   repeat(group, new T.IcosahedronGeometry(1.3), 24, (flower, i) => {
     const a = i*Math.PI/12;
     flower.position.set(Math.sin(a)*13, 2.4, Math.cos(a)*13);
-    return [leaf, color, leaf, gold][i%4];
+    return [leaf, accent, leaf, gold][i%4];
   });
   // Leave the three radial entrances open, including the ones not yet built.
-  const trees = single ? 12 : 6;
+  const trees = ground.trees(single), edge = (ground.shore ?? 67) - 4;
   function plant(item, i, y) {
     const a = (i%2 ? 1 : -1) * (.34 + Math.floor(i/2)*.42);
-    const radius = i === 9 || i === 11 ? 63 : 54;
+    const radius = Math.min(i === 9 || i === 11 ? 63 : 54, edge);
     item.position.set(radius*Math.sin(a), y, radius*Math.cos(a));
   }
   repeat(group, new T.CylinderGeometry(.7, .9, 7, 6), trees, (trunk, i) => {
@@ -268,8 +322,9 @@ export function courtGreen(scene, x, z, color, single) {
   repeat(group, new T.IcosahedronGeometry(1), trees, (tree, i) => {
     plant(tree, i, 8);
     tree.scale.set(4+i%3, 6+i%2, 4+i%3);
-    return [leaf, '#44957b', '#8dbd72', '#35997e'][i%4];
+    return ground.crowns[i % ground.crowns.length];
   });
+  return group;
 }
 
 export function townGreen(scene, bounds) {

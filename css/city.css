@@ -55,47 +55,47 @@ dialog output { display:block }
 [hidden] { display:none !important }
 .actions { display:flex; gap:12px; align-items:center; flex-wrap:wrap; margin:12px 0; font-size:14px }
 .customize { border-top:1px solid #476282; margin-top:18px }
-#studio select { font:inherit; text-transform:capitalize; padding:8px; color:#e6fdf7; background:#142d45; border:1px solid #486684; border-radius:10px }
-#studio label { display:flex; align-items:center; gap:6px }
-#studio fieldset { min-width:0; padding:0; margin:0; border:0 }
-#studio input[type=color] { width:32px; height:32px; padding:2px; cursor:pointer }
-#studio input[type=checkbox] { width:16px; height:16px; margin:0; accent-color:#83ebcf }
-#studio .vectors { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px }
-#studio .vectors label { display:grid; min-width:0; color:#bad4eb; font-size:12px; gap:3px }
-#studio .vectors input { min-width:0; width:100%; font-size:14px; border-radius:8px; padding:6px }
-#studio details { margin:10px 0; color:#bad4eb; font-size:14px }
-#studio summary { cursor:pointer; color:#83ebcf; padding-bottom:6px }
-#studio .import { position:relative; overflow:hidden; color:#83ebcf; font-weight:650; padding:6px }
-#studio .import:focus-within { outline:2px solid #ffdc97 }
-#studio .import input { position:absolute; inset:0; opacity:0; width:100%; cursor:pointer }
-#studio button:disabled { opacity:.5; cursor:not-allowed }
-#studio .actions { gap:8px }
-#studio .actions button { padding:8px }
-#studio .studio-bar { position:sticky; top:-16px; background:#0c1e32; z-index:1; display:flex; gap:5px; align-items:center; padding:4px 0 }
-#studio-title { margin-right:auto; font-size:20px }
-#studio .studio-bar button { padding:6px 10px; font-size:18px }
+:is(#studio,#hood) select { font:inherit; text-transform:capitalize; padding:8px; color:#e6fdf7; background:#142d45; border:1px solid #486684; border-radius:10px }
+:is(#studio,#hood) label { display:flex; align-items:center; gap:6px }
+:is(#studio,#hood) fieldset { min-width:0; padding:0; margin:0; border:0 }
+:is(#studio,#hood) input[type=color] { width:32px; height:32px; padding:2px; cursor:pointer }
+:is(#studio,#hood) input[type=checkbox] { width:16px; height:16px; margin:0; accent-color:#83ebcf }
+:is(#studio,#hood) .vectors { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px }
+:is(#studio,#hood) .vectors label { display:grid; min-width:0; color:#bad4eb; font-size:12px; gap:3px }
+:is(#studio,#hood) .vectors input { min-width:0; width:100%; font-size:14px; border-radius:8px; padding:6px }
+:is(#studio,#hood) details { margin:10px 0; color:#bad4eb; font-size:14px }
+:is(#studio,#hood) summary { cursor:pointer; color:#83ebcf; padding-bottom:6px }
+:is(#studio,#hood) .import { position:relative; overflow:hidden; color:#83ebcf; font-weight:650; padding:6px }
+:is(#studio,#hood) .import:focus-within { outline:2px solid #ffdc97 }
+:is(#studio,#hood) .import input { position:absolute; inset:0; opacity:0; width:100%; cursor:pointer }
+:is(#studio,#hood) button:disabled { opacity:.5; cursor:not-allowed }
+:is(#studio,#hood) .actions { gap:8px }
+:is(#studio,#hood) .actions button { padding:8px }
+:is(#studio,#hood) .studio-bar { position:sticky; top:-16px; background:#0c1e32; z-index:1; display:flex; gap:5px; align-items:center; padding:4px 0 }
+:is(#studio-title,#hood-title) { margin-right:auto; font-size:20px }
+:is(#studio,#hood) .studio-bar button { padding:6px 10px; font-size:18px }
 #context { margin-left:auto }
 #context[aria-pressed=true] { background:#99efd7; color:#0c1e32; font-weight:bold }
-#draft-file { white-space:normal }
-#draft-file[href] code { color:#83ebcf }
-#draft-file[href] code::before { content:'✎ ' }
-#draft-file[href] code::after { content:' ↗' }
+:is(#draft-file,#hood-file) { white-space:normal }
+:is(#draft-file,#hood-file)[href] code { color:#83ebcf }
+:is(#draft-file,#hood-file)[href] code::before { content:'✎ ' }
+:is(#draft-file,#hood-file)[href] code::after { content:' ↗' }
 code { display:block; color:#b3c7dc; overflow-wrap:anywhere; margin:8px 0; font-size:12px }
 #edition { display:flex; gap:12px; align-items:center; white-space:normal; margin-top:16px }
 #edition img { width:65px; border-radius:8px }
 #milestones { padding-left:20px; font-size:13px; line-height:1.7 }
-#studio { position:absolute; left:12px; bottom:12px; width:min(42%,440px); max-height:94%; overflow:auto; background:#0c1e32f5; border:1px solid #64d7c4; padding:16px; border-radius:16px }
+:is(#studio,#hood) { position:absolute; left:12px; bottom:12px; width:min(42%,440px); max-height:94%; overflow:auto; background:#0c1e32f5; border:1px solid #64d7c4; padding:16px; border-radius:16px }
 textarea { display:block; width:100%; height:clamp(110px,28vh,290px); resize:vertical; font:13px/1.5 monospace; padding:10px; background:#061326; border:1px solid #486684; border-radius:8px; color:#edfffb }
-#studio output, dialog output { color:#ffdc97; font-size:13px; overflow-wrap:anywhere }
-#studio textarea[aria-invalid=true] { border-color:#ff947e }
-#save:not([href]) { color:#a7acbd; cursor:not-allowed }
+:is(#studio,#hood) output, dialog output { color:#ffdc97; font-size:13px; overflow-wrap:anywhere }
+:is(#studio,#hood) textarea[aria-invalid=true] { border-color:#ff947e }
+:is(#save,#hood-save):not([href]) { color:#a7acbd; cursor:not-allowed }
 nav button { padding:9px 12px }
 @media(max-width:720px) {
-  #studio { width:calc(100% - 24px); max-height:50%; padding:10px }
-  #studio .studio-bar { top:-10px }
-  #studio .actions { margin:6px 0 }
-  #studio-title { font-size:18px }
-  #studio textarea { height:108px }
+  :is(#studio,#hood) { width:calc(100% - 24px); max-height:50%; padding:10px }
+  :is(#studio,#hood) .studio-bar { top:-10px }
+  :is(#studio,#hood) .actions { margin:6px 0 }
+  :is(#studio-title,#hood-title) { font-size:18px }
+  :is(#studio,#hood) textarea { height:108px }
 }
 @media(max-width:650px) {
   #labels .sign { font-size:11px; padding:4px }

@@ -70,9 +70,31 @@
     </div>
     <textarea readonly hidden aria-label="Design brief to copy manually"></textarea>
   </section>
+  <section id="hood" hidden aria-labelledby="hood-title">
+    <div class="studio-bar">
+      <strong id="hood-title">Neighborhood</strong>
+      <button id="exit-hood" aria-label="Exit preview">×</button>
+    </div>
+    <a id="hood-file"><code></code></a>
+    <fieldset>
+      <div class="actions">
+        <select id="ground" aria-label="Ground"></select>
+        <select id="centerpiece" aria-label="Centerpiece"></select>
+        <label>Accent <input id="hood-accent" type="color"></label>
+      </div>
+    </fieldset>
+    <output aria-live="polite"></output>
+    <div class="actions">
+      <button id="hood-brief">Copy AI brief</button>
+      <a id="hood-save" download>↓ Download JSON</a>
+      <button id="hood-restore">Use original</button>
+      <a id="hood-github" target="_blank" rel="noopener noreferrer">Edit on GitHub ↗</a>
+    </div>
+    <textarea readonly hidden aria-label="Neighborhood brief to copy manually"></textarea>
+  </section>
 </main>
 <footer>
-  <span>Private study · Not City enrollment</span>
+  <span>Private preview · Every Canopy creator gets a street</span>
   <output>Loading streets…</output>
   <a id="practice" href="?growth=10">Try growth</a>
   <div id="growth" hidden>

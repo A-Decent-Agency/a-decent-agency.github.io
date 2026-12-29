@@ -1,13 +1,14 @@
-import { branchPath, canopyURL, cityBounds, cityPlan, constructionLabel, MAX_PROJECTS } from './streets.js';
+import { branchPath, canopyURL, cityBounds, cityPlan, constructionLabel, MAX_PROJECTS, practiceSlot } from './streets.js';
 import { campusStructure } from './project-campus.js';
-import { motifs } from './block-design.js';
+import { defaultNeighborhood, motifs } from './block-design.js';
 import { blockStudio, copyBrief } from './block-studio.js';
+import { neighborhoodStudio } from './neighborhood-studio.js';
 
 const $ = selector => document.querySelector(selector);
 const canvas = $('canvas'), book = $('dialog'), status = $('footer output');
 const hint = 'Drag to pan · Select a street to visit or a building to read';
 const places = new Map(), labels = [];
-let selected, reading;
+let selected, reading, notice;
 $('header a').href = canopyURL();
 const gateway = url => url.replace(/^https:\/\/ipfs\.io\/ipfs\//, 'https://gateway.pinata.cloud/ipfs/');
 
@@ -64,7 +65,7 @@ function openBook(place) {
     edition.append(`Base Supporter #${place.edition.token} · ${place.edition.image ? '' : 'Artwork unavailable · '}Mint receipt ↗`);
     edition.href = place.edition.receipt;
   }
-  const { editor, file, github, error } = place.block;
+  const { editor, file, github, error, starter } = place.block;
   $('#edit').hidden = !editor;
   if (editor) $('#edit').href = editor;
   else $('#edit').removeAttribute('href');
@@ -73,7 +74,8 @@ function openBook(place) {
   if (github) $('#github').href = github;
   else $('#github').removeAttribute('href');
   $('dialog code').textContent = editor ? file : 'Local preview only · No repository file';
-  $('#design-error').textContent = error ? `Default garden shown: ${error}` : '';
+  $('#design-error').textContent = error ? `Default garden shown: ${error}`
+    : starter ? 'Starter design · Try a design to make it yours' : '';
   $('#manual-brief').hidden = true;
   $('#preview').hidden = !place.preview;
   $('#preview').onclick = place.preview;
@@ -148,10 +150,13 @@ function starterBlock(slot, accent) {
   return { file: `landmark-${slot+1}.json`, design, source: JSON.stringify(design, null, 2) };
 }
 
-function prepare({ streets, blocks, capacity }) {
+function prepare({ streets, blocks, neighborhoods = {}, capacity }) {
   const practice = practiceStreet();
-  const plan = cityPlan(practice ? [...streets, practice] : streets, capacity, streets);
+  const pins = practice ? [...streets, { id: practice.id, slot: practiceSlot(streets), projects: [] }] : streets;
+  const plan = cityPlan(practice ? [...streets, practice] : streets, capacity, pins);
   for (const street of plan) {
+    street.hood = neighborhoods[street.id];
+    street.look = street.hood?.design ?? defaultNeighborhood(street.tint);
     $('#places').append(new Option(street.name, street.name));
     for (const court of street.courts) for (const lot of court.lots) {
       const project = { ...lot, color: lot.color || street.tint };
@@ -277,18 +282,19 @@ function draw(T, buildCampus, art, plan, context) {
   scene.add(grid);
   const targets = [], center = new T.Vector3(bounds.x, 0, bounds.z), actors = [], campuses = [];
   const { plaza, spin } = art.townGreen(scene, bounds);
-  const studio = $('#studio');
+  const studio = $('#studio'), hood = $('#hood');
   const elevations = [570, 250, 1200];
-  let scale = 1, rotation = 0, unit, tilt, editing, clock = 0, last = 0, frame, framing;
+  let scale = 1, rotation = 0, unit, tilt, editing, hooding, clock = 0, last = 0, frame, framing;
   const viewAngle = () => tilt ?? (framing === 'growth' && canvas.clientWidth <= 650 ? 2 : 0);
   const courtUnit = (w, h) => Math.max((w < 600 ? 132 : 155)/w, 125/h);
   const overview = () => Math.max(2*bounds.radius / canvas.clientWidth, 1.4*bounds.radius / canvas.clientHeight);
   function render() {
     const w = canvas.clientWidth, h = canvas.clientHeight;
     if (!w || !h) return;
-    const side = editing && w > 720 ? studio.offsetWidth + 12 : 0;
-    const bottom = editing && !side ? studio.offsetHeight + 12 : 0;
-    if (editing) {
+    const panel = editing ? studio : hooding ? hood : null;
+    const side = panel && w > 720 ? panel.offsetWidth + 12 : 0;
+    const bottom = panel && !side ? panel.offsetHeight + 12 : 0;
+    if (panel) {
       const width = w-side, height = h-bottom;
       unit = (framing === 'street' ? courtUnit(width, height) : Math.max(64/width, 52/height)) * 5/scale;
     } else {
@@ -317,8 +323,8 @@ function draw(T, buildCampus, art, plan, context) {
       actor.move(clock, actor.near);
     }
     renderer.render(scene, camera);
-    $('#labels').hidden = !!editing;
-    if (!editing) positionLabels(camera, center, w, h, close);
+    $('#labels').hidden = !!panel;
+    if (!panel) positionLabels(camera, center, w, h, close);
   }
   function animate(now) {
     frame = requestAnimationFrame(animate);
@@ -397,6 +403,16 @@ function draw(T, buildCampus, art, plan, context) {
     if (place.edition) action(`◇ ${place.edition.token}`, 'Supporter edition', place.showEdition);
     place.node.parentElement.append(node);
   }
+  function streetDoorstep(street) {
+    const node = document.createElement('div'), button = document.createElement('button');
+    node.className = 'doorstep';
+    button.textContent = '✎';
+    button.title = `Design neighborhood · ${street.name} Street`;
+    button.setAttribute('aria-label', button.title);
+    button.onclick = () => designStreet(street);
+    node.append(button);
+    street.node.parentElement.append(node);
+  }
   function mesh(parent, shape, color, x, y, z) {
     const item = new T.Mesh(shape, new T.MeshLambertMaterial({ color }));
     item.position.set(x, y, z);
@@ -449,6 +465,7 @@ function draw(T, buildCampus, art, plan, context) {
   }
   $('#context').onclick = () => viewDraft(framing !== 'street');
   function preview(place) {
+    exitHood();
     book.close();
     selectPlace(place);
     editing = place;
@@ -467,15 +484,53 @@ function draw(T, buildCampus, art, plan, context) {
     place.node.focus({ preventScroll: true });
   }
   $('#exit-studio').onclick = exitStudio;
+  function landscape(street, look) {
+    const single = street.projects.length === 1;
+    street.greens = street.greens.map((green, i) => {
+      art.discard(scene, green);
+      const court = street.courts[i];
+      return art.courtGreen(scene, street.x+court.x, street.z+court.z, look, single);
+    });
+    render();
+  }
+  const neighborhood = neighborhoodStudio(hood, landscape);
+  function frameHood(street) {
+    framing = 'street';
+    rotation = tilt = 0;
+    center.set(street.x, 0, street.z);
+    scale = 5;
+  }
+  function designStreet(street) {
+    exitStudio();
+    book.close();
+    selectPlace(street);
+    hooding = street;
+    frameHood(street);
+    neighborhood.open(street);
+  }
+  function exitHood() {
+    const street = hooding;
+    if (!street) return;
+    hooding = null;
+    neighborhood.close();
+    landscape(street, street.look);
+    street.visit();
+    street.node.focus({ preventScroll: true });
+  }
+  $('#exit-hood').onclick = exitHood;
   document.addEventListener('keydown', event => {
-    if (event.key === 'Escape') exitStudio();
+    if (event.key !== 'Escape') return;
+    exitStudio();
+    exitHood();
   });
   for (const street of plan) {
     const { x: sx, z: sz, tint } = street;
     street.visit = () => { selectPlace(street); visit(sx, sz, 'street'); };
     street.node = sign(`${street.name} Street`, street.avatar, sx, 5, sz+68, street.visit, 'sign');
+    if (!street.practice) streetDoorstep(street);
+    street.greens = [];
     for (const court of street.courts) {
-      art.courtGreen(scene, sx+court.x, sz+court.z, tint, street.projects.length === 1);
+      street.greens.push(art.courtGreen(scene, sx+court.x, sz+court.z, street.look, street.projects.length === 1));
       actors.push({ point: new T.Vector3(sx+court.x, 0, sz+court.z), move: art.streetLife(scene, sx+court.x, sz+court.z, tint) });
       if (court.parent >= 0) art.boulevard(scene, branchPath(street.courts[court.parent], court), sx, sz);
       for (const lot of court.lots) {
@@ -517,7 +572,7 @@ function draw(T, buildCampus, art, plan, context) {
     return new T.Vector3(dx, 0, dy / Math.sin(Math.atan2(elevations[viewAngle()], 600))).applyAxisAngle(camera.up, rotation);
   }
   function zoom(factor, focus) {
-    if (editing) {
+    if (editing || hooding) {
       scale = Math.max(2, Math.min(10, scale*factor));
       render();
       return;
@@ -537,6 +592,10 @@ function draw(T, buildCampus, art, plan, context) {
   $('#minus').onclick = () => zoom(1/1.4);
   $('#fit').onclick = () => {
     if (editing) return viewDraft(framing === 'street');
+    if (hooding) {
+      frameHood(hooding);
+      return render();
+    }
     rotation = 0;
     tilt = 0;
     visit(bounds.x, bounds.z);
@@ -596,7 +655,7 @@ function draw(T, buildCampus, art, plan, context) {
     if (!drag) return;
     const moved = drag.moved;
     drag = null;
-    if (moved || editing) return;
+    if (moved || editing || hooding) return;
     const ray = new T.Raycaster();
     ray.setFromCamera({ x: 2*event.offsetX/canvas.clientWidth-1, y: 1-2*event.offsetY/canvas.clientHeight }, camera);
     let hit = ray.intersectObjects(targets.filter(target => target.visible))[0]?.object;
@@ -608,27 +667,36 @@ function draw(T, buildCampus, art, plan, context) {
     renderer.setSize(canvas.clientWidth, canvas.clientHeight, false);
     render();
   }).observe(canvas);
-  new ResizeObserver(() => { if (editing) render(); }).observe(studio);
+  const panels = new ResizeObserver(() => { if (editing || hooding) render(); });
+  panels.observe(studio);
+  panels.observe(hood);
   canvas.addEventListener('webglcontextlost', () => {
     motion(false);
     editor.close();
-    editing = null;
+    neighborhood.close();
+    editing = hooding = null;
     directory(plan, 'The graphics connection was lost. Refresh to try the 3D view again.');
   }, { once: true });
   const practice = plan.find(entry => entry.practice);
   if (practice) visit(practice.x, practice.z-110, 'growth');
-  const invalid = campuses.filter(place => place.block.error);
-  status.textContent = invalid.length ? `Invalid artwork: ${invalid.map(p => p.block.file).join(', ')}. Using gardens.` : hint;
+  const invalid = [...campuses.map(place => place.block), ...plan.map(street => street.hood)].filter(design => design?.error);
+  status.textContent = [notice, invalid.length ? `Invalid designs: ${invalid.map(design => design.file).join(', ')}. Using defaults.` : '']
+    .filter(Boolean).join(' · ') || hint;
   navigation(plan, place => {
     visit(place.courtX, place.courtZ, 'street');
     openBook(place);
-  }, exitStudio);
+  }, () => {
+    exitStudio();
+    exitHood();
+  });
 }
 
 async function start() {
   const response = await fetch('/pilot');
   if (!response.ok) throw new Error(`Pilot unavailable (${response.status})`);
-  const plan = prepare(await response.json());
+  const pilot = await response.json();
+  notice = pilot.notice;
+  const plan = prepare(pilot);
   const context = canvas.getContext('webgl2', { alpha: true, antialias: true, powerPreference: 'low-power' });
   if (!context) return directory(plan, 'WebGL 2 is unavailable. You can still read the projects and open their design files.');
   let modules;

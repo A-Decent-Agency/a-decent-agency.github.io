@@ -48,6 +48,26 @@ and 0–52 on y, including the sweep of optional `spin`. Minimum dimension 0.1.
 Maximum 48 parts and 16 KiB. No scripts, external URLs, identity edits,
 construction claims or checkout data. Keep the campus and signs readable.
 
+## Design your street's neighborhood
+
+Every street has `neighborhoods/<street>.json` for its courts. Tap the street
+sign, then ✎. Pick a ground, a centerpiece and an accent; the street changes as
+you go. **Download JSON**, **Copy AI brief** and **Use original** work as in the
+block studio, and the draft is kept for this tab. Change only that file.
+
+```json
+{ "ground": "island", "centerpiece": "crystal", "accent": "#ffc979" }
+```
+
+Grounds: `meadow`, `grove`, `plaza`, `island`, `dunes`. Centerpieces: `pool`,
+`fountain`, `tree`, `crystal`, `stage`, `fire`. The accent (`#RRGGBB`) colors the
+centerpiece and the flower ring. No other fields; 2 KiB maximum.
+
+New creators start with a meadow and a pool in their street color. Each new
+project gets a starter preset suggested by its published name and description;
+its book says **Starter design** until the design changes. A starter claims
+nothing about the project.
+
 ## Once a project is authorized and its design file is published
 
 The local server offers **Edit on GitHub** only for files present in its fetched
