@@ -1,0 +1,373 @@
+import * as T from 'three';
+
+function solid(parent, shape, color, x, y, z) {
+  const object = new T.Mesh(shape, new T.MeshLambertMaterial({ color }));
+  object.position.set(x, y, z);
+  parent.add(object);
+  return object;
+}
+function box(parent, color, x, y, z, w, h, d) {
+  return solid(parent, new T.BoxGeometry(w, h, d), color, x, y, z);
+}
+function cylinder(parent, color, x, y, z, r, h) {
+  return solid(parent, new T.CylinderGeometry(r, r, h, 24), color, x, y, z);
+}
+function ring(parent, color, x, y, z, r, tube = .6, arc = 2*Math.PI) {
+  return solid(parent, new T.TorusGeometry(r, tube, 6, 32, arc), color, x, y, z);
+}
+function repeat(parent, geometry, count, place) {
+  const mesh = new T.InstancedMesh(geometry, new T.MeshLambertMaterial(), count);
+  const transform = new T.Object3D();
+  for (let i = 0; i < count; i++) {
+    const color = place(transform, i);
+    transform.updateMatrix();
+    mesh.setMatrixAt(i, transform.matrix);
+    mesh.setColorAt(i, new T.Color(color));
+  }
+  mesh.computeBoundingSphere();
+  parent.add(mesh);
+}
+const shapes = {
+  box: () => new T.BoxGeometry(),
+  sphere: () => new T.SphereGeometry(.5, 12, 8),
+  column: () => new T.CylinderGeometry(.5, .5, 1, 16),
+  cone: () => new T.ConeGeometry(.5, 1, 16),
+  ring: () => new T.TorusGeometry(.43, .07, 6, 32).scale(1, 1, 1/.14),
+  crystal: () => new T.OctahedronGeometry(.5)
+};
+const gold = '#ffd793', dark = '#22324a', leaf = '#79d594';
+
+// This replaceable group never contains the evidence-driven Office structure.
+export function sculpture({ motif, accent, parts }) {
+  const art = new T.Group(), moving = [];
+  for (const { shape, at, size, color, spin } of parts) {
+    const object = solid(art, shapes[shape](), color, ...at);
+    object.scale.set(...size);
+    if (spin) moving.push(object);
+  }
+  if (motif === 'mandala') {
+    cylinder(art, dark, 0, 2.7, 0, 18, .7);
+    ring(art, gold, 0, 3, 0, 17.5, .5).rotation.x = Math.PI/2;
+    const shell = new T.IcosahedronGeometry(18, 1);
+    const glass = solid(art, shell, accent, 0, 6, 0);
+    Object.assign(glass.material, { transparent: true, opacity: .2, depthWrite: false });
+    const frame = new T.LineSegments(new T.WireframeGeometry(shell), new T.LineBasicMaterial({ color: accent }));
+    glass.add(frame);
+    const petals = new T.Group();
+    art.add(petals);
+    moving.push(petals);
+    for (let i = 0; i < 8; i++) {
+      const a = i*Math.PI/4;
+      const petal = ring(petals, i%2 ? '#ffb978' : gold, 6*Math.sin(a), 12, 6*Math.cos(a), 9, .45);
+      petal.scale.x = .55;
+      petal.rotation.set(-.55, a, 0, 'YXZ');
+    }
+    solid(petals, new T.OctahedronGeometry(5), gold, 0, 12, 0);
+  } else if (motif === 'stage') {
+    cylinder(art, dark, 0, 3, -6, 10, 1.6);
+    repeat(art, new T.BoxGeometry(2.7, 1.3, 2.2), 36, (seat, i) => {
+      const row = Math.floor(i/12), a = (i%12-5.5)*.18, radius = 15 + row*3;
+      seat.position.set(radius*Math.sin(a), 3+row*1.25, radius*Math.cos(a)-6);
+      seat.rotation.y = a;
+      return row%2 ? gold : accent;
+    });
+    for (const z of [-12, -6]) ring(art, accent, 0, 4, z, 16, 1, Math.PI);
+    for (const side of [-1, 1]) {
+      box(art, dark, 12*side, 7, -1, 4, 9, 4);
+      for (const y of [5, 9]) ring(art, gold, 12*side, y, 1, 1.3, .35);
+    }
+    for (let i = 0; i < 7; i++) {
+      const a = (i+1)*Math.PI/8;
+      solid(art, new T.IcosahedronGeometry(1.4), i%2 ? '#91eaf8' : gold, 16*Math.cos(a), 4+16*Math.sin(a), -5);
+    }
+  } else if (motif === 'directory') {
+    for (const y of [5, 12, 19]) {
+      const volume = new T.Group();
+      volume.rotation.y = (y-12)*.04;
+      art.add(volume);
+      box(volume, '#fff0c0', 0, y+1, 0, 24, 4, 15);
+      for (const offset of [-1.2, 3.2]) box(volume, accent, 0, y+offset, 0, 26, .7, 17);
+      box(volume, y === 12 ? dark : accent, -12, y+1, 0, 2, 5, 17);
+      box(volume, gold, 6, y+2, 7.9, 3.5, 6, .4);
+    }
+    const dial = ring(art, gold, 0, 28, 0, 7, .55);
+    moving.push(dial);
+  } else if (motif === 'greenhouse' || motif === 'tea') {
+    const dome = solid(art, new T.SphereGeometry(13, 18, 9, 0, 2*Math.PI, 0, Math.PI/2), accent, 0, 3, 0);
+    dome.material.wireframe = motif === 'tea';
+    box(art, dark, 0, 6, 12, 5, 8, 2);
+    for (const side of [-1, 1]) {
+      box(art, '#ba754f', side*16, 3, 0, 5, 2, 30);
+      for (let i = -2; i <= 2; i++) solid(art, new T.IcosahedronGeometry(2.6), leaf, side*16, 5, i*6);
+    }
+  } else if (motif === 'mosaic' || motif === 'language') {
+    if (motif === 'mosaic') {
+      repeat(art, new T.BoxGeometry(3.8, 3.8, 2), 49, (tile, index) => {
+        const i = index%7, j = Math.floor(index/7);
+        tile.position.set(i*4-12, j*4+5, 0);
+        return (i*i+3*j+i*j)%5 < 2 ? dark : accent;
+      });
+    } else {
+      for (let i = 0; i < 7; i++) {
+        box(art, [accent, gold, '#e97b91'][i%3], i*5-15, 10, 0, 4, 12+i%3*5, 11).rotation.z = i === 6 ? -.24 : 0;
+      }
+    }
+  } else if (motif === 'gallery') {
+    for (const x of [-13, 0, 13]) {
+      cylinder(art, '#fff4d4', x, 6, 0, 4, 9);
+      solid(art, new T.OctahedronGeometry(4), accent, x, 14, 0);
+    }
+  } else if (motif === 'busker' || motif === 'gym') {
+    for (const x of [-12, 12]) {
+      if (motif === 'busker') {
+        box(art, dark, x, 8, 16, 6, 12, 5);
+        for (const y of [6, 11]) ring(art, accent, x, y, 19, 2, .4);
+      } else {
+        box(art, gold, x, 6, 17, 14, 1, 1);
+        for (const side of [-5, 5]) cylinder(art, accent, x+side, 6, 17, 3, 2).rotation.z = Math.PI/2;
+      }
+    }
+  } else if (motif === 'garden' || motif === 'canopy') {
+    for (const x of [-15, 15]) {
+      cylinder(art, '#81583d', x, 9, 14, 1, 15);
+      solid(art, new T.IcosahedronGeometry(6), accent, x, 18, 14);
+    }
+  }
+  art.userData.animate = time => {
+    for (const object of moving) object.rotation.y = time * .65;
+  };
+  return art;
+}
+
+export function replaceArt(group, old, design) {
+  const next = sculpture(design);
+  if (old) {
+    group.remove(old);
+    old.traverse(object => {
+      object.geometry?.dispose();
+      object.material?.dispose();
+      if (object.isInstancedMesh) object.dispose();
+    });
+  }
+  group.add(next);
+  return next;
+}
+
+// The highway's long promenade would cross a roundabout. Keep these props on the curb.
+export function streetFront(group, width, color, place, render, onError) {
+  const shade = solid(group, new T.CircleGeometry(1, 24), '#2b574f', 1, .15, 1);
+  shade.rotation.x = -Math.PI/2;
+  shade.scale.set(width/2+10, 21, 1);
+  box(group, '#e7d6b5', 0, 1.9, 20, 33, .8, 6);
+  box(group, color, 0, 2.4, 22, 33, .25, 1);
+  const book = new T.Group(), speaker = new T.Group();
+  group.add(book, speaker);
+  book.name = 'project-book';
+  book.position.set(-11, 2.3, 20);
+  box(book, dark, 0, 1.8, 0, 2, 4, 2);
+  for (const side of [-1, 1]) {
+    const cover = box(book, color, side*2.1, 4.8, 0, 4.4, .7, 5.6);
+    cover.rotation.set(.45, 0, side*.24);
+    box(cover, '#fff1ce', 0, .6, 0, 3.8, .5, 5);
+    for (const z of [-1, 0, 1]) box(cover, dark, 0, .9, z, 2.6, .1, .18);
+  }
+  speaker.position.set(11, 2.3, 20);
+  speaker.name = 'street-speaker';
+  speaker.userData.action = place.listen;
+  box(speaker, dark, 0, 3.5, 0, 5, 7, 4);
+  ring(speaker, color, 0, 3, 2, 1.6, .4);
+  box(speaker, gold, 0, 5.8, 2, 3, .45, .2);
+  if (!place.edition?.image) return;
+  const stand = new T.Group();
+  stand.name = 'supporter-stand';
+  stand.userData.action = place.showEdition;
+  stand.position.set(-width/2-11, 0, 4);
+  group.add(stand);
+  cylinder(stand, dark, 0, 6, 0, 1, 10);
+  const card = box(stand, gold, 0, 19, 0, 18, 18, 1);
+  new T.TextureLoader().load(place.edition.image, texture => {
+    texture.colorSpace = T.SRGBColorSpace;
+    for (const side of [-1, 1]) {
+      const face = new T.Mesh(new T.PlaneGeometry(16, 16), new T.MeshBasicMaterial({ map: texture }));
+      face.position.z = side*.6;
+      face.rotation.y = side < 0 ? Math.PI : 0;
+      card.add(face);
+    }
+    render();
+  }, undefined, () => {
+    group.remove(stand);
+    onError(`${place.name}: Supporter artwork unavailable. Mint receipt retained.`);
+    render();
+  });
+  return time => { card.rotation.y = .45*Math.sin(time*.7); };
+}
+
+export function crane(group, model) {
+  const height = Math.max(30, model.height + 9);
+  const mast = new T.Group();
+  mast.position.set(model.width/2 + 14, 2, -7);
+  group.add(mast);
+  for (const x of [-1, 1]) box(mast, gold, x, height/2, 0, .6, height, .6);
+  for (let y = 2; y < height; y += 4) box(mast, gold, 0, y, 0, .4, 4.5, .4).rotation.z = y%8 === 2 ? .47 : -.47;
+  const boom = new T.Group();
+  mast.add(boom);
+  box(boom, gold, -7, height, 0, 32, 1.5, 1.5);
+  box(boom, dark, 6, height-1, 0, 5, 4, 4);
+  const cable = box(boom, dark, -20, height-5, 0, .4, 10, .4);
+  const hook = box(boom, gold, -20, height-10, 0, 2, 2, 2);
+  return time => {
+    boom.rotation.y = Math.sin(time*.3)*.65;
+    cable.scale.y = 1 + Math.sin(time)*.35;
+    cable.position.y = height - 5*cable.scale.y;
+    hook.position.y = height - 10*cable.scale.y;
+  };
+}
+
+export function boulevard(scene, path, sx, sz) {
+  const curve = new T.CatmullRomCurve3(path.map(p => new T.Vector3(sx+p.x, 0, sz+p.z)));
+  for (const [width, elevation, tint] of [[5, .75, '#cbbd9d'], [4, .9, '#39455a'], [.22, 1.1, '#f6cf86']]) {
+    const strip = solid(scene, new T.TubeGeometry(curve, 56, width, 8), tint, 0, elevation, 0);
+    strip.scale.y = .12 / width;
+  }
+}
+
+export function courtGreen(scene, x, z, color, single) {
+  const group = new T.Group();
+  group.position.set(x, 0, z);
+  scene.add(group);
+  cylinder(group, '#20374b', 0, -3, 0, 66, 5);
+  cylinder(group, '#407864', 0, 0, 0, 65, 1);
+  cylinder(group, '#b7c2ad', 0, .7, 0, 30, .5);
+  cylinder(group, '#354255', 0, 1, 0, 27, .5);
+  cylinder(group, '#c8b995', 0, 1.35, 0, 17.5, .5);
+  cylinder(group, '#478877', 0, 1.6, 0, 16, .6);
+  cylinder(group, '#243f55', 0, 2, 0, 10, 1);
+  cylinder(group, color, 0, 2.5, 0, 9, .3);
+  repeat(group, new T.BoxGeometry(2, .1, .5), 36, (stripe, i) => {
+    const a = i*Math.PI/18;
+    stripe.position.set(Math.sin(a)*22, 1.3, Math.cos(a)*22);
+    stripe.rotation.y = a;
+    return '#ffeaa9';
+  });
+  repeat(group, new T.IcosahedronGeometry(1.3), 24, (flower, i) => {
+    const a = i*Math.PI/12;
+    flower.position.set(Math.sin(a)*13, 2.4, Math.cos(a)*13);
+    return [leaf, color, leaf, gold][i%4];
+  });
+  // Leave the three radial entrances open, including the ones not yet built.
+  const trees = single ? 12 : 6;
+  function plant(item, i, y) {
+    const a = (i%2 ? 1 : -1) * (.34 + Math.floor(i/2)*.42);
+    const radius = i === 9 || i === 11 ? 63 : 54;
+    item.position.set(radius*Math.sin(a), y, radius*Math.cos(a));
+  }
+  repeat(group, new T.CylinderGeometry(.7, .9, 7, 6), trees, (trunk, i) => {
+    plant(trunk, i, 3.6);
+    return '#81604c';
+  });
+  repeat(group, new T.IcosahedronGeometry(1), trees, (tree, i) => {
+    plant(tree, i, 8);
+    tree.scale.set(4+i%3, 6+i%2, 4+i%3);
+    return [leaf, '#44957b', '#8dbd72', '#35997e'][i%4];
+  });
+}
+
+export function townGreen(scene, bounds) {
+  cylinder(scene, '#244d50', bounds.x, -6, bounds.z, bounds.radius, 9);
+  cylinder(scene, '#34665d', bounds.x, -1, bounds.z, bounds.radius - 4, 1.4);
+  const plaza = new T.Group();
+  plaza.position.z = 48;
+  scene.add(plaza);
+  cylinder(plaza, '#d9bd91', 0, 0, 0, 18, 1);
+  cylinder(plaza, '#416983', 0, 1, 0, 11, 2);
+  cylinder(plaza, '#80e4e2', 0, 2, 0, 9, 1);
+  const compass = new T.Group();
+  plaza.add(compass);
+  for (let i = 0; i < 3; i++) ring(compass, gold, 0, 12, 0, 8).rotation.y = i*Math.PI/3;
+  solid(compass, new T.OctahedronGeometry(4), '#adfff4', 0, 12, 0);
+  // Public footpaths reach the green, not private collaboration courtyards.
+  for (const side of [-1, 1]) {
+    const path = new T.CatmullRomCurve3([
+      new T.Vector3(0, 0, 48), new T.Vector3(side*45, 0, 59),
+      new T.Vector3(side*70, 0, 56), new T.Vector3(side*128, 0, 45)
+    ]);
+    const walk = solid(scene, new T.TubeGeometry(path, 30, 4, 8), '#bfaa85', 0, 0, 0);
+    walk.scale.y = .22;
+    for (const t of [.3, .5, .7, .9]) {
+      const p = path.getPoint(t);
+      cylinder(scene, dark, p.x, 3, p.z-5, .4, 7);
+      solid(scene, new T.IcosahedronGeometry(1.4), '#fff2aa', p.x, 7, p.z-5);
+    }
+  }
+  box(scene, '#bfaa85', 0, .36, 34, 8, .7, 88);
+  for (const x of [-143, 143]) {
+    const pond = cylinder(scene, '#2e8695', x, -.18, 142, 28, .5);
+    pond.scale.z = .6;
+    for (let i = 0; i < 5; i++) {
+      const a = i*1.3;
+      cylinder(scene, '#8ac588', x+17*Math.cos(a), .25, 142+9*Math.sin(a), 2.5, .4);
+    }
+  }
+  repeat(scene, new T.ConeGeometry(1, 1, 6), 72, (tree, i) => {
+    const a = i*Math.PI/36, r = bounds.radius - 29 + 10*Math.sin(i*7);
+    tree.position.set(bounds.x + r*Math.cos(a), 6, bounds.z + r*Math.sin(a));
+    tree.scale.set(4+i%3, 12+i%7, 4+i%3);
+    return i%3 ? '#266255' : '#469878';
+  });
+  const flock = new T.Group();
+  plaza.add(flock);
+  const wings = [], wingShape = new T.BufferGeometry();
+  wingShape.setAttribute('position', new T.Float32BufferAttribute([0, 0, -1, 3.2, .5, 1.6, 0, 0, .6], 3));
+  const feather = new T.MeshBasicMaterial({ color: '#fff3d6', side: T.DoubleSide });
+  for (let i = -2; i <= 2; i++) {
+    for (const side of [-1, 1]) {
+      const wing = new T.Mesh(wingShape, feather);
+      wing.position.set(i*6, 0, Math.abs(i)*6);
+      wing.scale.x = side;
+      flock.add(wing);
+      wings.push({ wing, i, side });
+    }
+  }
+  function spin(time) {
+    compass.rotation.y = time*.35;
+    const a = time*.18;
+    flock.position.set(121*Math.sin(a), 43+4*Math.cos(a*2), 81*Math.cos(a));
+    flock.rotation.y = a-Math.PI/2;
+    for (const { wing, i, side } of wings) wing.rotation.z = side*(.24+.48*Math.sin(time*5+i));
+  }
+  spin(0);
+  return { plaza, spin };
+}
+
+export function streetLife(scene, x, z, color) {
+  const group = new T.Group();
+  group.position.set(x, 0, z);
+  scene.add(group);
+  const car = new T.Group();
+  group.add(car);
+  box(car, color, 0, 2.5, 0, 6, 2, 3);
+  box(car, dark, 0, 4, 0, 3.5, 1.5, 2.8);
+  for (const side of [-1, 1]) {
+    box(car, '#fff2ab', 3, 2.5, side, .3, .8, .8);
+    for (const wheel of [-2, 2]) cylinder(car, '#162330', wheel, 1.9, side*1.5, .8, .55).rotation.x = Math.PI/2;
+  }
+  const people = [gold, '#ffa186', '#c8a9ff'].map(shirt => {
+    const person = new T.Group();
+    group.add(person);
+    cylinder(person, shirt, 0, 2.8, 0, .85, 2.7);
+    solid(person, new T.IcosahedronGeometry(.94), '#ffc99a', 0, 4.7, 0);
+    for (const side of [-1, 1]) box(person, dark, side*.35, 1.3, 0, .45, 1, .5);
+    return person;
+  });
+  return (time, near) => {
+    group.visible = near;
+    if (!near) return;
+    const a = time*.29+x;
+    car.position.set(23*Math.sin(a), 0, 23*Math.cos(a));
+    car.rotation.y = a;
+    people.forEach((person, i) => {
+      const t = (i%2 ? -1 : 1)*time*.09 + i*2 + z;
+      person.position.set(28*Math.cos(t), .18*Math.sin(time*6+i), 28*Math.sin(t));
+    });
+  };
+}

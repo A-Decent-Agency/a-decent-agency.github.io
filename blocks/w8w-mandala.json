@@ -1,0 +1,7 @@
+{
+  "motif": "mandala",
+  "accent": "#7fe8e5",
+  "parts": [
+    { "shape": "crystal", "at": [0, 29, 0], "size": [7, 10, 7], "color": "#ffde92", "spin": true }
+  ]
+}

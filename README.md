@@ -4,6 +4,41 @@
 
 Plain HTML, CSS, and browser ES modules. No framework, bundler, build step, account, database, or application server. Apache-2.0.
 
+## Private street study (feature branch only)
+
+Run `node scripts/city-preview.mjs` with the Canopy bridge worktree alongside this
+one as `../canopy-city-bridge` and the existing ethers install in
+`../../DecentCanopy/relay`. Open `http://127.0.0.1:4187/`. Refresh after
+[block design](./blocks/README.md) edits; restart after renderer or server edits.
+Optional: `node scripts/cache-mint-art.mjs` populates the ignored Office edition
+cache. Without it the viewer shows receipt links without the missing images.
+Use `node --test tests/blocks.test.js tests/streets.test.js` for local checks.
+With the preview running, `node scripts/verify-city-blocks.mjs` uses Playwright
+(`PLAYWRIGHT_MODULE` can point to its ESM entry point).
+
+- Tap a street sign, search, drag, pinch or use the camera controls. Books open
+  the project; speakers use an available local English voice. Base Supporter
+  displays show mint evidence, not live stock or a checkout. Without WebGL 2
+  or Three.js, a street directory retains search, project books and file links.
+- The toolbar targets a named Canopy tab with the selected creator or project.
+  Zooming past the overview navigates in place; use Back to return. This is the
+  City side only. The Pages entry point and Canopy are unchanged.
+- **Try growth** adds a fictional fifth street in this browser only. Compare
+  `?growth=1`, `4`, `7`, `10` and `20`: each three-lot court keeps its addresses
+  when a new fork opens. Practice lots have no Canopy entity or repository links.
+
+The server verifies the fixed Canopy `1151e743` snapshot with `verifyPublicIndex`.
+Selection and art use canonical project IDs, not names or shared repositories.
+The Office progress snapshot drives `campusStructure` and `buildCampus`; City
+replaces the highway promenade with a smaller frontage to keep cars clear.
+Street portraits, banners and sculptures are not completion evidence.
+The layout reserves branch positions ahead of time and uses supplied slot pins
+for reordered or withdrawn identities. It is not a live address ledger.
+
+**Private fixture, not City authorization.** Do not publish it. A live bridge
+needs explicit City opt-in, withdrawal handling and persistent assignments.
+Public paths do not establish collaborations or invitations.
+
 ## ENS district refresh (2026-12-07)
 
 Campus signs and framed promenade murals reuse the approved ENS avatars/banners

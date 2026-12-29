@@ -113,7 +113,7 @@ function buildPromenade(group, width, color, mural) {
     block(group, x, 1.75, 44, 2, .1, 2, '#8cb7c6');
   }
 }
-export function buildCampus(group, site, model) {
+export function buildCampus(group, site, model, { promenade = true } = {}) {
   group.userData.buildingBlocks = [];
   const color = site.project?.color || '#8ba3bd', width = model.width;
   block(group, 0, 1, 0, width + 12, .9, 35, '#435566');
@@ -252,6 +252,6 @@ export function buildCampus(group, site, model) {
     for (const x of [-width / 2, 0, width / 2]) tree(group, x, -19, .8);
   }
   // Decorative civic frontage, independent of completed-issue bays and mint-receipt floors.
-  if (!site.project?.entityId) buildPromenade(group, width, color, PROJECT_MURALS[site.project?.repository]);
+  if (promenade && !site.project?.entityId) buildPromenade(group, width, color, PROJECT_MURALS[site.project?.repository]);
   batchBlocks(group);
 }

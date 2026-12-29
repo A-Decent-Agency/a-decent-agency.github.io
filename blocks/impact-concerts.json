@@ -1,0 +1,8 @@
+{
+  "motif": "stage",
+  "accent": "#ff9676",
+  "parts": [
+    { "shape": "box", "at": [-16, 9, -6], "size": [5, 15, 5], "color": "#23233e" },
+    { "shape": "box", "at": [16, 9, -6], "size": [5, 15, 5], "color": "#23233e" }
+  ]
+}

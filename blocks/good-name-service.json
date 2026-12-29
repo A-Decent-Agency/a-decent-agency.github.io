@@ -1,0 +1,7 @@
+{
+  "motif": "directory",
+  "accent": "#c69aff",
+  "parts": [
+    { "shape": "crystal", "at": [0, 30, 0], "size": [12, 15, 12], "color": "#fff6b2", "spin": true }
+  ]
+}
