@@ -3,7 +3,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
 import { REPOSITORIES } from '../js/progress-feed.js';
-import { WINDOW_DAYS, buildConnections } from '../js/city-connections.js';
+import { WINDOW_DAYS, buildConnections, isBot } from '../js/city-connections.js';
 
 const DESTINATION = new URL('../data/city-connections.json', import.meta.url);
 const RAW = 'https://raw.githubusercontent.com/TheJollyLaMa/DecentCanopy';
@@ -23,6 +23,25 @@ export async function collectConnections({ token, fetcher = fetch, now = Date.no
       return response.ok ? await response.json() : null;
     } catch { return null; }
   }
+  // A copy credits only commits made after it was copied. It is a copy when GitHub calls it a fork, or when
+  // history from before it was created here was written by someone other than its owner (an imported repository).
+  // Returns null for original repositories, which keep their full contributor list.
+  async function copyCommits(repository, info) {
+    const owner = repository.split('/')[0].toLowerCase(), author = commit => ({ ...commit.author, at: commit.commit?.author?.date || '' });
+    if (!info.fork) {
+      let before = [];
+      try { before = await api(`repos/${repository}/commits?until=${info.created_at}&per_page=100`); } catch { /* empty repository */ }
+      if (!before.some(commit => !isBot(commit.author) && commit.author.login.toLowerCase() !== owner)) return null;
+    }
+    let commits;
+    try {
+      const parent = info.parent;
+      if (!info.fork || !parent?.full_name) throw new Error('no parent');
+      commits = (await api(`repos/${repository}/compare/${parent.full_name.split('/')[0]}:${parent.default_branch}...${owner}:${info.default_branch}`)).commits;
+      if (!Array.isArray(commits)) throw new Error('no comparison');
+    } catch { commits = await api(`repos/${repository}/commits?since=${info.created_at}&per_page=100`); }
+    return commits.filter(commit => commit.author).map(author);
+  }
   let discussions = {};
   if (token) try {
     const query = `query { ${repositories.map((repository, index) => {
@@ -36,11 +55,13 @@ export async function collectConnections({ token, fetcher = fetch, now = Date.no
   for (const [index, repository] of repositories.entries()) {
     try {
       // A maintainer's token can see private work; only public repositories are ever published.
-      if ((await api(`repos/${repository}`)).private !== false) throw new Error('not public');
+      const info = await api(`repos/${repository}`);
+      if (info.private !== false) throw new Error('not public');
+      const copied = await copyCommits(repository, info);
       const [issues, comments, contributors] = await Promise.all([
         api(`repos/${repository}/issues?state=all&sort=updated&direction=desc&per_page=100&since=${since}`),
         api(`repos/${repository}/issues/comments?sort=updated&direction=desc&per_page=100&since=${since}`),
-        api(`repos/${repository}/contributors?per_page=30`)
+        copied ?? api(`repos/${repository}/contributors?per_page=30`)
       ]);
       reads.push({ repository, issues, comments, contributors, discussions: (discussions[`r${index}`]?.discussions?.nodes || []).filter(topic => topic.updatedAt >= since) });
     } catch (error) { reads.push({ repository, error: error.message }); }

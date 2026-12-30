@@ -35,7 +35,12 @@ skipped, and a private or unreadable repository is listed as unavailable with no
 
 - **🤝 People** (legend toggle, on by default) draws a line from each person to each
   repository per kind of work. The kinds are 🤝 commits, 🏷️ assigned or @-mentioned,
-  💬 opened or joined an issue or discussion, and ✅ pull request merged. Canopy creators
+  💬 opened or joined issues or discussions at least twice, and ✅ pull request merged.
+  A copied repository counts only commits made since the copy: commits ahead of the
+  original for a GitHub fork, otherwise commits since it was created on GitHub. A
+  repository counts as copied when it is a fork or when history from before its creation
+  was written by someone other than its owner. Original repositories keep their full
+  contributor list. Canopy creators
   get one badge over their island; everyone else rings the repository they work on.
   Click a badge for the person's card.
 - **Contracts** (legend toggle, off by default) floats an ens_eth_breathe beacon
@@ -753,14 +758,16 @@ the edition, token, listing, price and gas notice without leaving this page.
 Opening a card makes only public Base reads; it never connects or prompts a wallet.
 Keyboard, mobile, reduced-motion and 2D users use the same sidepanel buttons.
 
-**Buy one** uses the existing header-selected EIP-6963/injected wallet session,
+Choose a **Qty** (1 up to the editions left in both the listing and the escrow);
+the button shows the exact total, for example **◇ Buy 3 · 30 USDC + gas**, and one
+press buys them all. It uses the existing header-selected EIP-6963/injected wallet session,
 connecting only if needed, and explicitly switches/adds Base if required.
 `js/supporter-checkout.js` checks the listing's exact project token, approved
-NFT/escrow, pause state, stock, 10-USDC price, balance and allowance. Only an exact
-10-USDC approval is requested when needed, followed by a separate wallet purchase
-confirmation for quantity one. It rechecks account/network/session and listing
+NFT/escrow, pause state, stock for that Qty, per-edition price, balance and allowance.
+Only an exact price × Qty approval is requested when needed, followed by a separate
+wallet purchase confirmation for that Qty (the escrow charges price × Qty). It rechecks account/network/session and listing
 after approval and before sending; estimates gas; waits for a successful receipt
-and matching escrow `Purchased` event before claiming success. No native-ETH
+and matching escrow `Purchased` event (same Qty and total) before claiming success. No native-ETH
 payment, arbitrary contract, unlimited approval, automatic retry, or background
 wallet prompt is supported. Gas requires Base ETH. Transaction hashes link to
 BaseScan in the dialog. Rejections/errors are explicit; approval does not equal a

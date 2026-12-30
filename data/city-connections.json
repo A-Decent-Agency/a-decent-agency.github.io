@@ -1,31 +1,11 @@
 {
  "version": 1,
- "checkedAt": "2026-12-30T20:24:59.083Z",
+ "checkedAt": "2026-12-30T21:48:52.739Z",
  "windowDays": 120,
  "source": {
   "canopy": "2d598650734d153a2b368c235d5c6de14bd2a9aa"
  },
  "people": [
-  {
-   "login": "4ever-delayed",
-   "avatar": "https://avatars.githubusercontent.com/u/59034103?v=4",
-   "creator": ""
-  },
-  {
-   "login": "5200zlwz-droid",
-   "avatar": "https://avatars.githubusercontent.com/u/231824345?v=4",
-   "creator": ""
-  },
-  {
-   "login": "apoorvlathey",
-   "avatar": "https://avatars.githubusercontent.com/u/20395316?v=4",
-   "creator": ""
-  },
-  {
-   "login": "Barabazs",
-   "avatar": "https://avatars.githubusercontent.com/u/31799121?v=4",
-   "creator": ""
-  },
   {
    "login": "BenSchZA",
    "avatar": "https://avatars.githubusercontent.com/u/13078998?v=4",
@@ -44,11 +24,6 @@
   {
    "login": "cammellos",
    "avatar": "https://avatars.githubusercontent.com/u/1017008?v=4",
-   "creator": ""
-  },
-  {
-   "login": "choterry77777-ux",
-   "avatar": "https://avatars.githubusercontent.com/u/289321983?v=4",
    "creator": ""
   },
   {
@@ -72,11 +47,6 @@
    "creator": ""
   },
   {
-   "login": "jefag",
-   "avatar": "https://avatars.githubusercontent.com/u/172391314?v=4",
-   "creator": ""
-  },
-  {
    "login": "JEJodesty",
    "avatar": "https://avatars.githubusercontent.com/u/12146206?v=4",
    "creator": ""
@@ -90,11 +60,6 @@
    "login": "joseacabrerav",
    "avatar": "https://avatars.githubusercontent.com/u/107449265?v=4",
    "creator": "decent-creator:0xe4fa0660aa101c000afd65fec97aa7ec7a544533"
-  },
-  {
-   "login": "langhun1",
-   "avatar": "https://avatars.githubusercontent.com/u/261126375?v=4",
-   "creator": ""
   },
   {
    "login": "lima-emanuel",
@@ -127,33 +92,8 @@
    "creator": ""
   },
   {
-   "login": "minfengl289-svg",
-   "avatar": "https://avatars.githubusercontent.com/u/355806760?v=4",
-   "creator": ""
-  },
-  {
-   "login": "mrbuho-O",
-   "avatar": "https://avatars.githubusercontent.com/u/355083923?v=4",
-   "creator": ""
-  },
-  {
    "login": "mzargham",
    "avatar": "https://avatars.githubusercontent.com/u/10465438?v=4",
-   "creator": ""
-  },
-  {
-   "login": "nipsysdev",
-   "avatar": "https://avatars.githubusercontent.com/u/10484855?v=4",
-   "creator": ""
-  },
-  {
-   "login": "nodestarQ",
-   "avatar": "https://avatars.githubusercontent.com/u/48290442?v=4",
-   "creator": ""
-  },
-  {
-   "login": "roy-tong",
-   "avatar": "https://avatars.githubusercontent.com/u/196586291?v=4",
    "creator": ""
   },
   {
@@ -167,16 +107,6 @@
    "creator": ""
   },
   {
-   "login": "TANGJIE-0212",
-   "avatar": "https://avatars.githubusercontent.com/u/199713513?v=4",
-   "creator": ""
-  },
-  {
-   "login": "Thegaram",
-   "avatar": "https://avatars.githubusercontent.com/u/7571518?v=4",
-   "creator": ""
-  },
-  {
    "login": "TheJollyLaMa",
    "avatar": "https://avatars.githubusercontent.com/u/75486638?v=4",
    "creator": "decent-creator:0x807061df657a7697c04045da7d16d941861caabc"
@@ -187,19 +117,9 @@
    "creator": ""
   },
   {
-   "login": "ub3dqy",
-   "avatar": "https://avatars.githubusercontent.com/u/95985610?v=4",
-   "creator": ""
-  },
-  {
    "login": "withinthevacuum",
    "avatar": "https://avatars.githubusercontent.com/u/106034257?v=4",
    "creator": "decent-creator:0x405bb3cdf23833bb27bad6629b7cd4f01688235f"
-  },
-  {
-   "login": "YUSTRA-hub",
-   "avatar": "https://avatars.githubusercontent.com/u/370951453?v=4",
-   "creator": ""
   },
   {
    "login": "zcstarr",
@@ -213,38 +133,6 @@
   }
  ],
  "edges": [
-  {
-   "person": "4ever-delayed",
-   "repository": "TheJollyLaMa/DecentCanopy",
-   "kind": "discussed",
-   "count": 1,
-   "last": "2026-12-23T22:07:43Z",
-   "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/198"
-  },
-  {
-   "person": "5200zlwz-droid",
-   "repository": "TheJollyLaMa/DecentBusking",
-   "kind": "discussed",
-   "count": 1,
-   "last": "2026-12-23T00:33:51Z",
-   "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/629#issuecomment-7973558858"
-  },
-  {
-   "person": "apoorvlathey",
-   "repository": "bertux/good-names",
-   "kind": "collaborator",
-   "count": 1,
-   "last": "",
-   "url": "https://github.com/bertux/good-names/commits?author=apoorvlathey"
-  },
-  {
-   "person": "Barabazs",
-   "repository": "bertux/good-names",
-   "kind": "collaborator",
-   "count": 1,
-   "last": "",
-   "url": "https://github.com/bertux/good-names/commits?author=Barabazs"
-  },
   {
    "person": "BenSchZA",
    "repository": "cadCAD-org/cadCAD",
@@ -268,7 +156,7 @@
    "kind": "discussed",
    "count": 2,
    "last": "2026-12-30T13:15:25Z",
-   "url": "https://github.com/bertux/good-names/pull/2"
+   "url": "https://github.com/bertux/decent-names/pull/2"
   },
   {
    "person": "bertux",
@@ -276,7 +164,7 @@
    "kind": "tagged",
    "count": 1,
    "last": "2026-12-30T13:17:07Z",
-   "url": "https://github.com/bertux/good-names/issues/1"
+   "url": "https://github.com/bertux/decent-names/issues/1"
   },
   {
    "person": "bertux",
@@ -327,14 +215,6 @@
    "url": "https://github.com/cadCAD-org/cadCAD/commits?author=cammellos"
   },
   {
-   "person": "choterry77777-ux",
-   "repository": "TheJollyLaMa/DecentCanopy",
-   "kind": "discussed",
-   "count": 1,
-   "last": "2026-12-30T18:18:57Z",
-   "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/233"
-  },
-  {
    "person": "danlessa",
    "repository": "cadCAD-org/cadCAD",
    "kind": "collaborator",
@@ -365,14 +245,6 @@
    "count": 1,
    "last": "",
    "url": "https://github.com/cadCAD-org/cadCAD/commits?author=GriffGreen"
-  },
-  {
-   "person": "jefag",
-   "repository": "bertux/good-names",
-   "kind": "collaborator",
-   "count": 1,
-   "last": "",
-   "url": "https://github.com/bertux/good-names/commits?author=jefag"
   },
   {
    "person": "JEJodesty",
@@ -416,14 +288,6 @@
    "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/698#issuecomment-7847426904"
   },
   {
-   "person": "langhun1",
-   "repository": "TheJollyLaMa/DecentCanopy",
-   "kind": "discussed",
-   "count": 1,
-   "last": "2026-12-30T12:49:00Z",
-   "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/228"
-  },
-  {
    "person": "lima-emanuel",
    "repository": "cadCAD-org/cadCAD",
    "kind": "collaborator",
@@ -443,8 +307,8 @@
    "person": "lucadonnoh",
    "repository": "bertux/good-names",
    "kind": "collaborator",
-   "count": 1,
-   "last": "",
+   "count": 2,
+   "last": "2026-12-30T12:21:29Z",
    "url": "https://github.com/bertux/good-names/commits?author=lucadonnoh"
   },
   {
@@ -472,52 +336,12 @@
    "url": "https://github.com/cadCAD-org/cadCAD/commits?author=matttyb80"
   },
   {
-   "person": "minfengl289-svg",
-   "repository": "TheJollyLaMa/DecentCanopy",
-   "kind": "discussed",
-   "count": 1,
-   "last": "2026-12-28T04:14:01Z",
-   "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/200"
-  },
-  {
-   "person": "mrbuho-O",
-   "repository": "TheJollyLaMa/DecentBusking",
-   "kind": "discussed",
-   "count": 1,
-   "last": "2026-12-22T16:15:43Z",
-   "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/675#issuecomment-7958356202"
-  },
-  {
    "person": "mzargham",
    "repository": "cadCAD-org/cadCAD",
    "kind": "collaborator",
    "count": 1,
    "last": "",
    "url": "https://github.com/cadCAD-org/cadCAD/commits?author=mzargham"
-  },
-  {
-   "person": "nipsysdev",
-   "repository": "bertux/good-names",
-   "kind": "collaborator",
-   "count": 1,
-   "last": "",
-   "url": "https://github.com/bertux/good-names/commits?author=nipsysdev"
-  },
-  {
-   "person": "nodestarQ",
-   "repository": "bertux/good-names",
-   "kind": "collaborator",
-   "count": 1,
-   "last": "",
-   "url": "https://github.com/bertux/good-names/commits?author=nodestarQ"
-  },
-  {
-   "person": "roy-tong",
-   "repository": "TheJollyLaMa/DecentBusking",
-   "kind": "discussed",
-   "count": 1,
-   "last": "2026-11-21T22:42:01Z",
-   "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/449#issuecomment-7070363902"
   },
   {
    "person": "SeanMcOwen",
@@ -534,30 +358,6 @@
    "count": 1,
    "last": "",
    "url": "https://github.com/cadCAD-org/cadCAD/commits?author=sembrestels"
-  },
-  {
-   "person": "TANGJIE-0212",
-   "repository": "TheJollyLaMa/DecentBusking",
-   "kind": "discussed",
-   "count": 1,
-   "last": "2026-12-29T02:34:53Z",
-   "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/459#issuecomment-8171875864"
-  },
-  {
-   "person": "TANGJIE-0212",
-   "repository": "TheJollyLaMa/DecentCanopy",
-   "kind": "discussed",
-   "count": 1,
-   "last": "2026-12-30T14:47:42Z",
-   "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/223#issuecomment-8224569534"
-  },
-  {
-   "person": "Thegaram",
-   "repository": "bertux/good-names",
-   "kind": "collaborator",
-   "count": 1,
-   "last": "",
-   "url": "https://github.com/bertux/good-names/commits?author=Thegaram"
   },
   {
    "person": "TheJollyLaMa",
@@ -588,9 +388,9 @@
    "person": "TheJollyLaMa",
    "repository": "A-Decent-Agency/a-decent-agency.github.io",
    "kind": "integrated",
-   "count": 35,
-   "last": "2026-12-30T20:07:18Z",
-   "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/pull/55"
+   "count": 36,
+   "last": "2026-12-30T20:44:57Z",
+   "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/pull/56"
   },
   {
    "person": "TheJollyLaMa",
@@ -620,8 +420,8 @@
    "person": "TheJollyLaMa",
    "repository": "A-Decent-Agency/DecentJukebox",
    "kind": "collaborator",
-   "count": 1,
-   "last": "",
+   "count": 7,
+   "last": "2026-11-12T17:13:20Z",
    "url": "https://github.com/A-Decent-Agency/DecentJukebox/commits?author=TheJollyLaMa"
   },
   {
@@ -666,14 +466,6 @@
   },
   {
    "person": "TheJollyLaMa",
-   "repository": "A-Decent-Agency/DMTv",
-   "kind": "discussed",
-   "count": 1,
-   "last": "2026-11-30T00:14:18Z",
-   "url": "https://github.com/A-Decent-Agency/DMTv/issues/1#issuecomment-7265088845"
-  },
-  {
-   "person": "TheJollyLaMa",
    "repository": "A-Decent-Agency/DVert",
    "kind": "collaborator",
    "count": 1,
@@ -703,14 +495,6 @@
    "count": 1,
    "last": "",
    "url": "https://github.com/TheJollyLaMa/AJollyDecentCodeCamp/commits?author=TheJollyLaMa"
-  },
-  {
-   "person": "TheJollyLaMa",
-   "repository": "TheJollyLaMa/AJollyDecentCodeCamp",
-   "kind": "discussed",
-   "count": 1,
-   "last": "2026-11-09T00:32:31Z",
-   "url": "https://github.com/TheJollyLaMa/AJollyDecentCodeCamp/pull/1"
   },
   {
    "person": "TheJollyLaMa",
@@ -819,14 +603,6 @@
   {
    "person": "TheJollyLaMa",
    "repository": "TheJollyLaMa/Decent_NDA",
-   "kind": "discussed",
-   "count": 1,
-   "last": "2026-10-23T06:14:14Z",
-   "url": "https://github.com/TheJollyLaMa/Decent_NDA/issues/1"
-  },
-  {
-   "person": "TheJollyLaMa",
-   "repository": "TheJollyLaMa/Decent_NDA",
    "kind": "integrated",
    "count": 2,
    "last": "2026-11-12T17:05:28Z",
@@ -874,27 +650,11 @@
   },
   {
    "person": "TheJollyLaMa",
-   "repository": "TheJollyLaMa/DecentAgency",
-   "kind": "discussed",
-   "count": 1,
-   "last": "2026-10-23T06:13:54Z",
-   "url": "https://github.com/TheJollyLaMa/DecentAgency/issues/1"
-  },
-  {
-   "person": "TheJollyLaMa",
    "repository": "TheJollyLaMa/DecentAirdrop",
    "kind": "collaborator",
    "count": 1,
    "last": "",
    "url": "https://github.com/TheJollyLaMa/DecentAirdrop/commits?author=TheJollyLaMa"
-  },
-  {
-   "person": "TheJollyLaMa",
-   "repository": "TheJollyLaMa/DecentAirdrop",
-   "kind": "discussed",
-   "count": 1,
-   "last": "2026-10-23T06:14:12Z",
-   "url": "https://github.com/TheJollyLaMa/DecentAirdrop/issues/3"
   },
   {
    "person": "TheJollyLaMa",
@@ -1011,14 +771,6 @@
   {
    "person": "TheJollyLaMa",
    "repository": "TheJollyLaMa/DecentEscrow",
-   "kind": "discussed",
-   "count": 1,
-   "last": "2026-10-23T06:14:10Z",
-   "url": "https://github.com/TheJollyLaMa/DecentEscrow/issues/1"
-  },
-  {
-   "person": "TheJollyLaMa",
-   "repository": "TheJollyLaMa/DecentEscrow",
    "kind": "integrated",
    "count": 4,
    "last": "2026-11-28T17:09:32Z",
@@ -1055,14 +807,6 @@
    "count": 1,
    "last": "",
    "url": "https://github.com/TheJollyLaMa/DecentInvoice/commits?author=TheJollyLaMa"
-  },
-  {
-   "person": "TheJollyLaMa",
-   "repository": "TheJollyLaMa/DecentInvoice",
-   "kind": "discussed",
-   "count": 1,
-   "last": "2026-10-23T06:14:11Z",
-   "url": "https://github.com/TheJollyLaMa/DecentInvoice/issues/1"
   },
   {
    "person": "TheJollyLaMa",
@@ -1139,14 +883,6 @@
   {
    "person": "TheJollyLaMa",
    "repository": "TheJollyLaMa/DecentSubscriptions",
-   "kind": "discussed",
-   "count": 1,
-   "last": "2026-10-23T06:14:06Z",
-   "url": "https://github.com/TheJollyLaMa/DecentSubscriptions/issues/2"
-  },
-  {
-   "person": "TheJollyLaMa",
-   "repository": "TheJollyLaMa/DecentSubscriptions",
    "kind": "integrated",
    "count": 4,
    "last": "2026-11-28T17:09:37Z",
@@ -1219,14 +955,6 @@
   {
    "person": "TheJollyLaMa",
    "repository": "TheJollyLaMa/GreenTeaHut_01",
-   "kind": "discussed",
-   "count": 1,
-   "last": "2026-10-23T06:14:00Z",
-   "url": "https://github.com/TheJollyLaMa/GreenTeaHut_01/issues/45"
-  },
-  {
-   "person": "TheJollyLaMa",
-   "repository": "TheJollyLaMa/GreenTeaHut_01",
    "kind": "integrated",
    "count": 8,
    "last": "2026-12-30T01:15:36Z",
@@ -1263,14 +991,6 @@
    "count": 1,
    "last": "",
    "url": "https://github.com/TheJollyLaMa/JollySandbox/commits?author=TheJollyLaMa"
-  },
-  {
-   "person": "TheJollyLaMa",
-   "repository": "TheJollyLaMa/JollySandbox",
-   "kind": "discussed",
-   "count": 1,
-   "last": "2026-11-09T00:32:31Z",
-   "url": "https://github.com/TheJollyLaMa/JollySandbox/pull/1"
   },
   {
    "person": "TheJollyLaMa",
@@ -1337,14 +1057,6 @@
    "url": "https://github.com/cadCAD-org/cadCAD/commits?author=tylerdmace"
   },
   {
-   "person": "ub3dqy",
-   "repository": "TheJollyLaMa/DecentBusking",
-   "kind": "discussed",
-   "count": 1,
-   "last": "2026-12-12T19:42:02Z",
-   "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/426#issuecomment-7658548804"
-  },
-  {
    "person": "withinthevacuum",
    "contract": "0x8ecca903e2a6daa8ccbb933700e4f2c58c44a4b5",
    "kind": "payroll",
@@ -1378,14 +1090,6 @@
    "url": "https://github.com/withinthevacuum/w8w-mandala-algorithm/commits?author=withinthevacuum"
   },
   {
-   "person": "YUSTRA-hub",
-   "repository": "TheJollyLaMa/DecentCanopy",
-   "kind": "discussed",
-   "count": 1,
-   "last": "2026-12-30T13:37:29Z",
-   "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/231"
-  },
-  {
    "person": "zcstarr",
    "repository": "cadCAD-org/cadCAD",
    "kind": "collaborator",
@@ -1409,7 +1113,7 @@
    "counts": {
     "open": 19,
     "building": 0,
-    "merged": 35,
+    "merged": 36,
     "closed": 1
    },
    "open": [
@@ -1507,6 +1211,19 @@
    "building": [],
    "merged": [
     {
+     "number": 56,
+     "title": "Decent City: people and contract lines, orbit worlds, live planning board, city-first landing",
+     "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/pull/56",
+     "updatedAt": "2026-12-30T20:44:57Z",
+     "createdAt": "2026-12-30T20:44:24Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-30T20:44:57Z",
+     "closedAt": "2026-12-30T20:44:57Z",
+     "draft": false
+    },
+    {
      "number": 55,
      "title": "Decent City: buy multiple Supporter editions",
      "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/pull/55",
@@ -1569,19 +1286,6 @@
      "labels": [],
      "mergedAt": "2026-12-30T03:37:09Z",
      "closedAt": "2026-12-30T03:37:09Z",
-     "draft": false
-    },
-    {
-     "number": 36,
-     "title": "Polish the city with approved ENS murals and project records",
-     "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/pull/36",
-     "updatedAt": "2026-12-07T10:48:44Z",
-     "createdAt": "2026-12-07T10:42:36Z",
-     "by": "TheJollyLaMa",
-     "assignees": [],
-     "labels": [],
-     "mergedAt": "2026-12-07T10:43:19Z",
-     "closedAt": "2026-12-07T10:43:19Z",
      "draft": false
     }
    ],
@@ -2051,7 +1755,7 @@
     {
      "number": 1,
      "title": "Test on Fuji testnet",
-     "url": "https://github.com/bertux/good-names/issues/1",
+     "url": "https://github.com/bertux/decent-names/issues/1",
      "updatedAt": "2026-12-30T13:17:07Z",
      "createdAt": "2026-12-28T22:22:05Z",
      "by": "bertux",
@@ -2070,7 +1774,7 @@
     {
      "number": 2,
      "title": "Test on Fuji testnet",
-     "url": "https://github.com/bertux/good-names/pull/2",
+     "url": "https://github.com/bertux/decent-names/pull/2",
      "updatedAt": "2026-12-30T16:09:11Z",
      "createdAt": "2026-12-30T13:15:25Z",
      "by": "bertux",
@@ -3392,7 +3096,7 @@
      "number": 230,
      "title": "CI failing: Refresh Public Repository Activity",
      "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/230",
-     "updatedAt": "2026-12-30T19:26:03Z",
+     "updatedAt": "2026-12-30T21:26:51Z",
      "createdAt": "2026-12-30T13:27:19Z",
      "by": "github-actions[bot]",
      "assignees": [],

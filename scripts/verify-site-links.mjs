@@ -45,14 +45,18 @@ try {
     assert.match(await page.locator('#share-status').innerText(), /Could not copy.*Permission denied/);
     await page.locator('#share-dialog .dialog-close').click();
 
-    await page.locator('#flight-site-items button').filter({ hasText: 'DecentCalendar v1 blueprint' }).click();
+    // Share whichever plan card is currently published at DecentCalendar (old plans retire from the board).
+    const firstCard = page.locator('#flight-site-items button').first();
+    const cardTitle = (await firstCard.innerText()).split(' / ').slice(1).join(' / ');
+    await firstCard.click();
     await page.locator('#share-card').click();
     const cardLink = await page.locator('#share-address').inputValue();
-    assert.equal(new URL(cardLink).searchParams.get('card'), dcal);
+    assert.equal(new URL(cardLink).searchParams.get('site'), calendar);
+    assert.ok(new URL(cardLink).searchParams.get('card'));
     await page.locator('#share-dialog .dialog-close').click();
     await page.goto(cardLink);
     await page.waitForSelector('#detail-panel:not([hidden])');
-    assert.match(await page.locator('#detail-title').innerText(), /DecentCalendar/);
+    assert.equal(await page.locator('#detail-title').innerText(), cardTitle);
     await page.locator('#close-detail').click();
 
     await page.locator('#flight-destination').selectOption(head);
@@ -84,11 +88,11 @@ try {
     assert.match(await page.locator('#flight-site-title').innerText(), /DecentCalendar/);
     assert.match(await page.locator('#site-link-status').innerText(), /card is no longer published/);
     await page.goto(base);
-    await page.waitForFunction(() => document.querySelector('#sync-status').textContent.startsWith('LAST SYNCED'));
+    await page.waitForFunction(() => /^(📡 LIVE|LAST SYNCED)/.test(document.querySelector('#sync-status').textContent));
     await page.locator('#flight-destination').selectOption(head);
     await page.goBack();
     await page.waitForFunction(() => document.querySelector('#flight-site-title').textContent === 'Decent Agency');
-    await page.getByRole('tab', { name: /Make your own/ }).click();
+    await page.getByRole('tab', { name: /Your map/ }).click();
     await page.locator('#studio-toggle').click();
     await page.locator('#add-node').click();
     await page.locator('#node-form [name=title]').fill('Local-only private draft');

@@ -29,7 +29,7 @@ const count = () => page.locator('#item-count').innerText();
 try {
   await page.goto(base);
   await page.waitForSelector('#scene canvas');
-  await page.waitForFunction(() => document.querySelector('#sync-status').textContent.includes('LAST SYNCED'));
+  await page.waitForFunction(() => /📡 LIVE|LAST SYNCED/.test(document.querySelector('#sync-status').textContent));
   assert.equal(await count(), `${data.items.length} ITEMS`);
   assert.equal(await page.locator('#project-view option').count(), data.views.length + 1);
   for (const [index, name] of ['board', 'roadmap', 'canopy', 'passports', 'catalog'].entries()) {

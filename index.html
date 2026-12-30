@@ -156,12 +156,15 @@
           <img data-checkout-image alt="" referrerpolicy="no-referrer">
           <button type="button" data-checkout-flip>Show back</button>
           <p data-checkout-token></p>
-          <p><strong>One edition · 10 USDC on Base.</strong> Base ETH is needed for gas.
-            If needed, your wallet will first ask to approve exactly 10 USDC for the escrow,
+          <p><strong><span data-checkout-price>10 USDC</span> per edition on Base · choose a Qty.</strong> Base ETH is needed for gas.
+            If needed, your wallet will first ask to approve exactly price × Qty for the escrow,
             then ask you to confirm the purchase. No unlimited approval.</p>
           <p data-checkout-wallet></p>
           <p data-checkout-status role="status" aria-live="polite"></p>
-          <button type="button" data-checkout-buy disabled>Buy one · 10 USDC + gas</button>
+          <div class="city-buy-row checkout-buy-row">
+            <label class="city-qty">Qty <input data-checkout-qty type="number" inputmode="numeric" min="1" step="1" value="1" disabled></label>
+            <button type="button" data-checkout-buy disabled>◇ Buy · 10 USDC each + gas</button>
+          </div>
           <div data-checkout-transactions></div>
           <p data-checkout-evidence></p>
           <p>Original art: The Jolly LaMa / A Decent Agency. A development keepsake,
