@@ -12,9 +12,12 @@ each Canopy creator. It is off by default. Inside a world, **🔗 Share** copies
 The slug survives renames; an unknown slug opens the whole City with a notice.
 
 Gold stands hold each creator's Supporter edition, read live from Canopy's Base
-Seller Listings (newest primary offer with stock per project). The stand, its
-price sign or the card's **◇ Support** button starts the wallet steps in one
-press. The buyer is DecentMarket's, vendored from DecentCanopy in
+Seller Listings (newest primary offer with stock per project). Buyers choose any
+**Qty** up to the editions left, as in Canopy. The card's **◇ Support** button
+buys its Qty in one press. The stand or its price sign opens the checkout with Qty
+ready, and **◇ Buy** (or Enter) runs every wallet step. The wallet approves exactly price × Qty, and
+the quote must match that total. An unsent quote for another quantity is archived automatically.
+The buyer is DecentMarket's, vendored from DecentCanopy in
 [`vendor/market/`](./vendor/market/NOTICE). Highway editions keep the release-evidenced checkout.
 
 ## Private street study (feature branch only)

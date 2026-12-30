@@ -1,7 +1,7 @@
 // Decent City toggle for the Planning Office. Off by default, so the first edition is unchanged.
 import { copyBrief } from './block-studio.js';
 import { canopyURL, worldLink, worldSlug } from './streets.js';
-import { mountCreatorCheckout, readWorld } from './city-supporters.js';
+import { mountCreatorCheckout, quantityField, readWorld } from './city-supporters.js';
 
 const $ = selector => document.querySelector(selector);
 const EDIT_BASE = 'https://github.com/A-Decent-Agency/a-decent-agency.github.io/edit/main/';
@@ -129,25 +129,33 @@ export function mountCityLayer({ flight, notify, session }) {
   async function prefetch() {
     for (const street of [world, ...layer.streets].filter(Boolean)) await supporters(street);
   }
+  const cardBuy = $('#city-place-buy'), cardQty = $('#city-place-qty');
+  const cardField = quantityField(cardQty, cardBuy,
+    ({ quantity, total }) => `◇ Support${quantity === '1' ? '' : ` ×${quantity}`} · ${total}`, ({ quantity }) => support(open, quantity));
   function supportRow(place) {
-    const sale = sales.get(place.street.id), buy = $('#city-place-buy'), note = $('#city-place-support-note');
-    buy.hidden = true;
+    const sale = sales.get(place.street.id), note = $('#city-place-support-note'), qty = cardQty.closest('label');
+    const spot = `${place.street.id}:${place.key}`, same = cardQty.dataset.spot === spot;
+    cardBuy.hidden = true; qty.hidden = true; cardBuy.disabled = false;
     if (!sale || sale.state === 'loading') note.textContent = '◇ Checking Supporter editions on Base…';
     else if (sale.state === 'error') {
-      buy.hidden = false; buy.dataset.mode = 'retry'; buy.textContent = '↻ Check Supporter edition';
+      cardBuy.hidden = false; cardBuy.dataset.mode = 'retry'; cardBuy.textContent = '↻ Check Supporter edition';
       note.textContent = 'Base could not be reached just now.';
     } else if (place.offer) {
-      buy.hidden = false; buy.dataset.mode = 'buy'; buy.textContent = `◇ Support · ${place.offer.price}`;
-      note.textContent = `Supporter #${place.offer.tokenId} · ${place.offer.quantity} left · Base`;
+      cardBuy.hidden = false; qty.hidden = false; cardBuy.dataset.mode = 'buy';
+      cardField.set(place.offer, same ? cardQty.value : '1');
+      cardQty.dataset.spot = spot;
+      note.textContent = `Supporter #${place.offer.tokenId} · ${place.offer.price} each · ${place.offer.quantity} left · Base`;
     } else note.textContent = '◇ No Supporter edition on sale yet.';
   }
-  function support(place) {
-    if (place.offer) checkout.buy({ place, offer: place.offer, street: place.street });
+  function support(place, quantity) {
+    if (!place?.offer) return;
+    if (quantity) checkout.buy({ place, offer: place.offer, street: place.street, quantity });
+    else checkout.choose({ place, offer: place.offer, street: place.street });
   }
-  $('#city-place-buy').onclick = event => {
+  cardBuy.onclick = event => {
     if (!open) return;
     if (event.currentTarget.dataset.mode === 'retry') supporters(open.street, true);
-    else support(open);
+    else { const chosen = cardField.choice(); if (chosen) support(open, chosen.quantity); }
   };
   function enter(street, focus) {
     setCamera('free');

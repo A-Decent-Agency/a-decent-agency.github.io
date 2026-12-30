@@ -37,12 +37,42 @@ export function worldOffers(rows) {
   return offers;
 }
 
-// The wallet's quote must be this exact creator offer: same edition, seller, asset and price for one copy.
-export function matchesOffer(offer, quote, creator) {
-  return quote.listingId === offer.listingId && quote.tokenId === offer.tokenId && quote.projectKey === offer.projectKey &&
-    same(quote.seller, creator) && same(quote.payToken, offer.payToken) && quote.symbol === offer.symbol &&
-    quote.decimals === offer.decimals && quote.quantity === '1' && quote.priceUnits === offer.priceUnits &&
-    units(quote.total, quote.decimals) === BigInt(offer.priceUnits);
+// Canopy's quantity rule (creator-sale-card.mjs): a whole number from 1 to the editions left, priced exactly.
+export function quantityChoice(value, offer) {
+  const quantity = String(value ?? '').trim();
+  if (!/^[1-9]\d{0,76}$/.test(quantity) || BigInt(quantity) > BigInt(offer.quantity)) return null;
+  return { quantity, total: `${amount(BigInt(offer.priceUnits) * BigInt(quantity), offer.decimals)} ${offer.symbol}` };
+}
+
+// The wallet's quote must be this exact creator offer: same edition, seller, asset, quantity and price × quantity.
+export function matchesOffer(offer, quote, creator, quantity = '1') {
+  return Boolean(quantityChoice(quantity, offer)) && quote.listingId === offer.listingId && quote.tokenId === offer.tokenId &&
+    quote.projectKey === offer.projectKey && same(quote.seller, creator) && same(quote.payToken, offer.payToken) &&
+    quote.symbol === offer.symbol && quote.decimals === offer.decimals && quote.quantity === quantity &&
+    quote.priceUnits === offer.priceUnits && units(quote.total, quote.decimals) === BigInt(offer.priceUnits) * BigInt(quantity);
+}
+
+// A Qty input beside a buy button: the button always shows the exact total, and Enter buys.
+export function quantityField(input, button, label, submit) {
+  let offer = null;
+  const choice = () => offer && quantityChoice(input.value, offer);
+  const sync = () => {
+    const chosen = choice();
+    button.disabled = !chosen;
+    button.textContent = chosen ? label(chosen) : `◇ Choose 1–${offer?.quantity ?? 1}`;
+    return chosen;
+  };
+  input.addEventListener('input', sync);
+  input.addEventListener('keydown', event => {
+    if (event.key !== 'Enter') return;
+    event.preventDefault();
+    const chosen = sync();
+    if (chosen) submit(chosen);
+  });
+  return {
+    choice,
+    set(next, value = '1') { offer = next; input.max = next.quantity; input.value = value; return sync(); },
+  };
 }
 
 const http = uri => typeof uri !== 'string' ? '' : uri.startsWith('ipfs://')
@@ -82,8 +112,10 @@ export function mountCreatorCheckout({ dialog, session, notify, onBought = () =>
   const find = selector => dialog.querySelector(selector);
   const status = find('[data-status]'), close = find('.dialog-close'), again = find('[data-again]'), receipt = find('[data-receipt]');
   const recovery = find('[data-recovery]'), hashInput = recovery.querySelector('input'), steps = [...dialog.querySelectorAll('.buy-steps li')];
-  const art = find('[data-art]');
+  const art = find('[data-art]'), buyRow = find('[data-buy-row]'), buyButton = find('[data-buy]');
   let busy = false, current = null;
+  const field = quantityField(find('[data-qty]'), buyButton, ({ quantity, total }) => `◇ Buy ${quantity} · ${total}`, start);
+  buyButton.onclick = () => { const chosen = field.choice(); if (chosen) start(chosen); };
   art.addEventListener('error', () => { art.hidden = true; });
   dialog.addEventListener('cancel', event => { if (busy) event.preventDefault(); });
   function stage(index, text, error = false) {
@@ -102,27 +134,34 @@ export function mountCreatorCheckout({ dialog, session, notify, onBought = () =>
   }
   function finish(result, { place, offer, street }) {
     if (result.completed === 'purchase') {
-      const paid = `${amount(result.totalPaid, offer.decimals)} ${offer.symbol}`;
-      stage(steps.length, `✓ Supporter #${offer.tokenId} is yours. Paid ${paid} on Base · block ${result.blockNumber}.`);
+      const paid = `${amount(result.totalPaid, offer.decimals)} ${offer.symbol}`, count = result.quantity ?? current.quantity;
+      const editions = count === '1' ? `Supporter #${offer.tokenId} is` : `${count} × Supporter #${offer.tokenId} are`;
+      stage(steps.length, `✓ ${editions} yours. Paid ${paid} on Base · block ${result.blockNumber}.`);
       receipt.replaceChildren(link(result.hash, 'BaseScan receipt ↗'));
-      notify(`◇ Thank you! You now support ${place.name} · Supporter #${offer.tokenId}.`);
+      notify(`◇ Thank you! You now support ${place.name} · ${count === '1' ? '' : `${count} × `}Supporter #${offer.tokenId}.`);
       onBought(street);
       return;
     }
-    again.hidden = false;
-    if (result.pending) { stage(3, 'Waiting for two Base confirmations. Press check again in a moment.'); again.textContent = '↻ Check again'; }
-    else if (result.reverted) stage(2, 'The transaction reverted on Base. No purchase completed and nothing was paid.', true);
+    if (result.pending) {
+      stage(3, 'Waiting for two Base confirmations. Press check again in a moment.');
+      again.hidden = false;
+      return;
+    }
+    buyRow.hidden = false;
+    if (result.reverted) stage(2, 'The transaction reverted on Base. No purchase completed and nothing was paid.', true);
     else stage(0, 'No purchase was sent.');
   }
   async function run(manualHash) {
-    const { place, offer, street } = current, creator = creatorWallet(street);
+    const { offer, street, quantity } = current, creator = creatorWallet(street);
+    const total = quantityChoice(quantity, offer)?.total;
     let provider;
-    busy = true; close.disabled = true; again.hidden = true; recovery.hidden = true; receipt.replaceChildren();
+    busy = true; close.disabled = true; again.hidden = true; buyRow.hidden = true; recovery.hidden = true; receipt.replaceChildren();
     try {
+      if (!total) throw new Error(`Choose 1–${offer.quantity} editions.`);
       stage(0, 'Connecting your wallet…');
       if (!session.snapshot().address) await session.connect();
       const connected = session.snapshot(), raw = connected.rawProvider, buyer = connected.address;
-      if (!buyer || !raw) throw new Error('Connect a wallet with the DecentHead button, then press Support again.');
+      if (!buyer || !raw) throw new Error('Connect a wallet with the DecentHead button, then press Buy again.');
       stage(0, 'Checking that your wallet is on Base…');
       await ensureBase(raw);
       if (!navigator.locks) throw new Error('This browser cannot guard a purchase across tabs. Please use a current browser.');
@@ -133,18 +172,18 @@ export function mountCreatorCheckout({ dialog, session, notify, onBought = () =>
         const [accounts, chainId] = await Promise.all([raw.request({ method: 'eth_accounts' }), raw.request({ method: 'eth_chainId' })]);
         const now = session.snapshot();
         if (!dialog.open || now.rawProvider !== raw || !same(now.address, buyer) || !same(accounts[0], buyer) || BigInt(chainId) !== 8453n) {
-          throw new Error('Wallet or network changed. Press Support again to review on Base.');
+          throw new Error('Wallet or network changed. Press Buy again to review on Base.');
         }
       };
-      const client = new SupporterPurchase({ config: CREATOR_SALE, creator, projectKey: offer.projectKey, listingId: offer.listingId, quantity: '1' }, {
+      const client = new SupporterPurchase({ config: CREATOR_SALE, creator, projectKey: offer.projectKey, listingId: offer.listingId, quantity }, {
         provider, storage: localStorage, getWallet: async () => ({ address: buyer, signer, check }),
         confirm: quote => {
-          if (!matchesOffer(offer, quote, creator)) throw new Error('This edition, its price or its seller changed. Close and press Support again.');
+          if (!matchesOffer(offer, quote, creator, quantity)) throw new Error('This edition, its price, stock or seller changed. Close and press the stand again.');
           return true;
         },
       });
       const progress = (step, phase) => {
-        if (step === 'approve') stage(1, phase === 'wallet' ? `Approve exactly ${offer.price} in your wallet.` : 'Waiting for Base to confirm the approval…');
+        if (step === 'approve') stage(1, phase === 'wallet' ? `Approve exactly ${total} in your wallet.` : 'Waiting for Base to confirm the approval…');
         else stage(phase === 'wallet' ? 2 : 3, phase === 'wallet' ? 'Confirm the purchase in your wallet.' : 'Purchase sent. Verifying the Base receipt…');
       };
       const lock = `supporter-purchase:${CREATOR_SALE.listingsAddress.toLowerCase()}:${buyer.toLowerCase()}:${offer.listingId}`;
@@ -163,6 +202,8 @@ export function mountCreatorCheckout({ dialog, session, notify, onBought = () =>
           finish(await client.reconcile(hash), current);
           return;
         }
+        // A quote that was never sent, for another quantity or price, is archived so this exact total can be quoted.
+        if (saved && (saved.quantity !== quantity || BigInt(saved.total) !== BigInt(offer.priceUnits) * BigInt(quantity))) await client.reset();
         stage(0, 'Checking the edition, price and stock on Base…');
         let result = await client.execute({ progress });
         if (result.completed === 'approve') {
@@ -175,12 +216,29 @@ export function mountCreatorCheckout({ dialog, session, notify, onBought = () =>
       console.error('[Decent City Supporter]', error);
       const declined = error.code === 'ACTION_REJECTED' || error.code === 4001 || error.info?.error?.code === 4001;
       stage(0, declined ? 'Request declined in your wallet. Nothing was purchased.' : error.shortMessage || error.message, !declined);
-      again.textContent = '◇ Try again';
-      again.hidden = false;
+      buyRow.hidden = false;
     } finally {
       busy = false; close.disabled = false;
       provider?.destroy();
     }
+  }
+  function start({ quantity }) {
+    if (!current || busy) return;
+    current.quantity = quantity;
+    run();
+  }
+  function open(selection, quantity) {
+    if (busy) { notify('A Supporter purchase is already waiting on your wallet or Base.'); return false; }
+    const { place, offer } = selection;
+    current = { ...selection, quantity };
+    find('[data-title]').textContent = `${place.name} · Supporter #${offer.tokenId}`;
+    find('[data-summary]').textContent = `${offer.price} each · ${offer.quantity} left · sold by ${place.street.name}`;
+    art.hidden = !offer.image;
+    if (offer.image) { art.src = offer.image; art.alt = `${place.name} Supporter #${offer.tokenId} artwork`; }
+    field.set(offer, quantity);
+    hashInput.value = ''; again.hidden = true; recovery.hidden = true; receipt.replaceChildren();
+    if (!dialog.open) dialog.showModal();
+    return true;
   }
   again.onclick = () => current && !busy && run();
   recovery.querySelector('button').onclick = () => {
@@ -189,18 +247,17 @@ export function mountCreatorCheckout({ dialog, session, notify, onBought = () =>
     if (current && !busy) run(hash);
   };
   return {
-    // One press: show what is being bought and start the wallet steps straight away.
+    // From the building card: its Qty is already chosen, so one press starts the wallet steps.
     buy(selection) {
-      if (busy) { notify('A Supporter purchase is already waiting on your wallet or Base.'); return; }
-      current = selection;
-      const { place, offer } = selection;
-      find('[data-title]').textContent = `${place.name} · Supporter #${offer.tokenId}`;
-      find('[data-summary]').textContent = `1 edition · ${offer.price} + Base gas · ${offer.quantity} left · sold by ${place.street.name}`;
-      art.hidden = !offer.image;
-      if (offer.image) { art.src = offer.image; art.alt = `${place.name} Supporter #${offer.tokenId} artwork`; }
-      hashInput.value = '';
-      if (!dialog.open) dialog.showModal();
-      run();
+      if (open(selection, selection.quantity ?? '1')) run();
+    },
+    // From the gold stand: the window opens with Qty ready; Buy (or Enter) runs everything.
+    choose(selection) {
+      if (!open(selection, '1')) return;
+      buyRow.hidden = false;
+      stage(-1, 'How many? Buy runs the whole purchase, wallet steps included.');
+      const input = find('[data-qty]');
+      input.focus(); input.select();
     },
   };
 }
