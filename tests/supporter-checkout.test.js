@@ -17,7 +17,7 @@ function setup(options = {}) {
   const price = BigInt(chosen.version.storefront.priceUSDC);
   const calls = [], messages = [], txs = [];
   const state = { address: options.disconnected ? null : buyer, generation: 1, chain: options.chain || '0x2105',
-    allowance: options.allowance || 0n, listing: { ...listing, priceAmount: price, ...options.listing }, checks: 0 };
+    allowance: options.allowance || 0n, listing: { ...listing, priceAmount: price, ...options.listing }, checks: 0, bought: 1n };
   const raw = { request: async ({ method, params }) => {
     calls.push([method, params]);
     if (method === 'eth_chainId') return state.chain;
@@ -32,10 +32,11 @@ function setup(options = {}) {
     getNFTBalance: async () => options.stock ?? 9n, paused: async () => options.paused || false,
     connect: () => escrow,
     interface: { parseLog: () => ({ name: 'Purchased', args: { listingId: BigInt(selection.version.storefront.listingId),
-      buyer: options.wrongBuyer ? `0x${'3'.repeat(40)}` : buyer, amount: 1n, paymentToken: BASE_USDC, totalPaid: options.eventPrice ?? price } }) },
+      buyer: options.wrongBuyer ? `0x${'3'.repeat(40)}` : buyer, amount: options.eventAmount ?? state.bought,
+      paymentToken: BASE_USDC, totalPaid: options.eventPrice ?? price * state.bought } }) },
   };
   escrow.purchaseWithToken = Object.assign(async (id, quantity) => {
-    calls.push(['purchase', id, quantity]); if (options.rejectPurchase) throw { code: 'ACTION_REJECTED' };
+    calls.push(['purchase', id, quantity]); state.bought = quantity; if (options.rejectPurchase) throw { code: 'ACTION_REJECTED' };
     return { hash, wait: async () => {
       if (options.waitError) throw options.waitError;
       return { status: options.failedPurchase ? 0 : 1, hash, logs: options.noEvent ? [] : [{ address: SUPPORTER_ESCROW }] };
@@ -61,12 +62,12 @@ function setup(options = {}) {
     },
     Contract: class { constructor(address) { return address === SUPPORTER_ESCROW ? escrow : token; } },
   };
-  const run = () => purchaseEdition(chosen, session, { ethers, onStatus: text => messages.push(text), onTransaction: tx => txs.push(tx) });
+  const run = () => purchaseEdition(chosen, session, { ethers, quantity: options.quantity, onStatus: text => messages.push(text), onTransaction: tx => txs.push(tx) });
   return { run, calls, messages, txs, state, raw, ethers };
 }
 test('purchase uses existing session, approves exactly 10 USDC, rechecks, buys one and requires confirmed event', async () => {
   const h = setup();
-  assert.deepEqual(await h.run(), { hash, buyer });
+  assert.deepEqual(await h.run(), { hash, buyer, quantity: 1n });
   assert.deepEqual(h.calls.find(call => call[0] === 'approve'), ['approve', SUPPORTER_ESCROW, 10000000n]);
   assert.deepEqual(h.calls.find(call => call[0] === 'purchase'), ['purchase', selection.version.storefront.listingId, 1n]);
   assert.equal(h.calls.filter(call => call[0] === 'listing').length, 2);
@@ -92,6 +93,19 @@ test('100-USDC edition binds route and live price, approves exactly 100000000 an
     const blocked = setup({ selection: chosen, ...options });
     await assert.rejects(blocked.run());
     assert.ok(!blocked.calls.some(call => ['approve', 'purchase'].includes(call[0])));
+  }
+});
+test('Qty buys that many editions in one purchase, approving exactly price × Qty, capped by listing and escrow stock', async () => {
+  const h = setup({ quantity: '3', balance: 30000000n, stock: 5n });
+  assert.deepEqual(await h.run(), { hash, buyer, quantity: 3n });
+  assert.deepEqual(h.calls.find(call => call[0] === 'approve'), ['approve', SUPPORTER_ESCROW, 30000000n]);
+  assert.deepEqual(h.calls.find(call => call[0] === 'purchase'), ['purchase', selection.version.storefront.listingId, 3n]);
+  assert.ok(h.messages.some(text => text.includes('Approve exactly 30 USDC')));
+  for (const options of [{ quantity: '6', stock: 5n }, { quantity: '4', listing: { available: 3n } }, { quantity: '0' },
+    { quantity: '1.5' }, { quantity: '-2' }, { quantity: '3', balance: 20000000n }, { quantity: '3', eventAmount: 1n }]) {
+    const blocked = setup({ balance: 30000000n, ...options });
+    await assert.rejects(blocked.run());
+    if (!options.eventAmount) assert.ok(!blocked.calls.some(call => ['approve', 'purchase'].includes(call[0])), JSON.stringify(options, (_, value) => typeof value === 'bigint' ? String(value) : value));
   }
 });
 test('existing allowance skips approval, new wallet connects only inside buy, and Base switches explicitly', async () => {

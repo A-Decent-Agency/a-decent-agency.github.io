@@ -68,8 +68,14 @@ let pendingSiteAddress = location.href;
 function projectItems(tab = state.tab) {
   return boardItems(state.project, connectionsFeed, REPOSITORIES, tab);
 }
+let exportedAliases = { project: null, bySite: new Map() };
 function publishedSites() {
-  return constructionSites(projectItems('flight'), { includeContext: true });
+  const sites = constructionSites(projectItems('flight'), { includeContext: true });
+  // Plan cards hidden from a stale export keep their old shared links landing on the same site.
+  if (exportedAliases.project !== state.project) exportedAliases = { project: state.project,
+    bySite: new Map(constructionSites(state.project?.items || [], { includeContext: true }).map(site => [site.id, site.aliases])) };
+  for (const site of sites) site.aliases = [...new Set([...site.aliases, ...exportedAliases.bySite.get(site.id) || []])];
+  return sites;
 }
 function openSiteShare(site, card) {
   if (!site) { notify('This card has no published construction site. Local maps are not shared by URL.'); return; }

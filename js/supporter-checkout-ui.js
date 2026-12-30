@@ -1,6 +1,7 @@
 import { escapeHTML as esc } from './markdown.js';
 import { mintArtworkPath, supporterPriceLabel } from './progress-feed.js';
 import { validateEdition, readEdition, purchaseEdition, checkoutError } from './supporter-checkout.js';
+import { quantityField } from './city-supporters.js';
 
 export function mountSupporterCheckout({ dialog, session, onOpen, notify }) {
   const status = dialog.querySelector('[data-checkout-status]');
@@ -9,6 +10,7 @@ export function mountSupporterCheckout({ dialog, session, onOpen, notify }) {
   const flip = dialog.querySelector('[data-checkout-flip]');
   const image = dialog.querySelector('[data-checkout-image]');
   const transactions = dialog.querySelector('[data-checkout-transactions]');
+  const qty = dialog.querySelector('[data-checkout-qty]');
   const outcomes = new Map();
   let selection, busy = false, request = 0, face = 'front', opener;
   const key = value => `${value.repository}/${value.version.tag}/${value.version.tokenId}`;
@@ -40,12 +42,15 @@ export function mountSupporterCheckout({ dialog, session, onOpen, notify }) {
     request++;
     if (opener?.isConnected) opener.focus();
   });
-  buy.addEventListener('click', async () => {
+  const field = quantityField(qty, buy, ({ quantity, total }) => `◇ Buy ${quantity} · ${total} + gas`, chosen => purchase(chosen));
+  buy.addEventListener('click', () => { const chosen = field.choice(); if (chosen) purchase(chosen); });
+  async function purchase({ quantity }) {
     if (busy || !selection || outcomes.has(key(selection))) return;
-    busy = true; buy.disabled = true; close.disabled = true;
+    busy = true; buy.disabled = true; qty.disabled = true; close.disabled = true;
     try {
-      const result = await purchaseEdition(selection, session, { onStatus: message, onTransaction: transaction });
-      const text = `Purchase confirmed on Base. One ${selection.title} ${selection.version.tag} edition was purchased by ${result.buyer}.`;
+      const result = await purchaseEdition(selection, session, { quantity, onStatus: message, onTransaction: transaction });
+      const editions = quantity === '1' ? `One ${selection.title} ${selection.version.tag} edition was` : `${quantity} × ${selection.title} ${selection.version.tag} editions were`;
+      const text = `Purchase confirmed on Base. ${editions} purchased by ${result.buyer}.`;
       outcomes.set(key(selection), { message: text, hash: result.hash });
       message(text);
       buy.textContent = 'Purchased';
@@ -55,10 +60,11 @@ export function mountSupporterCheckout({ dialog, session, onOpen, notify }) {
       if (outcomes.has(key(selection))) outcomes.get(key(selection)).message = `${status.textContent} Check the submitted purchase transaction below before retrying.`;
     } finally {
       busy = false; close.disabled = false;
-      buy.disabled = outcomes.has(key(selection));
+      qty.disabled = outcomes.has(key(selection));
+      buy.disabled = qty.disabled || !field.choice();
       updateWallet();
     }
-  });
+  }
   return {
     async open(value) {
       if (busy) { notify('A checkout is already awaiting your wallet or Base confirmation.'); return; }
@@ -70,7 +76,8 @@ export function mountSupporterCheckout({ dialog, session, onOpen, notify }) {
       dialog.querySelector('[data-checkout-token]').textContent = `Base · ERC-1155 · token ${value.version.tokenId} · listing ${value.version.storefront.listingId}`;
       dialog.querySelector('[data-checkout-evidence]').innerHTML = `<a href="${esc(value.version.storefront.evidenceUrl)}" target="_blank" rel="noopener noreferrer">Published listing evidence ↗</a>`;
       const priceLabel = supporterPriceLabel(value.version.storefront.priceUSDC);
-      updateWallet(); buy.disabled = true; buy.textContent = `Buy one · ${priceLabel} + gas`;
+      dialog.querySelector('[data-checkout-price]').textContent = priceLabel;
+      updateWallet(); buy.disabled = true; qty.disabled = true; qty.value = '1'; buy.textContent = `◇ Buy · ${priceLabel} each + gas`;
       if (!dialog.open) dialog.showModal();
       const prior = outcomes.get(key(value));
       if (prior) {
@@ -81,10 +88,11 @@ export function mountSupporterCheckout({ dialog, session, onOpen, notify }) {
       }
       message('Checking live listing, token, price, stock and pause state on Base…');
       try {
-        const { listing } = await readEdition(value);
+        const { left } = await readEdition(value);
         if (current !== request || !dialog.open) return;
-        message(`Available on Base: ${listing.available} listed edition(s). Buy one for ${priceLabel} plus network gas. Your wallet opens only when you choose Buy.`);
-        buy.disabled = false;
+        message(`Available on Base: ${left} edition(s) left · ${priceLabel} each plus gas. Your wallet opens only when you press Buy.`);
+        qty.disabled = false;
+        field.set({ quantity: String(left), priceUnits: value.version.storefront.priceUSDC, decimals: 6, symbol: 'USDC' });
       } catch (error) {
         if (current !== request || !dialog.open) return;
         console.error('[Supporter listing]', error); message(`Purchase unavailable: ${checkoutError(error)}`, true);

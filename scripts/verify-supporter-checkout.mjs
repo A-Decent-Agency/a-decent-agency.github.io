@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { mkdir } from 'node:fs/promises';
+import { mkdir, readFile } from 'node:fs/promises';
 import { ESCROW_ABI, USDC_ABI, BASE_USDC } from '../js/supporter-checkout.js';
 import { SUPPORTER_ESCROW, SUPPORTER_NFT } from '../js/progress-feed.js';
 const { chromium } = await import(process.env.PLAYWRIGHT_MODULE || 'playwright');
@@ -8,11 +8,14 @@ const escrowABI = new Interface(ESCROW_ABI), tokenABI = new Interface(USDC_ABI);
 const base = process.env.OFFICE_URL || 'http://127.0.0.1:18778/';
 const shots = process.env.SCREENSHOT_DIR || 'office-shots';
 await mkdir(shots, { recursive: true });
+const feed = JSON.parse(await readFile(new URL('../data/progress.json', import.meta.url)));
+const edition = feed.repositories.find(entry => entry.repository === 'TheJollyLaMa/DecentHead').versions[0];
+const listingId = BigInt(edition.storefront.listingId), tokenId = BigInt(edition.tokenId);
 const buyer = `0x${'1'.repeat(40)}`, blockHash = `0x${'7'.repeat(64)}`;
 const browser = await chromium.launch({ headless: true });
 const errors = [];
 async function scenario(options = {}) {
-  const price = options.priceUSDC || '10000000';
+  const price = options.priceUSDC || '10000000', quantity = BigInt(options.quantity || 1), total = BigInt(price) * quantity;
   const page = await browser.newPage({ viewport: { width: options.width || 1280, height: 900 }, reducedMotion: options.threeD ? 'no-preference' : 'reduce' });
   page.on('pageerror', error => errors.push(error.message));
   const calls = [], sent = [], transactions = new Map();
@@ -55,12 +58,11 @@ async function scenario(options = {}) {
       if (parsed.name === 'getListing') {
         state.checks++;
         const changed = options.changedPrice && state.allowance > 0n;
-        const id = Number(parsed.args[0]);
-        result = [[SUPPORTER_NFT, 70 + id, 0n, BASE_USDC, changed ? 1n : BigInt(price),
+        result = [[SUPPORTER_NFT, parsed.args[0] === listingId ? tokenId : 0n, 0n, BASE_USDC, changed ? 1n : BigInt(price),
           options.soldOut ? 0n : 99n, true, 'Mock listing']];
-      } else if (parsed.name === 'getNFTBalance') result = [99n];
+      } else if (parsed.name === 'getNFTBalance') result = [options.stock ?? 99n];
       else if (parsed.name === 'paused') result = [!!options.paused];
-      else if (parsed.name === 'balanceOf') result = [options.lowBalance ? 1n : BigInt(price)];
+      else if (parsed.name === 'balanceOf') result = [options.lowBalance ? 1n : total];
       else if (parsed.name === 'allowance') result = [state.allowance];
       else throw new Error(`Unexpected view ${parsed.name}`);
       return abi.encodeFunctionResult(parsed.name, result);
@@ -71,6 +73,7 @@ async function scenario(options = {}) {
       if (options.rejectApproval && isApproval || options.rejectPurchase && !isApproval) throw Object.assign(new Error('User rejected request'), { code: 4001 });
       const hash = `0x${(isApproval ? 'a' : 'b').repeat(64)}`;
       sent.push({ name: parsed.name, args: parsed.args.map(String), to: tx.to, value: tx.value || '0x0' });
+      if (isApproval) state.approved = parsed.args[1]; else state.bought = parsed.args[1];
       transactions.set(hash, { ...tx, isApproval });
       return hash;
     }
@@ -84,10 +87,10 @@ async function scenario(options = {}) {
       const hash = params[0], tx = transactions.get(hash); if (!tx) return null;
       const logs = [];
       if (tx.isApproval) {
-        state.allowance = BigInt(price);
+        state.allowance = state.approved;
         if (options.accountChange) await page.evaluate(() => window.checkoutMockEvents.accountsChanged([`0x${'3'.repeat(40)}`]));
       } else {
-        const encoded = escrowABI.encodeEventLog(escrowABI.getEvent('Purchased'), [0n, buyer, 1n, BASE_USDC, BigInt(price)]);
+        const encoded = escrowABI.encodeEventLog(escrowABI.getEvent('Purchased'), [listingId, buyer, state.bought, BASE_USDC, BigInt(price) * state.bought]);
         logs.push({ ...encoded, address: SUPPORTER_ESCROW, blockHash, blockNumber: '0x64', transactionHash: hash,
           transactionIndex: '0x0', logIndex: '0x0', removed: false });
       }
@@ -137,18 +140,22 @@ async function scenario(options = {}) {
         return original.apply(this, args);
       };
     });
-    await page.selectOption('#flight-camera', 'orbit');
+    await page.selectOption('#flight-camera', 'landmark');
     await page.click('#flight-fullscreen');
     await page.click('#immersive-panel');
     await page.waitForTimeout(200);
-    const target = await page.evaluate(async () => {
+    const target = await page.evaluate(async purchaseUrl => {
       const THREE = await import('three'), scene = globalThis.checkoutAcceptanceScene;
-      const card = scene.targets.find(object => object.isMesh && object.userData.purchaseUrl);
       scene.renderer.render(scene.scene, scene.camera);
-      const p = card.getWorldPosition(new THREE.Vector3()).project(scene.camera);
-      const bounds = scene.container.getBoundingClientRect();
-      return { x: bounds.left + (p.x + 1) * bounds.width / 2, y: bounds.top + (1 - p.y) * bounds.height / 2 };
-    });
+      const bounds = scene.container.getBoundingClientRect(), canvas = scene.renderer.domElement;
+      // The close-up frames the selected project; click its card nearest the centre that no overlay covers.
+      return scene.targets.filter(object => object.isMesh && object.userData.purchaseUrl === purchaseUrl).map(card => {
+        const p = card.getWorldPosition(new THREE.Vector3()).project(scene.camera);
+        return { x: bounds.left + (p.x + 1) * bounds.width / 2, y: bounds.top + (1 - p.y) * bounds.height / 2, z: p.z };
+      }).filter(point => point.z < 1 && document.elementFromPoint(point.x, point.y) === canvas)
+        .sort((a, b) => Math.hypot(a.x - innerWidth / 2, a.y - innerHeight / 2) - Math.hypot(b.x - innerWidth / 2, b.y - innerHeight / 2))[0];
+    }, edition.storefront.purchaseUrl);
+    assert.ok(target, 'DecentHead Supporter card is visible in the close-up');
     await page.mouse.click(target.x, target.y);
     assert.equal(await page.locator('#flight-pause').getAttribute('aria-pressed'), 'true');
   } else await page.click('.mint-buy');
@@ -163,6 +170,13 @@ async function scenario(options = {}) {
     assert.ok(await page.locator('[data-checkout-buy]').isDisabled());
     assert.match(await page.locator('[data-checkout-status]').innerText(), /unavailable|paused|sold out/);
   } else {
+    if (options.quantity) {
+      await page.fill('[data-checkout-qty]', String((options.stock ?? 99n) + 1n));
+      assert.ok(await page.locator('[data-checkout-buy]').isDisabled(), 'Qty above the editions left cannot be bought');
+      assert.match(await page.locator('[data-checkout-buy]').innerText(), /Choose 1–/);
+      await page.fill('[data-checkout-qty]', String(options.quantity));
+    }
+    assert.equal(await page.locator('[data-checkout-buy]').innerText(), `◇ Buy ${quantity} · ${total / 1000000n} USDC + gas`);
     await page.click('[data-checkout-buy]');
     await page.waitForFunction(() => document.querySelector('#supporter-checkout .dialog-close').disabled === false);
     const status = await page.locator('[data-checkout-status]').innerText();
@@ -172,13 +186,14 @@ async function scenario(options = {}) {
       assert.equal(sent.filter(tx => tx.name === 'purchaseWithToken').length, 1);
       assert.ok(await page.locator('[data-checkout-buy]').isDisabled());
       const purchase = sent.find(tx => tx.name === 'purchaseWithToken');
-      assert.deepEqual(purchase.args, ['0', '1']); assert.equal(purchase.value, '0x0');
+      assert.deepEqual(purchase.args, [String(listingId), String(quantity)]); assert.equal(purchase.value, '0x0');
+      assert.ok(await page.locator('[data-checkout-qty]').isDisabled());
     }
-    if (options.allowance >= BigInt(price)) assert.equal(sent.filter(tx => tx.name === 'approve').length, 0);
-    for (const tx of sent.filter(tx => tx.name === 'approve')) assert.deepEqual(tx.args, [SUPPORTER_ESCROW, price]);
+    if (options.allowance >= total) assert.equal(sent.filter(tx => tx.name === 'approve').length, 0);
+    for (const tx of sent.filter(tx => tx.name === 'approve')) assert.deepEqual(tx.args, [SUPPORTER_ESCROW, String(total)]);
     if (options.preconnect) assert.equal(calls.filter(method => method === 'eth_requestAccounts').length, 1, 'Checkout reuses the selected header session');
   }
-  assert.equal(popups, 0); assert.equal(page.url(), base);
+  assert.equal(popups, 0); assert.equal(page.url().split('?')[0], base, 'Checkout never navigates away');
   assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
   if (options.screenshot) await page.screenshot({ path: `${shots}/${options.screenshot}.png`, fullPage: true });
   await page.close();
@@ -187,6 +202,7 @@ async function scenario(options = {}) {
 try {
   await scenario({ preconnect: true, screenshot: 'checkout-confirmed' });
   await scenario({ priceUSDC: '100000000', allowance: 10000000n, screenshot: 'checkout-hundred-confirmed' });
+  await scenario({ quantity: 3, stock: 5n, allowance: 10000000n, screenshot: 'checkout-quantity' });
   await scenario({ threeD: true, allowance: 10000000n, screenshot: 'checkout-3d-fullscreen' });
   await scenario({ allowance: 10000000n, wrongChain: true, width: 320, screenshot: 'checkout-mobile' });
   await scenario({ rejectApproval: true, expectedError: /declined/ });

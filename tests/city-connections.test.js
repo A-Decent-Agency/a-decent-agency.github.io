@@ -15,7 +15,8 @@ const read = {
     { number: 2, title: 'Open idea', html_url: 'u2', state: 'open', user: human('bertux'), assignees: [], body: 'cc @TheJollyLaMa, styles use @media and @nobody',
       created_at: '2026-12-21T00:00:00Z', updated_at: '2026-12-22T00:00:00Z' }
   ],
-  comments: [{ user: human('bertux'), body: '@withinthevacuum what do you think?', html_url: 'c1', created_at: '2026-12-23T00:00:00Z' }]
+  comments: [{ user: human('bertux'), body: '@withinthevacuum what do you think?', html_url: 'c1', created_at: '2026-12-23T00:00:00Z' },
+    { user: human('passerby'), body: 'nice', html_url: 'c2', created_at: '2026-12-24T00:00:00Z' }]
 };
 
 test('people lines credit humans, never bots or stray @words', () => {
@@ -26,6 +27,35 @@ test('people lines credit humans, never bots or stray @words', () => {
   assert.ok(isConnectionsFeed(feed));
   assert.equal(feed.repositories[0].open[0].title, 'Open idea');
   assert.equal(feed.repositories[0].merged[0].url, 'u1');
+});
+
+test('a copied repository credits only commits made since it was copied, never the original authors', async () => {
+  const calls = [], commit = (login, date) => ({ author: human(login), commit: { author: { date } } });
+  const created = '2026-10-01T00:00:00Z', parent = name => ({ full_name: `up/${name}`, default_branch: 'main' });
+  const routes = {
+    'repos/me/fork': { private: false, fork: true, created_at: created, default_branch: 'main', parent: parent('fork') },
+    'repos/me/fork/compare/up:main...me:main': { commits: [commit('me', '2026-12-01T00:00:00Z'), { author: null, commit: {} }] },
+    'repos/me/lost': { private: false, fork: true, created_at: created, default_branch: 'main', parent: parent('lost') },
+    [`repos/me/lost/commits?since=${created}&per_page=100`]: [commit('me', '2026-11-01T00:00:00Z'), commit('helper', '2026-11-02T00:00:00Z')],
+    'repos/me/import': { private: false, fork: false, created_at: created, default_branch: 'main' },
+    [`repos/me/import/commits?until=${created}&per_page=100`]: [commit('upstream-author', '2024-01-01T00:00:00Z')],
+    [`repos/me/import/commits?since=${created}&per_page=100`]: [commit('me', '2026-12-05T00:00:00Z')],
+    'repos/me/local': { private: false, fork: false, created_at: created, default_branch: 'main' },
+    [`repos/me/local/commits?until=${created}&per_page=100`]: [commit('me', '2026-09-01T00:00:00Z')],
+    'repos/me/local/contributors?per_page=30': [human('me'), human('friend')]
+  };
+  const fetcher = async url => {
+    calls.push(url);
+    const path = url.replace('https://api.github.com/', '');
+    const body = path in routes ? routes[path] : path.includes('/contributors') ? [human('upstream-author')]
+      : url.includes('raw.githubusercontent') || path.includes('/compare/') ? null : [];
+    return { ok: body !== null, status: body === null ? 404 : 200, json: async () => body };
+  };
+  const feed = await collectConnections({ fetcher, repositories: ['me/fork', 'me/lost', 'me/import', 'me/local'], now: Date.parse('2026-12-30T00:00:00Z') });
+  assert.deepEqual(feed.edges.map(edge => `${edge.repository} ${edge.person} ${edge.last}`).sort(), [
+    'me/fork me 2026-12-01T00:00:00Z', 'me/import me 2026-12-05T00:00:00Z', 'me/local friend ', 'me/local me ',
+    'me/lost helper 2026-11-02T00:00:00Z', 'me/lost me 2026-11-01T00:00:00Z']);
+  assert.deepEqual(calls.filter(url => url.includes('/contributors')), ['https://api.github.com/repos/me/local/contributors?per_page=30']);
 });
 
 test('contracts join the worlds that use them and skip retired history', () => {

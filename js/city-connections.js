@@ -2,13 +2,15 @@
 // Shared by the hourly sync (Node) and the City layer (browser); no DOM or network here.
 
 export const PEOPLE_KINDS = {
-  collaborator: { icon: '🤝', color: '#71e6d0', label: 'commits in the repository' },
+  collaborator: { icon: '🤝', color: '#71e6d0', label: 'commits in the repository (a copy counts only its own commits)' },
   tagged: { icon: '🏷️', color: '#e5c583', label: 'assigned or @-mentioned' },
-  discussed: { icon: '💬', color: '#aa8bea', label: 'opened or joined an issue or discussion' },
+  discussed: { icon: '💬', color: '#aa8bea', label: 'opened or joined issues or discussions more than once' },
   integrated: { icon: '✅', color: '#8fe388', label: 'pull request merged' },
   payroll: { icon: '◇', color: '#ee92af', label: 'registered with the payroll bot' }
 };
 export const WINDOW_DAYS = 120;
+// One passing comment is not a connection: a 💬 line needs at least this many posts in the window.
+export const DISCUSSED_MIN = 2;
 const BOTS = new Set(['copilot', 'github-actions', 'dependabot', 'web-flow', 'ghost']);
 const LOGIN = /^[a-z\d](?:[a-z\d]|-(?=[a-z\d])){0,38}$/i;
 
@@ -39,7 +41,7 @@ export function summarizeRepository({ repository, issues = [], comments = [], co
     edges.set(key, edge);
   };
   const pending = [];
-  for (const user of contributors) touch(actor(user), 'collaborator', '', `https://github.com/${repository}/commits?author=${user.login}`);
+  for (const user of contributors) touch(actor(user), 'collaborator', user.at || '', `https://github.com/${repository}/commits?author=${user.login}`);
   for (const item of issues) {
     const url = item.html_url, at = item.updated_at, merged = item.pull_request?.merged_at;
     const author = actor(item.user), humans = (item.assignees || []).map(actor).filter(Boolean);
@@ -66,7 +68,7 @@ export function summarizeRepository({ repository, issues = [], comments = [], co
   return {
     summary: { repository, state: 'available', counts: { open: open.length, building: building.length, merged: merged.length, closed: closed.length },
       open: open.slice(0, 6).map(trim), building: building.slice(0, 4).map(trim), merged: merged.slice(0, 6).map(trim), closed: closed.slice(0, 3).map(trim) },
-    edges: [...edges.values()], people: [...seen.values()], pendingMentions: pending
+    edges: [...edges.values()].filter(edge => edge.kind !== 'discussed' || edge.count >= DISCUSSED_MIN), people: [...seen.values()], pendingMentions: pending
   };
 }
 
