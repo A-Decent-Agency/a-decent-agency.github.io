@@ -208,6 +208,8 @@ export async function creatorCity(snapshot, { routeEnd = 1, onError = () => {} }
         let sale = null;
         // A live Base offer raises the Supporter card and its price sign; either one buys in one press.
         place.raiseStand = offer => {
+          // The name tag rises over a live price sign so neither hides the other.
+          tag.position.y = tagY + (offer ? 14 : 0);
           if (!offer) { if (sale) sale.stand.visible = false; return; }
           if (!sale) {
             sale = art.supporterStand(campus, model.width, offer.image, undefined,
@@ -234,8 +236,8 @@ export async function creatorCity(snapshot, { routeEnd = 1, onError = () => {} }
         const speaker = campus.getObjectByName('street-speaker'), stand = campus.getObjectByName('supporter-stand');
         if (speaker) speaker.userData.layerPick = { kind: 'listen', place };
         if (stand) stand.userData.layerPick = { kind: 'place', place, section: 'edition' };
-        const tag = label(item.name, place.stage.split(' · ')[0], project.color, 46);
-        tag.position.set(lot.x, Math.max(30, model.height*scale + 18), lot.z);
+        const tag = label(item.name, place.stage.split(' · ')[0], project.color, 46), tagY = Math.max(30, model.height*scale + 18);
+        tag.position.set(lot.x, tagY, lot.z);
         tag.userData.layerPick = { kind: 'place', place };
         root.add(tag);
         places.push(place);
