@@ -7,6 +7,7 @@ import { branchPath, constructionLabel, courts, islandAnchor, streetTint } from 
 import { defaultNeighborhood, parseDesign, parseNeighborhood, starterDesign } from './block-design.js';
 import { routePoint } from './construction-model.js';
 import * as art from './city-art.js';
+import { liveBoardItems, repositoryWork, workCounts } from './city-connections.js';
 
 const gateway = url => url?.replace(/^https:\/\/ipfs\.io\/ipfs\//, 'https://gateway.pinata.cloud/ipfs/') || '';
 const SALE = '#ffd793';
@@ -33,7 +34,7 @@ function roundRect(ctx, x, y, w, h, r) {
   ctx.beginPath();
   ctx.roundRect(x, y, w, h, r);
 }
-function label(title, detail, color, width) {
+export function label(title, detail, color, width) {
   const canvas = document.createElement('canvas');
   canvas.width = 1024;
   canvas.height = detail ? 220 : 150;
@@ -152,7 +153,8 @@ function landmass(group, from, to, look) {
 }
 
 // One island per creator. Nothing here changes the highway or its campuses.
-export async function creatorCity(snapshot, { routeEnd = 1, onError = () => {} } = {}) {
+// `live` is the hourly City connections feed: open issues and pull requests raise cranes on their building.
+export async function creatorCity(snapshot, { routeEnd = 1, onError = () => {}, live = null } = {}) {
   if (snapshot?.version !== 1 || !Array.isArray(snapshot.streets)) throw new Error('Unsupported City snapshot.');
   const group = new T.Group(), targets = [], places = [], streets = [], motion = [], saleSigns = [];
   group.name = 'decent-city-layer';
@@ -190,7 +192,8 @@ export async function creatorCity(snapshot, { routeEnd = 1, onError = () => {} }
       for (const lot of court.lots) {
         const item = street.projects.find(project => project.id === lot.id), block = blocks[street.projects.indexOf(item)];
         const project = { ...item, color: item.color || tint };
-        const site = { project, items: [], index: street.slot, phase: 'Design study' };
+        const repo = item.repository ? [item.repository] : [], work = repositoryWork(live, item.repository);
+        const site = { project, items: liveBoardItems(live, repo), index: street.slot, phase: 'Design study' };
         const model = campusStructure(site, { repositories: item.evidence ? [item.evidence] : [] });
         const campus = new T.Group();
         buildCampus(campus, site, model, { promenade: false });
@@ -199,7 +202,7 @@ export async function creatorCity(snapshot, { routeEnd = 1, onError = () => {} }
         const scale = Math.min(.57, 49 / Math.max(1, model.height), 45 / (model.width + 38));
         campus.scale.setScalar(scale);
         root.add(campus);
-        const place = { ...item, street: entry, block, stage: constructionLabel(model), position: world(lot.x, 0, lot.z),
+        const place = { ...item, street: entry, block, work, stage: constructionLabel(model), position: world(lot.x, 0, lot.z),
           focus: { target: world(lot.x, 14, lot.z), distance: 150, elevation: .5, azimuth: entry.focus.azimuth } };
         place.art = art.replaceArt(campus, null, block.design);
         const crane = model.buildCranes ? art.crane(campus, model) : null;
@@ -236,7 +239,8 @@ export async function creatorCity(snapshot, { routeEnd = 1, onError = () => {} }
         const speaker = campus.getObjectByName('street-speaker'), stand = campus.getObjectByName('supporter-stand');
         if (speaker) speaker.userData.layerPick = { kind: 'listen', place };
         if (stand) stand.userData.layerPick = { kind: 'place', place, section: 'edition' };
-        const tag = label(item.name, place.stage.split(' · ')[0], project.color, 46), tagY = Math.max(30, model.height*scale + 18);
+        const tag = label(item.name, [place.stage.split(' · ')[0], workCounts(work)].filter(Boolean).join(' · '), project.color, 46);
+        const tagY = Math.max(30, model.height*scale + 18);
         tag.position.set(lot.x, tagY, lot.z);
         tag.userData.layerPick = { kind: 'place', place };
         root.add(tag);

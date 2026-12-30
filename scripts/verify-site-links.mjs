@@ -28,7 +28,7 @@ try {
     assert.ok(heading.y >= 0 && heading.y < (mobile ? 844 : 1000), 'shared destination must be visible without hunting down the page');
     if (!mobile) {
       await page.waitForSelector('#scene canvas:visible');
-      assert.match(await page.locator('#mode-button').innerText(), /2D list/);
+      assert.match(await page.locator('#mode-button').innerText(), /☷ 2D/);
     }
     await page.locator('#share-site').click();
     assert.equal(await page.locator('#share-address').inputValue(), address(calendar));
@@ -93,7 +93,7 @@ try {
     await page.locator('#add-node').click();
     await page.locator('#node-form [name=title]').fill('Local-only private draft');
     await page.locator('#node-form button[type=submit]').click();
-    await page.locator('#mode-button').evaluate(button => { if (!button.textContent.includes('3D space')) button.click(); });
+    await page.locator('#mode-button').evaluate(button => { if (!button.textContent.includes('◇ 3D')) button.click(); });
     await page.locator('#list-view .list-card').filter({ hasText: 'Local-only private draft' }).click();
     assert.equal(await page.locator('#share-card').isVisible(), false);
     assert.deepEqual(errors, []);

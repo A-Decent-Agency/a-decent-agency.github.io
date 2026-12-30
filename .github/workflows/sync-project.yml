@@ -56,10 +56,16 @@ jobs:
       - name: Refresh Decent City creator neighborhoods
         continue-on-error: true
         run: node scripts/sync-canopy-city.mjs
+      # People, live issues and Base contracts for the City lines and the live planning board.
+      - name: Refresh City connections and live issues
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/sync-city-connections.mjs
       - name: Commit only changed project data
         run: |
           node --test
-          CHANGED='data/project.json data/progress.json data/project-recall.json data/canopy-city.json data/city-addresses.json blocks neighborhoods'
+          CHANGED='data/project.json data/progress.json data/project-recall.json data/canopy-city.json data/city-addresses.json data/city-connections.json blocks neighborhoods'
           if [ -n "$(git status --porcelain -- $CHANGED)" ]; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

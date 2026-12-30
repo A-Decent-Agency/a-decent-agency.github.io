@@ -24,6 +24,9 @@ import { siteAddress, resolveSiteAddress, siteForCard } from './site-links.js';
 import { mountVoyagerTraffic } from './voyager-traffic.js';
 import { renderBaseSprint } from './base-sprint.js';
 import { mountCityLayer } from './city-layer-ui.js';
+import { boardItems, isConnectionsFeed, snapshotIsStale } from './city-connections.js';
+import { REPOSITORIES } from './progress-feed.js';
+import { renderLiveBoard } from './live-board.js';
 
 const $ = selector => document.querySelector(selector);
 $('#human-priorities').innerHTML = renderHumanPriorities();
@@ -59,9 +62,14 @@ const campusArtwork = mountSiteIdentity($('#campus-artwork'), null);
 let identitySiteId = null;
 let progressFeed = null;
 let projectRecall = null;
+let connectionsFeed = null;
 let pendingSiteAddress = location.href;
+// Board and highway cards: the Project export, refreshed with live GitHub issue state.
+function projectItems(tab = state.tab) {
+  return boardItems(state.project, connectionsFeed, REPOSITORIES, tab);
+}
 function publishedSites() {
-  return constructionSites(state.project.items, { includeContext: true });
+  return constructionSites(projectItems('flight'), { includeContext: true });
 }
 function openSiteShare(site, card) {
   if (!site) { notify('This card has no published construction site. Local maps are not shared by URL.'); return; }
@@ -260,7 +268,7 @@ $('#house-dialog').addEventListener('close',()=>{ $('#pinata-token').value='';$(
 function guard(action) { return async event => { const button=event?.currentTarget;try {if(button?.tagName==='BUTTON')button.disabled=true;await action(event);}catch(error){notify(error.message);if($('#house-dialog').open)$('#house-status').textContent=error.message;}finally{if(button?.tagName==='BUTTON')button.disabled=false;} }; }
 function ownItems() {return map.nodes.map(node=>({...node,body:node.notes,fields:{Kind:node.kind,Status:'Todo'}}));}
 function visibleItems() {
-  const items=state.tab==='own'?ownItems():state.project.items;
+  const items=state.tab==='own'?ownItems():projectItems();
   const query=state.query.toLowerCase();
   return items.filter(item=>tabMatches(item,state.tab)&&(state.tab==='own'||viewMatches(item,state.view))&&(!query||[item.title,item.body,JSON.stringify(item.fields)].join(' ').toLowerCase().includes(query)));
 }
@@ -275,7 +283,8 @@ function openDetail(item) {
   content.innerHTML=`<div class="eyebrow">${esc(state.tab==='own'?'YOUR MAP / YOUR DATA':item.fields?.Kind||'PROJECT CARD')}</div><h2 id="detail-title">${esc(item.title)}</h2>${item.private?'<p class="detail-note">Private repository: only title, kind, status, and dates are published.</p>':''}${item.bodyRedacted?'<p class="detail-note">Private portfolio: body withheld from the public snapshot.</p>':''}${url?`<a class="text-link" href="${esc(url)}" target="_blank" rel="noopener noreferrer">Open item on GitHub ↗</a>`:''}<dl>${fields.map(([key,value])=>`<dt>${esc(key)}</dt><dd>${esc(Array.isArray(value)?value.join(' · '):value)}</dd>`).join('')}${item.repository?`<dt>Repository</dt><dd>${esc(item.repository)}</dd>`:''}</dl><div class="markdown">${markdown(item.body|| (item.private||item.bodyRedacted?'Details are intentionally not published.':'No notes yet. A little room for possibility.'))}</div>`;
   if (state.tab !== 'own') {
     const notice = document.createElement('p'); notice.className = 'detail-note';
-    notice.textContent = `Project card snapshot exported ${state.project.exportedAt || 'at an unavailable time'}. Its status and tentative dates are not live GitHub issue state.`;
+    notice.textContent = item.live ? `📡 Live GitHub state, checked ${new Date(connectionsFeed.checkedAt).toLocaleString()}.`
+      : `Project card snapshot exported ${state.project.exportedAt || 'at an unavailable time'}. Its status and tentative dates are not live GitHub issue state.`;
     content.prepend(notice);
     const repository = publicRepository(item);
     if (repository) content.insertAdjacentHTML('beforeend', renderRepositoryWork(projectRecall, repository));
@@ -352,7 +361,7 @@ function render() {
   const list=state.list||sceneFailed;
   document.documentElement.dataset.reduced=String(state.reduced);
   document.documentElement.dataset.view=state.tab;
-  $('#mode-button').textContent=list?'◇ 3D space':'☷ 2D list';$('#mode-button').setAttribute('aria-pressed',String(list));
+  $('#mode-button').textContent=list?'◇ 3D':'☷ 2D';$('#mode-button').setAttribute('aria-pressed',String(list));
   $('#motion-button').textContent=state.reduced?'◌ Motion off':'◌ Motion on';$('#motion-button').setAttribute('aria-pressed',String(state.reduced));
   $('#scene').hidden=studio||list;$('#list-view').hidden=studio||!list;$('#workspace').classList.toggle('list-mode',!studio&&list);
   $('#view-title').textContent=VIEWS[state.tab][0];$('#view-description').textContent=VIEWS[state.tab][1];
@@ -418,7 +427,9 @@ $('#flight-pause').onclick=()=>{
   flight.setPaused(!flight.paused); updatePause(flight.paused);
 };
 function updatePause(paused) {
-  $('#flight-pause').textContent = paused ? 'Resume ship' : 'Pause ship';
+  $('#flight-pause').textContent = paused ? '▶' : '⏸';
+  $('#flight-pause').title = paused ? 'Resume ship' : 'Pause ship';
+  $('#flight-pause').setAttribute('aria-label', $('#flight-pause').title);
   $('#flight-pause').setAttribute('aria-pressed', String(paused));
   $('#immersive-pause').textContent = paused ? 'Resume ship' : 'Pause ship';
   $('#immersive-pause').setAttribute('aria-pressed', String(paused));
@@ -431,7 +442,7 @@ $('#campus-plan').addEventListener('click', event => {
   if (destination) chartSite(flightSites.findIndex(site => site.id === destination.dataset.campusSite));
   const job = event.target.closest('[data-campus-item]');
   if (job) {
-    const item = state.project.items.find(item => item.id === job.dataset.campusItem);
+    const item = [...projectItems('flight'), ...state.project.items].find(item => item.id === job.dataset.campusItem);
     if (item) openDetail(item);
   }
 });
@@ -482,7 +493,9 @@ function updateFullscreen() {
   const active = document.fullscreenElement === $('#workspace') || $('#workspace').classList.contains('immersive');
   $('#immersive-tools').hidden = !active;
   $('#flight-fullscreen').setAttribute('aria-pressed', String(active));
-  $('#flight-fullscreen').textContent = active ? 'Exit fullscreen' : '⛶ Fullscreen';
+  $('#flight-fullscreen').textContent = active ? '✕' : '⛶';
+  $('#flight-fullscreen').title = active ? 'Exit fullscreen' : 'Fullscreen';
+  $('#flight-fullscreen').setAttribute('aria-label', $('#flight-fullscreen').title);
 }
 async function toggleFullscreen() {
   try {
@@ -561,6 +574,17 @@ async function refreshProject() {
     console.error('[Planning Office public activity]', error);
     $('#progress-status').textContent = `PUBLIC ACTIVITY REFRESH FAILED · ${progressFeed ? 'previous observation retained' : 'activity unavailable'} · ${error.message}`;
   }
+  const liveBefore = connectionsFeed?.checkedAt;
+  try {
+    const response = await fetch(new URL('../data/city-connections.json', import.meta.url), { cache: 'no-store', signal: AbortSignal.timeout(20000) });
+    if (!response.ok) throw new Error(`Live issues returned HTTP ${response.status}.`);
+    const next = await response.json();
+    if (!isConnectionsFeed(next)) throw new Error('Live issue format is invalid.');
+    if (!connectionsFeed || Date.parse(next.checkedAt) >= Date.parse(connectionsFeed.checkedAt)) connectionsFeed = next;
+  } catch (error) {
+    console.warn('[Planning Office live issues]', error);
+  }
+  liveBoard();
   try {
     const response=await fetch(new URL('../data/project.json',import.meta.url), { cache:'no-store', signal:AbortSignal.timeout(20000) });
     if(!response.ok)throw new Error(`Snapshot returned HTTP ${response.status}.`);
@@ -579,9 +603,8 @@ async function refreshProject() {
     for(const view of state.project.views){const option=new Option(view.name,view.filter);option.title=`${view.layout} · ${view.filter||'All items'}`;$('#project-view').append(option);}
     if ([...$('#project-view').options].some(option => option.value === state.view)) $('#project-view').value=state.view;
     else state.view='';
-    $('#sync-status').textContent=`LAST SYNCED ${new Date(project.exportedAt).toLocaleString(undefined,{dateStyle:'medium',timeStyle:'short'})} · checked ${new Date().toLocaleTimeString(undefined,{hour:'2-digit',minute:'2-digit'})}`;
-    $('#sync-status').title=`${snapshotFreshness(project.exportedAt)}. Last synced means last changed export, not last poll. Source export is scheduled hourly when its read secret is available; this page checks every five minutes while visible.`;
-    if (changed) render();
+    syncStatus();
+    if (changed || connectionsFeed?.checkedAt !== liveBefore) render();
     applySiteAddress();
   } catch(error){
     console.error('[Planning Office snapshot]',error);
@@ -589,6 +612,22 @@ async function refreshProject() {
     $('#planning-change-summary').textContent = 'Refresh failed. Previous publication and comparison retained; no new progress inferred.';
     notify(`${error.message} ${state.project.items.length?'Previous snapshot retained; no new progress inferred.':'You can still make your own map.'}`);
   } finally { refreshing=false; $('#refresh-project').disabled=false; }
+}
+function syncStatus() {
+  const when = value => new Date(value).toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short' });
+  const project = state.project, stale = snapshotIsStale(project), live = connectionsFeed;
+  $('#sync-status').textContent = live ? `📡 LIVE · ${when(live.checkedAt)}`
+    : `LAST SYNCED ${when(project.exportedAt)} · checked ${new Date().toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit' })}`;
+  $('#sync-status').title = `${live ? `Boards show live GitHub issues and pull requests from public repositories, checked hourly; last change ${when(live.checkedAt)}. ` : ''}`
+    + `Project plan export: ${snapshotFreshness(project.exportedAt)}.${stale ? ' The export is older than two weeks, so its open cards are archived and live issues take their place.' : ''}`;
+}
+function liveBoard() {
+  if (!connectionsFeed) {
+    if ($('#live-board').textContent.startsWith('Loading')) $('#live-board').textContent = 'Live work is unavailable right now. The 3D city still shows the latest plan.';
+    return;
+  }
+  $('#live-board').innerHTML = renderLiveBoard(connectionsFeed);
+  $('#live-board-status').textContent = `📡 ${new Date(connectionsFeed.checkedAt).toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short' })}`;
 }
 $('#refresh-project').onclick=refreshProject;
 let refreshTimer;

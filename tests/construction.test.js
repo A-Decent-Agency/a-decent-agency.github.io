@@ -69,9 +69,9 @@ test('past camera stands behind the route and faces the archive while retaining 
 test('free-roam wheel zoom stays gentle for trackpad bursts and still moves for mouse notches', () => {
   let swipe = 1;
   for (let i = 0; i < 30; i++) swipe *= wheelZoom({ deltaY: 10 });
-  assert.ok(swipe > 1.2 && swipe < 1.6, `a 30-event trackpad swipe zooms ${swipe.toFixed(2)}×`);
+  assert.ok(swipe > 1.1 && swipe < 1.3, `a 30-event trackpad swipe zooms ${swipe.toFixed(2)}×`);
   const notch = wheelZoom({ deltaY: 100 });
-  assert.ok(notch > 1.08 && notch < 1.2);
+  assert.ok(notch > 1.04 && notch < 1.1);
   assert.ok(Math.abs(wheelZoom({ deltaY: -100 }) * notch - 1) < 1e-12, 'in and out are symmetric');
   assert.equal(wheelZoom({ deltaY: 5000 }), notch, 'a runaway delta is capped');
   assert.equal(wheelZoom({ deltaY: 3, deltaMode: 1 }), wheelZoom({ deltaY: 48 }), 'line deltas count as pixels');

@@ -53,3 +53,11 @@ Vendored diagram and document engines:
 - Mozilla PDF.js 5.4.296. Copyright Mozilla Foundation and contributors.
   Apache-2.0; see vendor/pdfjs/LICENSE. Font and decoder notices are kept
   alongside their assets in standard_fonts/, cmaps/, and wasm/.
+
+Header and City icons (resized PNG copies of The Jolly LaMa's own artwork):
+- assets/secret-pyramid.png: Secret Pyramid, from TheJollyLaMa/DecentPilgrimages
+  public/assets/SecretPyramid.png at c00eae4564352371c1961f3a1f9e2bcf3ad632db.
+  Copyright (c) 2025 The Jolly LaMa. MIT License.
+- assets/ens-eth-breathe.png: ENS/ETH Breathe still, from TheJollyLaMa/DecentHead
+  img/Ens_Eth_Breathe-still.png at 7aacde655426c05d9e6fef5b7c778ffd5491b4cc.
+  Copyright (c) 2025 The Jolly LaMa. MIT License.
