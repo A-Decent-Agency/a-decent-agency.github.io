@@ -34,6 +34,7 @@
   <link rel="stylesheet" href="./css/planning-studio.css">
   <link rel="stylesheet" href="./css/revival-plans.css">
   <link rel="stylesheet" href="./css/base-sprint.css">
+  <link rel="stylesheet" href="./css/decent-city-layer.css">
   <script type="importmap">
     { "imports": {
       "three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js",
@@ -112,9 +113,20 @@
         <button id="flight-next">Next site →</button>
         <button id="flight-pause" aria-pressed="false">Pause ship</button>
         <button id="refresh-project">↻ Refresh plan</button>
-        <label>CAMERA<select id="flight-camera" aria-label="Camera angle"><option value="flight">Ship / highway</option><option value="orbit">City / orbit</option><option value="landmark">Street / landmark close-up</option><option value="top">Top-down site plan</option><option value="universe">Whole universe / atlas</option><option value="past">Past / old plans</option></select></label>
+        <label>CAMERA<select id="flight-camera" aria-label="Camera angle"><option value="flight">Ship / highway</option><option value="orbit">City / orbit</option><option value="landmark">Street / landmark close-up</option><option value="top">Top-down site plan</option><option value="universe">Whole universe / atlas</option><option value="free">Free roam</option><option value="past">Past / old plans</option></select></label>
         <label>ZOOM<input id="flight-zoom" aria-label="Camera distance" type="range" min="0.45" max="3" step="0.05" value="1"></label>
         <button id="flight-fullscreen" aria-pressed="false">⛶ Fullscreen</button>
+        <span class="city-layer-tools">
+          <button id="city-layer" aria-pressed="false">🏙️ Decent City</button>
+          <button class="city-info" popovertarget="city-about" aria-label="About the Decent City layer">ⓘ</button>
+        </span>
+        <div id="city-about" class="city-about" popover>
+          <strong>🏙️ Decent City · prototype layer</strong>
+          <p>🏝️ Every Canopy creator gets a floating neighborhood beside the highway, with a street sign in their name.</p>
+          <p>🏗️ Each project is a building, under construction or built out from the evidence it brings.</p>
+          <p>🖱️ Drag to pan · right-drag or Shift-drag to turn · scroll to zoom · W A S D to glide.</p>
+          <p>✎ Click a building, then <b>Customize</b> to redesign your block on GitHub.</p>
+        </div>
       </div>
       <div id="workspace" role="tabpanel" aria-labelledby="tab-flight" tabindex="0">
         <div class="immersive-tools" id="immersive-tools" hidden>
@@ -168,6 +180,35 @@
           <p data-checkout-evidence></p>
           <p>Original art: The Jolly LaMa / A Decent Agency. A development keepsake,
             not an investment promise. No resale value or royalty enforcement guaranteed.</p>
+        </dialog>
+<dialog id="city-place-dialog" class="city-place" aria-labelledby="city-place-title">
+          <button class="dialog-close" aria-label="Close project">×</button>
+          <img id="city-place-image" alt="" hidden>
+          <div class="eyebrow" id="city-place-street"></div>
+          <h2 id="city-place-title"></h2>
+          <p class="city-place-stage" id="city-place-stage"></p>
+          <p id="city-place-description"></p>
+          <a id="city-place-edition" class="city-edition" target="_blank" rel="noopener" hidden></a>
+          <div class="city-place-actions">
+            <button id="city-place-listen" type="button">🔊 Read aloud</button>
+            <a id="city-place-canopy" target="decentcanopy" rel="noopener">✧ Open in Canopy</a>
+            <a id="city-place-website" target="_blank" rel="noopener" hidden>🌐 Website</a>
+            <a id="city-place-repository" target="_blank" rel="noopener" hidden>⌥ Repository</a>
+          </div>
+          <div class="city-customize">
+            <strong>✎ Make it yours</strong>
+            <a id="city-place-edit-block" target="_blank" rel="noopener">✎ Customize this block</a>
+            <a id="city-place-edit-hood" target="_blank" rel="noopener">✎ Customize neighborhood</a>
+            <button id="city-place-brief" type="button">🤖 Copy AI brief</button>
+            <button class="city-info" popovertarget="city-customize-about" aria-label="How customizing works">ⓘ</button>
+          </div>
+          <div id="city-customize-about" class="city-about" popover>
+            <p>✎ GitHub opens your design file. Without write access it forks the repo for you and offers a pull request.</p>
+            <p>🤖 The AI brief gives your agent the file, the rules and the current design to jazz it up.</p>
+            <p>🏙️ After review and merge, your block updates on the next deploy. Nothing changes until then.</p>
+          </div>
+          <output id="city-place-status" aria-live="polite"></output>
+          <textarea readonly hidden rows="6" aria-label="AI brief to copy"></textarea>
         </dialog>
         <dialog id="historical-map-dialog" aria-labelledby="historical-map-title" aria-describedby="historical-map-summary">
             <button class="dialog-close" aria-label="Close historical map archive">×</button>

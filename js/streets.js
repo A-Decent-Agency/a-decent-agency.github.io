@@ -77,6 +77,15 @@ export function cityPlan(streets, capacity, pins = streets) {
   });
 }
 
+// Office layer: islands alternate sides of the highway and grow outward, away from the road.
+// The home court never moves; a full 20-project neighborhood stays within ±285 along the road.
+export const ISLAND_OFFSET = 560, ISLAND_PITCH = 330, ISLAND_LEVEL = -46;
+export function islandAnchor(order) {
+  if (!Number.isSafeInteger(order) || order < 0) throw new Error('Invalid island order.');
+  const side = order % 2 ? 1 : -1;
+  return { side, x: side*ISLAND_OFFSET, y: ISLAND_LEVEL, z: -240 - order*ISLAND_PITCH, bearing: side*Math.PI/2 };
+}
+
 export function cityBounds(plan) {
   const points = plan.flatMap(street => street.courts.map(c => ({ x: street.x + c.x, z: street.z + c.z, r: 70 })));
   points.push({ x: 0, z: 0, r: 255 });

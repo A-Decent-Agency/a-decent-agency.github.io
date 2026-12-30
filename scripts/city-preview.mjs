@@ -1,40 +1,26 @@
 import { execFile, execFileSync } from 'node:child_process';
 import { createServer } from 'node:http';
 import { existsSync, readFileSync } from 'node:fs';
-import { createRequire } from 'node:module';
 import { promisify } from 'node:util';
-import records from '../../canopy-city-bridge/scripts/creator-records.js';
+import { verifyMessage } from 'ethers';
+import records from './vendor/canopy/creator-records.cjs';
 import { signedCatalogId } from '../../canopy-city-bridge/scripts/office-projects.mjs';
-import { LANDMARKS, LOTS_PER_CULDESAC } from '../js/project-campus.js';
-import { PROJECT_MURALS } from '../js/site-identities.js';
-import { featuredEdition } from '../js/version-mints.js';
-import { isDeliveredVersion, mintArtworkPath } from '../js/progress-feed.js';
+import { LOTS_PER_CULDESAC } from '../js/project-campus.js';
 import { defaultNeighborhood, starterDesign } from '../js/block-design.js';
 import { streetTint } from '../js/streets.js';
 import { designExists, issueStarter, readDesign } from './city-blocks.mjs';
-import { extendAddresses, readBook, writeBook } from './city-addresses.mjs';
+import { readBook, writeBook } from './city-addresses.mjs';
+import { CANOPY_REPO, canopyStreets, fetchCanopy } from './canopy-city-data.mjs';
 
-const relay = createRequire(new URL('../../../DecentCanopy/relay/package.json', import.meta.url));
-const { verifyMessage } = relay('ethers');
 const run = promisify(execFile);
 const bridge = new URL('../../canopy-city-bridge/', import.meta.url);
 const REFRESH_MS = 60_000;
 
 // Every verified Canopy creator gets a street. Each read is pinned to one Canopy commit.
 async function liveCanopy(known) {
-  const { stdout } = await run('git', ['ls-remote', 'https://github.com/TheJollyLaMa/DecentCanopy.git', 'refs/heads/main'],
-    { timeout: 10_000 });
+  const { stdout } = await run('git', ['ls-remote', CANOPY_REPO, 'refs/heads/main'], { timeout: 10_000 });
   const commit = stdout.split(/\s/)[0];
-  if (!/^[0-9a-f]{40}$/.test(commit)) throw new Error('Canopy main not found');
-  if (commit === known) return null;
-  const read = async file => {
-    const response = await fetch(`https://raw.githubusercontent.com/TheJollyLaMa/DecentCanopy/${commit}/data/${file}.json`,
-      { signal: AbortSignal.timeout(10_000) });
-    if (!response.ok) throw new Error(`${file}.json HTTP ${response.status}`);
-    return response.json();
-  };
-  const [index, map] = await Promise.all([read('decent-creators'), read('agency-map')]);
-  return { commit, index, catalog: map.projects };
+  return commit === known ? null : fetchCanopy(commit);
 }
 function localCanopy() {
   const git = args => execFileSync('git', args, { cwd: bridge, encoding: 'utf8' });
@@ -45,24 +31,6 @@ function localCanopy() {
 const progress = JSON.parse(readFileSync(new URL('../data/progress.json', import.meta.url)));
 const published = new Set(execFileSync('git', ['ls-tree', '-r', '--name-only', 'origin/main', 'blocks', 'neighborhoods'],
   { cwd: new URL('../', import.meta.url), encoding: 'utf8' }).split('\n'));
-
-function project(record, catalog, { name, key, description, image, repositories, website }) {
-  const catalogId = signedCatalogId(record.wallet, key);
-  const repository = catalog.find(item => catalogId && item.id === catalogId)?.repo ||
-    repositories?.[0]?.slice('https://github.com/'.length) || '';
-  const landmark = LANDMARKS.find(item => item.repository.toLowerCase() === repository.toLowerCase());
-  const observation = progress.repositories.find(item => item.repository.toLowerCase() === repository.toLowerCase());
-  const evidence = observation?.state === 'available' ? {
-    repository: observation.repository, structures: observation.structures, codeBytes: observation.codeBytes,
-    versions: observation.versions.filter(version => isDeliveredVersion(version, observation.repository)).map(({ tag }) => ({ tag }))
-  } : null;
-  const version = evidence && featuredEdition({ project: { repository: evidence.repository } }, progress);
-  const edition = version && { token: version.tokenId, image: mintArtworkPath(version.storefront, 'front'), receipt: version.evidenceUrl };
-  return { id: records.projectId(record.wallet, key), key, name, description, image: records.publicArtwork(image),
-    website: website ? records.publicArtwork(website) : '', edition,
-    banner: records.projectBanner(record, key) || (catalogId === 'decent-canopy' ? '' : PROJECT_MURALS[observation?.repository]?.url),
-    repository: observation?.repository || repository, form: landmark?.form, color: landmark?.color, evidence };
-}
 
 const warned = new Set();
 function assetRoutes(streets) {
@@ -82,28 +50,10 @@ function assetRoutes(streets) {
 }
 
 function build({ commit, index, catalog }) {
-  const { creators } = records.verifyPublicIndex(index, verifyMessage);
-  const firstPublished = new Map();
-  for (const { wallet, status, updatedAt } of index.publications ?? []) {
-    const id = `decent-creator:${wallet}`;
-    if (status === 'published' && !(firstPublished.get(id) <= updatedAt)) firstPublished.set(id, updatedAt);
-  }
-  const streets = creators.map(({ record }) => ({
-    id: `decent-creator:${record.wallet}`, name: record.name,
-    avatar: records.publicArtwork(record.avatar), header: records.creatorIdentity(record).header,
-    projects: record.projects.map(item => project(record, catalog, item))
-  }));
   const before = readBook();
-  const { book, newcomers } = extendAddresses(before, streets, { firstPublished, exists: designExists });
+  const { streets, deeds, book, newcomers } = canopyStreets({ records, verifyMessage, signedCatalogId, progress,
+    index, catalog, book: before, exists: designExists });
   if (JSON.stringify(book) !== JSON.stringify(before)) writeBook(book);
-  const deeds = new Map(book.streets.map(deed => [deed.id, deed]));
-  for (const street of streets) {
-    const deed = deeds.get(street.id);
-    street.slot = deed.slot;
-    for (const item of street.projects) item.slot = deed.projects.find(lot => lot.id === item.id).slot;
-    street.projects.sort((a, b) => a.slot - b.slot);
-  }
-  streets.sort((a, b) => a.slot - b.slot);
   for (const { id, name } of newcomers) console.log(`✦ Welcome to DecentCity: ${name} Street (address ${deeds.get(id).slot})`);
   return { commit, streets, deeds, assets: assetRoutes(streets) };
 }

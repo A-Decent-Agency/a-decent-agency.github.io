@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { branchPath, cityBounds, cityPlan, courts, canopyURL, constructionLabel, practiceSlot } from '../js/streets.js';
+import { branchPath, cityBounds, cityPlan, courts, canopyURL, constructionLabel, islandAnchor, practiceSlot } from '../js/streets.js';
 import { LOTS_PER_CULDESAC, campusStructure } from '../js/project-campus.js';
 import { extendAddresses } from '../scripts/city-addresses.mjs';
 
@@ -128,4 +128,23 @@ test('the return link carries a Canopy entity, not the display name or a reposit
   assert.equal(url.searchParams.get('entity'), id);
   assert.equal(url.searchParams.get('details'), '1');
   assert.equal(new URL(canopyURL()).searchParams.has('entity'), false);
+});
+
+test('Office islands stay clear of the highway and each other, with the front door left open toward the road', () => {
+  const full = Array.from({ length: 20 }, (_, id) => ({ id }));
+  const islands = Array.from({ length: 8 }, (_, order) => {
+    const anchor = islandAnchor(order), plan = courts(full, LOTS_PER_CULDESAC, anchor.bearing);
+    const door = -anchor.side*Math.PI/3;
+    for (const court of plan.filter(court => court.parent === 0)) {
+      const [first] = branchPath(plan[0], court);
+      const heading = Math.atan2(first.x, -first.z), turn = Math.abs(Math.atan2(Math.sin(heading - door), Math.cos(heading - door)));
+      assert.ok(turn > Math.PI/3, `island ${order} forks through its front door`);
+    }
+    return plan.map(court => ({ order, x: anchor.x + court.x, z: anchor.z + court.z }));
+  });
+  for (const court of islands.flat()) assert.ok(Math.abs(court.x) - 66 > 320, `island ${court.order} reaches the highway`);
+  for (const [i, a] of islands.entries()) for (const b of islands.slice(i + 1).flat()) {
+    for (const court of a) assert.ok(Math.hypot(court.x - b.x, court.z - b.z) >= 132, `islands ${court.order} and ${b.order} overlap`);
+  }
+  assert.throws(() => islandAnchor(-1), /Invalid island order/);
 });

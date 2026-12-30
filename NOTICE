@@ -34,6 +34,14 @@ Voyager spaceport Mandelblum artwork:
   https://github.com/TheJollyLaMa/DecentVoyager/blob/fdac2a68dd587ec82ebca43eab59f154946209ea/src/assets/game/CREDITS.md
   https://creativecommons.org/licenses/by/4.0/
 
+Decent City creator-record verifier (build time only, not served):
+- scripts/vendor/canopy/creator-records.cjs, copied unmodified from
+  DecentCanopy revision 2d598650734d153a2b368c235d5c6de14bd2a9aa,
+  scripts/creator-records.js. Copyright The Jolly LaMa / A Decent Agency.
+  Apache-2.0. https://github.com/TheJollyLaMa/DecentCanopy
+- ethers.js 6.13.4 (development dependency for signature checks).
+  Copyright Richard Moore. MIT License.
+
 Vendored diagram and document engines:
 - draw.io v32.6.9, revision dcd4f1ba3e8ebca47286ec2524e866a05b04afcd.
   Copyright JGraph Ltd / draw.io Ltd and draw.io AG and contributors.

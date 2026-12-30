@@ -15,8 +15,8 @@ function cylinder(parent, color, x, y, z, r, h) {
 function ring(parent, color, x, y, z, r, tube = .6, arc = 2*Math.PI) {
   return solid(parent, new T.TorusGeometry(r, tube, 6, 32, arc), color, x, y, z);
 }
-function repeat(parent, geometry, count, place) {
-  const mesh = new T.InstancedMesh(geometry, new T.MeshLambertMaterial(), count);
+function repeat(parent, geometry, count, place, material = new T.MeshLambertMaterial()) {
+  const mesh = new T.InstancedMesh(geometry, material, count);
   const transform = new T.Object3D();
   for (let i = 0; i < count; i++) {
     const color = place(transform, i);
@@ -236,9 +236,9 @@ export function boulevard(scene, path, sx, sz) {
 // Creator-chosen grounds keep the road ring, lot radius and the three entrances unchanged.
 const grounds = {
   meadow: { edge: '#20374b', lawn: '#407864', curb: '#b7c2ad', walk: '#c8b995', bed: '#478877',
-    crowns: [leaf, '#44957b', '#8dbd72', '#35997e'], trees: single => single ? 12 : 6 },
+    crowns: [leaf, '#44957b', '#8dbd72', '#35997e'], trees: single => single ? 12 : 6, conifers: i => i % 4 === 3 },
   grove: { edge: '#1b3040', lawn: '#2d6450', curb: '#a6b89f', walk: '#b6a785', bed: '#357659',
-    crowns: ['#2f8a5b', '#3fa06a', '#5cb877', '#257a55'], trees: () => 12 },
+    crowns: ['#2f8a5b', '#3fa06a', '#5cb877', '#257a55'], trees: () => 12, conifers: i => i % 3 !== 1 },
   plaza: { edge: '#2c3447', lawn: '#9b917f', curb: '#e1d6bf', walk: '#d2c4a4', bed: '#b4a88e',
     crowns: [leaf, '#8dbd72'], trees: () => 4 },
   island: { edge: '#2b83b4', lawn: '#d8c28c', curb: '#f0e4bb', walk: '#e2cf98', bed: '#5ea37a',
@@ -310,21 +310,97 @@ export function courtGreen(scene, x, z, look, single) {
   });
   // Leave the three radial entrances open, including the ones not yet built.
   const trees = ground.trees(single), edge = (ground.shore ?? 67) - 4;
-  function plant(item, i, y) {
+  grove(group, Array.from({ length: trees }, (_, i) => {
     const a = (i%2 ? 1 : -1) * (.34 + Math.floor(i/2)*.42);
     const radius = Math.min(i === 9 || i === 11 ? 63 : 54, edge);
-    item.position.set(radius*Math.sin(a), y, radius*Math.cos(a));
-  }
-  repeat(group, new T.CylinderGeometry(.7, .9, 7, 6), trees, (trunk, i) => {
-    plant(trunk, i, 3.6);
-    return '#81604c';
-  });
-  repeat(group, new T.IcosahedronGeometry(1), trees, (tree, i) => {
-    plant(tree, i, 8);
-    tree.scale.set(4+i%3, 6+i%2, 4+i%3);
-    return ground.crowns[i % ground.crowns.length];
-  });
+    return { x: radius*Math.sin(a), z: radius*Math.cos(a), size: .85 + i*37 % 10 / 25, conifer: ground.conifers?.(i) };
+  }), ground.crowns);
+  courtDetail(group, ground, edge);
   return group;
+}
+
+const flat = () => new T.MeshLambertMaterial({ flatShading: true });
+const tone = (palette, i, k) => new T.Color(palette[i % palette.length]).offsetHSL((k-1)*.012, 0, (k-1)*.05);
+
+// Faceted broadleaf puffs and tiered conifers; every tree is three or four instances.
+export function grove(parent, spots, crowns) {
+  if (!spots.length) return;
+  const broad = spots.filter(spot => !spot.conifer), pines = spots.filter(spot => spot.conifer);
+  repeat(parent, new T.CylinderGeometry(.5, .9, 1, 6), spots.length, (trunk, i) => {
+    const { x, z, size } = spots[i];
+    trunk.position.set(x, 3.2*size, z);
+    trunk.scale.set(size, 6.4*size, size);
+    return '#7b5a43';
+  }, flat());
+  if (broad.length) repeat(parent, new T.IcosahedronGeometry(1, 0), broad.length*4, (puff, i) => {
+    const { x, z, size } = broad[i >> 2], k = i & 3;
+    const [dx, dy, dz, r] = [[0, 10.5, 0, 4.4], [-2.6, 8.4, 1.5, 3.3], [2.5, 8.8, -1.3, 3.5], [.6, 12.6, -.4, 2.8]][k];
+    puff.position.set(x + dx*size, dy*size, z + dz*size);
+    puff.rotation.set(i*.7, i*1.3, i*.4);
+    puff.scale.setScalar(r*size);
+    return tone(crowns, i >> 2, k % 3);
+  }, flat());
+  if (pines.length) repeat(parent, new T.ConeGeometry(1, 1, 7), pines.length*3, (tier, i) => {
+    const { x, z, size } = pines[Math.floor(i/3)], k = i % 3;
+    tier.position.set(x, (7.5 + k*3.4)*size, z);
+    tier.scale.set((5.2 - k*1.4)*size, (6.4 - k*.9)*size, (5.2 - k*1.4)*size);
+    tier.rotation.y = i*.9;
+    return tone(['#2f7a5a', '#3a8d63', '#286b50'], Math.floor(i/3), k);
+  }, flat());
+}
+
+// Grass tufts on the outer rim and warm lamps at each entrance, clear of every lot.
+function courtDetail(group, ground, edge) {
+  const gap = a => [60, 180, 300].some(g => Math.abs(((a*180/Math.PI - g) % 360 + 540) % 360 - 180) < 16);
+  const tufts = Array.from({ length: 96 }, (_, i) => i*2.39996).filter(a => !gap(a % (2*Math.PI)));
+  repeat(group, new T.ConeGeometry(.9, 2.4, 4), tufts.length, (tuft, i) => {
+    const a = tufts[i], r = Math.min(57 + (i*29 % 7), edge);
+    tuft.position.set(r*Math.sin(a), 1.4, -r*Math.cos(a));
+    tuft.rotation.set((i%5 - 2)*.12, i, 0);
+    return tone([ground.lawn, ground.bed], i, i % 3);
+  }, flat());
+  const lamps = [60, 180, 300].flatMap(gap => [-19, 19].map(turn => (gap + turn)*Math.PI/180));
+  repeat(group, new T.CylinderGeometry(.35, .5, 9, 6), lamps.length, (post, i) => {
+    post.position.set(32*Math.sin(lamps[i]), 5.5, -32*Math.cos(lamps[i]));
+    return dark;
+  });
+  repeat(group, new T.IcosahedronGeometry(1.3, 1), lamps.length, (glow, i) => {
+    glow.position.set(32*Math.sin(lamps[i]), 10.6, -32*Math.cos(lamps[i]));
+    return '#ffe2a0';
+  }, new T.MeshBasicMaterial());
+}
+
+const hash = (x, y, z) => {
+  const n = Math.sin(x*12.9898 + y*78.233 + z*37.719)*43758.5453;
+  return n - Math.floor(n);
+};
+// A floating rock: earth under the lawn, darkening to a crystal-tipped point.
+export function islandRock(parent, x, z, radius, depth, accent) {
+  const shape = new T.ConeGeometry(radius, depth, 18, 6);
+  shape.rotateX(Math.PI);
+  shape.translate(0, -depth/2 - 5.4, 0);
+  const position = shape.attributes.position, colors = [];
+  const top = new T.Color('#6b5341'), middle = new T.Color('#43344a'), tip = new T.Color('#1d1828');
+  for (let i = 0; i < position.count; i++) {
+    const px = position.getX(i), py = position.getY(i), pz = position.getZ(i);
+    const t = Math.min(1, (-py - 5.4) / depth), noise = hash(Math.round(px), Math.round(py), Math.round(pz));
+    if (t > .04) {
+      const squeeze = .78 + noise*.34;
+      position.setXYZ(i, px*squeeze, py - noise*depth*.08, pz*squeeze);
+    }
+    const color = t < .5 ? top.clone().lerp(middle, t*2) : middle.clone().lerp(tip, t*2 - 1);
+    colors.push(...color.offsetHSL(0, 0, (noise - .5)*.05).toArray());
+  }
+  shape.setAttribute('color', new T.Float32BufferAttribute(colors, 3));
+  const rock = new T.Mesh(shape, new T.MeshLambertMaterial({ vertexColors: true, flatShading: true }));
+  rock.position.set(x, 0, z);
+  parent.add(rock);
+  for (const [dx, dz, r] of [[0, 0, 4.2], [3.5, 2, 2.6], [-3, -2.5, 2.2]]) {
+    const crystal = solid(rock, new T.OctahedronGeometry(r), accent, dx, -depth - 7.5 - r, dz);
+    crystal.material = new T.MeshBasicMaterial({ color: accent, transparent: true, opacity: .85 });
+    crystal.scale.y = 1.8;
+  }
+  return rock;
 }
 
 export function townGreen(scene, bounds) {

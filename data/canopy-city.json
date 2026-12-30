@@ -1,0 +1,171 @@
+{
+  "version": 1,
+  "canopy": "2d598650734d153a2b368c235d5c6de14bd2a9aa",
+  "host": "decent-creator:0x807061df657a7697c04045da7d16d941861caabc",
+  "streets": [
+    {
+      "id": "decent-creator:0x405bb3cdf23833bb27bad6629b7cd4f01688235f",
+      "name": "Withinthevacuum",
+      "avatar": "https://gateway.pinata.cloud/ipfs/bafkreie5cux7vd3tvrcz7e2lwpewjgsibgvrlshbdvm67k4vrsx6vhh7oi",
+      "header": "https://gateway.pinata.cloud/ipfs/bafybeiervahwqlivdhroqw6l6wyq7sjwpng4pjcpebwk5ybubvqi2w5qkq",
+      "projects": [
+        {
+          "id": "decent-project:0x405bb3cdf23833bb27bad6629b7cd4f01688235f:c3ca1e7b-28e0-4a72-be70-10e04a5354ec",
+          "key": "c3ca1e7b-28e0-4a72-be70-10e04a5354ec",
+          "name": "W8W Mandala Algorithm",
+          "description": "The W8W Mandala Algorithm explores the idea that nature uses the same fundamental principles to generate an extraordinary diversity of shapes and forms. From the smallest structures to galaxies, complexity and diversity emerge from shared origins and recurring patterns.\n\nThe algorithm applies this idea creatively, transforming text, drawings, and photographs through symbolic operations.\n\nThe underlying philosophy: We are all expressions of the same origin, connected through patterns that take countless forms. Just as nature creates infinite diversity from shared principles, creativity can reveal the unity beneath apparent differences.\n\nOne origin. Infinite expressions. Everything connected.",
+          "image": "https://gateway.pinata.cloud/ipfs/bafkreih7y3ap3apicauqvhtrz5vzdsr2xu2wriehxzavnikpdilk2hpf24",
+          "website": "https://www.withinthevacuum.com/",
+          "edition": null,
+          "banner": "https://gateway.pinata.cloud/ipfs/bafybeiervahwqlivdhroqw6l6wyq7sjwpng4pjcpebwk5ybubvqi2w5qkq",
+          "repository": "withinthevacuum/w8w-mandala-algorithm",
+          "evidence": null,
+          "slot": 0,
+          "block": "blocks/w8w-mandala.json"
+        }
+      ],
+      "slot": 0,
+      "island": 0,
+      "neighborhood": "neighborhoods/withinthevacuum.json"
+    },
+    {
+      "id": "decent-creator:0xe4fa0660aa101c000afd65fec97aa7ec7a544533",
+      "name": "Joseph Goats",
+      "avatar": "https://gateway.pinata.cloud/ipfs/bafybeifwhl6fb7bjhktqeytsdshnltm4hlzv3z54vepmig5styw6vnlu2i",
+      "header": "https://gateway.pinata.cloud/ipfs/bafybeibo7y2sjouazc3a2if65ppngjurm4a2gl2dxmeclcq3v2n2azjale",
+      "projects": [
+        {
+          "id": "decent-project:0xe4fa0660aa101c000afd65fec97aa7ec7a544533:2a3501b7-4f19-4b34-8442-73dfd1e952ee",
+          "key": "2a3501b7-4f19-4b34-8442-73dfd1e952ee",
+          "name": "Impact Concerts",
+          "description": "Music x Coordination spaces for networking and education, faciliting leverage on QF initiatives and crowdfunding rounds for projects around the world",
+          "image": "https://gateway.pinata.cloud/ipfs/bafkreiaxa5gm2enlcs2tczxwid6onhbxdhx23ow27ldvd2oaap4374cunu",
+          "website": "",
+          "edition": null,
+          "repository": "",
+          "evidence": null,
+          "slot": 0,
+          "block": "blocks/impact-concerts.json"
+        }
+      ],
+      "slot": 1,
+      "island": 1,
+      "neighborhood": "neighborhoods/joseph-goats.json"
+    },
+    {
+      "id": "decent-creator:0x807061df657a7697c04045da7d16d941861caabc",
+      "name": "TheJollyLaMa",
+      "avatar": "https://ipfs.io/ipfs/bafkreicdvtxkjiz36nfiulfs47shwx6fgp5i7n5l3dnyhv5pd7mbs3hmie",
+      "header": "",
+      "projects": [
+        {
+          "id": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:0e78af11-6bb7-4907-aeb4-23f6ce3ed0e6",
+          "slot": 0,
+          "name": "DecentCanopy",
+          "repository": "TheJollyLaMa/DecentCanopy",
+          "block": "blocks/decent-canopy.json"
+        },
+        {
+          "id": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:cd695985-650e-472e-8f3b-64cbb9a7f682",
+          "slot": 1,
+          "name": "DecentBusking",
+          "repository": "TheJollyLaMa/DecentBusking",
+          "block": "blocks/decent-busking.json"
+        },
+        {
+          "id": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:bb15e18e-41de-4f79-9479-9ebcc3e5e467",
+          "slot": 2,
+          "name": "TheGreenTeaParty",
+          "repository": "",
+          "block": "blocks/green-tea-party.json"
+        },
+        {
+          "id": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:b5053fb2-dfa8-4716-a53f-d7c8376daf6b",
+          "slot": 3,
+          "name": "BigNuten",
+          "repository": "",
+          "block": "blocks/big-nuten.json"
+        },
+        {
+          "id": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:28377fac-88b3-46a0-8d04-5939caf3868e",
+          "slot": 4,
+          "name": "ArtFi",
+          "repository": "",
+          "block": "blocks/artfi.json"
+        },
+        {
+          "id": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:606f2aed-eb5b-40bb-841f-1abadca8f811",
+          "slot": 5,
+          "name": "qArt-code",
+          "repository": "",
+          "block": "blocks/qart-code.json"
+        },
+        {
+          "id": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:d7b0625b-6c51-4e32-acfc-9fb8491e1b01",
+          "slot": 6,
+          "name": "Green Tea Hut #1",
+          "repository": "",
+          "block": "blocks/green-tea-hut.json"
+        },
+        {
+          "id": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:office-dlang",
+          "slot": 7,
+          "name": "DLang",
+          "repository": "TheJollyLaMa/DLang",
+          "block": "blocks/dlang.json"
+        }
+      ],
+      "slot": 2,
+      "island": null,
+      "neighborhood": "neighborhoods/thejollylama.json"
+    },
+    {
+      "id": "decent-creator:0x476e2651bf97de8a26e4a05a9c8e00a6efa1390c",
+      "name": "bertux",
+      "avatar": "https://gateway.pinata.cloud/ipfs/bafkreib5f7esxurmqjnx6e3y2qllurc3phidva5gcn2z6nh6a6lknm4m4q",
+      "header": "https://gateway.pinata.cloud/ipfs/bafkreiaurflfclpfhqzwhmqsasqpegiictpvq6hwjunkqrhm3xjplbkjrq",
+      "projects": [
+        {
+          "id": "decent-project:0x476e2651bf97de8a26e4a05a9c8e00a6efa1390c:aebefcea-6bfd-41b1-8d8e-6c0a033f0c23",
+          "key": "aebefcea-6bfd-41b1-8d8e-6c0a033f0c23",
+          "name": "Good Name Service",
+          "description": "Ownerless, neutral fork of gwei-names: .good names on every EVM chain you can imagine. Fixed length-based fees, burned not collected, no admin. Contracts + dapp + gns-utils SDK.",
+          "image": "https://gateway.pinata.cloud/ipfs/bafkreiciuq2d3vjsk3q3yugx2oecvakqx7lbt4yzihp2a4hspbesacogve",
+          "website": "",
+          "edition": null,
+          "repository": "bertux/good-names",
+          "evidence": null,
+          "slot": 0,
+          "block": "blocks/good-name-service.json"
+        }
+      ],
+      "slot": 3,
+      "island": 2,
+      "neighborhood": "neighborhoods/bertux.json"
+    },
+    {
+      "id": "decent-creator:0x6543c99d0e073c140fd08a741c6cfdcd1449da94",
+      "name": "Gustavito",
+      "avatar": "https://gateway.pinata.cloud/ipfs/bafkreige4bogplk2xojqbsu23zxr5eoet3a2ipihux5ke6uoqgy4q6z6rq",
+      "header": "https://gateway.pinata.cloud/ipfs/bafkreifgro3skfvy2kgy4twyw4qbgun7jrlbcjpuahfpzggunof5np7rui",
+      "projects": [
+        {
+          "id": "decent-project:0x6543c99d0e073c140fd08a741c6cfdcd1449da94:6053e615-2080-4a85-bd96-1c03735d1844",
+          "key": "6053e615-2080-4a85-bd96-1c03735d1844",
+          "name": "Regen Good Roots",
+          "description": "Making individuals growing together in places they share",
+          "image": "https://gateway.pinata.cloud/ipfs/bafkreib5li4kn27so5dyhsjwxfxwsqm3g36l6pz2qnq3skwkvllizip4bq",
+          "website": "",
+          "edition": null,
+          "repository": "",
+          "evidence": null,
+          "slot": 0,
+          "block": "blocks/regen-good-roots.json"
+        }
+      ],
+      "slot": 4,
+      "island": 3,
+      "neighborhood": "neighborhoods/gustavito.json"
+    }
+  ]
+}
