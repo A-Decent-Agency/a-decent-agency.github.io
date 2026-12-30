@@ -1,6 +1,6 @@
 import * as THREE from 'three';
 import { COLORS } from './model.js';
-import { constructionSites, routePoint, flightStep, pastCameraOffset, FLIGHT_BOUNDS } from './construction-model.js';
+import { constructionSites, routePoint, flightStep, pastCameraOffset, nearestAngle, wheelZoom, FLIGHT_BOUNDS } from './construction-model.js';
 import { siteIdentity, PROJECT_MURALS } from './site-identities.js';
 import { campusStructure } from './project-campus.js';
 import { canopyCity, CITY_LIFT, CITY_RADIUS } from './canopy-city.js';
@@ -122,6 +122,7 @@ export class ConstructionScene {
     this.cameraMode = 'flight'; this.azimuth = .65; this.elevation = .7; this.zoom = 1;
     // Free roam keeps its own view, so orbit and landmark angles are untouched.
     this.free = { target: new THREE.Vector3(0, -20, -300), distance: 420, azimuth: .35, elevation: .9 }; this.freeGoal = null;
+    this.zoomGoal = null; this.zoomAnchor = null;
     this.freeFog = new THREE.Fog('#100e1d', 1400, 5200); this.layers = []; this.touches = new Map();
     this.scene.add(new THREE.HemisphereLight('#d9e9ff', '#46415d', 2.2));
     const sun = new THREE.DirectionalLight('#ffe2b3', 2.5); sun.position.set(-80, 180, 100); this.scene.add(sun);
@@ -213,9 +214,10 @@ export class ConstructionScene {
     container.addEventListener('wheel', event => {
       event.preventDefault();
       if (this.cameraMode === 'free') {
-        this.freeGoal = null;
-        this.free.distance = THREE.MathUtils.clamp(this.free.distance * (event.deltaY > 0 ? 1.1 : .9), 25, 6000); this.invalidate();
-        this.container.dispatchEvent(new CustomEvent('camerazoom', { detail: THREE.MathUtils.clamp(this.free.distance / 400, .45, 3) }));
+        this.freeGoal = null; this.zoomAnchor = this.groundAt(event);
+        this.zoomGoal = THREE.MathUtils.clamp((this.zoomGoal ?? this.free.distance) * wheelZoom(event, this.container.clientHeight), 25, 6000);
+        this.invalidate();
+        this.container.dispatchEvent(new CustomEvent('camerazoom', { detail: THREE.MathUtils.clamp(this.zoomGoal / 400, .45, 3) }));
         return;
       }
       this.zoom = THREE.MathUtils.clamp(this.zoom * (event.deltaY > 0 ? 1.1 : .9), .45, 3); this.invalidate();
@@ -237,7 +239,7 @@ export class ConstructionScene {
     if (this.touches.size === 2 && last) {
       const [a, b] = [...this.touches.values()], other = a === this.touches.get(event.pointerId) ? b : a;
       const before = Math.hypot(last.x - other.x, last.y - other.y), after = Math.hypot(event.clientX - other.x, event.clientY - other.y);
-      if (before > 0 && after > 0) free.distance = THREE.MathUtils.clamp(free.distance * before / after, 25, 6000);
+      if (before > 0 && after > 0) { this.zoomGoal = null; free.distance = THREE.MathUtils.clamp(free.distance * before / after, 25, 6000); }
       free.azimuth -= Math.atan2(event.clientY - other.y, event.clientX - other.x) - Math.atan2(last.y - other.y, last.x - other.x);
     } else {
       const dx = event.clientX - this.down.x, dy = event.clientY - this.down.y;
@@ -258,8 +260,17 @@ export class ConstructionScene {
     target.x += Math.cos(azimuth) * right - Math.sin(azimuth) * forward;
     target.z += -Math.sin(azimuth) * right - Math.cos(azimuth) * forward;
   }
+  // The ground point under the cursor, at the height the camera is looking at.
+  groundAt(event) {
+    const rect = this.container.getBoundingClientRect(), ray = new THREE.Raycaster();
+    ray.setFromCamera(new THREE.Vector2((event.clientX - rect.left) / rect.width * 2 - 1, -(event.clientY - rect.top) / rect.height * 2 + 1), this.camera);
+    const point = ray.ray.intersectPlane(new THREE.Plane(new THREE.Vector3(0, 1, 0), -this.free.target.y), new THREE.Vector3());
+    // Near the horizon that point runs off towards infinity, so zoom on the view centre instead.
+    return point && point.distanceTo(this.free.target) < this.free.distance * 1.5 ? point : null;
+  }
   flyTo({ target, distance, elevation, azimuth }) {
-    this.freeGoal = { target: new THREE.Vector3(target.x, target.y, target.z), distance, elevation: elevation ?? this.free.elevation, azimuth: azimuth ?? this.free.azimuth };
+    this.zoomGoal = this.zoomAnchor = null;
+    this.freeGoal = { target: new THREE.Vector3(target.x, target.y, target.z), distance, elevation: elevation ?? this.free.elevation, azimuth: nearestAngle(this.free.azimuth, azimuth ?? this.free.azimuth) };
     if (this.reduced) { Object.assign(this.free, { ...this.freeGoal, target: this.freeGoal.target }); this.freeGoal = null; }
     this.invalidate();
   }
@@ -596,7 +607,7 @@ export class ConstructionScene {
   setCamera(mode) {
     if (mode === 'free' && this.cameraMode !== 'free') {
       const at = this.campusPoint(this.selected) || new THREE.Vector3(0, -20, -300);
-      this.free.target.copy(at); this.free.distance = 420; this.freeGoal = null;
+      this.free.target.copy(at); this.free.distance = 420; this.freeGoal = this.zoomGoal = null;
     }
     this.cameraMode = mode; this.keys.clear(); this.target = null;
     if (mode === 'past') { this.azimuth = 0; this.elevation = .28; }
@@ -611,7 +622,7 @@ export class ConstructionScene {
     });
   }
   setZoom(value) {
-    if (this.cameraMode === 'free') { this.freeGoal = null; this.free.distance = 400 * Number(value); }
+    if (this.cameraMode === 'free') { this.freeGoal = this.zoomGoal = null; this.free.distance = 400 * Number(value); }
     else this.zoom = Number(value);
     this.invalidate();
   }
@@ -738,9 +749,9 @@ export class ConstructionScene {
       this.camera.lookAt(target);
     }
     this.renderer.render(this.scene, this.camera);
-    const roamingMotion = roaming && !this.reduced && (steering || this.freeGoal);
+    const gliding = this.freeGoal || this.zoomGoal != null, roamingMotion = roaming && !this.reduced && (steering || gliding);
     const ambient = this.signals?.length || this.mintEffects.length || this.spaceport || this.layers.some(layer => layer.group.visible);
-    if (roamingMotion || (!this.paused && !this.reduced && (steering || this.target != null || ambient))) this.timer = setTimeout(() => { this.timer = null; this.invalidate(); }, 1000 / (steering || this.target != null || this.freeGoal ? 30 : 12));
+    if (roamingMotion || (!this.paused && !this.reduced && (steering || this.target != null || ambient))) this.timer = setTimeout(() => { this.timer = null; this.invalidate(); }, 1000 / (steering || this.target != null || gliding ? 30 : 12));
   }
   roamStep(dt) {
     const free = this.free, goal = this.freeGoal, keys = this.keys, held = (...names) => names.some(name => keys.has(name));
@@ -748,6 +759,13 @@ export class ConstructionScene {
     const turn = Number(held('e')) - Number(held('q')), speed = free.distance * .9 * (keys.has('shift') ? 3 : 1) * dt;
     if (forward || right) this.panFree(right * speed, forward * speed);
     if (turn) free.azimuth -= turn * dt * 1.2;
+    if (this.zoomGoal != null) {
+      const before = free.distance, done = this.reduced || Math.abs(this.zoomGoal - before) < before * .002;
+      free.distance = done ? this.zoomGoal : before + (this.zoomGoal - before) * (1 - Math.exp(-dt * 10));
+      // Like a map: the ground under the cursor stays under the cursor.
+      if (this.zoomAnchor) free.target.sub(this.zoomAnchor).multiplyScalar(free.distance / before).add(this.zoomAnchor);
+      if (done) this.zoomGoal = this.zoomAnchor = null;
+    }
     if (!goal) return;
     const k = 1 - Math.exp(-dt * 3.2);
     free.target.lerp(goal.target, k);

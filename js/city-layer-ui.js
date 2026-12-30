@@ -58,10 +58,12 @@ export function mountCityLayer({ flight, notify }) {
       if (layer) scene.showLayer(layer, on);
       setCamera(on ? 'free' : 'flight');
       if (on) scene.flyTo(layer.overview);
+      setWorld(null);
+      chip.hidden = !on;
       sitePanel(!on);
       button.setAttribute('aria-pressed', String(on));
       remember(on);
-      if (on) notify(`🏙️ ${layer.streets.length} creator neighborhoods · ${layer.places.length} projects. Click a building to visit.`);
+      if (on) notify(`🏙️ ${layer.streets.length} creator neighborhoods · ${layer.places.length} projects. Click an island to step inside.`);
     } catch (error) {
       building = null;
       console.error('[Decent City]', error);
@@ -73,16 +75,41 @@ export function mountCityLayer({ flight, notify }) {
   }
   button.onclick = () => show(button.getAttribute('aria-pressed') !== 'true');
 
-  const scene = $('#scene');
-  scene.addEventListener('cameramode', event => { if (camera.value !== event.detail) camera.value = event.detail; });
-  scene.addEventListener('layerpick', ({ detail }) => {
+  const scene = $('#scene'), chip = $('#city-world'), worldName = $('#city-world-name');
+  const isOn = () => button.getAttribute('aria-pressed') === 'true';
+  let world = null;
+  function setWorld(street) {
+    world = street;
+    const count = street?.projects.length;
+    worldName.textContent = street ? `✦ ${street.name} · ${count} ${count === 1 ? 'project' : 'projects'}` : '🏝️ Click an island to step inside';
+  }
+  function enter(street, focus) {
     setCamera('free');
-    active?.flyTo(detail.place?.focus ?? detail.street.focus);
-    if (detail.kind === 'street') {
-      const count = detail.street.projects.length;
-      notify(`✦ ${detail.street.name} Street · ${count} ${count === 1 ? 'project' : 'projects'}`);
-    } else if (detail.kind === 'listen') speak(detail.place);
-    else visit(detail.place);
+    setWorld(street);
+    active?.flyTo(focus);
+  }
+  function overview() {
+    if (!layer || !isOn()) return;
+    setCamera('free');
+    setWorld(null);
+    active?.flyTo(layer.overview);
+  }
+  $('#city-world-exit').onclick = overview;
+  document.addEventListener('keydown', event => {
+    if (event.key !== 'Escape' || !isOn() || document.querySelector('dialog[open]')) return;
+    if (event.target.closest?.('input, textarea, select, [contenteditable]')) return;
+    try { if (document.querySelector(':popover-open')) return; } catch { /* no popover support */ }
+    event.preventDefault();
+    overview();
+  });
+  scene.addEventListener('cameramode', event => { if (camera.value !== event.detail) camera.value = event.detail; });
+  // Zooming well out of a world counts as leaving it.
+  scene.addEventListener('camerazoom', event => { if (world && camera.value === 'free' && event.detail > 2.6) setWorld(null); });
+  scene.addEventListener('layerpick', ({ detail }) => {
+    const street = detail.street ?? detail.place.street;
+    enter(street, detail.place?.focus ?? street.focus);
+    if (detail.kind === 'listen') speak(detail.place);
+    else if (detail.kind === 'place') visit(detail.place);
   });
 
   function script(place) {

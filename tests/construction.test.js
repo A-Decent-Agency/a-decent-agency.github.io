@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { constructionSites, siteMetrics, flightStep, routePoint, pastCameraOffset, FLIGHT_BOUNDS, snapshotFreshness } from '../js/construction-model.js';
+import { constructionSites, siteMetrics, flightStep, routePoint, pastCameraOffset, nearestAngle, wheelZoom, FLIGHT_BOUNDS, snapshotFreshness } from '../js/construction-model.js';
 
 const item = (id, status = 'Todo', extra = {}) => ({ id, title: id, fields: { Status: status, Kind: 'Task', Workstream: 'Shared work', ...extra } });
 test('cranes follow explicit board activity and footprint follows workload, never inferred completion', () => {
@@ -65,6 +65,24 @@ test('past camera stands behind the route and faces the archive while retaining 
   const orbit = pastCameraOffset(radius, Math.PI / 2, .28);
   assert.ok(orbit.x > 0);
   assert.ok(Math.abs(orbit.z) < 1e-12);
+});
+test('free-roam wheel zoom stays gentle for trackpad bursts and still moves for mouse notches', () => {
+  let swipe = 1;
+  for (let i = 0; i < 30; i++) swipe *= wheelZoom({ deltaY: 10 });
+  assert.ok(swipe > 1.2 && swipe < 1.6, `a 30-event trackpad swipe zooms ${swipe.toFixed(2)}×`);
+  const notch = wheelZoom({ deltaY: 100 });
+  assert.ok(notch > 1.08 && notch < 1.2);
+  assert.ok(Math.abs(wheelZoom({ deltaY: -100 }) * notch - 1) < 1e-12, 'in and out are symmetric');
+  assert.equal(wheelZoom({ deltaY: 5000 }), notch, 'a runaway delta is capped');
+  assert.equal(wheelZoom({ deltaY: 3, deltaMode: 1 }), wheelZoom({ deltaY: 48 }), 'line deltas count as pixels');
+  assert.ok(wheelZoom({ deltaY: 10, ctrlKey: true }) > wheelZoom({ deltaY: 10 }), 'pinch deltas are tiny, so they count more');
+});
+test('free-roam flights turn the short way round', () => {
+  for (const [from, to] of [[7.5, .4], [-9, 1], [.2, 6.2], [1, 1]]) {
+    const angle = nearestAngle(from, to), turns = (angle - to) / (Math.PI * 2);
+    assert.ok(Math.abs(angle - from) <= Math.PI + 1e-9);
+    assert.ok(Math.abs(turns - Math.round(turns)) < 1e-9, 'same heading as the goal');
+  }
 });
 test('real public snapshot remains the sole source, with no omissions or private-detail reconstruction', async () => {
   const snapshot = JSON.parse(await readFile(new URL('../data/project.json', import.meta.url)));
