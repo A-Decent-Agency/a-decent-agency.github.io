@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DecentCity · Private street study</title>
+<link rel="stylesheet" href="/city.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js"}}</script>
+<header>
+  <strong>Decent<span>City</span></strong>
+  <form role="search"><input type="search" placeholder="Find a project or street" aria-label="Find a project or street" list="places" required><datalist id="places"></datalist></form>
+  <a href="https://thejollylama.github.io/DecentCanopy/" target="decent-canopy">✧ Canopy ↗</a>
+</header>
+<main>
+  <canvas tabindex="0" aria-label="Creator streets. Arrow keys move, Q and E rotate, plus and minus zoom."></canvas>
+  <div id="labels"></div>
+  <div id="directory" hidden></div>
+  <nav aria-label="Map controls">
+    <button id="rotate" aria-label="Rotate city">↻</button>
+    <button id="tilt" aria-label="Change viewing angle" title="Change viewing angle">◩</button>
+    <button id="motion" aria-label="Animate street life" title="Animate street life" aria-pressed="false">▶</button>
+    <button id="plus" aria-label="Zoom in">+</button><button id="fit">Fit</button><button id="minus" aria-label="Zoom out">−</button>
+  </nav>
+  <section id="studio" hidden aria-labelledby="studio-title">
+    <div class="studio-bar">
+      <strong id="studio-title">Block studio</strong>
+      <button id="undo" title="Undo" aria-label="Undo">↶</button>
+      <button id="redo" title="Redo" aria-label="Redo">↷</button>
+      <button id="exit-studio" aria-label="Exit preview">×</button>
+    </div>
+    <div class="actions">
+      <a id="draft-file"><code></code></a>
+      <button id="context" aria-pressed="false">Street view</button>
+    </div>
+    <fieldset>
+      <div class="actions">
+        <select id="motif" aria-label="Landmark style"></select>
+        <label>Accent <input id="accent" type="color"></label>
+      </div>
+      <div class="actions">
+        <select id="part" aria-label="Selected part"></select>
+        <button id="add-part">+ Add part</button>
+      </div>
+      <div id="dimensions" hidden>
+        <div class="actions">
+          <select id="shape" aria-label="Part shape"></select>
+          <input id="part-color" aria-label="Part color" type="color">
+          <label><input id="spin" type="checkbox"> Spin</label>
+          <button id="remove-part">Remove</button>
+        </div>
+        <div class="vectors">
+          <label>X<input type="number" step="any"></label>
+          <label>Y<input type="number" step="any"></label>
+          <label>Z<input type="number" step="any"></label>
+          <label>Width<input type="number" step="any"></label>
+          <label>Height<input type="number" step="any"></label>
+          <label>Depth<input type="number" step="any"></label>
+        </div>
+      </div>
+    </fieldset>
+    <details>
+      <summary>Edit JSON</summary>
+      <textarea id="source" spellcheck="false" aria-label="Block design JSON"></textarea>
+    </details>
+    <output aria-live="polite"></output>
+    <div class="actions">
+      <button id="draft-brief">Copy AI brief</button>
+      <label class="import">↑ Import<input type="file" id="load-design" accept=".json,application/json"></label>
+      <a id="save" download>↓ Download JSON</a>
+      <button id="restore">Use original</button>
+    </div>
+    <textarea readonly hidden aria-label="Design brief to copy manually"></textarea>
+  </section>
+  <section id="hood" hidden aria-labelledby="hood-title">
+    <div class="studio-bar">
+      <strong id="hood-title">Neighborhood</strong>
+      <button id="exit-hood" aria-label="Exit preview">×</button>
+    </div>
+    <a id="hood-file"><code></code></a>
+    <fieldset>
+      <div class="actions">
+        <select id="ground" aria-label="Ground"></select>
+        <select id="centerpiece" aria-label="Centerpiece"></select>
+        <label>Accent <input id="hood-accent" type="color"></label>
+      </div>
+    </fieldset>
+    <output aria-live="polite"></output>
+    <div class="actions">
+      <button id="hood-brief">Copy AI brief</button>
+      <a id="hood-save" download>↓ Download JSON</a>
+      <button id="hood-restore">Use original</button>
+      <a id="hood-github" target="_blank" rel="noopener noreferrer">Edit on GitHub ↗</a>
+    </div>
+    <textarea readonly hidden aria-label="Neighborhood brief to copy manually"></textarea>
+  </section>
+</main>
+<footer>
+  <span>Private preview · Every Canopy creator gets a street</span>
+  <output>Loading streets…</output>
+  <a id="practice" href="?growth=10">Try growth</a>
+  <div id="growth" hidden>
+    Practice street
+    <a href="?growth=1">1</a><a href="?growth=4">4</a><a href="?growth=7">7</a>
+    <a href="?growth=10">10</a><a href="?growth=20">20</a>
+    <a href="/">Exit</a>
+  </div>
+</footer>
+<dialog aria-labelledby="title">
+  <form method="dialog"><button aria-label="Close">×</button></form>
+  <span id="street"></span><h1 id="title"></h1>
+  <div id="gallery"></div>
+  <small></small>
+  <div class="actions">
+    <button id="listen">▶ Listen</button>
+    <a id="website" target="_blank" rel="noopener noreferrer">Visit project ↗</a>
+    <a id="details" target="decent-canopy">Canopy ↗</a>
+  </div>
+  <section class="customize">
+    <div class="actions">
+      <a id="edit">✎ Edit block in VS Code</a>
+      <a id="github" target="_blank" rel="noopener noreferrer">Edit on GitHub ↗</a>
+      <button id="preview">Try a design</button>
+      <button id="brief">Copy AI brief</button>
+    </div>
+    <code></code>
+    <small id="design-error"></small>
+    <textarea id="manual-brief" readonly hidden aria-label="AI brief to copy manually"></textarea>
+  </section>
+  <output aria-live="polite"></output>
+  <a id="edition" target="_blank" rel="noopener noreferrer"></a>
+  <p></p>
+  <ul id="milestones"></ul>
+</dialog>
+<script type="module" src="/city.js"></script>
+</html>

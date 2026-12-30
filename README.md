@@ -4,6 +4,51 @@
 
 Plain HTML, CSS, and browser ES modules. No framework, bundler, build step, account, database, or application server. Apache-2.0.
 
+## Private street study (feature branch only)
+
+Run `node scripts/city-preview.mjs` with the Canopy bridge worktree alongside this
+one as `../canopy-city-bridge` and the existing ethers install in
+`../../DecentCanopy/relay`. Open `http://127.0.0.1:4187/`. Refresh after
+[block design](./blocks/README.md) edits; restart after renderer or server edits.
+Optional: `node scripts/cache-mint-art.mjs` populates the ignored Office edition
+cache. Without it the viewer shows receipt links without the missing images.
+Use `node --test tests/blocks.test.js tests/streets.test.js` for local checks.
+With the preview running, `node scripts/verify-city-blocks.mjs` uses Playwright
+(`PLAYWRIGHT_MODULE` can point to its ESM entry point).
+
+- Tap a street sign, search, drag, pinch or use the camera controls. Books open
+  the project; speakers use an available local English voice. Base Supporter
+  displays show mint evidence, not live stock or a checkout. Without WebGL 2
+  or Three.js, a street directory retains search, project books and file links.
+- The toolbar targets a named Canopy tab with the selected creator or project.
+  Zooming past the overview navigates in place; use Back to return. This is the
+  City side only. The Pages entry point and Canopy are unchanged.
+- **✎ under a street sign** opens the neighborhood studio: ground, centerpiece
+  and accent for that street's courts. It saves and hands off like the block
+  studio ([design guide](./blocks/README.md#design-your-streets-neighborhood)).
+- **Try growth** adds a fictional practice street in this browser only, on the
+  next free north-facing frontier address. Compare
+  `?growth=1`, `4`, `7`, `10` and `20`: each three-lot court keeps its addresses
+  when a new fork opens. Practice lots have no Canopy entity or repository links.
+
+**Every verified Canopy creator gets a street.** On a request, at most once a
+minute, the server reads Canopy `main` and verifies its signed creator index with
+`verifyPublicIndex`, pinned to that one commit. If GitHub is unreachable it keeps
+the last City (or uses the bridge worktree's `origin/main`) and says so in the
+status line. Newcomers join [`data/city-addresses.json`](./data/city-addresses.json)
+at the next addresses, in order of first publication, with starter files in
+`neighborhoods/` and `blocks/`. A creator's address is never reissued. A
+withdrawn project's lot and file stay reserved until that creator needs the lot
+again. The server writes these files into this worktree; commit them with the change.
+Selection and art use canonical project IDs, not names or shared repositories.
+The Office progress snapshot drives `campusStructure` and `buildCampus`; City
+replaces the highway promenade with a smaller frontage to keep cars clear.
+Street portraits, banners, sculptures and starter designs are not completion evidence.
+
+**Private preview.** Do not publish it. Joining the Canopy is the City opt-in.
+Hosting the City and accepting creators' design changes are separate decisions.
+Public paths do not establish collaborations or invitations.
+
 ## ENS district refresh (2026-12-07)
 
 Campus signs and framed promenade murals reuse the approved ENS avatars/banners

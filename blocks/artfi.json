@@ -1,0 +1,7 @@
+{
+  "motif": "gallery",
+  "accent": "#ea92b8",
+  "parts": [
+    { "shape": "ring", "at": [0, 18, 0], "size": [24, 24, 3], "color": "#ffcd82", "spin": true }
+  ]
+}

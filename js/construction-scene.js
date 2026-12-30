@@ -106,6 +106,10 @@ function sitePlanSprite(site) {
     const sprite = new THREE.Sprite(new THREE.SpriteMaterial({ map: texture }));
     sprite.scale.set(27, 20, 1); return sprite;
   }
+function layerPickOf(object) {
+  for (let node = object; node; node = node.parent) if (node.userData.layerPick) return node.userData.layerPick;
+  return null;
+}
 export class ConstructionScene {
   constructor(container, { onSite, onFailure, onMint }) {
     this.onMint = onMint;
@@ -116,6 +120,9 @@ export class ConstructionScene {
     this.routeFog = new THREE.Fog('#100e1d', 400, 1600); this.scene.fog = this.routeFog;
     this.camera = new THREE.PerspectiveCamera(58, 1, .1, 20000);
     this.cameraMode = 'flight'; this.azimuth = .65; this.elevation = .7; this.zoom = 1;
+    // Free roam keeps its own view, so orbit and landmark angles are untouched.
+    this.free = { target: new THREE.Vector3(0, -20, -300), distance: 420, azimuth: .35, elevation: .9 }; this.freeGoal = null;
+    this.freeFog = new THREE.Fog('#100e1d', 1400, 5200); this.layers = []; this.touches = new Map();
     this.scene.add(new THREE.HemisphereLight('#d9e9ff', '#46415d', 2.2));
     const sun = new THREE.DirectionalLight('#ffe2b3', 2.5); sun.position.set(-80, 180, 100); this.scene.add(sun);
     this.renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'low-power' });
@@ -141,28 +148,33 @@ export class ConstructionScene {
     this.renderer.domElement.addEventListener('keydown', event => {
       const key = event.key.toLowerCase();
       if (key === ' ') { event.preventDefault(); this.setPaused(!this.paused); this.container.dispatchEvent(new CustomEvent('flightpause', { detail: this.paused })); return; }
-      if (!['w', 's', 'a', 'd', 'q', 'e', 'arrowup', 'arrowdown', 'shift'].includes(key)) return;
+      const roaming = this.cameraMode === 'free';
+      if (!['w', 's', 'a', 'd', 'q', 'e', 'arrowup', 'arrowdown', 'shift', ...(roaming ? ['arrowleft', 'arrowright'] : [])].includes(key)) return;
       event.preventDefault();
-      if (!this.reduced && !this.paused) { this.keys.add(key); this.invalidate(); }
+      if (!this.reduced && (!this.paused || roaming)) { this.keys.add(key); this.freeGoal = null; this.invalidate(); }
     });
     document.addEventListener('keyup', event => { if (this.keys.delete(event.key.toLowerCase())) this.invalidate(); });
     const release = () => { this.keys.clear(); this.stop(); this.invalidate(); };
     this.renderer.domElement.addEventListener('blur', release); window.addEventListener('blur', release);
     document.addEventListener('visibilitychange', () => { if (document.hidden) { this.keys.clear(); this.stop(); } else this.invalidate(); });
+    container.addEventListener('contextmenu', event => { if (this.cameraMode === 'free') event.preventDefault(); });
     container.addEventListener('pointerdown', event => {
-      this.down = { x: event.clientX, y: event.clientY, sx: this.state.x, sy: this.state.y };
+      if (this.cameraMode === 'free') { this.freeGoal = null; this.touches.set(event.pointerId, { x: event.clientX, y: event.clientY }); }
+      if (this.touches.size > 1 && this.down) { this.down.dragged = true; container.setPointerCapture(event.pointerId); return; }
+      this.down = { x: event.clientX, y: event.clientY, ox: event.clientX, oy: event.clientY, sx: this.state.x, sy: this.state.y, turn: event.button === 2 || event.shiftKey };
       container.setPointerCapture(event.pointerId);
     });
     container.addEventListener('pointermove', event => {
       if (!this.down) {
-        const hovered = this.pickTarget(event)?.object.userData.mintEffect || null;
-        if (hovered !== this.hoveredMint) {
-          this.hoveredMint = hovered;
-          this.renderer.domElement.style.cursor = hovered ? 'pointer' : '';
+        const hit = this.pickTarget(event), hovered = hit?.object.userData.mintEffect || null, pick = Boolean(hit && layerPickOf(hit.object));
+        if (hovered !== this.hoveredMint || pick !== this.hoveredLayer) {
+          this.hoveredMint = hovered; this.hoveredLayer = pick;
+          this.renderer.domElement.style.cursor = hovered || pick ? 'pointer' : '';
           this.invalidate();
         }
         return;
       }
+      if (this.cameraMode === 'free') { this.roam(event); return; }
       if (this.cameraMode !== 'flight') {
         this.azimuth += (event.clientX - this.down.x) * .006;
         this.elevation = THREE.MathUtils.clamp(this.elevation + (event.clientY - this.down.y) * .004, .12, 1.5);
@@ -176,9 +188,12 @@ export class ConstructionScene {
       this.invalidate();
     });
     container.addEventListener('pointerup', event => {
+      this.touches.delete(event.pointerId);
+      if (this.touches.size) return;
       if (this.down && !this.down.dragged && Math.hypot(event.clientX - this.down.x, event.clientY - this.down.y) < 5) {
-        const hit = this.pickTarget(event);
-        if (hit?.object.userData.historicalMap) {
+        const hit = this.pickTarget(event), pick = hit && layerPickOf(hit.object);
+        if (pick) this.container.dispatchEvent(new CustomEvent('layerpick', { detail: pick }));
+        else if (hit?.object.userData.historicalMap) {
           this.setPaused(true);
           this.container.dispatchEvent(new CustomEvent('flightpause', { detail: true }));
           this.container.dispatchEvent(new CustomEvent('historicalmap', { detail: hit.object.userData.historicalMap }));
@@ -190,20 +205,69 @@ export class ConstructionScene {
       }
       this.down = null;
     });
-    container.addEventListener('pointercancel', () => { this.down = null; });
-    container.addEventListener('lostpointercapture', () => { this.down = null; });
+    container.addEventListener('pointercancel', event => { this.touches.delete(event.pointerId); this.down = null; });
+    container.addEventListener('lostpointercapture', event => { this.touches.delete(event.pointerId); if (!this.touches.size) this.down = null; });
     container.addEventListener('pointerleave', () => {
       this.hoveredMint = null; this.renderer.domElement.style.cursor = ''; this.invalidate();
     });
     container.addEventListener('wheel', event => {
-      event.preventDefault(); this.zoom = THREE.MathUtils.clamp(this.zoom * (event.deltaY > 0 ? 1.1 : .9), .45, 3); this.invalidate();
+      event.preventDefault();
+      if (this.cameraMode === 'free') {
+        this.freeGoal = null;
+        this.free.distance = THREE.MathUtils.clamp(this.free.distance * (event.deltaY > 0 ? 1.1 : .9), 25, 6000); this.invalidate();
+        this.container.dispatchEvent(new CustomEvent('camerazoom', { detail: THREE.MathUtils.clamp(this.free.distance / 400, .45, 3) }));
+        return;
+      }
+      this.zoom = THREE.MathUtils.clamp(this.zoom * (event.deltaY > 0 ? 1.1 : .9), .45, 3); this.invalidate();
       this.container.dispatchEvent(new CustomEvent('camerazoom', { detail: this.zoom }));
     }, { passive: false });
   }
   pickTarget(event) {
     const rect = this.container.getBoundingClientRect(), ray = new THREE.Raycaster();
     ray.setFromCamera(new THREE.Vector2((event.clientX - rect.left) / rect.width * 2 - 1, -(event.clientY - rect.top) / rect.height * 2 + 1), this.camera);
-    return ray.intersectObjects(this.targets || [])[0];
+    const layered = this.layers.filter(layer => layer.group.visible).flatMap(layer => layer.targets);
+    // Raycasts ignore visibility, so hidden layer labels must not catch clicks.
+    const shown = object => { for (let node = object; node; node = node.parent) if (!node.visible) return false; return true; };
+    return ray.intersectObjects([...(this.targets || []), ...layered]).find(hit => !layerPickOf(hit.object) || shown(hit.object));
+  }
+  // Left drag pans the ground, right or Shift drag turns, two fingers pinch and turn.
+  roam(event) {
+    const free = this.free, last = this.touches.get(event.pointerId);
+    if (last) this.touches.set(event.pointerId, { x: event.clientX, y: event.clientY });
+    if (this.touches.size === 2 && last) {
+      const [a, b] = [...this.touches.values()], other = a === this.touches.get(event.pointerId) ? b : a;
+      const before = Math.hypot(last.x - other.x, last.y - other.y), after = Math.hypot(event.clientX - other.x, event.clientY - other.y);
+      if (before > 0 && after > 0) free.distance = THREE.MathUtils.clamp(free.distance * before / after, 25, 6000);
+      free.azimuth -= Math.atan2(event.clientY - other.y, event.clientX - other.x) - Math.atan2(last.y - other.y, last.x - other.x);
+    } else {
+      const dx = event.clientX - this.down.x, dy = event.clientY - this.down.y;
+      if (this.down.turn) {
+        free.azimuth -= dx * .006;
+        free.elevation = THREE.MathUtils.clamp(free.elevation + dy * .004, .15, 1.52);
+      } else {
+        const scale = 2 * Math.tan(THREE.MathUtils.degToRad(this.camera.fov / 2)) * free.distance / Math.max(1, this.container.clientHeight);
+        this.panFree(-dx * scale, dy * scale / Math.max(.3, Math.sin(free.elevation)));
+      }
+    }
+    this.down.x = event.clientX; this.down.y = event.clientY;
+    if (this.touches.size === 2 || Math.hypot(event.clientX - this.down.ox, event.clientY - this.down.oy) > 4) this.down.dragged = true;
+    this.invalidate();
+  }
+  panFree(right, forward) {
+    const { azimuth, target } = this.free;
+    target.x += Math.cos(azimuth) * right - Math.sin(azimuth) * forward;
+    target.z += -Math.sin(azimuth) * right - Math.cos(azimuth) * forward;
+  }
+  flyTo({ target, distance, elevation, azimuth }) {
+    this.freeGoal = { target: new THREE.Vector3(target.x, target.y, target.z), distance, elevation: elevation ?? this.free.elevation, azimuth: azimuth ?? this.free.azimuth };
+    if (this.reduced) { Object.assign(this.free, { ...this.freeGoal, target: this.freeGoal.target }); this.freeGoal = null; }
+    this.invalidate();
+  }
+  addLayer(layer) { this.layers.push(layer); this.scene.add(layer.group); this.invalidate(); }
+  showLayer(layer, visible) { layer.group.visible = visible; this.invalidate(); }
+  campusPoint(index) {
+    const site = this.sites[index];
+    return site && new THREE.Vector3(site.position.x + (site.index % 2 ? 77 : -77), site.position.y - 12, site.position.z);
   }
   clear() {
     if (this.spaceport) {
@@ -530,6 +594,10 @@ export class ConstructionScene {
     this.group.add(packet); this.signals.push({ curve, packet, line, link });
   }
   setCamera(mode) {
+    if (mode === 'free' && this.cameraMode !== 'free') {
+      const at = this.campusPoint(this.selected) || new THREE.Vector3(0, -20, -300);
+      this.free.target.copy(at); this.free.distance = 420; this.freeGoal = null;
+    }
     this.cameraMode = mode; this.keys.clear(); this.target = null;
     if (mode === 'past') { this.azimuth = 0; this.elevation = .28; }
     if (mode === 'landmark') { this.azimuth = .25; this.elevation = .45; }
@@ -542,7 +610,11 @@ export class ConstructionScene {
       if (object.userData.wayfinding) object.visible = this.cameraMode !== 'landmark';
     });
   }
-  setZoom(value) { this.zoom = Number(value); this.invalidate(); }
+  setZoom(value) {
+    if (this.cameraMode === 'free') { this.freeGoal = null; this.free.distance = 400 * Number(value); }
+    else this.zoom = Number(value);
+    this.invalidate();
+  }
   highlightTask(id) {
     const site = this.sites.find(site => site.items.some(item => item.id === id));
     this.highlightSite(site?.id);
@@ -564,6 +636,7 @@ export class ConstructionScene {
     this.highlightSite(this.sites[at].id);
     if (immediate || this.reduced || this.paused) { this.state = { progress: at, x: 0, y: 0 }; this.target = null; }
     else this.target = at;
+    if (this.cameraMode === 'free' && !immediate) this.flyTo({ target: this.campusPoint(at), distance: 260 });
     this.invalidate();
   }
   reset() { this.goTo(0); }
@@ -598,9 +671,10 @@ export class ConstructionScene {
     if (!this.active || document.hidden) return;
     const elapsed = this.last ? Math.min(.15, (time - this.last) / 1000) : 1 / 30;
     const dt = Math.min(.05, elapsed); this.last = time;
-    const steering = [...this.keys].some(key => key !== 'shift');
+    const steering = [...this.keys].some(key => key !== 'shift'), roaming = this.cameraMode === 'free';
+    if (roaming) this.roamStep(dt);
     if (!this.reduced && !this.paused) {
-      if (steering) { this.target = null; this.state = flightStep(this.state, this.keys, dt, this.sites.length); }
+      if (steering && !roaming) { this.target = null; this.state = flightStep(this.state, this.keys, dt, this.sites.length); }
       else if (this.target !== null && this.target !== undefined) {
         const delta = this.target - this.state.progress, step = dt * (this.keys.has('shift') ? 2.8 : 1.4);
         this.state.progress += Math.sign(delta) * Math.min(Math.abs(delta), step);
@@ -627,9 +701,16 @@ export class ConstructionScene {
     }
     this.ship.position.set(point.x + this.state.x, point.y + this.state.y, point.z + 27);
     this.ship.rotation.z = (Number(this.keys.has('a')) - Number(this.keys.has('d'))) * .4;
-    this.flame.visible = steering || this.target != null;
-    this.scene.fog = this.cameraMode === 'universe' ? null : this.routeFog;
-    if (this.cameraMode === 'universe') {
+    this.flame.visible = (steering && !roaming) || this.target != null;
+    this.scene.fog = this.cameraMode === 'universe' ? null : roaming ? this.freeFog : this.routeFog;
+    const seconds = this.reduced || this.paused ? 0 : time / 1000;
+    for (const layer of this.layers) if (layer.group.visible) layer.update?.(seconds, this.camera);
+    if (roaming) {
+      const { target, distance, azimuth, elevation } = this.free;
+      this.camera.up.set(0, 1, 0);
+      this.camera.position.set(target.x + Math.sin(azimuth) * Math.cos(elevation) * distance, target.y + Math.sin(elevation) * distance, target.z + Math.cos(azimuth) * Math.cos(elevation) * distance);
+      this.camera.lookAt(target);
+    } else if (this.cameraMode === 'universe') {
       const length = Math.max(300, (this.sites.length - 1) * FLIGHT_BOUNDS.spacing);
       this.camera.up.set(0, 0, -1);
       this.camera.position.set(0, length * this.zoom, -length / 2);
@@ -657,6 +738,22 @@ export class ConstructionScene {
       this.camera.lookAt(target);
     }
     this.renderer.render(this.scene, this.camera);
-    if (!this.paused && !this.reduced && (steering || this.target != null || this.signals?.length || this.mintEffects.length || this.spaceport)) this.timer = setTimeout(() => { this.timer = null; this.invalidate(); }, 1000 / (steering || this.target != null ? 30 : 12));
+    const roamingMotion = roaming && !this.reduced && (steering || this.freeGoal);
+    const ambient = this.signals?.length || this.mintEffects.length || this.spaceport || this.layers.some(layer => layer.group.visible);
+    if (roamingMotion || (!this.paused && !this.reduced && (steering || this.target != null || ambient))) this.timer = setTimeout(() => { this.timer = null; this.invalidate(); }, 1000 / (steering || this.target != null || this.freeGoal ? 30 : 12));
+  }
+  roamStep(dt) {
+    const free = this.free, goal = this.freeGoal, keys = this.keys, held = (...names) => names.some(name => keys.has(name));
+    const forward = Number(held('w', 'arrowup')) - Number(held('s', 'arrowdown')), right = Number(held('d', 'arrowright')) - Number(held('a', 'arrowleft'));
+    const turn = Number(held('e')) - Number(held('q')), speed = free.distance * .9 * (keys.has('shift') ? 3 : 1) * dt;
+    if (forward || right) this.panFree(right * speed, forward * speed);
+    if (turn) free.azimuth -= turn * dt * 1.2;
+    if (!goal) return;
+    const k = 1 - Math.exp(-dt * 3.2);
+    free.target.lerp(goal.target, k);
+    free.distance += (goal.distance - free.distance) * k;
+    free.elevation += (goal.elevation - free.elevation) * k;
+    free.azimuth += (goal.azimuth - free.azimuth) * k;
+    if (free.target.distanceTo(goal.target) < .5 && Math.abs(goal.distance - free.distance) < .5) this.freeGoal = null;
   }
 }

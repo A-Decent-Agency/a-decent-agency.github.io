@@ -4,5 +4,5 @@
   "type": "module",
   "engines": { "node": ">=20" },
   "scripts": { "test": "node --test", "sync": "node scripts/export-project.mjs", "vendor:studio": "node scripts/vendor-studio.mjs" },
-  "devDependencies": { "pdfjs-dist": "5.4.296" }
+  "devDependencies": { "ethers": "6.13.4", "pdfjs-dist": "5.4.296" }
 }

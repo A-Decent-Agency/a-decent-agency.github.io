@@ -49,13 +49,21 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: node scripts/refresh-project-recall.mjs
+      # Signed Canopy creator records become Decent City neighborhoods. Existing addresses and designs never move.
+      - name: Install pinned signature verifier
+        continue-on-error: true
+        run: npm ci --no-audit --no-fund
+      - name: Refresh Decent City creator neighborhoods
+        continue-on-error: true
+        run: node scripts/sync-canopy-city.mjs
       - name: Commit only changed project data
         run: |
           node --test
-          if [ -n "$(git status --porcelain -- data/project.json data/progress.json data/project-recall.json)" ]; then
+          CHANGED='data/project.json data/progress.json data/project-recall.json data/canopy-city.json data/city-addresses.json blocks neighborhoods'
+          if [ -n "$(git status --porcelain -- $CHANGED)" ]; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git add data/project.json data/progress.json data/project-recall.json
+            git add -- $CHANGED
             git commit -m "Sync marathon snapshot" -m "Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>"
             git push
           fi

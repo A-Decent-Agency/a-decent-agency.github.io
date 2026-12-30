@@ -23,6 +23,7 @@ import { planningEntityKey, renderHumanPriorities } from './revival-plans.js';
 import { siteAddress, resolveSiteAddress, siteForCard } from './site-links.js';
 import { mountVoyagerTraffic } from './voyager-traffic.js';
 import { renderBaseSprint } from './base-sprint.js';
+import { mountCityLayer } from './city-layer-ui.js';
 
 const $ = selector => document.querySelector(selector);
 $('#human-priorities').innerHTML = renderHumanPriorities();
@@ -599,6 +600,18 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshPro
 render();
 await refreshProject();
 scheduleRefresh();
+mountCityLayer({
+  notify,
+  async flight() {
+    if (sceneFailed) throw new Error('3D is unavailable on this device');
+    if (state.tab !== 'flight') selectTab('flight');
+    state.list = false;
+    await startScene(); render();
+    const flight = scenes.get('flight');
+    if (!flight) throw new Error('3D is unavailable on this device');
+    return flight;
+  }
+});
 async function startScene(){
   const kind=state.tab==='flight'?'flight':'board';
   if (scenes.has(kind)) { scene?.setActive(false); scene=scenes.get(kind); sceneKind=kind; render(); return; }
