@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { purchaseEdition, inspectListing, validateEdition, validateListing, ensureBase, checkoutError, BASE_USDC } from '../js/supporter-checkout.js';
 import { SUPPORTER_ESCROW, SUPPORTER_NFT, isVersionStorefront } from '../js/progress-feed.js';
-import { creatorWallet, matchesOffer, worldOffers } from '../js/city-supporters.js';
+import { creatorWallet, matchesOffer, quantityChoice, worldOffers } from '../js/city-supporters.js';
 
 const feed = JSON.parse(await readFile(new URL('../data/progress.json', import.meta.url)));
 const repo = feed.repositories.find(entry => entry.repository === 'TheJollyLaMa/DecentHead');
@@ -171,4 +171,17 @@ test('each City project raises its creator\'s newest offer with stock, and only 
   assert.equal(matchesOffer(offer, quote, seller), true);
   for (const change of [{ total: '10.000001' }, { seller: usdc }, { quantity: '2' }, { tokenId: '86' }, { symbol: 'ETH' }])
     assert.equal(matchesOffer(offer, { ...quote, ...change }, seller), false, JSON.stringify(change));
+});
+
+test('City buyers choose any quantity up to stock, and the quote must be exactly price × quantity', () => {
+  const seller = `0x${'ab'.repeat(20)}`;
+  const offer = { listingId: '4', tokenId: '87', projectKey: 'gns', quantity: '70', priceUnits: '1500000', payToken: seller, symbol: 'USDC', decimals: 6 };
+  assert.deepEqual(quantityChoice(' 3 ', offer), { quantity: '3', total: '4.5 USDC' });
+  assert.deepEqual(quantityChoice('70', offer), { quantity: '70', total: '105 USDC' });
+  for (const value of ['0', '71', '-1', '1.5', '01', '', 'two']) assert.equal(quantityChoice(value, offer), null, value);
+  const quote = { ...offer, seller, quantity: '3', total: '4.5' };
+  assert.equal(matchesOffer(offer, quote, seller, '3'), true);
+  assert.equal(matchesOffer(offer, quote, seller), false);
+  assert.equal(matchesOffer(offer, { ...quote, total: '1.5' }, seller, '3'), false);
+  assert.equal(matchesOffer(offer, { ...quote, quantity: '71', total: '106.5' }, seller, '71'), false);
 });

@@ -28,9 +28,14 @@
 .city-place textarea { width: 100%; margin-top: 10px; font-size: 11px; }
 
 .city-support { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 14px 0 4px; }
-#city-place-buy, .city-supporter [data-again] { font-size: 14px; font-weight: 700; padding: 10px 16px; color: #2a1d05; background: var(--gold); border-color: var(--gold); }
-#city-place-buy:hover, .city-supporter [data-again]:hover { background: #f4d99d; }
+#city-place-buy, .city-supporter [data-buy], .city-supporter [data-again] { font-size: 14px; font-weight: 700; padding: 10px 16px; color: #2a1d05; background: var(--gold); border-color: var(--gold); }
+#city-place-buy:hover:not(:disabled), .city-supporter [data-buy]:hover:not(:disabled), .city-supporter [data-again]:hover { background: #f4d99d; }
 #city-place-support-note { font-size: 12px; color: var(--gold); }
+.city-qty { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 700; color: var(--gold); }
+.city-qty input { width: 76px; font: inherit; font-size: 15px; padding: 8px 8px; color: var(--text); background: #0b1a20; border: 1px solid var(--gold); border-radius: 6px; }
+.city-qty input:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+#city-place-buy:disabled, .city-supporter [data-buy]:disabled { opacity: .55; cursor: not-allowed; }
+.city-buy-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 8px 0; }
 .city-supporter { max-width: 480px; }
 .city-supporter > img { display: block; width: 160px; height: 160px; margin: 0 auto 6px; object-fit: cover; border-radius: 10px; border: 2px solid #e5c58388; }
 .city-supporter h2 { font-size: 26px; margin: 10px 0 6px; }

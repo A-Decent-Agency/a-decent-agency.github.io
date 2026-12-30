@@ -126,7 +126,7 @@
           <p>🏗️ Each project is a building, under construction or built out from the evidence it brings.</p>
           <p>👆 Click an island to step inside it · <b>Esc</b> or <b>⤢ City overview</b> lifts you back out.</p>
           <p>🔗 Inside a world, <b>Share</b> copies a link that opens straight onto that island.</p>
-          <p>◇ Gold stands hold each creator's live Supporter edition on Base. Press one to buy.</p>
+          <p>◇ Gold stands hold each creator's live Supporter edition on Base. Press one, choose how many, buy.</p>
           <p>🖱️ Drag to pan · right-drag or Shift-drag to turn · scroll to zoom where you point · W A S D to glide.</p>
           <p>✎ Click a building, then <b>Customize</b> to redesign your block on GitHub.</p>
         </div>
@@ -202,11 +202,16 @@
             <label>Earlier transaction hash<input maxlength="66" autocomplete="off" spellcheck="false"></label>
             <button type="button">Verify receipt only</button>
           </div>
-          <button type="button" data-again hidden>◇ Try again</button>
+          <div class="city-buy-row" data-buy-row hidden>
+            <label class="city-qty">Qty <input data-qty type="number" inputmode="numeric" min="1" step="1" value="1"></label>
+            <button type="button" data-buy>◇ Buy</button>
+          </div>
+          <button type="button" data-again hidden>↻ Check again</button>
           <button class="city-info" type="button" popovertarget="city-supporter-about" aria-label="How buying works">ⓘ</button>
           <div id="city-supporter-about" class="city-about" popover>
             <p>◇ Sold by the creator through Canopy's Supporter listings on Base. Price and stock are checked live.</p>
-            <p>👛 Your wallet asks to approve the exact price in USDC, then to confirm the purchase. You need a little Base ETH for gas.</p>
+            <p>🔢 Buy as many as you like, up to the editions left. The total is always price × quantity.</p>
+            <p>👛 Your wallet asks to approve that exact total in USDC, then to confirm the purchase. You need a little Base ETH for gas.</p>
             <p>🧾 A keepsake that funds the creator, not an investment promise.</p>
           </div>
         </dialog>
@@ -219,6 +224,7 @@
           <p id="city-place-description"></p>
           <a id="city-place-edition" class="city-edition" target="_blank" rel="noopener" hidden></a>
           <div class="city-support">
+            <label class="city-qty" hidden>Qty <input id="city-place-qty" type="number" inputmode="numeric" min="1" step="1" value="1"></label>
             <button id="city-place-buy" type="button" hidden></button>
             <span id="city-place-support-note" role="status"></span>
           </div>
