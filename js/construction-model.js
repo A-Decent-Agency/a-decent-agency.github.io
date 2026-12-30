@@ -62,7 +62,7 @@ export function pastCameraOffset(radius, azimuth, elevation) {
 // capped delta keeps both gentle; a pinch (ctrl+wheel) sends tiny deltas, so it gets a stronger rate.
 export function wheelZoom({ deltaY = 0, deltaMode = 0, ctrlKey = false }, pageHeight = 800) {
   const pixels = deltaY * (deltaMode === 1 ? 16 : deltaMode === 2 ? pageHeight : 1);
-  return Math.exp(Math.min(100, Math.max(-100, pixels)) * (ctrlKey ? .008 : .0012));
+  return Math.exp(Math.min(100, Math.max(-100, pixels)) * (ctrlKey ? .004 : .0006));
 }
 // The equivalent of `to` closest to `from`, so a camera never spins the long way round.
 export function nearestAngle(from, to) {

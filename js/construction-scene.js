@@ -214,13 +214,14 @@ export class ConstructionScene {
     container.addEventListener('wheel', event => {
       event.preventDefault();
       if (this.cameraMode === 'free') {
-        this.freeGoal = null; this.zoomAnchor = this.groundAt(event);
+        // In orbit (inside a world) the camera zooms on the world's centre, like a landmark close-up.
+        this.freeGoal = null; this.zoomAnchor = this.free.orbit ? null : this.groundAt(event);
         this.zoomGoal = THREE.MathUtils.clamp((this.zoomGoal ?? this.free.distance) * wheelZoom(event, this.container.clientHeight), 25, 6000);
         this.invalidate();
         this.container.dispatchEvent(new CustomEvent('camerazoom', { detail: THREE.MathUtils.clamp(this.zoomGoal / 400, .45, 3) }));
         return;
       }
-      this.zoom = THREE.MathUtils.clamp(this.zoom * (event.deltaY > 0 ? 1.1 : .9), .45, 3); this.invalidate();
+      this.zoom = THREE.MathUtils.clamp(this.zoom * wheelZoom(event, this.container.clientHeight), .45, 3); this.invalidate();
       this.container.dispatchEvent(new CustomEvent('camerazoom', { detail: this.zoom }));
     }, { passive: false });
   }
@@ -233,6 +234,8 @@ export class ConstructionScene {
     return ray.intersectObjects([...(this.targets || []), ...layered]).find(hit => !layerPickOf(hit.object) || shown(hit.object));
   }
   // Left drag pans the ground, right or Shift drag turns, two fingers pinch and turn.
+  // With the orbit lock on (inside a world), left drag turns and right or Shift drag pans.
+  setOrbit(on) { this.free.orbit = Boolean(on); }
   roam(event) {
     const free = this.free, last = this.touches.get(event.pointerId);
     if (last) this.touches.set(event.pointerId, { x: event.clientX, y: event.clientY });
@@ -243,7 +246,7 @@ export class ConstructionScene {
       free.azimuth -= Math.atan2(event.clientY - other.y, event.clientX - other.x) - Math.atan2(last.y - other.y, last.x - other.x);
     } else {
       const dx = event.clientX - this.down.x, dy = event.clientY - this.down.y;
-      if (this.down.turn) {
+      if (this.down.turn !== Boolean(free.orbit)) {
         free.azimuth -= dx * .006;
         free.elevation = THREE.MathUtils.clamp(free.elevation + dy * .004, .15, 1.52);
       } else {

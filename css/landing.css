@@ -1,0 +1,92 @@
+/* Landing: the 3D city first, a compact icon toolbar, then a short info deck. Loaded last. */
+.brand-pyramid { width: 54px; height: 54px; object-fit: contain; filter: drop-shadow(0 0 12px #e5c58355); }
+@media (max-width: 760px) { .brand-pyramid { width: 40px; height: 40px; } }
+main > .office { margin-top: 10px; }
+
+/* One band: icon tabs + search, filters and live status. */
+.office-bar { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 6px 12px; border-bottom: 1px solid var(--line); background: #1a1525; }
+.office-bar .tabs { border: 0; padding: 0; gap: 2px; flex: 0 1 auto; }
+.office-bar .tabs button { padding: 9px 10px; font-size: 15px; border-radius: 6px; display: inline-flex; align-items: center; gap: 6px; }
+.office-bar .tabs button > span { color: inherit; font-size: 15px; margin: 0; }
+.office-bar .tabs button[aria-selected=true] { background: #71e6d01a; }
+.office-bar .tabs button[aria-selected=true]::after { left: 8px; right: 8px; }
+.office-bar .tabs .own-tab { margin-left: 0; }
+.tab-label { font-size: 11px; font-weight: 500; letter-spacing: .2px; }
+.tabs button:not([aria-selected=true]) .tab-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.office-bar .toolbar { flex: 1 1 360px; padding: 0; gap: 8px; flex-wrap: wrap; }
+.office-bar .toolbar > button { padding: 8px 10px; font-size: 11px; }
+.office-bar .search input, .office-bar .view-select > select { height: 34px; }
+.office-bar .view-select { max-width: 190px; }
+.office-bar .view-select > span { display: inline; font-size: 15px; letter-spacing: 0; }
+.sync-chip { font-size: 10px; color: #c9bddb; white-space: nowrap; letter-spacing: .3px; cursor: help; }
+#sync-status { font-size: 10px; color: #c9bddb; }
+
+/* Icon flight tools. */
+.flight-tools { padding: 10px 14px; gap: 6px; }
+.flight-tools label { flex: 0 1 220px; min-width: 120px; display: inline-flex; align-items: center; gap: 6px; font-size: 14px; letter-spacing: 0; }
+.flight-tools label > span { flex: none; }
+.flight-tools .zoom-field { flex: 0 1 160px; }
+.flight-tools button { align-self: center; min-width: 36px; padding: 8px 10px; }
+#flight-previous, #flight-next, #flight-pause, #refresh-project, #flight-fullscreen { font-size: 14px; line-height: 1; }
+
+/* Map layer toggles beside the legend. */
+.workspace-footer { flex-wrap: wrap; }
+.layer-toggles { display: flex; align-items: center; gap: 6px; position: relative; }
+.layer-toggles > button:not(.city-info) { display: inline-flex; align-items: center; gap: 6px; font-size: 11px; padding: 6px 10px; border-radius: 999px; background: #15111f; color: #b9accb; }
+.layer-toggles > button img { width: 16px; height: 16px; }
+.layer-toggles > button[aria-pressed=true] { border-color: var(--cyan); color: #eafffb; background: #71e6d022; box-shadow: 0 0 12px #71e6d033; }
+#layer-contracts[aria-pressed=true] { border-color: var(--gold); background: #e5c58322; box-shadow: 0 0 12px #e5c58333; color: #fff6dc; }
+#city-lines-about b { font-family: ui-monospace, monospace; margin-right: 4px; }
+#city-lines-about img { vertical-align: -3px; }
+
+/* Info deck below the city. */
+.info-deck { display: grid; gap: 14px; margin-top: 22px; }
+.compact-intro { min-height: 0; padding: 4px 2px; gap: 20px; align-items: center; }
+.compact-intro h1 { font-size: clamp(22px, 2.6vw, 32px); letter-spacing: -1px; margin: 8px 0 6px; width: auto; }
+.compact-intro .eyebrow { margin: 0; font-size: 9px; }
+.compact-intro .intro-copy > p { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.intro-links { display: flex; gap: 8px; }
+.intro-links a { display: grid; place-items: center; width: 40px; height: 40px; border: 1px solid #e5c58366; border-radius: 50%; color: #ffe3a3; font-size: 18px; background: #1d1728; }
+.intro-links a:hover, .intro-links a:focus-visible { text-decoration: none; background: #e5c58322; border-color: var(--gold); color: #fff; outline: none; }
+.info-deck > .workspace-heading { padding: 10px 4px 0; }
+.info-deck > .workspace-heading h2 { font-size: 15px; }
+
+.live-board { border: 1px solid var(--line); border-radius: 8px; background: #15111f; padding: 14px 16px 16px; }
+.live-board > header { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; position: relative; }
+.live-board > header h2 { font-size: 16px; font-weight: 500; margin: 0; }
+.live-board-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; font-size: 12px; color: var(--muted); }
+.live-lane h3 { font-size: 12px; font-weight: 600; letter-spacing: .4px; margin: 0 0 8px; color: #e9e2f5; display: flex; gap: 6px; align-items: center; }
+.live-lane h3 small { margin-left: auto; color: #9d91ae; font-weight: 400; }
+.live-lane[data-lane=building] h3 { color: #ffd793; }
+.live-lane[data-lane=merged] h3 { color: #a9f0a2; }
+.live-lane ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
+.live-card { display: grid; gap: 3px; padding: 9px 11px; border-radius: 6px; border: 1px solid #b9a0e33a; background: #1d1728; color: #f1ecfa; }
+.live-card b { font-weight: 500; font-size: 12px; line-height: 1.35; }
+.live-card small { font-size: 10px; color: #a99dbb; }
+.live-repo { font-size: 10px; letter-spacing: .4px; color: var(--cyan); }
+a.live-card:hover, a.live-card:focus-visible { text-decoration: none; border-color: var(--cyan); background: #71e6d014; outline: none; }
+.live-empty { margin: 0; font-size: 11px; color: #9d91ae; }
+@media (max-width: 860px) { .live-board-grid { grid-template-columns: 1fr; } }
+
+.archive-chips { display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-start; }
+.archive-chips > details { margin: 0; flex: 0 0 auto; }
+.archive-chips > details[open] { flex-basis: 100%; }
+.archive-chips > details > summary { font-size: 12px; padding: 8px 14px; border-radius: 999px; }
+.feed-status p { margin: 8px 14px; }
+
+.bottom-note img.tiny-mark { width: 40px; height: 40px; object-fit: contain; opacity: .9; }
+
+/* Person / contract card and live work on building cards. */
+.city-link > img { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; border: 2px solid #71e6d066; }
+.city-link-rows { list-style: none; padding: 0; margin: 10px 0; display: grid; gap: 6px; max-height: 42vh; overflow: auto; }
+.city-link-rows li { display: grid; grid-template-columns: 22px 1fr; column-gap: 6px; align-items: baseline; font-size: 12px; }
+.city-link-rows li small { grid-column: 2; font-size: 10px; color: #a99dbb; }
+.city-link-mark { font-size: 14px; text-align: center; }
+.city-place-work { border-top: 1px solid var(--line); margin-top: 12px; padding-top: 10px; }
+.city-place-work ul { list-style: none; padding: 0; margin: 6px 0 10px; display: grid; gap: 5px; font-size: 12px; }
+.city-crew-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.city-crew { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px 4px 4px; border-radius: 999px; font-size: 11px; background: #1d1728; border-color: #71e6d055; color: #eafffb; }
+.city-crew img { width: 22px; height: 22px; border-radius: 50%; }
+.city-crew:hover, .city-crew:focus-visible { border-color: var(--cyan); background: #71e6d01f; }
+.city-link-rows a, .city-place-work a { display: inline; justify-self: start; padding: 0; background: none; border: 0; border-radius: 0; color: #8ff5e3; font-weight: 500; text-decoration: none; border-bottom: 1px solid #8ff5e366; }
+.city-link-rows a:hover, .city-place-work a:hover, .city-link-rows a:focus-visible, .city-place-work a:focus-visible { color: #fff; border-bottom-color: #fff; }

@@ -1,0 +1,5824 @@
+{
+ "version": 1,
+ "checkedAt": "2026-12-30T20:24:59.083Z",
+ "windowDays": 120,
+ "source": {
+  "canopy": "2d598650734d153a2b368c235d5c6de14bd2a9aa"
+ },
+ "people": [
+  {
+   "login": "4ever-delayed",
+   "avatar": "https://avatars.githubusercontent.com/u/59034103?v=4",
+   "creator": ""
+  },
+  {
+   "login": "5200zlwz-droid",
+   "avatar": "https://avatars.githubusercontent.com/u/231824345?v=4",
+   "creator": ""
+  },
+  {
+   "login": "apoorvlathey",
+   "avatar": "https://avatars.githubusercontent.com/u/20395316?v=4",
+   "creator": ""
+  },
+  {
+   "login": "Barabazs",
+   "avatar": "https://avatars.githubusercontent.com/u/31799121?v=4",
+   "creator": ""
+  },
+  {
+   "login": "BenSchZA",
+   "avatar": "https://avatars.githubusercontent.com/u/13078998?v=4",
+   "creator": ""
+  },
+  {
+   "login": "bertux",
+   "avatar": "https://avatars.githubusercontent.com/u/5703?v=4",
+   "creator": "decent-creator:0x476e2651bf97de8a26e4a05a9c8e00a6efa1390c"
+  },
+  {
+   "login": "bobdub",
+   "avatar": "https://avatars.githubusercontent.com/u/191671082?v=4",
+   "creator": ""
+  },
+  {
+   "login": "cammellos",
+   "avatar": "https://avatars.githubusercontent.com/u/1017008?v=4",
+   "creator": ""
+  },
+  {
+   "login": "choterry77777-ux",
+   "avatar": "https://avatars.githubusercontent.com/u/289321983?v=4",
+   "creator": ""
+  },
+  {
+   "login": "danlessa",
+   "avatar": "https://avatars.githubusercontent.com/u/15021144?v=4",
+   "creator": ""
+  },
+  {
+   "login": "eenti",
+   "avatar": "https://avatars.githubusercontent.com/u/76917690?v=4",
+   "creator": ""
+  },
+  {
+   "login": "fjribi",
+   "avatar": "https://avatars.githubusercontent.com/u/52744057?v=4",
+   "creator": ""
+  },
+  {
+   "login": "GriffGreen",
+   "avatar": "https://avatars.githubusercontent.com/u/14945613?v=4",
+   "creator": ""
+  },
+  {
+   "login": "jefag",
+   "avatar": "https://avatars.githubusercontent.com/u/172391314?v=4",
+   "creator": ""
+  },
+  {
+   "login": "JEJodesty",
+   "avatar": "https://avatars.githubusercontent.com/u/12146206?v=4",
+   "creator": ""
+  },
+  {
+   "login": "jonnydubowsky",
+   "avatar": "https://avatars.githubusercontent.com/u/4249086?v=4",
+   "creator": ""
+  },
+  {
+   "login": "joseacabrerav",
+   "avatar": "https://avatars.githubusercontent.com/u/107449265?v=4",
+   "creator": "decent-creator:0xe4fa0660aa101c000afd65fec97aa7ec7a544533"
+  },
+  {
+   "login": "langhun1",
+   "avatar": "https://avatars.githubusercontent.com/u/261126375?v=4",
+   "creator": ""
+  },
+  {
+   "login": "lima-emanuel",
+   "avatar": "https://avatars.githubusercontent.com/u/7927924?v=4",
+   "creator": ""
+  },
+  {
+   "login": "LinuxIsCool",
+   "avatar": "https://avatars.githubusercontent.com/u/31582215?v=4",
+   "creator": ""
+  },
+  {
+   "login": "lucadonnoh",
+   "avatar": "https://avatars.githubusercontent.com/u/30298476?v=4",
+   "creator": ""
+  },
+  {
+   "login": "magixx259",
+   "avatar": "https://avatars.githubusercontent.com/u/324736234?v=4",
+   "creator": ""
+  },
+  {
+   "login": "markusbkoch",
+   "avatar": "https://avatars.githubusercontent.com/u/34865315?v=4",
+   "creator": ""
+  },
+  {
+   "login": "matttyb80",
+   "avatar": "https://avatars.githubusercontent.com/u/33430774?v=4",
+   "creator": ""
+  },
+  {
+   "login": "minfengl289-svg",
+   "avatar": "https://avatars.githubusercontent.com/u/355806760?v=4",
+   "creator": ""
+  },
+  {
+   "login": "mrbuho-O",
+   "avatar": "https://avatars.githubusercontent.com/u/355083923?v=4",
+   "creator": ""
+  },
+  {
+   "login": "mzargham",
+   "avatar": "https://avatars.githubusercontent.com/u/10465438?v=4",
+   "creator": ""
+  },
+  {
+   "login": "nipsysdev",
+   "avatar": "https://avatars.githubusercontent.com/u/10484855?v=4",
+   "creator": ""
+  },
+  {
+   "login": "nodestarQ",
+   "avatar": "https://avatars.githubusercontent.com/u/48290442?v=4",
+   "creator": ""
+  },
+  {
+   "login": "roy-tong",
+   "avatar": "https://avatars.githubusercontent.com/u/196586291?v=4",
+   "creator": ""
+  },
+  {
+   "login": "SeanMcOwen",
+   "avatar": "https://avatars.githubusercontent.com/u/28468980?v=4",
+   "creator": ""
+  },
+  {
+   "login": "sembrestels",
+   "avatar": "https://avatars.githubusercontent.com/u/931684?v=4",
+   "creator": ""
+  },
+  {
+   "login": "TANGJIE-0212",
+   "avatar": "https://avatars.githubusercontent.com/u/199713513?v=4",
+   "creator": ""
+  },
+  {
+   "login": "Thegaram",
+   "avatar": "https://avatars.githubusercontent.com/u/7571518?v=4",
+   "creator": ""
+  },
+  {
+   "login": "TheJollyLaMa",
+   "avatar": "https://avatars.githubusercontent.com/u/75486638?v=4",
+   "creator": "decent-creator:0x807061df657a7697c04045da7d16d941861caabc"
+  },
+  {
+   "login": "tylerdmace",
+   "avatar": "https://avatars.githubusercontent.com/u/5430823?v=4",
+   "creator": ""
+  },
+  {
+   "login": "ub3dqy",
+   "avatar": "https://avatars.githubusercontent.com/u/95985610?v=4",
+   "creator": ""
+  },
+  {
+   "login": "withinthevacuum",
+   "avatar": "https://avatars.githubusercontent.com/u/106034257?v=4",
+   "creator": "decent-creator:0x405bb3cdf23833bb27bad6629b7cd4f01688235f"
+  },
+  {
+   "login": "YUSTRA-hub",
+   "avatar": "https://avatars.githubusercontent.com/u/370951453?v=4",
+   "creator": ""
+  },
+  {
+   "login": "zcstarr",
+   "avatar": "https://avatars.githubusercontent.com/u/173187?v=4",
+   "creator": ""
+  },
+  {
+   "login": "zixuanzh",
+   "avatar": "https://avatars.githubusercontent.com/u/16908497?v=4",
+   "creator": ""
+  }
+ ],
+ "edges": [
+  {
+   "person": "4ever-delayed",
+   "repository": "TheJollyLaMa/DecentCanopy",
+   "kind": "discussed",
+   "count": 1,
+   "last": "2026-12-23T22:07:43Z",
+   "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/198"
+  },
+  {
+   "person": "5200zlwz-droid",
+   "repository": "TheJollyLaMa/DecentBusking",
+   "kind": "discussed",
+   "count": 1,
+   "last": "2026-12-23T00:33:51Z",
+   "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/629#issuecomment-7973558858"
+  },
+  {
+   "person": "apoorvlathey",
+   "repository": "bertux/good-names",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/bertux/good-names/commits?author=apoorvlathey"
+  },
+  {
+   "person": "Barabazs",
+   "repository": "bertux/good-names",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/bertux/good-names/commits?author=Barabazs"
+  },
+  {
+   "person": "BenSchZA",
+   "repository": "cadCAD-org/cadCAD",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/cadCAD-org/cadCAD/commits?author=BenSchZA"
+  },
+  {
+   "person": "bertux",
+   "contract": "0x8ecca903e2a6daa8ccbb933700e4f2c58c44a4b5",
+   "kind": "payroll",
+   "state": "registered",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/TheJollyLaMa/DecentCanopy/blob/main/contributor-accounts.json"
+  },
+  {
+   "person": "bertux",
+   "repository": "bertux/good-names",
+   "kind": "discussed",
+   "count": 2,
+   "last": "2026-12-30T13:15:25Z",
+   "url": "https://github.com/bertux/good-names/pull/2"
+  },
+  {
+   "person": "bertux",
+   "repository": "bertux/good-names",
+   "kind": "tagged",
+   "count": 1,
+   "last": "2026-12-30T13:17:07Z",
+   "url": "https://github.com/bertux/good-names/issues/1"
+  },
+  {
+   "person": "bertux",
+   "repository": "TheJollyLaMa/DecentBusking",
+   "kind": "discussed",
+   "count": 3,
+   "last": "2026-12-22T23:16:51Z",
+   "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/703#issuecomment-7971480397"
+  },
+  {
+   "person": "bertux",
+   "repository": "TheJollyLaMa/DecentBusking",
+   "kind": "tagged",
+   "count": 1,
+   "last": "2026-12-30T01:18:24Z",
+   "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/702#issuecomment-8205901675"
+  },
+  {
+   "person": "bertux",
+   "repository": "TheJollyLaMa/DecentCanopy",
+   "kind": "tagged",
+   "count": 2,
+   "last": "2026-12-30T14:47:42Z",
+   "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/223"
+  },
+  {
+   "person": "bobdub",
+   "repository": "TheJollyLaMa/AJollyDecentCodeCamp",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/TheJollyLaMa/AJollyDecentCodeCamp/commits?author=bobdub"
+  },
+  {
+   "person": "bobdub",
+   "repository": "TheJollyLaMa/DecentAirdrop",
+   "kind": "discussed",
+   "count": 2,
+   "last": "2025-02-19T08:22:49Z",
+   "url": "https://github.com/TheJollyLaMa/DecentAirdrop/issues/2"
+  },
+  {
+   "person": "cammellos",
+   "repository": "cadCAD-org/cadCAD",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/cadCAD-org/cadCAD/commits?author=cammellos"
+  },
+  {
+   "person": "choterry77777-ux",
+   "repository": "TheJollyLaMa/DecentCanopy",
+   "kind": "discussed",
+   "count": 1,
+   "last": "2026-12-30T18:18:57Z",
+   "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/233"
+  },
+  {
+   "person": "danlessa",
+   "repository": "cadCAD-org/cadCAD",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/cadCAD-org/cadCAD/commits?author=danlessa"
+  },
+  {
+   "person": "eenti",
+   "repository": "cadCAD-org/cadCAD",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/cadCAD-org/cadCAD/commits?author=eenti"
+  },
+  {
+   "person": "fjribi",
+   "repository": "cadCAD-org/cadCAD",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/cadCAD-org/cadCAD/commits?author=fjribi"
+  },
+  {
+   "person": "GriffGreen",
+   "repository": "cadCAD-org/cadCAD",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/cadCAD-org/cadCAD/commits?author=GriffGreen"
+  },
+  {
+   "person": "jefag",
+   "repository": "bertux/good-names",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/bertux/good-names/commits?author=jefag"
+  },
+  {
+   "person": "JEJodesty",
+   "repository": "cadCAD-org/cadCAD",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/cadCAD-org/cadCAD/commits?author=JEJodesty"
+  },
+  {
+   "person": "jonnydubowsky",
+   "repository": "cadCAD-org/cadCAD",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/cadCAD-org/cadCAD/commits?author=jonnydubowsky"
+  },
+  {
+   "person": "joseacabrerav",
+   "contract": "0x8ecca903e2a6daa8ccbb933700e4f2c58c44a4b5",
+   "kind": "payroll",
+   "state": "registered",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/TheJollyLaMa/DecentCanopy/blob/main/contributor-accounts.json"
+  },
+  {
+   "person": "joseacabrerav",
+   "repository": "TheJollyLaMa/DecentBusking",
+   "kind": "discussed",
+   "count": 2,
+   "last": "2026-12-16T14:36:04Z",
+   "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/700"
+  },
+  {
+   "person": "joseacabrerav",
+   "repository": "TheJollyLaMa/DecentBusking",
+   "kind": "tagged",
+   "count": 1,
+   "last": "2026-12-18T16:59:20Z",
+   "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/698#issuecomment-7847426904"
+  },
+  {
+   "person": "langhun1",
+   "repository": "TheJollyLaMa/DecentCanopy",
+   "kind": "discussed",
+   "count": 1,
+   "last": "2026-12-30T12:49:00Z",
+   "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/228"
+  },
+  {
+   "person": "lima-emanuel",
+   "repository": "cadCAD-org/cadCAD",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/cadCAD-org/cadCAD/commits?author=lima-emanuel"
+  },
+  {
+   "person": "LinuxIsCool",
+   "repository": "cadCAD-org/cadCAD",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/cadCAD-org/cadCAD/commits?author=LinuxIsCool"
+  },
+  {
+   "person": "lucadonnoh",
+   "repository": "bertux/good-names",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/bertux/good-names/commits?author=lucadonnoh"
+  },
+  {
+   "person": "magixx259",
+   "repository": "TheJollyLaMa/DecentCanopy",
+   "kind": "discussed",
+   "count": 2,
+   "last": "2026-12-30T13:34:56Z",
+   "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/229#issuecomment-8222580907"
+  },
+  {
+   "person": "markusbkoch",
+   "repository": "cadCAD-org/cadCAD",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/cadCAD-org/cadCAD/commits?author=markusbkoch"
+  },
+  {
+   "person": "matttyb80",
+   "repository": "cadCAD-org/cadCAD",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/cadCAD-org/cadCAD/commits?author=matttyb80"
+  },
+  {
+   "person": "minfengl289-svg",
+   "repository": "TheJollyLaMa/DecentCanopy",
+   "kind": "discussed",
+   "count": 1,
+   "last": "2026-12-28T04:14:01Z",
+   "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/200"
+  },
+  {
+   "person": "mrbuho-O",
+   "repository": "TheJollyLaMa/DecentBusking",
+   "kind": "discussed",
+   "count": 1,
+   "last": "2026-12-22T16:15:43Z",
+   "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/675#issuecomment-7958356202"
+  },
+  {
+   "person": "mzargham",
+   "repository": "cadCAD-org/cadCAD",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/cadCAD-org/cadCAD/commits?author=mzargham"
+  },
+  {
+   "person": "nipsysdev",
+   "repository": "bertux/good-names",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/bertux/good-names/commits?author=nipsysdev"
+  },
+  {
+   "person": "nodestarQ",
+   "repository": "bertux/good-names",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/bertux/good-names/commits?author=nodestarQ"
+  },
+  {
+   "person": "roy-tong",
+   "repository": "TheJollyLaMa/DecentBusking",
+   "kind": "discussed",
+   "count": 1,
+   "last": "2026-11-21T22:42:01Z",
+   "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/449#issuecomment-7070363902"
+  },
+  {
+   "person": "SeanMcOwen",
+   "repository": "cadCAD-org/cadCAD",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/cadCAD-org/cadCAD/commits?author=SeanMcOwen"
+  },
+  {
+   "person": "sembrestels",
+   "repository": "cadCAD-org/cadCAD",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/cadCAD-org/cadCAD/commits?author=sembrestels"
+  },
+  {
+   "person": "TANGJIE-0212",
+   "repository": "TheJollyLaMa/DecentBusking",
+   "kind": "discussed",
+   "count": 1,
+   "last": "2026-12-29T02:34:53Z",
+   "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/459#issuecomment-8171875864"
+  },
+  {
+   "person": "TANGJIE-0212",
+   "repository": "TheJollyLaMa/DecentCanopy",
+   "kind": "discussed",
+   "count": 1,
+   "last": "2026-12-30T14:47:42Z",
+   "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/223#issuecomment-8224569534"
+  },
+  {
+   "person": "Thegaram",
+   "repository": "bertux/good-names",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/bertux/good-names/commits?author=Thegaram"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "contract": "0x8ecca903e2a6daa8ccbb933700e4f2c58c44a4b5",
+   "kind": "payroll",
+   "state": "registered",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/TheJollyLaMa/DecentCanopy/blob/main/contributor-accounts.json"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "A-Decent-Agency/a-decent-agency.github.io",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/commits?author=TheJollyLaMa"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "A-Decent-Agency/a-decent-agency.github.io",
+   "kind": "discussed",
+   "count": 42,
+   "last": "2026-12-11T21:05:28Z",
+   "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/issues/38#issuecomment-7634922099"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "A-Decent-Agency/a-decent-agency.github.io",
+   "kind": "integrated",
+   "count": 35,
+   "last": "2026-12-30T20:07:18Z",
+   "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/pull/55"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "A-Decent-Agency/DBuskRadio",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/A-Decent-Agency/DBuskRadio/commits?author=TheJollyLaMa"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "A-Decent-Agency/DBuskRadio",
+   "kind": "discussed",
+   "count": 4,
+   "last": "2026-12-13T11:51:46Z",
+   "url": "https://github.com/A-Decent-Agency/DBuskRadio/pull/10#issuecomment-7671681605"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "A-Decent-Agency/DBuskRadio",
+   "kind": "integrated",
+   "count": 7,
+   "last": "2026-12-13T11:29:59Z",
+   "url": "https://github.com/A-Decent-Agency/DBuskRadio/pull/10"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "A-Decent-Agency/DecentJukebox",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/A-Decent-Agency/DecentJukebox/commits?author=TheJollyLaMa"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "A-Decent-Agency/DecentJukebox",
+   "kind": "discussed",
+   "count": 5,
+   "last": "2026-10-24T20:00:16Z",
+   "url": "https://github.com/A-Decent-Agency/DecentJukebox/issues/9#issuecomment-6388875227"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "A-Decent-Agency/DecentJukebox",
+   "kind": "integrated",
+   "count": 5,
+   "last": "2026-11-12T17:13:21Z",
+   "url": "https://github.com/A-Decent-Agency/DecentJukebox/pull/10"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "A-Decent-Agency/DHearse",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/A-Decent-Agency/DHearse/commits?author=TheJollyLaMa"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "A-Decent-Agency/DHearse",
+   "kind": "discussed",
+   "count": 4,
+   "last": "2026-11-17T18:04:37Z",
+   "url": "https://github.com/A-Decent-Agency/DHearse/issues/4"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "A-Decent-Agency/DHearse",
+   "kind": "integrated",
+   "count": 1,
+   "last": "2026-11-17T17:08:09Z",
+   "url": "https://github.com/A-Decent-Agency/DHearse/pull/1"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "A-Decent-Agency/DMTv",
+   "kind": "discussed",
+   "count": 1,
+   "last": "2026-11-30T00:14:18Z",
+   "url": "https://github.com/A-Decent-Agency/DMTv/issues/1#issuecomment-7265088845"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "A-Decent-Agency/DVert",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/A-Decent-Agency/DVert/commits?author=TheJollyLaMa"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "A-Decent-Agency/DVert",
+   "kind": "discussed",
+   "count": 3,
+   "last": "2026-10-24T20:00:23Z",
+   "url": "https://github.com/A-Decent-Agency/DVert/issues/8#issuecomment-6388876493"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "A-Decent-Agency/DVert",
+   "kind": "integrated",
+   "count": 6,
+   "last": "2026-11-12T17:13:53Z",
+   "url": "https://github.com/A-Decent-Agency/DVert/pull/9"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/AJollyDecentCodeCamp",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/TheJollyLaMa/AJollyDecentCodeCamp/commits?author=TheJollyLaMa"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/AJollyDecentCodeCamp",
+   "kind": "discussed",
+   "count": 1,
+   "last": "2026-11-09T00:32:31Z",
+   "url": "https://github.com/TheJollyLaMa/AJollyDecentCodeCamp/pull/1"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/Arduino_Smarthome",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/TheJollyLaMa/Arduino_Smarthome/commits?author=TheJollyLaMa"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/Arduino_Smarthome",
+   "kind": "integrated",
+   "count": 1,
+   "last": "2026-11-12T17:05:24Z",
+   "url": "https://github.com/TheJollyLaMa/Arduino_Smarthome/pull/2"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/ArtFi",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/TheJollyLaMa/ArtFi/commits?author=TheJollyLaMa"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/ArtFi",
+   "kind": "discussed",
+   "count": 38,
+   "last": "2026-11-28T07:24:22Z",
+   "url": "https://github.com/TheJollyLaMa/ArtFi/pull/65#issuecomment-7235918208"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/ArtFi",
+   "kind": "integrated",
+   "count": 32,
+   "last": "2026-12-30T01:15:32Z",
+   "url": "https://github.com/TheJollyLaMa/ArtFi/pull/67"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/ArtFi",
+   "kind": "tagged",
+   "count": 47,
+   "last": "2026-09-27T07:58:38Z",
+   "url": "https://github.com/TheJollyLaMa/ArtFi/issues/55#issuecomment-5854008112"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/BabelBet",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/TheJollyLaMa/BabelBet/commits?author=TheJollyLaMa"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/BabelBet",
+   "kind": "discussed",
+   "count": 8,
+   "last": "2026-11-01T19:27:12Z",
+   "url": "https://github.com/TheJollyLaMa/BabelBet/issues/4#issuecomment-6562755884"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/BigNuten_Vanilla",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/TheJollyLaMa/BigNuten_Vanilla/commits?author=TheJollyLaMa"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/BigNuten_Vanilla",
+   "kind": "discussed",
+   "count": 144,
+   "last": "2026-11-13T17:48:22Z",
+   "url": "https://github.com/TheJollyLaMa/BigNuten_Vanilla/issues/439#issuecomment-6860599379"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/BigNuten_Vanilla",
+   "kind": "integrated",
+   "count": 40,
+   "last": "2026-12-30T01:27:59Z",
+   "url": "https://github.com/TheJollyLaMa/BigNuten_Vanilla/pull/440"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/BigNuten_Vanilla",
+   "kind": "tagged",
+   "count": 54,
+   "last": "2026-11-03T10:14:47Z",
+   "url": "https://github.com/TheJollyLaMa/BigNuten_Vanilla/issues/209"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/Decent_NDA",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/TheJollyLaMa/Decent_NDA/commits?author=TheJollyLaMa"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/Decent_NDA",
+   "kind": "discussed",
+   "count": 1,
+   "last": "2026-10-23T06:14:14Z",
+   "url": "https://github.com/TheJollyLaMa/Decent_NDA/issues/1"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/Decent_NDA",
+   "kind": "integrated",
+   "count": 2,
+   "last": "2026-11-12T17:05:28Z",
+   "url": "https://github.com/TheJollyLaMa/Decent_NDA/pull/3"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/Decent_UCAN_Play",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/TheJollyLaMa/Decent_UCAN_Play/commits?author=TheJollyLaMa"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/Decent_UCAN_Play",
+   "kind": "discussed",
+   "count": 3,
+   "last": "2026-11-08T23:44:36Z",
+   "url": "https://github.com/TheJollyLaMa/Decent_UCAN_Play/pull/1#issuecomment-6728839846"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/Decent_UCAN_Play",
+   "kind": "integrated",
+   "count": 3,
+   "last": "2026-11-12T17:05:28Z",
+   "url": "https://github.com/TheJollyLaMa/Decent_UCAN_Play/pull/4"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/Decent_UCAN_Play",
+   "kind": "tagged",
+   "count": 1,
+   "last": "2026-12-07T10:18:08Z",
+   "url": "https://github.com/TheJollyLaMa/Decent_UCAN_Play/pull/1"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DecentAgency",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/TheJollyLaMa/DecentAgency/commits?author=TheJollyLaMa"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DecentAgency",
+   "kind": "discussed",
+   "count": 1,
+   "last": "2026-10-23T06:13:54Z",
+   "url": "https://github.com/TheJollyLaMa/DecentAgency/issues/1"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DecentAirdrop",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/TheJollyLaMa/DecentAirdrop/commits?author=TheJollyLaMa"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DecentAirdrop",
+   "kind": "discussed",
+   "count": 1,
+   "last": "2026-10-23T06:14:12Z",
+   "url": "https://github.com/TheJollyLaMa/DecentAirdrop/issues/3"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DecentAirdrop",
+   "kind": "integrated",
+   "count": 4,
+   "last": "2026-11-28T17:09:43Z",
+   "url": "https://github.com/TheJollyLaMa/DecentAirdrop/pull/7"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DecentBusking",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/TheJollyLaMa/DecentBusking/commits?author=TheJollyLaMa"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DecentBusking",
+   "kind": "discussed",
+   "count": 108,
+   "last": "2026-12-30T19:42:40Z",
+   "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/735"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DecentBusking",
+   "kind": "integrated",
+   "count": 78,
+   "last": "2026-12-30T01:54:07Z",
+   "url": "https://github.com/TheJollyLaMa/DecentBusking/pull/734"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DecentBusking",
+   "kind": "tagged",
+   "count": 5,
+   "last": "2026-12-30T19:52:05Z",
+   "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/735"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DecentCalendar",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/TheJollyLaMa/DecentCalendar/commits?author=TheJollyLaMa"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DecentCalendar",
+   "kind": "discussed",
+   "count": 47,
+   "last": "2026-11-05T13:04:21Z",
+   "url": "https://github.com/TheJollyLaMa/DecentCalendar/issues/34#issuecomment-6658707467"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DecentCalendar",
+   "kind": "integrated",
+   "count": 8,
+   "last": "2026-11-12T17:05:33Z",
+   "url": "https://github.com/TheJollyLaMa/DecentCalendar/pull/39"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DecentCalendar",
+   "kind": "tagged",
+   "count": 14,
+   "last": "2026-11-03T15:36:35Z",
+   "url": "https://github.com/TheJollyLaMa/DecentCalendar/pull/20"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DecentCanopy",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/TheJollyLaMa/DecentCanopy/commits?author=TheJollyLaMa"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DecentCanopy",
+   "kind": "discussed",
+   "count": 86,
+   "last": "2026-12-30T13:26:43Z",
+   "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/229"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DecentCanopy",
+   "kind": "integrated",
+   "count": 64,
+   "last": "2026-12-30T01:56:29Z",
+   "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/225"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DecentCanopy",
+   "kind": "tagged",
+   "count": 9,
+   "last": "2026-12-30T18:19:12Z",
+   "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/233"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DecentEscrow",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/TheJollyLaMa/DecentEscrow/commits?author=TheJollyLaMa"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DecentEscrow",
+   "kind": "discussed",
+   "count": 1,
+   "last": "2026-10-23T06:14:10Z",
+   "url": "https://github.com/TheJollyLaMa/DecentEscrow/issues/1"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DecentEscrow",
+   "kind": "integrated",
+   "count": 4,
+   "last": "2026-11-28T17:09:32Z",
+   "url": "https://github.com/TheJollyLaMa/DecentEscrow/pull/5"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DecentHead",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/TheJollyLaMa/DecentHead/commits?author=TheJollyLaMa"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DecentHead",
+   "kind": "discussed",
+   "count": 11,
+   "last": "2026-12-15T22:25:23Z",
+   "url": "https://github.com/TheJollyLaMa/DecentHead/issues/40#issuecomment-7751874450"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DecentHead",
+   "kind": "integrated",
+   "count": 15,
+   "last": "2026-11-28T16:26:18Z",
+   "url": "https://github.com/TheJollyLaMa/DecentHead/pull/38"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DecentInvoice",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/TheJollyLaMa/DecentInvoice/commits?author=TheJollyLaMa"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DecentInvoice",
+   "kind": "discussed",
+   "count": 1,
+   "last": "2026-10-23T06:14:11Z",
+   "url": "https://github.com/TheJollyLaMa/DecentInvoice/issues/1"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DecentInvoice",
+   "kind": "integrated",
+   "count": 2,
+   "last": "2026-11-12T17:05:39Z",
+   "url": "https://github.com/TheJollyLaMa/DecentInvoice/pull/3"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DecentMarket",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/TheJollyLaMa/DecentMarket/commits?author=TheJollyLaMa"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DecentMarket",
+   "kind": "discussed",
+   "count": 34,
+   "last": "2026-12-13T13:17:17Z",
+   "url": "https://github.com/TheJollyLaMa/DecentMarket/issues/102#issuecomment-7672988886"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DecentMarket",
+   "kind": "integrated",
+   "count": 52,
+   "last": "2026-12-29T19:54:35Z",
+   "url": "https://github.com/TheJollyLaMa/DecentMarket/pull/112"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DecentMarket",
+   "kind": "tagged",
+   "count": 2,
+   "last": "2026-11-03T15:35:49Z",
+   "url": "https://github.com/TheJollyLaMa/DecentMarket/pull/42"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DecentPilgrimages",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/TheJollyLaMa/DecentPilgrimages/commits?author=TheJollyLaMa"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DecentPilgrimages",
+   "kind": "discussed",
+   "count": 20,
+   "last": "2026-11-05T13:12:32Z",
+   "url": "https://github.com/TheJollyLaMa/DecentPilgrimages/issues/8#issuecomment-6658875794"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DecentPilgrimages",
+   "kind": "integrated",
+   "count": 4,
+   "last": "2026-12-30T01:15:39Z",
+   "url": "https://github.com/TheJollyLaMa/DecentPilgrimages/pull/11"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DecentSubscriptions",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/TheJollyLaMa/DecentSubscriptions/commits?author=TheJollyLaMa"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DecentSubscriptions",
+   "kind": "discussed",
+   "count": 1,
+   "last": "2026-10-23T06:14:06Z",
+   "url": "https://github.com/TheJollyLaMa/DecentSubscriptions/issues/2"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DecentSubscriptions",
+   "kind": "integrated",
+   "count": 4,
+   "last": "2026-11-28T17:09:37Z",
+   "url": "https://github.com/TheJollyLaMa/DecentSubscriptions/pull/6"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DecentVoyager",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/TheJollyLaMa/DecentVoyager/commits?author=TheJollyLaMa"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DecentVoyager",
+   "kind": "discussed",
+   "count": 24,
+   "last": "2026-12-13T11:51:46Z",
+   "url": "https://github.com/TheJollyLaMa/DecentVoyager/pull/45#issuecomment-7671681583"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DecentVoyager",
+   "kind": "integrated",
+   "count": 42,
+   "last": "2026-12-30T01:15:28Z",
+   "url": "https://github.com/TheJollyLaMa/DecentVoyager/pull/46"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DLang",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/TheJollyLaMa/DLang/commits?author=TheJollyLaMa"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DLang",
+   "kind": "discussed",
+   "count": 44,
+   "last": "2026-11-28T08:47:21Z",
+   "url": "https://github.com/TheJollyLaMa/DLang/issues/9#issuecomment-7236811876"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DLang",
+   "kind": "integrated",
+   "count": 10,
+   "last": "2026-12-11T23:16:41Z",
+   "url": "https://github.com/TheJollyLaMa/DLang/pull/17"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/DLang",
+   "kind": "tagged",
+   "count": 3,
+   "last": "2026-11-13T12:46:48Z",
+   "url": "https://github.com/TheJollyLaMa/DLang/issues/1#issuecomment-6853361660"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/GreenTeaHut_01",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/TheJollyLaMa/GreenTeaHut_01/commits?author=TheJollyLaMa"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/GreenTeaHut_01",
+   "kind": "discussed",
+   "count": 1,
+   "last": "2026-10-23T06:14:00Z",
+   "url": "https://github.com/TheJollyLaMa/GreenTeaHut_01/issues/45"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/GreenTeaHut_01",
+   "kind": "integrated",
+   "count": 8,
+   "last": "2026-12-30T01:15:36Z",
+   "url": "https://github.com/TheJollyLaMa/GreenTeaHut_01/pull/48"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/GreenTeaHut_01",
+   "kind": "tagged",
+   "count": 2,
+   "last": "2026-11-03T15:35:07Z",
+   "url": "https://github.com/TheJollyLaMa/GreenTeaHut_01/pull/6"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/jolly-sim-siddhi",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/TheJollyLaMa/jolly-sim-siddhi/commits?author=TheJollyLaMa"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/jolly-sim-siddhi",
+   "kind": "discussed",
+   "count": 3,
+   "last": "2026-11-03T11:32:53Z",
+   "url": "https://github.com/TheJollyLaMa/jolly-sim-siddhi/issues/3#issuecomment-6602701445"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/JollySandbox",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/TheJollyLaMa/JollySandbox/commits?author=TheJollyLaMa"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/JollySandbox",
+   "kind": "discussed",
+   "count": 1,
+   "last": "2026-11-09T00:32:31Z",
+   "url": "https://github.com/TheJollyLaMa/JollySandbox/pull/1"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/JollySandbox",
+   "kind": "integrated",
+   "count": 1,
+   "last": "2026-11-12T17:06:03Z",
+   "url": "https://github.com/TheJollyLaMa/JollySandbox/pull/2"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/TheGreenTeaParty",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/TheJollyLaMa/TheGreenTeaParty/commits?author=TheJollyLaMa"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/TheGreenTeaParty",
+   "kind": "discussed",
+   "count": 3,
+   "last": "2026-10-23T06:13:58Z",
+   "url": "https://github.com/TheJollyLaMa/TheGreenTeaParty/issues/47"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/TheGreenTeaParty",
+   "kind": "integrated",
+   "count": 2,
+   "last": "2026-11-12T17:06:08Z",
+   "url": "https://github.com/TheJollyLaMa/TheGreenTeaParty/pull/48"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/TheGreenTeaParty",
+   "kind": "tagged",
+   "count": 2,
+   "last": "2026-09-10T23:22:55Z",
+   "url": "https://github.com/TheJollyLaMa/TheGreenTeaParty/pull/45"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/UmbrellaAcademy",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/TheJollyLaMa/UmbrellaAcademy/commits?author=TheJollyLaMa"
+  },
+  {
+   "person": "TheJollyLaMa",
+   "repository": "TheJollyLaMa/UmbrellaAcademy",
+   "kind": "discussed",
+   "count": 2,
+   "last": "2026-11-09T00:32:31Z",
+   "url": "https://github.com/TheJollyLaMa/UmbrellaAcademy/pull/2"
+  },
+  {
+   "person": "tylerdmace",
+   "repository": "cadCAD-org/cadCAD",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/cadCAD-org/cadCAD/commits?author=tylerdmace"
+  },
+  {
+   "person": "ub3dqy",
+   "repository": "TheJollyLaMa/DecentBusking",
+   "kind": "discussed",
+   "count": 1,
+   "last": "2026-12-12T19:42:02Z",
+   "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/426#issuecomment-7658548804"
+  },
+  {
+   "person": "withinthevacuum",
+   "contract": "0x8ecca903e2a6daa8ccbb933700e4f2c58c44a4b5",
+   "kind": "payroll",
+   "state": "registered",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/TheJollyLaMa/DecentCanopy/blob/main/contributor-accounts.json"
+  },
+  {
+   "person": "withinthevacuum",
+   "repository": "TheJollyLaMa/DecentBusking",
+   "kind": "tagged",
+   "count": 7,
+   "last": "2026-12-30T19:52:05Z",
+   "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/735"
+  },
+  {
+   "person": "withinthevacuum",
+   "repository": "TheJollyLaMa/DecentHead",
+   "kind": "tagged",
+   "count": 1,
+   "last": "2026-12-15T20:20:48Z",
+   "url": "https://github.com/TheJollyLaMa/DecentHead/issues/41"
+  },
+  {
+   "person": "withinthevacuum",
+   "repository": "withinthevacuum/w8w-mandala-algorithm",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/withinthevacuum/w8w-mandala-algorithm/commits?author=withinthevacuum"
+  },
+  {
+   "person": "YUSTRA-hub",
+   "repository": "TheJollyLaMa/DecentCanopy",
+   "kind": "discussed",
+   "count": 1,
+   "last": "2026-12-30T13:37:29Z",
+   "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/231"
+  },
+  {
+   "person": "zcstarr",
+   "repository": "cadCAD-org/cadCAD",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/cadCAD-org/cadCAD/commits?author=zcstarr"
+  },
+  {
+   "person": "zixuanzh",
+   "repository": "cadCAD-org/cadCAD",
+   "kind": "collaborator",
+   "count": 1,
+   "last": "",
+   "url": "https://github.com/cadCAD-org/cadCAD/commits?author=zixuanzh"
+  }
+ ],
+ "repositories": [
+  {
+   "repository": "A-Decent-Agency/a-decent-agency.github.io",
+   "state": "available",
+   "counts": {
+    "open": 19,
+    "building": 0,
+    "merged": 35,
+    "closed": 1
+   },
+   "open": [
+    {
+     "number": 38,
+     "title": "ENS directory: every Agency app name points to its latest Supporter token",
+     "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/issues/38",
+     "updatedAt": "2026-12-11T21:05:28Z",
+     "createdAt": "2026-12-11T00:31:52Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [
+      "enhancement"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 50,
+     "title": "Tracker: ENS as the Agency identity, directory and payment layer",
+     "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/issues/50",
+     "updatedAt": "2026-12-11T00:33:51Z",
+     "createdAt": "2026-12-11T00:32:11Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [
+      "enhancement"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 42,
+     "title": "Gift newcomers a free decentagency.eth subname, not only a paid .eth",
+     "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/issues/42",
+     "updatedAt": "2026-12-11T00:33:43Z",
+     "createdAt": "2026-12-11T00:31:59Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [
+      "enhancement"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 41,
+     "title": "Supporter perk: token holders can claim a free subname under the app they back",
+     "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/issues/41",
+     "updatedAt": "2026-12-11T00:33:42Z",
+     "createdAt": "2026-12-11T00:31:58Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [
+      "enhancement"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 49,
+     "title": "Planning Office: live map of the decentagency.eth name tree",
+     "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/issues/49",
+     "updatedAt": "2026-12-11T00:32:10Z",
+     "createdAt": "2026-12-11T00:32:10Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [
+      "enhancement"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 48,
+     "title": "DecentCity / Voyager: ENS names as addresses in the shared city",
+     "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/issues/48",
+     "updatedAt": "2026-12-11T00:32:08Z",
+     "createdAt": "2026-12-11T00:32:08Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [
+      "enhancement"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    }
+   ],
+   "building": [],
+   "merged": [
+    {
+     "number": 55,
+     "title": "Decent City: buy multiple Supporter editions",
+     "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/pull/55",
+     "updatedAt": "2026-12-30T20:07:18Z",
+     "createdAt": "2026-12-30T20:06:31Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-30T20:07:18Z",
+     "closedAt": "2026-12-30T20:07:18Z",
+     "draft": false
+    },
+    {
+     "number": 54,
+     "title": "Decent City: keep price signs clear of name tags",
+     "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/pull/54",
+     "updatedAt": "2026-12-30T19:42:19Z",
+     "createdAt": "2026-12-30T19:41:49Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-30T19:42:18Z",
+     "closedAt": "2026-12-30T19:42:19Z",
+     "draft": false
+    },
+    {
+     "number": 53,
+     "title": "Decent City: shareable world links and live creator Supporter stands",
+     "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/pull/53",
+     "updatedAt": "2026-12-30T19:38:00Z",
+     "createdAt": "2026-12-30T19:37:27Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-30T19:38:00Z",
+     "closedAt": "2026-12-30T19:38:00Z",
+     "draft": false
+    },
+    {
+     "number": 52,
+     "title": "Decent City: step inside islands, Esc back out, gentle zoom",
+     "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/pull/52",
+     "updatedAt": "2026-12-30T04:05:43Z",
+     "createdAt": "2026-12-30T04:04:49Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-30T04:05:43Z",
+     "closedAt": "2026-12-30T04:05:43Z",
+     "draft": false
+    },
+    {
+     "number": 51,
+     "title": "Decent City: opt-in creator neighborhoods layer with free roam",
+     "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/pull/51",
+     "updatedAt": "2026-12-30T03:37:09Z",
+     "createdAt": "2026-12-30T03:36:12Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-30T03:37:09Z",
+     "closedAt": "2026-12-30T03:37:09Z",
+     "draft": false
+    },
+    {
+     "number": 36,
+     "title": "Polish the city with approved ENS murals and project records",
+     "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/pull/36",
+     "updatedAt": "2026-12-07T10:48:44Z",
+     "createdAt": "2026-12-07T10:42:36Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-07T10:43:19Z",
+     "closedAt": "2026-12-07T10:43:19Z",
+     "draft": false
+    }
+   ],
+   "closed": [
+    {
+     "number": 8,
+     "title": "Planning office: artful project campuses and version-backed site plans",
+     "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/issues/8",
+     "updatedAt": "2026-10-25T16:28:46Z",
+     "createdAt": "2026-10-25T16:05:54Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "2026-10-25T16:28:46Z",
+     "draft": false
+    }
+   ]
+  },
+  {
+   "repository": "A-Decent-Agency/DBuskRadio",
+   "state": "available",
+   "counts": {
+    "open": 0,
+    "building": 0,
+    "merged": 7,
+    "closed": 1
+   },
+   "open": [],
+   "building": [],
+   "merged": [
+    {
+     "number": 10,
+     "title": "Bring full-song and gong continuity to DBusk widgets",
+     "url": "https://github.com/A-Decent-Agency/DBuskRadio/pull/10",
+     "updatedAt": "2026-12-13T11:51:46Z",
+     "createdAt": "2026-12-13T11:27:10Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-13T11:29:59Z",
+     "closedAt": "2026-12-13T11:29:59Z",
+     "draft": false
+    },
+    {
+     "number": 9,
+     "title": "Add friendly website link preview images",
+     "url": "https://github.com/A-Decent-Agency/DBuskRadio/pull/9",
+     "updatedAt": "2026-12-07T10:17:45Z",
+     "createdAt": "2026-11-12T17:04:13Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-12T17:13:16Z",
+     "closedAt": "2026-11-12T17:13:16Z",
+     "draft": false
+    },
+    {
+     "number": 7,
+     "title": "Freeze seamless radio handoffs for 100 supporter editions",
+     "url": "https://github.com/A-Decent-Agency/DBuskRadio/pull/7",
+     "updatedAt": "2026-11-03T15:31:13Z",
+     "createdAt": "2026-10-24T19:22:56Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-10-24T19:24:06Z",
+     "closedAt": "2026-10-24T19:24:06Z",
+     "draft": false
+    },
+    {
+     "number": 5,
+     "title": "Polish radio product front and keep Agency control ENS-only",
+     "url": "https://github.com/A-Decent-Agency/DBuskRadio/pull/5",
+     "updatedAt": "2026-11-03T15:31:09Z",
+     "createdAt": "2026-10-24T12:47:21Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-10-24T12:48:43Z",
+     "closedAt": "2026-10-24T12:48:43Z",
+     "draft": false
+    },
+    {
+     "number": 3,
+     "title": "Align clone instructions and gates with the verified rollout",
+     "url": "https://github.com/A-Decent-Agency/DBuskRadio/pull/3",
+     "updatedAt": "2026-11-03T15:31:03Z",
+     "createdAt": "2026-10-24T11:45:44Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-10-24T11:51:11Z",
+     "closedAt": "2026-10-24T11:51:11Z",
+     "draft": false
+    },
+    {
+     "number": 2,
+     "title": "Validate actual media range payloads before release",
+     "url": "https://github.com/A-Decent-Agency/DBuskRadio/pull/2",
+     "updatedAt": "2026-11-03T15:31:16Z",
+     "createdAt": "2026-10-24T11:36:43Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-10-24T11:38:27Z",
+     "closedAt": "2026-10-24T11:38:27Z",
+     "draft": false
+    }
+   ],
+   "closed": [
+    {
+     "number": 8,
+     "title": "Mint Supporter DNFT for v0.2.0",
+     "url": "https://github.com/A-Decent-Agency/DBuskRadio/issues/8",
+     "updatedAt": "2026-10-24T20:00:31Z",
+     "createdAt": "2026-10-24T19:25:22Z",
+     "by": "github-actions[bot]",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "2026-10-24T20:00:31Z",
+     "draft": false
+    }
+   ]
+  },
+  {
+   "repository": "A-Decent-Agency/DecentJukebox",
+   "state": "available",
+   "counts": {
+    "open": 2,
+    "building": 1,
+    "merged": 5,
+    "closed": 1
+   },
+   "open": [
+    {
+     "number": 1,
+     "title": "📜⚸ 🎰 🎶 Juke the Squid 🦑",
+     "url": "https://github.com/A-Decent-Agency/DecentJukebox/issues/1",
+     "updatedAt": "2026-10-27T16:00:58Z",
+     "createdAt": "2025-04-11T18:26:46Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [
+      "enhancement"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 2,
+     "title": "Revamp the AddAlbum modal!",
+     "url": "https://github.com/A-Decent-Agency/DecentJukebox/issues/2",
+     "updatedAt": "2026-10-27T16:00:55Z",
+     "createdAt": "2025-04-11T18:47:01Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [
+      "enhancement"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    }
+   ],
+   "building": [
+    {
+     "number": 3,
+     "title": "Add ART contributor payroll flow",
+     "url": "https://github.com/A-Decent-Agency/DecentJukebox/pull/3",
+     "updatedAt": "2026-09-16T14:53:59Z",
+     "createdAt": "2026-09-16T14:53:59Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    }
+   ],
+   "merged": [
+    {
+     "number": 10,
+     "title": "Add friendly website link preview images",
+     "url": "https://github.com/A-Decent-Agency/DecentJukebox/pull/10",
+     "updatedAt": "2026-12-07T10:17:47Z",
+     "createdAt": "2026-11-12T17:04:13Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-12T17:13:21Z",
+     "closedAt": "2026-11-12T17:13:21Z",
+     "draft": false
+    },
+    {
+     "number": 8,
+     "title": "Freeze current playlist playback fixes for 100 supporter editions",
+     "url": "https://github.com/A-Decent-Agency/DecentJukebox/pull/8",
+     "updatedAt": "2026-11-03T15:35:04Z",
+     "createdAt": "2026-10-24T19:22:53Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-10-24T19:24:06Z",
+     "closedAt": "2026-10-24T19:24:06Z",
+     "draft": false
+    },
+    {
+     "number": 7,
+     "title": "Keep supporter minting personal and Agency authority ENS-only",
+     "url": "https://github.com/A-Decent-Agency/DecentJukebox/pull/7",
+     "updatedAt": "2026-11-03T15:34:50Z",
+     "createdAt": "2026-10-24T12:47:21Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-10-24T12:48:43Z",
+     "closedAt": "2026-10-24T12:48:44Z",
+     "draft": false
+    },
+    {
+     "number": 5,
+     "title": "Add key-free unsigned DJuke deployment planning",
+     "url": "https://github.com/A-Decent-Agency/DecentJukebox/pull/5",
+     "updatedAt": "2026-11-03T15:34:54Z",
+     "createdAt": "2026-10-24T11:38:23Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-10-24T11:51:11Z",
+     "closedAt": "2026-10-24T11:51:11Z",
+     "draft": false
+    },
+    {
+     "number": 4,
+     "title": "Deliver cloneable DJuke widget with pinned USDC checkout source",
+     "url": "https://github.com/A-Decent-Agency/DecentJukebox/pull/4",
+     "updatedAt": "2026-11-03T15:34:57Z",
+     "createdAt": "2026-10-24T10:21:05Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-10-24T11:26:55Z",
+     "closedAt": "2026-10-24T11:26:55Z",
+     "draft": false
+    }
+   ],
+   "closed": [
+    {
+     "number": 9,
+     "title": "Mint Supporter DNFT for v0.2.0",
+     "url": "https://github.com/A-Decent-Agency/DecentJukebox/issues/9",
+     "updatedAt": "2026-10-24T20:00:17Z",
+     "createdAt": "2026-10-24T19:25:28Z",
+     "by": "github-actions[bot]",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "2026-10-24T20:00:17Z",
+     "draft": false
+    }
+   ]
+  },
+  {
+   "repository": "A-Decent-Agency/DHearse",
+   "state": "available",
+   "counts": {
+    "open": 1,
+    "building": 0,
+    "merged": 1,
+    "closed": 1
+   },
+   "open": [
+    {
+     "number": 4,
+     "title": "Validate a deployed DHearse worker and genuine second host",
+     "url": "https://github.com/A-Decent-Agency/DHearse/issues/4",
+     "updatedAt": "2026-11-17T18:04:37Z",
+     "createdAt": "2026-11-17T18:04:37Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    }
+   ],
+   "building": [],
+   "merged": [
+    {
+     "number": 1,
+     "title": "Prepare DHearse prototype version release, Pages and ENS profile",
+     "url": "https://github.com/A-Decent-Agency/DHearse/pull/1",
+     "updatedAt": "2026-12-07T10:17:50Z",
+     "createdAt": "2026-11-17T16:51:43Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-17T17:08:09Z",
+     "closedAt": "2026-11-17T17:08:09Z",
+     "draft": false
+    }
+   ],
+   "closed": [
+    {
+     "number": 3,
+     "title": "Mint Supporter DNFT for v0.1.1",
+     "url": "https://github.com/A-Decent-Agency/DHearse/issues/3",
+     "updatedAt": "2026-11-17T17:57:06Z",
+     "createdAt": "2026-11-17T17:24:03Z",
+     "by": "github-actions[bot]",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "2026-11-17T17:57:06Z",
+     "draft": false
+    }
+   ]
+  },
+  {
+   "repository": "A-Decent-Agency/DMTv",
+   "state": "available",
+   "counts": {
+    "open": 0,
+    "building": 0,
+    "merged": 0,
+    "closed": 1
+   },
+   "open": [],
+   "building": [],
+   "merged": [],
+   "closed": [
+    {
+     "number": 1,
+     "title": "Mint Supporter DNFT for v0.1.0",
+     "url": "https://github.com/A-Decent-Agency/DMTv/issues/1",
+     "updatedAt": "2026-11-30T00:14:19Z",
+     "createdAt": "2026-11-30T00:01:55Z",
+     "by": "github-actions[bot]",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "2026-11-30T00:14:19Z",
+     "draft": false
+    }
+   ]
+  },
+  {
+   "repository": "A-Decent-Agency/DVert",
+   "state": "available",
+   "counts": {
+    "open": 0,
+    "building": 0,
+    "merged": 6,
+    "closed": 1
+   },
+   "open": [],
+   "building": [],
+   "merged": [
+    {
+     "number": 9,
+     "title": "Add friendly website link preview images",
+     "url": "https://github.com/A-Decent-Agency/DVert/pull/9",
+     "updatedAt": "2026-12-07T10:17:53Z",
+     "createdAt": "2026-11-12T17:04:13Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-12T17:13:53Z",
+     "closedAt": "2026-11-12T17:13:53Z",
+     "draft": false
+    },
+    {
+     "number": 7,
+     "title": "Remove stale draft label before first supporter mint",
+     "url": "https://github.com/A-Decent-Agency/DVert/pull/7",
+     "updatedAt": "2026-11-03T15:31:35Z",
+     "createdAt": "2026-10-24T19:29:24Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-10-24T19:31:21Z",
+     "closedAt": "2026-10-24T19:31:21Z",
+     "draft": false
+    },
+    {
+     "number": 5,
+     "title": "Prepare current DVert snapshot for 100 supporter editions",
+     "url": "https://github.com/A-Decent-Agency/DVert/pull/5",
+     "updatedAt": "2026-11-03T15:31:31Z",
+     "createdAt": "2026-10-24T19:22:57Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-10-24T19:24:05Z",
+     "closedAt": "2026-10-24T19:24:06Z",
+     "draft": false
+    },
+    {
+     "number": 4,
+     "title": "Separate personal supporter minting from Agency ENS control",
+     "url": "https://github.com/A-Decent-Agency/DVert/pull/4",
+     "updatedAt": "2026-11-03T15:31:20Z",
+     "createdAt": "2026-10-24T12:47:21Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-10-24T12:48:44Z",
+     "closedAt": "2026-10-24T12:48:44Z",
+     "draft": false
+    },
+    {
+     "number": 2,
+     "title": "Add key-free independent DVert deployment plans",
+     "url": "https://github.com/A-Decent-Agency/DVert/pull/2",
+     "updatedAt": "2026-11-03T15:31:28Z",
+     "createdAt": "2026-10-24T11:48:45Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-10-24T11:51:11Z",
+     "closedAt": "2026-10-24T11:51:11Z",
+     "draft": false
+    },
+    {
+     "number": 1,
+     "title": "Add cloneable DVert advertising widget and unsigned release inputs",
+     "url": "https://github.com/A-Decent-Agency/DVert/pull/1",
+     "updatedAt": "2026-11-03T15:31:24Z",
+     "createdAt": "2026-10-24T10:24:45Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-10-24T11:26:58Z",
+     "closedAt": "2026-10-24T11:26:58Z",
+     "draft": false
+    }
+   ],
+   "closed": [
+    {
+     "number": 8,
+     "title": "Mint Supporter DNFT for v0.2.1",
+     "url": "https://github.com/A-Decent-Agency/DVert/issues/8",
+     "updatedAt": "2026-10-24T20:00:24Z",
+     "createdAt": "2026-10-24T19:32:19Z",
+     "by": "github-actions[bot]",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "2026-10-24T20:00:24Z",
+     "draft": false
+    }
+   ]
+  },
+  {
+   "repository": "bertux/good-names",
+   "state": "available",
+   "counts": {
+    "open": 1,
+    "building": 1,
+    "merged": 0,
+    "closed": 0
+   },
+   "open": [
+    {
+     "number": 1,
+     "title": "Test on Fuji testnet",
+     "url": "https://github.com/bertux/good-names/issues/1",
+     "updatedAt": "2026-12-30T13:17:07Z",
+     "createdAt": "2026-12-28T22:22:05Z",
+     "by": "bertux",
+     "assignees": [
+      "bertux"
+     ],
+     "labels": [
+      "enhancement"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    }
+   ],
+   "building": [
+    {
+     "number": 2,
+     "title": "Test on Fuji testnet",
+     "url": "https://github.com/bertux/good-names/pull/2",
+     "updatedAt": "2026-12-30T16:09:11Z",
+     "createdAt": "2026-12-30T13:15:25Z",
+     "by": "bertux",
+     "assignees": [
+      "bertux"
+     ],
+     "labels": [
+      "enhancement"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": true
+    }
+   ],
+   "merged": [],
+   "closed": []
+  },
+  {
+   "repository": "cadCAD-org/cadCAD",
+   "state": "available",
+   "counts": {
+    "open": 0,
+    "building": 0,
+    "merged": 0,
+    "closed": 0
+   },
+   "open": [],
+   "building": [],
+   "merged": [],
+   "closed": []
+  },
+  {
+   "repository": "TheJollyLaMa/AJollyDecentCodeCamp",
+   "state": "available",
+   "counts": {
+    "open": 0,
+    "building": 1,
+    "merged": 0,
+    "closed": 0
+   },
+   "open": [],
+   "building": [
+    {
+     "number": 1,
+     "title": "Add prepared 12-week dapp course",
+     "url": "https://github.com/TheJollyLaMa/AJollyDecentCodeCamp/pull/1",
+     "updatedAt": "2026-11-09T00:32:31Z",
+     "createdAt": "2026-11-09T00:32:31Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": true
+    }
+   ],
+   "merged": [],
+   "closed": []
+  },
+  {
+   "repository": "TheJollyLaMa/Arduino_Smarthome",
+   "state": "available",
+   "counts": {
+    "open": 0,
+    "building": 0,
+    "merged": 1,
+    "closed": 0
+   },
+   "open": [],
+   "building": [],
+   "merged": [
+    {
+     "number": 2,
+     "title": "Add friendly website link preview images",
+     "url": "https://github.com/TheJollyLaMa/Arduino_Smarthome/pull/2",
+     "updatedAt": "2026-12-07T10:17:56Z",
+     "createdAt": "2026-11-12T17:04:13Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-12T17:05:24Z",
+     "closedAt": "2026-11-12T17:05:24Z",
+     "draft": false
+    }
+   ],
+   "closed": []
+  },
+  {
+   "repository": "TheJollyLaMa/ArtFi",
+   "state": "available",
+   "counts": {
+    "open": 3,
+    "building": 1,
+    "merged": 32,
+    "closed": 20
+   },
+   "open": [
+    {
+     "number": 62,
+     "title": "DecentSettlementsRouter: independent identity, public ledger and custody/migration makeover",
+     "url": "https://github.com/TheJollyLaMa/ArtFi/issues/62",
+     "updatedAt": "2026-10-31T11:01:49Z",
+     "createdAt": "2026-10-31T11:01:49Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 61,
+     "title": "Adopt standard Supporter DNFT release workflows",
+     "url": "https://github.com/TheJollyLaMa/ArtFi/issues/61",
+     "updatedAt": "2026-10-23T06:14:01Z",
+     "createdAt": "2026-10-23T06:14:01Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 58,
+     "title": "Make ArtFi public-ready: onboarding, Canopy publishing, and node rewards",
+     "url": "https://github.com/TheJollyLaMa/ArtFi/issues/58",
+     "updatedAt": "2026-09-27T12:19:56Z",
+     "createdAt": "2026-09-27T12:19:56Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [
+      "enhancement",
+      "bounty: 100 ART"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    }
+   ],
+   "building": [
+    {
+     "number": 65,
+     "title": "Bridge shared Ommm reward pools into settlement funds",
+     "url": "https://github.com/TheJollyLaMa/ArtFi/pull/65",
+     "updatedAt": "2026-11-28T19:20:34Z",
+     "createdAt": "2026-11-28T07:23:02Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": true
+    }
+   ],
+   "merged": [
+    {
+     "number": 67,
+     "title": "Import contributors registered in any Decent payroll repo",
+     "url": "https://github.com/TheJollyLaMa/ArtFi/pull/67",
+     "updatedAt": "2026-12-30T01:19:13Z",
+     "createdAt": "2026-12-30T01:11:58Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-30T01:15:32Z",
+     "closedAt": "2026-12-30T01:15:32Z",
+     "draft": false
+    },
+    {
+     "number": 66,
+     "title": "Add shared RewardNftEscrow sidecar for campaign NFT rewards",
+     "url": "https://github.com/TheJollyLaMa/ArtFi/pull/66",
+     "updatedAt": "2026-11-29T01:38:06Z",
+     "createdAt": "2026-11-29T01:28:56Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-29T01:38:06Z",
+     "closedAt": "2026-11-29T01:38:06Z",
+     "draft": false
+    },
+    {
+     "number": 64,
+     "title": "Add friendly website link preview images",
+     "url": "https://github.com/TheJollyLaMa/ArtFi/pull/64",
+     "updatedAt": "2026-12-07T10:17:58Z",
+     "createdAt": "2026-11-12T17:04:13Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-12T17:05:23Z",
+     "closedAt": "2026-11-12T17:05:24Z",
+     "draft": false
+    },
+    {
+     "number": 63,
+     "title": "Record GrannyLyn wallet-only trial invitation",
+     "url": "https://github.com/TheJollyLaMa/ArtFi/pull/63",
+     "updatedAt": "2026-11-05T16:45:46Z",
+     "createdAt": "2026-11-05T16:44:17Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-05T16:45:44Z",
+     "closedAt": "2026-11-05T16:45:44Z",
+     "draft": false
+    },
+    {
+     "number": 60,
+     "title": "Refresh ENS README branding and About QR",
+     "url": "https://github.com/TheJollyLaMa/ArtFi/pull/60",
+     "updatedAt": "2026-09-27T18:35:43Z",
+     "createdAt": "2026-09-27T18:35:28Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-09-27T18:35:40Z",
+     "closedAt": "2026-09-27T18:35:40Z",
+     "draft": false
+    },
+    {
+     "number": 59,
+     "title": "Node reward router payouts, stray-fund recovery, README refresh",
+     "url": "https://github.com/TheJollyLaMa/ArtFi/pull/59",
+     "updatedAt": "2026-09-27T14:42:03Z",
+     "createdAt": "2026-09-27T14:41:48Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-09-27T14:42:01Z",
+     "closedAt": "2026-09-27T14:42:01Z",
+     "draft": false
+    }
+   ],
+   "closed": [
+    {
+     "number": 55,
+     "title": "Recover bignuten-repo-dev allocations from the v1 settlement router",
+     "url": "https://github.com/TheJollyLaMa/ArtFi/issues/55",
+     "updatedAt": "2026-09-27T07:58:38Z",
+     "createdAt": "2026-09-27T07:53:35Z",
+     "by": "TheJollyLaMa",
+     "assignees": [
+      "TheJollyLaMa"
+     ],
+     "labels": [
+      "enhancement",
+      "bounty: 0.5 USDC",
+      "bounty: 210 ART"
+     ],
+     "mergedAt": "",
+     "closedAt": "2026-09-27T07:58:28Z",
+     "draft": false
+    },
+    {
+     "number": 52,
+     "title": "Reversion ArtFiSettlementRouter to v2 with audit fixes",
+     "url": "https://github.com/TheJollyLaMa/ArtFi/issues/52",
+     "updatedAt": "2026-09-27T07:58:37Z",
+     "createdAt": "2026-09-27T05:46:59Z",
+     "by": "TheJollyLaMa",
+     "assignees": [
+      "TheJollyLaMa"
+     ],
+     "labels": [
+      "enhancement",
+      "bounty: 0.5 USDC",
+      "bounty: 300 ART"
+     ],
+     "mergedAt": "",
+     "closedAt": "2026-09-27T07:58:28Z",
+     "draft": false
+    },
+    {
+     "number": 53,
+     "title": "recover usdc and bnut",
+     "url": "https://github.com/TheJollyLaMa/ArtFi/issues/53",
+     "updatedAt": "2026-09-27T07:27:02Z",
+     "createdAt": "2026-09-27T07:20:27Z",
+     "by": "TheJollyLaMa",
+     "assignees": [
+      "TheJollyLaMa"
+     ],
+     "labels": [
+      "bounty: 0.5 USDC",
+      "bounty: 1000 BNUT"
+     ],
+     "mergedAt": "",
+     "closedAt": "2026-09-27T07:27:02Z",
+     "draft": false
+    }
+   ]
+  },
+  {
+   "repository": "TheJollyLaMa/BabelBet",
+   "state": "available",
+   "counts": {
+    "open": 4,
+    "building": 1,
+    "merged": 0,
+    "closed": 0
+   },
+   "open": [
+    {
+     "number": 4,
+     "title": "Preparation overseer: validate offline boundary and record future build gates",
+     "url": "https://github.com/TheJollyLaMa/BabelBet/issues/4",
+     "updatedAt": "2026-11-01T19:27:12Z",
+     "createdAt": "2026-11-01T17:03:12Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 3,
+     "title": "Preparation: gated autopayroll and newcomer contribution/provider etiquette",
+     "url": "https://github.com/TheJollyLaMa/BabelBet/issues/3",
+     "updatedAt": "2026-11-01T19:27:12Z",
+     "createdAt": "2026-11-01T17:03:08Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 2,
+     "title": "Preparation: update shared Decent experience without building the game",
+     "url": "https://github.com/TheJollyLaMa/BabelBet/issues/2",
+     "updatedAt": "2026-11-01T19:27:12Z",
+     "createdAt": "2026-11-01T17:03:06Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 1,
+     "title": "Adopt standard Supporter DNFT release workflows",
+     "url": "https://github.com/TheJollyLaMa/BabelBet/issues/1",
+     "updatedAt": "2026-10-23T06:14:17Z",
+     "createdAt": "2026-10-23T06:14:17Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    }
+   ],
+   "building": [
+    {
+     "number": 5,
+     "title": "Prepare BabelBet with the Decent experience and gated payroll",
+     "url": "https://github.com/TheJollyLaMa/BabelBet/pull/5",
+     "updatedAt": "2026-11-09T00:32:32Z",
+     "createdAt": "2026-11-01T19:13:18Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": true
+    }
+   ],
+   "merged": [],
+   "closed": []
+  },
+  {
+   "repository": "TheJollyLaMa/BigNuten_Vanilla",
+   "state": "available",
+   "counts": {
+    "open": 9,
+    "building": 0,
+    "merged": 40,
+    "closed": 20
+   },
+   "open": [
+    {
+     "number": 439,
+     "title": "Investigate a direct-YouTube fallback when research captions are unavailable",
+     "url": "https://github.com/TheJollyLaMa/BigNuten_Vanilla/issues/439",
+     "updatedAt": "2026-11-13T17:48:22Z",
+     "createdAt": "2026-11-13T17:37:12Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 438,
+     "title": "Add an evidence-aware DIY gut health observation checklist",
+     "url": "https://github.com/TheJollyLaMa/BigNuten_Vanilla/issues/438",
+     "updatedAt": "2026-11-13T17:34:36Z",
+     "createdAt": "2026-11-13T17:34:36Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 437,
+     "title": "Track amino acid profiles from foods, protein powders and supplements",
+     "url": "https://github.com/TheJollyLaMa/BigNuten_Vanilla/issues/437",
+     "updatedAt": "2026-11-13T13:40:46Z",
+     "createdAt": "2026-11-13T13:40:46Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [
+      "enhancement",
+      "ux"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 430,
+     "title": "Group whole-food ingredients into reusable named meals",
+     "url": "https://github.com/TheJollyLaMa/BigNuten_Vanilla/issues/430",
+     "updatedAt": "2026-11-12T18:22:09Z",
+     "createdAt": "2026-11-08T13:18:39Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [
+      "enhancement",
+      "ux"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 434,
+     "title": "Add evidence-aware nutrient balance and intake-ratio panel",
+     "url": "https://github.com/TheJollyLaMa/BigNuten_Vanilla/issues/434",
+     "updatedAt": "2026-11-12T18:22:03Z",
+     "createdAt": "2026-11-12T18:22:03Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [
+      "enhancement",
+      "ux"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 432,
+     "title": "Add daily horse-stance, squat and wall-sit tracking to root chakra",
+     "url": "https://github.com/TheJollyLaMa/BigNuten_Vanilla/issues/432",
+     "updatedAt": "2026-11-12T12:52:09Z",
+     "createdAt": "2026-11-12T12:52:09Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [
+      "enhancement",
+      "ux"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    }
+   ],
+   "building": [],
+   "merged": [
+    {
+     "number": 440,
+     "title": "Import contributors registered in any Decent payroll repo",
+     "url": "https://github.com/TheJollyLaMa/BigNuten_Vanilla/pull/440",
+     "updatedAt": "2026-12-30T01:29:51Z",
+     "createdAt": "2026-12-30T01:12:01Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-30T01:27:59Z",
+     "closedAt": "2026-12-30T01:27:59Z",
+     "draft": false
+    },
+    {
+     "number": 436,
+     "title": "Add smoothie recipes and gut observation tracking",
+     "url": "https://github.com/TheJollyLaMa/BigNuten_Vanilla/pull/436",
+     "updatedAt": "2026-11-13T13:20:16Z",
+     "createdAt": "2026-11-13T12:39:57Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-13T13:20:14Z",
+     "closedAt": "2026-11-13T13:20:14Z",
+     "draft": false
+    },
+    {
+     "number": 433,
+     "title": "Add friendly website link preview images",
+     "url": "https://github.com/TheJollyLaMa/BigNuten_Vanilla/pull/433",
+     "updatedAt": "2026-12-07T10:18:01Z",
+     "createdAt": "2026-11-12T17:04:13Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-12T17:18:12Z",
+     "closedAt": "2026-11-12T17:18:12Z",
+     "draft": false
+    },
+    {
+     "number": 429,
+     "title": "Refine Ekadasi stories and tracker layout",
+     "url": "https://github.com/TheJollyLaMa/BigNuten_Vanilla/pull/429",
+     "updatedAt": "2026-11-06T21:51:00Z",
+     "createdAt": "2026-11-06T19:26:04Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-06T19:41:21Z",
+     "closedAt": "2026-11-06T19:41:21Z",
+     "draft": false
+    },
+    {
+     "number": 428,
+     "title": "Expose visible Edit and Delete actions on food entries",
+     "url": "https://github.com/TheJollyLaMa/BigNuten_Vanilla/pull/428",
+     "updatedAt": "2026-11-06T02:24:32Z",
+     "createdAt": "2026-11-06T02:18:09Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-06T02:24:29Z",
+     "closedAt": "2026-11-06T02:24:29Z",
+     "draft": false
+    },
+    {
+     "number": 427,
+     "title": "Repair food entries and simplify nutrition logging",
+     "url": "https://github.com/TheJollyLaMa/BigNuten_Vanilla/pull/427",
+     "updatedAt": "2026-11-06T01:47:53Z",
+     "createdAt": "2026-11-06T01:25:52Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-06T01:47:49Z",
+     "closedAt": "2026-11-06T01:47:49Z",
+     "draft": false
+    }
+   ],
+   "closed": [
+    {
+     "number": 435,
+     "title": "Track Super Yogurt intake and fasting context in gut observation periods",
+     "url": "https://github.com/TheJollyLaMa/BigNuten_Vanilla/issues/435",
+     "updatedAt": "2026-11-13T13:29:38Z",
+     "createdAt": "2026-11-12T18:22:03Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [
+      "enhancement",
+      "ux"
+     ],
+     "mergedAt": "",
+     "closedAt": "2026-11-13T13:20:16Z",
+     "draft": false
+    },
+    {
+     "number": 423,
+     "title": "Track micronutrients end-to-end with accurate units and coverage",
+     "url": "https://github.com/TheJollyLaMa/BigNuten_Vanilla/issues/423",
+     "updatedAt": "2026-11-06T00:38:37Z",
+     "createdAt": "2026-11-05T21:21:15Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "2026-11-06T00:37:05Z",
+     "draft": false
+    },
+    {
+     "number": 420,
+     "title": "Follow the White Rabbit: 30-card onboarding and guided first logs",
+     "url": "https://github.com/TheJollyLaMa/BigNuten_Vanilla/issues/420",
+     "updatedAt": "2026-11-05T21:21:17Z",
+     "createdAt": "2026-11-05T09:43:28Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [
+      "enhancement",
+      "ux"
+     ],
+     "mergedAt": "",
+     "closedAt": "2026-11-05T21:21:17Z",
+     "draft": false
+    }
+   ]
+  },
+  {
+   "repository": "TheJollyLaMa/Decent_NDA",
+   "state": "available",
+   "counts": {
+    "open": 1,
+    "building": 0,
+    "merged": 2,
+    "closed": 0
+   },
+   "open": [
+    {
+     "number": 1,
+     "title": "Adopt standard Supporter DNFT release workflows",
+     "url": "https://github.com/TheJollyLaMa/Decent_NDA/issues/1",
+     "updatedAt": "2026-10-27T16:00:00Z",
+     "createdAt": "2026-10-23T06:14:14Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    }
+   ],
+   "building": [],
+   "merged": [
+    {
+     "number": 3,
+     "title": "Add friendly website link preview images",
+     "url": "https://github.com/TheJollyLaMa/Decent_NDA/pull/3",
+     "updatedAt": "2026-12-07T10:18:04Z",
+     "createdAt": "2026-11-12T17:04:29Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-12T17:05:28Z",
+     "closedAt": "2026-11-12T17:05:28Z",
+     "draft": false
+    },
+    {
+     "number": 2,
+     "title": "Add local encrypted agreement packages and verified header controls",
+     "url": "https://github.com/TheJollyLaMa/Decent_NDA/pull/2",
+     "updatedAt": "2026-12-07T10:18:04Z",
+     "createdAt": "2026-11-08T22:45:44Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-08T23:38:08Z",
+     "closedAt": "2026-11-08T23:38:08Z",
+     "draft": false
+    }
+   ],
+   "closed": []
+  },
+  {
+   "repository": "TheJollyLaMa/Decent_UCAN_Play",
+   "state": "available",
+   "counts": {
+    "open": 1,
+    "building": 0,
+    "merged": 3,
+    "closed": 0
+   },
+   "open": [
+    {
+     "number": 2,
+     "title": "Adopt standard Supporter DNFT release workflows",
+     "url": "https://github.com/TheJollyLaMa/Decent_UCAN_Play/issues/2",
+     "updatedAt": "2026-10-27T16:00:03Z",
+     "createdAt": "2026-10-23T06:14:15Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    }
+   ],
+   "building": [],
+   "merged": [
+    {
+     "number": 4,
+     "title": "Add friendly website link preview images",
+     "url": "https://github.com/TheJollyLaMa/Decent_UCAN_Play/pull/4",
+     "updatedAt": "2026-12-07T10:18:08Z",
+     "createdAt": "2026-11-12T17:04:29Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-12T17:05:28Z",
+     "closedAt": "2026-11-12T17:05:28Z",
+     "draft": false
+    },
+    {
+     "number": 1,
+     "title": "Preserve legacy app and add a Pinata-backed modern flow",
+     "url": "https://github.com/TheJollyLaMa/Decent_UCAN_Play/pull/1",
+     "updatedAt": "2026-12-07T10:18:08Z",
+     "createdAt": "2026-09-14T09:42:03Z",
+     "by": "Copilot",
+     "assignees": [
+      "TheJollyLaMa"
+     ],
+     "labels": [],
+     "mergedAt": "2026-11-08T23:38:18Z",
+     "closedAt": "2026-11-08T23:38:18Z",
+     "draft": true
+    },
+    {
+     "number": 3,
+     "title": "Deliver public-only BYOK UCAN demo and verified header controls",
+     "url": "https://github.com/TheJollyLaMa/Decent_UCAN_Play/pull/3",
+     "updatedAt": "2026-12-07T10:18:08Z",
+     "createdAt": "2026-11-08T23:36:37Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-08T23:38:16Z",
+     "closedAt": "2026-11-08T23:38:16Z",
+     "draft": false
+    }
+   ],
+   "closed": []
+  },
+  {
+   "repository": "TheJollyLaMa/DecentAgency",
+   "state": "available",
+   "counts": {
+    "open": 1,
+    "building": 0,
+    "merged": 0,
+    "closed": 0
+   },
+   "open": [
+    {
+     "number": 1,
+     "title": "Adopt standard Supporter DNFT release workflows",
+     "url": "https://github.com/TheJollyLaMa/DecentAgency/issues/1",
+     "updatedAt": "2026-10-27T15:59:48Z",
+     "createdAt": "2026-10-23T06:13:54Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    }
+   ],
+   "building": [],
+   "merged": [],
+   "closed": []
+  },
+  {
+   "repository": "TheJollyLaMa/DecentAirdrop",
+   "state": "available",
+   "counts": {
+    "open": 3,
+    "building": 0,
+    "merged": 4,
+    "closed": 0
+   },
+   "open": [
+    {
+     "number": 3,
+     "title": "Adopt standard Supporter DNFT release workflows",
+     "url": "https://github.com/TheJollyLaMa/DecentAirdrop/issues/3",
+     "updatedAt": "2026-10-27T16:01:12Z",
+     "createdAt": "2026-10-23T06:14:12Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 2,
+     "title": "Could not load new album",
+     "url": "https://github.com/TheJollyLaMa/DecentAirdrop/issues/2",
+     "updatedAt": "2026-10-27T16:01:09Z",
+     "createdAt": "2025-02-19T08:22:49Z",
+     "by": "bobdub",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 1,
+     "title": "Decent Air Drop failed to send",
+     "url": "https://github.com/TheJollyLaMa/DecentAirdrop/issues/1",
+     "updatedAt": "2026-10-27T16:01:07Z",
+     "createdAt": "2025-01-30T23:14:25Z",
+     "by": "bobdub",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    }
+   ],
+   "building": [],
+   "merged": [
+    {
+     "number": 7,
+     "title": "Deploy Airdrop V1 on Base and make the app Base-only",
+     "url": "https://github.com/TheJollyLaMa/DecentAirdrop/pull/7",
+     "updatedAt": "2026-11-28T17:09:45Z",
+     "createdAt": "2026-11-28T17:07:22Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-28T17:09:43Z",
+     "closedAt": "2026-11-28T17:09:43Z",
+     "draft": false
+    },
+    {
+     "number": 6,
+     "title": "Point Ommm at shared Base v1",
+     "url": "https://github.com/TheJollyLaMa/DecentAirdrop/pull/6",
+     "updatedAt": "2026-11-28T16:26:23Z",
+     "createdAt": "2026-11-28T16:03:19Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-28T16:26:21Z",
+     "closedAt": "2026-11-28T16:26:21Z",
+     "draft": false
+    },
+    {
+     "number": 5,
+     "title": "Add friendly website link preview images",
+     "url": "https://github.com/TheJollyLaMa/DecentAirdrop/pull/5",
+     "updatedAt": "2026-12-07T10:18:10Z",
+     "createdAt": "2026-11-12T17:04:28Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-12T17:05:28Z",
+     "closedAt": "2026-11-12T17:05:28Z",
+     "draft": false
+    },
+    {
+     "number": 4,
+     "title": "Preserve exact airdrop amounts and add verified header controls",
+     "url": "https://github.com/TheJollyLaMa/DecentAirdrop/pull/4",
+     "updatedAt": "2026-12-07T10:18:10Z",
+     "createdAt": "2026-11-08T22:45:42Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-08T23:38:12Z",
+     "closedAt": "2026-11-08T23:38:13Z",
+     "draft": false
+    }
+   ],
+   "closed": []
+  },
+  {
+   "repository": "TheJollyLaMa/DecentBusking",
+   "state": "available",
+   "counts": {
+    "open": 12,
+    "building": 0,
+    "merged": 78,
+    "closed": 10
+   },
+   "open": [
+    {
+     "number": 735,
+     "title": "Explore W8W Architecture for Live Performance Flows & Broadcast Bandwidth",
+     "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/735",
+     "updatedAt": "2026-12-30T19:52:05Z",
+     "createdAt": "2026-12-30T19:42:40Z",
+     "by": "TheJollyLaMa",
+     "assignees": [
+      "TheJollyLaMa",
+      "withinthevacuum"
+     ],
+     "labels": [
+      "enhancement",
+      "idea-credit: @withinthevacuum",
+      "research"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 459,
+     "title": "Add briefcase recorder and simple multitrack recording studio",
+     "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/459",
+     "updatedAt": "2026-12-29T02:34:53Z",
+     "createdAt": "2026-11-21T22:14:00Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [
+      "enhancement"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 629,
+     "title": "Paid long-form #49: listener heard an ad ~10 min in, server aired the full slot",
+     "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/629",
+     "updatedAt": "2026-12-23T00:33:51Z",
+     "createdAt": "2026-12-11T20:12:35Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [
+      "bug"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 703,
+     "title": "Add support for GoodDollar token G$ on Celo",
+     "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/703",
+     "updatedAt": "2026-12-22T23:16:51Z",
+     "createdAt": "2026-12-16T18:52:29Z",
+     "by": "bertux",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 675,
+     "title": "DCal: default a booked show's calendar name to the performer's .eth",
+     "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/675",
+     "updatedAt": "2026-12-22T16:15:43Z",
+     "createdAt": "2026-12-14T20:53:25Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 700,
+     "title": "Implementation: Modularity for the UI",
+     "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/700",
+     "updatedAt": "2026-12-18T18:28:15Z",
+     "createdAt": "2026-12-16T14:36:04Z",
+     "by": "joseacabrerav",
+     "assignees": [],
+     "labels": [
+      "enhancement",
+      "idea-credit: @joseacabrerav"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    }
+   ],
+   "building": [],
+   "merged": [
+    {
+     "number": 734,
+     "title": "Add sibling repo payroll: pay DecentCanopy's queue from Busking",
+     "url": "https://github.com/TheJollyLaMa/DecentBusking/pull/734",
+     "updatedAt": "2026-12-30T01:54:07Z",
+     "createdAt": "2026-12-30T01:51:25Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-30T01:54:07Z",
+     "closedAt": "2026-12-30T01:54:07Z",
+     "draft": false
+    },
+    {
+     "number": 733,
+     "title": "Share contributor registrations across payroll repos; register Bertux",
+     "url": "https://github.com/TheJollyLaMa/DecentBusking/pull/733",
+     "updatedAt": "2026-12-30T01:19:08Z",
+     "createdAt": "2026-12-30T01:08:19Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-30T01:15:20Z",
+     "closedAt": "2026-12-30T01:15:20Z",
+     "draft": false
+    },
+    {
+     "number": 732,
+     "title": "Give each Town Square poster its own link preview",
+     "url": "https://github.com/TheJollyLaMa/DecentBusking/pull/732",
+     "updatedAt": "2026-12-29T21:09:14Z",
+     "createdAt": "2026-12-29T21:07:57Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-29T21:09:14Z",
+     "closedAt": "2026-12-29T21:09:14Z",
+     "draft": false
+    },
+    {
+     "number": 731,
+     "title": "Play radio video behind Town Square in the secret star",
+     "url": "https://github.com/TheJollyLaMa/DecentBusking/pull/731",
+     "updatedAt": "2026-12-29T20:50:33Z",
+     "createdAt": "2026-12-29T20:48:45Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-29T20:50:33Z",
+     "closedAt": "2026-12-29T20:50:33Z",
+     "draft": false
+    },
+    {
+     "number": 730,
+     "title": "Require NFT escrow before Canopy publication, resume and expansion",
+     "url": "https://github.com/TheJollyLaMa/DecentBusking/pull/730",
+     "updatedAt": "2026-12-29T20:41:28Z",
+     "createdAt": "2026-12-29T20:36:21Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-29T20:41:28Z",
+     "closedAt": "2026-12-29T20:41:28Z",
+     "draft": false
+    },
+    {
+     "number": 729,
+     "title": "Open Squash Hall and the New Year creator sale [skip render]",
+     "url": "https://github.com/TheJollyLaMa/DecentBusking/pull/729",
+     "updatedAt": "2026-12-29T19:58:19Z",
+     "createdAt": "2026-12-29T19:56:27Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-29T19:58:19Z",
+     "closedAt": "2026-12-29T19:58:19Z",
+     "draft": false
+    }
+   ],
+   "closed": [
+    {
+     "number": 702,
+     "title": "Contributor request:",
+     "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/702",
+     "updatedAt": "2026-12-30T01:18:24Z",
+     "createdAt": "2026-12-16T18:41:55Z",
+     "by": "bertux",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "2026-12-30T01:15:21Z",
+     "draft": false
+    },
+    {
+     "number": 716,
+     "title": "Ad Studio: remix an existing ad (auto-transcribe, keep originals, add lines) + design a voice in Studio",
+     "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/716",
+     "updatedAt": "2026-12-19T22:39:54Z",
+     "createdAt": "2026-12-19T13:03:00Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [
+      "enhancement",
+      "idea-credit: @TheJollyLaMa"
+     ],
+     "mergedAt": "",
+     "closedAt": "2026-12-19T22:39:54Z",
+     "draft": false
+    },
+    {
+     "number": 711,
+     "title": "Ad Studio: show 🎬 Studio to everyone and open a decorated 'get a pass' modal with one-press buy buttons",
+     "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/711",
+     "updatedAt": "2026-12-19T22:39:54Z",
+     "createdAt": "2026-12-18T20:47:42Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "2026-12-19T22:39:54Z",
+     "draft": false
+    }
+   ]
+  },
+  {
+   "repository": "TheJollyLaMa/DecentCalendar",
+   "state": "available",
+   "counts": {
+    "open": 23,
+    "building": 0,
+    "merged": 8,
+    "closed": 2
+   },
+   "open": [
+    {
+     "number": 31,
+     "title": "Invitations: invite by ENS/address/link, add-to-calendar, then enforced invite-only seats",
+     "url": "https://github.com/TheJollyLaMa/DecentCalendar/issues/31",
+     "updatedAt": "2026-10-29T12:12:45Z",
+     "createdAt": "2026-10-29T01:09:34Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [
+      "enhancement"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 29,
+     "title": "Base v1 deployment, funds operations and honest planning-map release evidence",
+     "url": "https://github.com/TheJollyLaMa/DecentCalendar/issues/29",
+     "updatedAt": "2026-10-29T12:12:44Z",
+     "createdAt": "2026-10-28T11:33:51Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [
+      "enhancement"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 23,
+     "title": "v1 agreement model: settlement, cancellations, fee custody and slot ownership",
+     "url": "https://github.com/TheJollyLaMa/DecentCalendar/issues/23",
+     "updatedAt": "2026-10-28T22:32:00Z",
+     "createdAt": "2026-10-28T11:33:15Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [
+      "enhancement"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 22,
+     "title": "v1 release plan: Base paid scheduling, shared DecentHead and Rabbit Hole",
+     "url": "https://github.com/TheJollyLaMa/DecentCalendar/issues/22",
+     "updatedAt": "2026-10-28T22:31:59Z",
+     "createdAt": "2026-10-28T11:33:14Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [
+      "enhancement"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 25,
+     "title": "DCal About and Follow the White Rabbit: explain paid time without taking actions",
+     "url": "https://github.com/TheJollyLaMa/DecentCalendar/issues/25",
+     "updatedAt": "2026-10-28T20:32:42Z",
+     "createdAt": "2026-10-28T11:33:19Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [
+      "enhancement"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 24,
+     "title": "Adopt current canonical DecentHead: Base session, orbit style and host-owned IPFS controls",
+     "url": "https://github.com/TheJollyLaMa/DecentCalendar/issues/24",
+     "updatedAt": "2026-10-28T20:04:04Z",
+     "createdAt": "2026-10-28T11:33:17Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [
+      "enhancement"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    }
+   ],
+   "building": [],
+   "merged": [
+    {
+     "number": 39,
+     "title": "Add friendly website link preview images",
+     "url": "https://github.com/TheJollyLaMa/DecentCalendar/pull/39",
+     "updatedAt": "2026-12-07T10:18:19Z",
+     "createdAt": "2026-11-12T17:04:29Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-12T17:05:33Z",
+     "closedAt": "2026-11-12T17:05:33Z",
+     "draft": false
+    },
+    {
+     "number": 38,
+     "title": "Point About DecentCanopy tile to its landing page",
+     "url": "https://github.com/TheJollyLaMa/DecentCalendar/pull/38",
+     "updatedAt": "2026-11-12T16:19:53Z",
+     "createdAt": "2026-11-12T16:19:48Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-12T16:19:52Z",
+     "closedAt": "2026-11-12T16:19:52Z",
+     "draft": false
+    },
+    {
+     "number": 37,
+     "title": "Replace About dropdowns with an imagery-led walkthrough",
+     "url": "https://github.com/TheJollyLaMa/DecentCalendar/pull/37",
+     "updatedAt": "2026-12-07T10:18:19Z",
+     "createdAt": "2026-11-12T11:29:23Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-12T11:29:51Z",
+     "closedAt": "2026-11-12T11:29:51Z",
+     "draft": false
+    },
+    {
+     "number": 36,
+     "title": "Release invited appointments, public layers and booking gifts",
+     "url": "https://github.com/TheJollyLaMa/DecentCalendar/pull/36",
+     "updatedAt": "2026-11-09T00:54:43Z",
+     "createdAt": "2026-11-09T00:53:11Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-09T00:54:43Z",
+     "closedAt": "2026-11-09T00:54:43Z",
+     "draft": false
+    },
+    {
+     "number": 35,
+     "title": "Fix DCal checkout after gift-stock reallocation",
+     "url": "https://github.com/TheJollyLaMa/DecentCalendar/pull/35",
+     "updatedAt": "2026-11-09T00:38:57Z",
+     "createdAt": "2026-11-09T00:38:33Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-09T00:38:57Z",
+     "closedAt": "2026-11-09T00:38:57Z",
+     "draft": false
+    },
+    {
+     "number": 33,
+     "title": "Launch public invitation inbox and small-value payment beta",
+     "url": "https://github.com/TheJollyLaMa/DecentCalendar/pull/33",
+     "updatedAt": "2026-11-03T15:36:38Z",
+     "createdAt": "2026-10-29T12:10:26Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-10-29T12:11:16Z",
+     "closedAt": "2026-10-29T12:11:16Z",
+     "draft": false
+    }
+   ],
+   "closed": [
+    {
+     "number": 34,
+     "title": "Mint Supporter DNFT for v0.1.0",
+     "url": "https://github.com/TheJollyLaMa/DecentCalendar/issues/34",
+     "updatedAt": "2026-11-05T13:04:21Z",
+     "createdAt": "2026-11-05T11:26:05Z",
+     "by": "github-actions[bot]",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "2026-11-05T11:51:14Z",
+     "draft": false
+    },
+    {
+     "number": 30,
+     "title": "Publication readiness gate before changing DecentCalendar repository visibility",
+     "url": "https://github.com/TheJollyLaMa/DecentCalendar/issues/30",
+     "updatedAt": "2026-10-28T20:04:03Z",
+     "createdAt": "2026-10-28T11:33:53Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [
+      "enhancement"
+     ],
+     "mergedAt": "",
+     "closedAt": "2026-10-28T20:04:03Z",
+     "draft": false
+    }
+   ]
+  },
+  {
+   "repository": "TheJollyLaMa/DecentCanopy",
+   "state": "available",
+   "counts": {
+    "open": 24,
+    "building": 2,
+    "merged": 64,
+    "closed": 10
+   },
+   "open": [
+    {
+     "number": 230,
+     "title": "CI failing: Refresh Public Repository Activity",
+     "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/230",
+     "updatedAt": "2026-12-30T19:26:03Z",
+     "createdAt": "2026-12-30T13:27:19Z",
+     "by": "github-actions[bot]",
+     "assignees": [],
+     "labels": [
+      "ci-watch"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 235,
+     "title": "CI failing: Refresh Canopy pin manifest",
+     "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/235",
+     "updatedAt": "2026-12-30T19:25:57Z",
+     "createdAt": "2026-12-30T19:25:57Z",
+     "by": "github-actions[bot]",
+     "assignees": [],
+     "labels": [
+      "ci-watch"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 234,
+     "title": "CI failing: Refresh Supporter DNFTs",
+     "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/234",
+     "updatedAt": "2026-12-30T18:30:02Z",
+     "createdAt": "2026-12-30T18:30:02Z",
+     "by": "github-actions[bot]",
+     "assignees": [],
+     "labels": [
+      "ci-watch"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 233,
+     "title": "Contributor request: reuse an art selection when a project folder changes",
+     "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/233",
+     "updatedAt": "2026-12-30T18:19:12Z",
+     "createdAt": "2026-12-30T18:18:57Z",
+     "by": "choterry77777-ux",
+     "assignees": [
+      "TheJollyLaMa"
+     ],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 232,
+     "title": "CI failing: Pin Canopy Data to IPFS",
+     "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/232",
+     "updatedAt": "2026-12-30T15:27:29Z",
+     "createdAt": "2026-12-30T15:27:29Z",
+     "by": "github-actions[bot]",
+     "assignees": [],
+     "labels": [
+      "ci-watch"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 223,
+     "title": "Neighbor code: help Canopy projects find code they can reuse from each other (GitNexus)",
+     "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/223",
+     "updatedAt": "2026-12-30T14:47:42Z",
+     "createdAt": "2026-12-30T00:53:10Z",
+     "by": "TheJollyLaMa",
+     "assignees": [
+      "TheJollyLaMa"
+     ],
+     "labels": [
+      "enhancement",
+      "idea-credit: @bertux",
+      "bounty: 10 USDC"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    }
+   ],
+   "building": [
+    {
+     "number": 198,
+     "title": "docs: Spanish quick guide (es)",
+     "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/198",
+     "updatedAt": "2026-12-23T22:07:43Z",
+     "createdAt": "2026-12-23T22:07:43Z",
+     "by": "4ever-delayed",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 143,
+     "title": "Show referral stats on the For You claim card",
+     "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/143",
+     "updatedAt": "2026-12-13T02:17:16Z",
+     "createdAt": "2026-12-13T02:17:16Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    }
+   ],
+   "merged": [
+    {
+     "number": 225,
+     "title": "Add Canopy dev-fund button and Busking payroll in the admin panel",
+     "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/225",
+     "updatedAt": "2026-12-30T01:56:31Z",
+     "createdAt": "2026-12-30T01:55:59Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-30T01:56:29Z",
+     "closedAt": "2026-12-30T01:56:29Z",
+     "draft": false
+    },
+    {
+     "number": 224,
+     "title": "Import contributors registered in any Decent payroll repo",
+     "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/224",
+     "updatedAt": "2026-12-30T01:19:10Z",
+     "createdAt": "2026-12-30T01:11:49Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-30T01:15:24Z",
+     "closedAt": "2026-12-30T01:15:24Z",
+     "draft": false
+    },
+    {
+     "number": 221,
+     "title": "Put IPFS and IPFS Grants on the Radar",
+     "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/221",
+     "updatedAt": "2026-12-29T21:02:10Z",
+     "createdAt": "2026-12-29T20:59:52Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-29T21:02:07Z",
+     "closedAt": "2026-12-29T21:02:07Z",
+     "draft": false
+    },
+    {
+     "number": 220,
+     "title": "Copy only missing blocks when re-pinning new Canopy builds",
+     "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/220",
+     "updatedAt": "2026-12-29T20:56:04Z",
+     "createdAt": "2026-12-29T20:54:46Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-29T20:56:03Z",
+     "closedAt": "2026-12-29T20:56:03Z",
+     "draft": false
+    },
+    {
+     "number": 219,
+     "title": "Lock campaign NFT gifts before calendar activation",
+     "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/219",
+     "updatedAt": "2026-12-29T20:45:02Z",
+     "createdAt": "2026-12-29T20:44:32Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-29T20:45:02Z",
+     "closedAt": "2026-12-29T20:45:02Z",
+     "draft": false
+    },
+    {
+     "number": 218,
+     "title": "Keep the withdrawal amount visible after late sale receipts",
+     "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/218",
+     "updatedAt": "2026-12-29T19:57:33Z",
+     "createdAt": "2026-12-29T19:56:53Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-29T19:57:33Z",
+     "closedAt": "2026-12-29T19:57:33Z",
+     "draft": false
+    }
+   ],
+   "closed": [
+    {
+     "number": 216,
+     "title": "Lock referral-offer Supporter gifts in the NFT escrow",
+     "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/216",
+     "updatedAt": "2026-12-29T20:45:03Z",
+     "createdAt": "2026-12-29T19:46:40Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "2026-12-29T20:45:03Z",
+     "draft": false
+    },
+    {
+     "number": 188,
+     "title": "CI failing: Pin Canopy Data to IPFS",
+     "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/188",
+     "updatedAt": "2026-12-23T20:26:46Z",
+     "createdAt": "2026-12-22T21:34:43Z",
+     "by": "github-actions[bot]",
+     "assignees": [],
+     "labels": [
+      "ci-watch"
+     ],
+     "mergedAt": "",
+     "closedAt": "2026-12-23T20:26:46Z",
+     "draft": false
+    },
+    {
+     "number": 195,
+     "title": "CI failing: Refresh Canopy Radar",
+     "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/195",
+     "updatedAt": "2026-12-23T12:32:18Z",
+     "createdAt": "2026-12-23T11:26:04Z",
+     "by": "github-actions[bot]",
+     "assignees": [],
+     "labels": [
+      "ci-watch"
+     ],
+     "mergedAt": "",
+     "closedAt": "2026-12-23T12:32:18Z",
+     "draft": false
+    }
+   ]
+  },
+  {
+   "repository": "TheJollyLaMa/DecentEscrow",
+   "state": "available",
+   "counts": {
+    "open": 1,
+    "building": 0,
+    "merged": 4,
+    "closed": 0
+   },
+   "open": [
+    {
+     "number": 1,
+     "title": "Adopt standard Supporter DNFT release workflows",
+     "url": "https://github.com/TheJollyLaMa/DecentEscrow/issues/1",
+     "updatedAt": "2026-10-27T15:59:55Z",
+     "createdAt": "2026-10-23T06:14:10Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    }
+   ],
+   "building": [],
+   "merged": [
+    {
+     "number": 5,
+     "title": "Deploy Escrow V1 on Base and make the app Base-only",
+     "url": "https://github.com/TheJollyLaMa/DecentEscrow/pull/5",
+     "updatedAt": "2026-11-28T17:09:34Z",
+     "createdAt": "2026-11-28T17:07:12Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-28T17:09:32Z",
+     "closedAt": "2026-11-28T17:09:32Z",
+     "draft": false
+    },
+    {
+     "number": 4,
+     "title": "Point docs at Base; mark other-chain records retired",
+     "url": "https://github.com/TheJollyLaMa/DecentEscrow/pull/4",
+     "updatedAt": "2026-11-28T16:26:26Z",
+     "createdAt": "2026-11-28T16:06:41Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-28T16:26:24Z",
+     "closedAt": "2026-11-28T16:26:24Z",
+     "draft": false
+    },
+    {
+     "number": 3,
+     "title": "Add friendly website link preview images",
+     "url": "https://github.com/TheJollyLaMa/DecentEscrow/pull/3",
+     "updatedAt": "2026-12-07T10:18:28Z",
+     "createdAt": "2026-11-12T17:04:28Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-12T17:05:37Z",
+     "closedAt": "2026-11-12T17:05:37Z",
+     "draft": false
+    },
+    {
+     "number": 2,
+     "title": "Add generalized escrow workspace and verified header controls",
+     "url": "https://github.com/TheJollyLaMa/DecentEscrow/pull/2",
+     "updatedAt": "2026-11-08T23:37:58Z",
+     "createdAt": "2026-11-08T22:45:45Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-08T23:37:58Z",
+     "closedAt": "2026-11-08T23:37:58Z",
+     "draft": false
+    }
+   ],
+   "closed": []
+  },
+  {
+   "repository": "TheJollyLaMa/DecentHead",
+   "state": "available",
+   "counts": {
+    "open": 4,
+    "building": 0,
+    "merged": 15,
+    "closed": 1
+   },
+   "open": [
+    {
+     "number": 40,
+     "title": "Wallet picker for Rainbow, Ambire, Ledger and others, rolled out to all Decent dapps",
+     "url": "https://github.com/TheJollyLaMa/DecentHead/issues/40",
+     "updatedAt": "2026-12-15T22:25:23Z",
+     "createdAt": "2026-12-15T20:20:47Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 41,
+     "title": "Language selector in every Decent dapp: roll out the DecentHead language control",
+     "url": "https://github.com/TheJollyLaMa/DecentHead/issues/41",
+     "updatedAt": "2026-12-15T20:20:48Z",
+     "createdAt": "2026-12-15T20:20:48Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 39,
+     "title": "IPFS orb: explain IPFS + link the Decent pinning branches (latest architecture)",
+     "url": "https://github.com/TheJollyLaMa/DecentHead/issues/39",
+     "updatedAt": "2026-12-01T22:03:59Z",
+     "createdAt": "2026-12-01T22:03:59Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [
+      "documentation",
+      "enhancement"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 27,
+     "title": "Next version: multilingual host adapter with remembered language selection",
+     "url": "https://github.com/TheJollyLaMa/DecentHead/issues/27",
+     "updatedAt": "2026-10-27T16:01:01Z",
+     "createdAt": "2026-10-22T09:59:12Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    }
+   ],
+   "building": [],
+   "merged": [
+    {
+     "number": 38,
+     "title": "Point docs at Base; mark other-chain records retired",
+     "url": "https://github.com/TheJollyLaMa/DecentHead/pull/38",
+     "updatedAt": "2026-11-28T16:26:20Z",
+     "createdAt": "2026-11-28T16:06:39Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-28T16:26:18Z",
+     "closedAt": "2026-11-28T16:26:18Z",
+     "draft": false
+    },
+    {
+     "number": 37,
+     "title": "Point Ommm at shared Base v1",
+     "url": "https://github.com/TheJollyLaMa/DecentHead/pull/37",
+     "updatedAt": "2026-11-28T16:26:14Z",
+     "createdAt": "2026-11-28T16:03:10Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-28T16:26:12Z",
+     "closedAt": "2026-11-28T16:26:12Z",
+     "draft": false
+    },
+    {
+     "number": 36,
+     "title": "Add friendly website link preview images",
+     "url": "https://github.com/TheJollyLaMa/DecentHead/pull/36",
+     "updatedAt": "2026-12-07T10:18:31Z",
+     "createdAt": "2026-11-12T17:04:28Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-12T17:05:37Z",
+     "closedAt": "2026-11-12T17:05:37Z",
+     "draft": false
+    },
+    {
+     "number": 35,
+     "title": "Verify provider connectivity before reporting IPFS ready",
+     "url": "https://github.com/TheJollyLaMa/DecentHead/pull/35",
+     "updatedAt": "2026-12-07T10:18:31Z",
+     "createdAt": "2026-11-08T23:38:34Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-08T23:44:34Z",
+     "closedAt": "2026-11-08T23:44:34Z",
+     "draft": false
+    },
+    {
+     "number": 34,
+     "title": "Avoid rate-limited RPC polling in historical Supporter checkout",
+     "url": "https://github.com/TheJollyLaMa/DecentHead/pull/34",
+     "updatedAt": "2026-11-05T23:07:02Z",
+     "createdAt": "2026-11-05T23:05:05Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-05T23:05:38Z",
+     "closedAt": "2026-11-05T23:05:38Z",
+     "draft": false
+    },
+    {
+     "number": 33,
+     "title": "Preserve Supporter checkout across reserve listing cutovers",
+     "url": "https://github.com/TheJollyLaMa/DecentHead/pull/33",
+     "updatedAt": "2026-12-07T10:18:32Z",
+     "createdAt": "2026-11-05T22:45:30Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-05T22:47:59Z",
+     "closedAt": "2026-11-05T22:47:59Z",
+     "draft": false
+    }
+   ],
+   "closed": [
+    {
+     "number": 25,
+     "title": "Mint Supporter DNFT for v2.0.0",
+     "url": "https://github.com/TheJollyLaMa/DecentHead/issues/25",
+     "updatedAt": "2026-10-22T09:35:12Z",
+     "createdAt": "2026-10-21T21:29:49Z",
+     "by": "github-actions[bot]",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "2026-10-22T09:35:12Z",
+     "draft": false
+    }
+   ]
+  },
+  {
+   "repository": "TheJollyLaMa/DecentInvoice",
+   "state": "available",
+   "counts": {
+    "open": 1,
+    "building": 0,
+    "merged": 2,
+    "closed": 0
+   },
+   "open": [
+    {
+     "number": 1,
+     "title": "Adopt standard Supporter DNFT release workflows",
+     "url": "https://github.com/TheJollyLaMa/DecentInvoice/issues/1",
+     "updatedAt": "2026-10-27T15:59:58Z",
+     "createdAt": "2026-10-23T06:14:11Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    }
+   ],
+   "building": [],
+   "merged": [
+    {
+     "number": 3,
+     "title": "Add friendly website link preview images",
+     "url": "https://github.com/TheJollyLaMa/DecentInvoice/pull/3",
+     "updatedAt": "2026-12-07T10:18:34Z",
+     "createdAt": "2026-11-12T17:04:29Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-12T17:05:39Z",
+     "closedAt": "2026-11-12T17:05:39Z",
+     "draft": false
+    },
+    {
+     "number": 2,
+     "title": "Add generalized invoice workspace and verified header controls",
+     "url": "https://github.com/TheJollyLaMa/DecentInvoice/pull/2",
+     "updatedAt": "2026-11-08T23:38:01Z",
+     "createdAt": "2026-11-08T22:45:44Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-08T23:38:01Z",
+     "closedAt": "2026-11-08T23:38:01Z",
+     "draft": false
+    }
+   ],
+   "closed": []
+  },
+  {
+   "repository": "TheJollyLaMa/DecentMarket",
+   "state": "available",
+   "counts": {
+    "open": 9,
+    "building": 4,
+    "merged": 52,
+    "closed": 2
+   },
+   "open": [
+    {
+     "number": 102,
+     "title": "DVert: capped pooled edition sale with independent creator claims and 10% shared royalties",
+     "url": "https://github.com/TheJollyLaMa/DecentMarket/issues/102",
+     "updatedAt": "2026-12-13T13:17:17Z",
+     "createdAt": "2026-12-13T13:11:38Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 84,
+     "title": "Seller-scoped listings: let holders and creators relist Supporter DNFTs",
+     "url": "https://github.com/TheJollyLaMa/DecentMarket/issues/84",
+     "updatedAt": "2026-11-25T22:10:40Z",
+     "createdAt": "2026-11-23T12:31:19Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [
+      "enhancement"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 92,
+     "title": "Simplify listing/delisting and fix stale escrow inventory",
+     "url": "https://github.com/TheJollyLaMa/DecentMarket/issues/92",
+     "updatedAt": "2026-11-25T22:07:45Z",
+     "createdAt": "2026-11-25T22:07:45Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [
+      "bug",
+      "enhancement"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 85,
+     "title": "Epic: Community Supporter tokens — mint, Canopy, Lobby, Market and resale",
+     "url": "https://github.com/TheJollyLaMa/DecentMarket/issues/85",
+     "updatedAt": "2026-11-23T16:20:31Z",
+     "createdAt": "2026-11-23T12:31:34Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [
+      "enhancement"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 79,
+     "title": "DNFT Supporter project: welcoming studio, self-supporting edition and Agency connections",
+     "url": "https://github.com/TheJollyLaMa/DecentMarket/issues/79",
+     "updatedAt": "2026-11-23T12:11:07Z",
+     "createdAt": "2026-11-14T14:44:35Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [
+      "enhancement"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 83,
+     "title": "Supporter Studio: creator project UI, live previews and local draft flow",
+     "url": "https://github.com/TheJollyLaMa/DecentMarket/issues/83",
+     "updatedAt": "2026-11-23T12:11:00Z",
+     "createdAt": "2026-11-23T12:11:00Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [
+      "enhancement"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    }
+   ],
+   "building": [
+    {
+     "number": 96,
+     "title": "Prototype BuskingCollectiveMinter sidecar (DecentBusking #404)",
+     "url": "https://github.com/TheJollyLaMa/DecentMarket/pull/96",
+     "updatedAt": "2026-11-28T18:54:27Z",
+     "createdAt": "2026-11-28T18:54:27Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": true
+    },
+    {
+     "number": 86,
+     "title": "Supporter Studio: creator draft UI, live previews and local drafts (#83)",
+     "url": "https://github.com/TheJollyLaMa/DecentMarket/pull/86",
+     "updatedAt": "2026-11-25T10:33:55Z",
+     "createdAt": "2026-11-23T13:08:57Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": true
+    },
+    {
+     "number": 87,
+     "title": "Add seller-scoped Supporter listings (#84)",
+     "url": "https://github.com/TheJollyLaMa/DecentMarket/pull/87",
+     "updatedAt": "2026-11-25T10:33:52Z",
+     "createdAt": "2026-11-23T14:55:48Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": true
+    },
+    {
+     "number": 88,
+     "title": "Add restricted Supporter creator permissions in NFT v0.4 (#47)",
+     "url": "https://github.com/TheJollyLaMa/DecentMarket/pull/88",
+     "updatedAt": "2026-11-25T10:33:50Z",
+     "createdAt": "2026-11-23T14:56:04Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": true
+    }
+   ],
+   "merged": [
+    {
+     "number": 112,
+     "title": "Refresh the Collect alert for Canopy sales and withdrawals",
+     "url": "https://github.com/TheJollyLaMa/DecentMarket/pull/112",
+     "updatedAt": "2026-12-29T19:54:35Z",
+     "createdAt": "2026-12-29T19:53:02Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-29T19:54:35Z",
+     "closedAt": "2026-12-29T19:54:35Z",
+     "draft": false
+    },
+    {
+     "number": 111,
+     "title": "Show exact star balances and retry failed Market wallet reads",
+     "url": "https://github.com/TheJollyLaMa/DecentMarket/pull/111",
+     "updatedAt": "2026-12-29T19:14:16Z",
+     "createdAt": "2026-12-29T19:12:58Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-29T19:14:16Z",
+     "closedAt": "2026-12-29T19:14:16Z",
+     "draft": false
+    },
+    {
+     "number": 110,
+     "title": "Show 🎒 how many of each edition you already hold",
+     "url": "https://github.com/TheJollyLaMa/DecentMarket/pull/110",
+     "updatedAt": "2026-12-29T19:08:50Z",
+     "createdAt": "2026-12-29T19:07:11Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-29T19:08:50Z",
+     "closedAt": "2026-12-29T19:08:50Z",
+     "draft": false
+    },
+    {
+     "number": 109,
+     "title": "Show a one-press 💰 Collect for waiting sales money",
+     "url": "https://github.com/TheJollyLaMa/DecentMarket/pull/109",
+     "updatedAt": "2026-12-29T18:28:30Z",
+     "createdAt": "2026-12-29T18:27:10Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-29T18:28:30Z",
+     "closedAt": "2026-12-29T18:28:30Z",
+     "draft": false
+    },
+    {
+     "number": 108,
+     "title": "Buy several editions in one transaction from Market cards",
+     "url": "https://github.com/TheJollyLaMa/DecentMarket/pull/108",
+     "updatedAt": "2026-12-29T18:17:11Z",
+     "createdAt": "2026-12-29T18:01:30Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-29T18:17:11Z",
+     "closedAt": "2026-12-29T18:17:11Z",
+     "draft": false
+    },
+    {
+     "number": 107,
+     "title": "Steward \"🎁 Move to my wallet\" on Market cards",
+     "url": "https://github.com/TheJollyLaMa/DecentMarket/pull/107",
+     "updatedAt": "2026-12-29T18:16:54Z",
+     "createdAt": "2026-12-29T17:44:46Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-29T18:16:54Z",
+     "closedAt": "2026-12-29T18:16:54Z",
+     "draft": false
+    }
+   ],
+   "closed": [
+    {
+     "number": 78,
+     "title": "Reserve and release performer supporter dNFT gifts alongside USDC bookings",
+     "url": "https://github.com/TheJollyLaMa/DecentMarket/issues/78",
+     "updatedAt": "2026-11-23T12:31:00Z",
+     "createdAt": "2026-11-14T04:59:07Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "2026-11-23T12:31:00Z",
+     "draft": false
+    },
+    {
+     "number": 64,
+     "title": "DJuke playlist contract (#62) collides with live DJuke v0.3 — rebase as v0.4 on direct settlement",
+     "url": "https://github.com/TheJollyLaMa/DecentMarket/issues/64",
+     "updatedAt": "2026-10-22T15:44:00Z",
+     "createdAt": "2026-10-22T12:32:07Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "2026-10-22T15:44:00Z",
+     "draft": false
+    }
+   ]
+  },
+  {
+   "repository": "TheJollyLaMa/DecentPilgrimages",
+   "state": "available",
+   "counts": {
+    "open": 5,
+    "building": 0,
+    "merged": 4,
+    "closed": 1
+   },
+   "open": [
+    {
+     "number": 5,
+     "title": "V1 overseer: prove newcomer journey and approve Base migration readiness",
+     "url": "https://github.com/TheJollyLaMa/DecentPilgrimages/issues/5",
+     "updatedAt": "2026-11-03T01:30:55Z",
+     "createdAt": "2026-11-01T17:03:15Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 4,
+     "title": "V1: steward-gated autopayroll, optional helper and contributor instructions",
+     "url": "https://github.com/TheJollyLaMa/DecentPilgrimages/issues/4",
+     "updatedAt": "2026-11-01T19:27:12Z",
+     "createdAt": "2026-11-01T17:03:12Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 3,
+     "title": "V1: shared Decent Head, ankhs, journey onboarding and radio",
+     "url": "https://github.com/TheJollyLaMa/DecentPilgrimages/issues/3",
+     "updatedAt": "2026-11-01T19:27:12Z",
+     "createdAt": "2026-11-01T17:03:08Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 2,
+     "title": "V1: version Base contracts with organizer-approved location rewards",
+     "url": "https://github.com/TheJollyLaMa/DecentPilgrimages/issues/2",
+     "updatedAt": "2026-11-01T19:27:12Z",
+     "createdAt": "2026-11-01T17:03:06Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 1,
+     "title": "Adopt standard Supporter DNFT release workflows",
+     "url": "https://github.com/TheJollyLaMa/DecentPilgrimages/issues/1",
+     "updatedAt": "2026-10-27T15:59:53Z",
+     "createdAt": "2026-10-23T06:14:07Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    }
+   ],
+   "building": [],
+   "merged": [
+    {
+     "number": 11,
+     "title": "Import contributors registered in any Decent payroll repo",
+     "url": "https://github.com/TheJollyLaMa/DecentPilgrimages/pull/11",
+     "updatedAt": "2026-12-30T01:19:19Z",
+     "createdAt": "2026-12-30T01:12:19Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-30T01:15:39Z",
+     "closedAt": "2026-12-30T01:15:40Z",
+     "draft": false
+    },
+    {
+     "number": 10,
+     "title": "Add friendly website link preview images",
+     "url": "https://github.com/TheJollyLaMa/DecentPilgrimages/pull/10",
+     "updatedAt": "2026-12-07T10:18:40Z",
+     "createdAt": "2026-11-12T17:04:45Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-12T17:06:29Z",
+     "closedAt": "2026-11-12T17:06:29Z",
+     "draft": false
+    },
+    {
+     "number": 9,
+     "title": "Add GrannyLyn to static pilgrimage wallet whitelist",
+     "url": "https://github.com/TheJollyLaMa/DecentPilgrimages/pull/9",
+     "updatedAt": "2026-11-05T16:46:26Z",
+     "createdAt": "2026-11-05T16:44:36Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-05T16:46:23Z",
+     "closedAt": "2026-11-05T16:46:23Z",
+     "draft": false
+    },
+    {
+     "number": 6,
+     "title": "Build DecentPilgrimages Base V1 and guided Decent experience",
+     "url": "https://github.com/TheJollyLaMa/DecentPilgrimages/pull/6",
+     "updatedAt": "2026-11-05T11:24:38Z",
+     "createdAt": "2026-11-01T19:25:12Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-05T11:24:37Z",
+     "closedAt": "2026-11-05T11:24:38Z",
+     "draft": false
+    }
+   ],
+   "closed": [
+    {
+     "number": 8,
+     "title": "Mint Supporter DNFT for v0.1.1",
+     "url": "https://github.com/TheJollyLaMa/DecentPilgrimages/issues/8",
+     "updatedAt": "2026-11-05T13:12:33Z",
+     "createdAt": "2026-11-05T11:34:17Z",
+     "by": "github-actions[bot]",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "2026-11-05T13:12:32Z",
+     "draft": false
+    }
+   ]
+  },
+  {
+   "repository": "TheJollyLaMa/DecentSubscriptions",
+   "state": "available",
+   "counts": {
+    "open": 1,
+    "building": 0,
+    "merged": 4,
+    "closed": 0
+   },
+   "open": [
+    {
+     "number": 2,
+     "title": "Adopt standard Supporter DNFT release workflows",
+     "url": "https://github.com/TheJollyLaMa/DecentSubscriptions/issues/2",
+     "updatedAt": "2026-10-27T15:59:50Z",
+     "createdAt": "2026-10-23T06:14:06Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    }
+   ],
+   "building": [],
+   "merged": [
+    {
+     "number": 6,
+     "title": "Deploy Subscriptions V1 on Base and make the app Base-only",
+     "url": "https://github.com/TheJollyLaMa/DecentSubscriptions/pull/6",
+     "updatedAt": "2026-11-28T17:09:40Z",
+     "createdAt": "2026-11-28T17:07:18Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-28T17:09:37Z",
+     "closedAt": "2026-11-28T17:09:38Z",
+     "draft": false
+    },
+    {
+     "number": 5,
+     "title": "Point docs at Base; mark other-chain records retired",
+     "url": "https://github.com/TheJollyLaMa/DecentSubscriptions/pull/5",
+     "updatedAt": "2026-11-28T16:26:32Z",
+     "createdAt": "2026-11-28T16:06:43Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-28T16:26:30Z",
+     "closedAt": "2026-11-28T16:26:30Z",
+     "draft": false
+    },
+    {
+     "number": 4,
+     "title": "Add friendly website link preview images",
+     "url": "https://github.com/TheJollyLaMa/DecentSubscriptions/pull/4",
+     "updatedAt": "2026-12-07T10:18:42Z",
+     "createdAt": "2026-11-12T17:04:45Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-12T17:05:43Z",
+     "closedAt": "2026-11-12T17:05:43Z",
+     "draft": false
+    },
+    {
+     "number": 3,
+     "title": "Add prepaid subscription workspace and verified header controls",
+     "url": "https://github.com/TheJollyLaMa/DecentSubscriptions/pull/3",
+     "updatedAt": "2026-11-08T23:38:05Z",
+     "createdAt": "2026-11-08T22:45:45Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-08T23:38:04Z",
+     "closedAt": "2026-11-08T23:38:04Z",
+     "draft": false
+    }
+   ],
+   "closed": []
+  },
+  {
+   "repository": "TheJollyLaMa/DecentVoyager",
+   "state": "available",
+   "counts": {
+    "open": 3,
+    "building": 0,
+    "merged": 42,
+    "closed": 1
+   },
+   "open": [
+    {
+     "number": 10,
+     "title": "Fix full IPFS app startup: missing wallet/header under gateway rate limits",
+     "url": "https://github.com/TheJollyLaMa/DecentVoyager/issues/10",
+     "updatedAt": "2026-11-13T15:00:34Z",
+     "createdAt": "2026-11-06T01:55:42Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 1,
+     "title": "Adopt standard Supporter DNFT release workflows",
+     "url": "https://github.com/TheJollyLaMa/DecentVoyager/issues/1",
+     "updatedAt": "2026-11-13T15:00:34Z",
+     "createdAt": "2026-10-23T06:14:20Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 34,
+     "title": "Connect the level-20 finale to DecentCity via a shared two-way handoff",
+     "url": "https://github.com/TheJollyLaMa/DecentVoyager/issues/34",
+     "updatedAt": "2026-11-12T21:22:21Z",
+     "createdAt": "2026-11-12T21:01:30Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    }
+   ],
+   "building": [],
+   "merged": [
+    {
+     "number": 46,
+     "title": "Import contributors registered in any Decent payroll repo",
+     "url": "https://github.com/TheJollyLaMa/DecentVoyager/pull/46",
+     "updatedAt": "2026-12-30T01:19:11Z",
+     "createdAt": "2026-12-30T01:11:53Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-30T01:15:28Z",
+     "closedAt": "2026-12-30T01:15:28Z",
+     "draft": false
+    },
+    {
+     "number": 45,
+     "title": "Refresh cockpit DBusk with continuous radio playback",
+     "url": "https://github.com/TheJollyLaMa/DecentVoyager/pull/45",
+     "updatedAt": "2026-12-13T11:51:46Z",
+     "createdAt": "2026-12-13T11:27:50Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-13T11:29:35Z",
+     "closedAt": "2026-12-13T11:29:35Z",
+     "draft": false
+    },
+    {
+     "number": 44,
+     "title": "Add funded DHearse token 81 to level 9–10 rewards",
+     "url": "https://github.com/TheJollyLaMa/DecentVoyager/pull/44",
+     "updatedAt": "2026-11-17T18:01:03Z",
+     "createdAt": "2026-11-17T16:29:58Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-17T17:59:11Z",
+     "closedAt": "2026-11-17T17:59:11Z",
+     "draft": false
+    },
+    {
+     "number": 43,
+     "title": "Document latest IPFS candidate acceptance",
+     "url": "https://github.com/TheJollyLaMa/DecentVoyager/pull/43",
+     "updatedAt": "2026-12-07T10:18:46Z",
+     "createdAt": "2026-11-13T15:00:23Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-13T15:00:48Z",
+     "closedAt": "2026-11-13T15:00:48Z",
+     "draft": false
+    },
+    {
+     "number": 42,
+     "title": "Bound game artwork startup requests",
+     "url": "https://github.com/TheJollyLaMa/DecentVoyager/pull/42",
+     "updatedAt": "2026-11-13T14:24:47Z",
+     "createdAt": "2026-11-13T14:24:01Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-13T14:24:46Z",
+     "closedAt": "2026-11-13T14:24:47Z",
+     "draft": false
+    },
+    {
+     "number": 41,
+     "title": "Reduce IPFS startup to one core bundle",
+     "url": "https://github.com/TheJollyLaMa/DecentVoyager/pull/41",
+     "updatedAt": "2026-11-13T13:47:06Z",
+     "createdAt": "2026-11-13T13:46:40Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-13T13:47:06Z",
+     "closedAt": "2026-11-13T13:47:06Z",
+     "draft": false
+    }
+   ],
+   "closed": [
+    {
+     "number": 5,
+     "title": "Prepare finite 10% Supporter reserves and level-20 Voyager award",
+     "url": "https://github.com/TheJollyLaMa/DecentVoyager/issues/5",
+     "updatedAt": "2026-11-13T11:56:21Z",
+     "createdAt": "2026-11-05T22:00:45Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "2026-11-13T11:56:21Z",
+     "draft": false
+    }
+   ]
+  },
+  {
+   "repository": "TheJollyLaMa/DLang",
+   "state": "available",
+   "counts": {
+    "open": 7,
+    "building": 0,
+    "merged": 10,
+    "closed": 0
+   },
+   "open": [
+    {
+     "number": 9,
+     "title": "Consolidate Base Ommm into one shared token with per-app reward pools",
+     "url": "https://github.com/TheJollyLaMa/DLang/issues/9",
+     "updatedAt": "2026-11-28T08:47:21Z",
+     "createdAt": "2026-11-24T14:49:06Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 3,
+     "title": "Steward economy: native-speaker narration, 2-of-3 review, per-play earnings, Ommm gems and DNFT awards",
+     "url": "https://github.com/TheJollyLaMa/DLang/issues/3",
+     "updatedAt": "2026-11-14T05:30:44Z",
+     "createdAt": "2026-11-12T10:07:13Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [
+      "enhancement",
+      "question"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 2,
+     "title": "Explore LiveKit voice practice, scene conversations and multilingual learning",
+     "url": "https://github.com/TheJollyLaMa/DLang/issues/2",
+     "updatedAt": "2026-11-13T14:39:22Z",
+     "createdAt": "2026-11-10T22:05:26Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 1,
+     "title": "Plan DLang: varied visual concepts, seek-and-find scenes and 3+ languages together",
+     "url": "https://github.com/TheJollyLaMa/DLang/issues/1",
+     "updatedAt": "2026-11-13T12:46:48Z",
+     "createdAt": "2026-11-10T13:26:13Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 6,
+     "title": "Monthly Runway artwork: 12 reviewed, recognizable scene and object variants",
+     "url": "https://github.com/TheJollyLaMa/DLang/issues/6",
+     "updatedAt": "2026-11-13T12:32:49Z",
+     "createdAt": "2026-11-12T14:32:22Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 5,
+     "title": "Explore a DecentSubscription wrapper to fund DLang native-speaker playback and rewards",
+     "url": "https://github.com/TheJollyLaMa/DLang/issues/5",
+     "updatedAt": "2026-11-12T10:55:40Z",
+     "createdAt": "2026-11-12T10:55:40Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [
+      "enhancement",
+      "question"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    }
+   ],
+   "building": [],
+   "merged": [
+    {
+     "number": 17,
+     "title": "Group artwork reviews and activate shared voice rewards",
+     "url": "https://github.com/TheJollyLaMa/DLang/pull/17",
+     "updatedAt": "2026-12-11T23:16:41Z",
+     "createdAt": "2026-12-11T23:11:29Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-11T23:16:41Z",
+     "closedAt": "2026-12-11T23:16:41Z",
+     "draft": false
+    },
+    {
+     "number": 16,
+     "title": "Show artwork review tasks and contributor voice activity",
+     "url": "https://github.com/TheJollyLaMa/DLang/pull/16",
+     "updatedAt": "2026-12-11T22:07:56Z",
+     "createdAt": "2026-12-11T22:03:57Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-11T22:07:56Z",
+     "closedAt": "2026-12-11T22:07:56Z",
+     "draft": false
+    },
+    {
+     "number": 15,
+     "title": "Recover interrupted word publishing and add the DLang favicon",
+     "url": "https://github.com/TheJollyLaMa/DLang/pull/15",
+     "updatedAt": "2026-12-11T12:17:13Z",
+     "createdAt": "2026-12-11T12:10:46Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-11T12:17:13Z",
+     "closedAt": "2026-12-11T12:17:13Z",
+     "draft": false
+    },
+    {
+     "number": 14,
+     "title": "Publish word voices from GitHub Pages; header IPFS, remembered wallet, community calendars",
+     "url": "https://github.com/TheJollyLaMa/DLang/pull/14",
+     "updatedAt": "2026-12-11T11:49:06Z",
+     "createdAt": "2026-12-11T11:43:30Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-11T11:49:06Z",
+     "closedAt": "2026-12-11T11:49:06Z",
+     "draft": false
+    },
+    {
+     "number": 13,
+     "title": "Allow backfilling past weeks in the scene library job",
+     "url": "https://github.com/TheJollyLaMa/DLang/pull/13",
+     "updatedAt": "2026-12-09T20:12:46Z",
+     "createdAt": "2026-12-09T20:12:21Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-09T20:12:46Z",
+     "closedAt": "2026-12-09T20:12:46Z",
+     "draft": false
+    },
+    {
+     "number": 12,
+     "title": "Weekly scene photo library (60-credit cap, 150 reserve)",
+     "url": "https://github.com/TheJollyLaMa/DLang/pull/12",
+     "updatedAt": "2026-12-09T20:00:07Z",
+     "createdAt": "2026-12-09T19:55:32Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-09T20:00:07Z",
+     "closedAt": "2026-12-09T20:00:07Z",
+     "draft": false
+    }
+   ],
+   "closed": []
+  },
+  {
+   "repository": "TheJollyLaMa/GreenTeaHut_01",
+   "state": "available",
+   "counts": {
+    "open": 1,
+    "building": 0,
+    "merged": 8,
+    "closed": 0
+   },
+   "open": [
+    {
+     "number": 45,
+     "title": "Adopt standard Supporter DNFT release workflows",
+     "url": "https://github.com/TheJollyLaMa/GreenTeaHut_01/issues/45",
+     "updatedAt": "2026-10-23T06:14:00Z",
+     "createdAt": "2026-10-23T06:14:00Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    }
+   ],
+   "building": [],
+   "merged": [
+    {
+     "number": 48,
+     "title": "Import contributors registered in any Decent payroll repo",
+     "url": "https://github.com/TheJollyLaMa/GreenTeaHut_01/pull/48",
+     "updatedAt": "2026-12-30T01:19:15Z",
+     "createdAt": "2026-12-30T01:12:14Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-30T01:15:36Z",
+     "closedAt": "2026-12-30T01:15:36Z",
+     "draft": false
+    },
+    {
+     "number": 47,
+     "title": "Add friendly website link preview images",
+     "url": "https://github.com/TheJollyLaMa/GreenTeaHut_01/pull/47",
+     "updatedAt": "2026-12-07T10:18:50Z",
+     "createdAt": "2026-11-12T17:04:45Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-12T17:05:58Z",
+     "closedAt": "2026-11-12T17:05:58Z",
+     "draft": false
+    },
+    {
+     "number": 46,
+     "title": "Record GrannyLyn wallet-only trial invitation",
+     "url": "https://github.com/TheJollyLaMa/GreenTeaHut_01/pull/46",
+     "updatedAt": "2026-11-05T16:45:56Z",
+     "createdAt": "2026-11-05T16:44:30Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-05T16:45:53Z",
+     "closedAt": "2026-11-05T16:45:53Z",
+     "draft": false
+    },
+    {
+     "number": 44,
+     "title": "Update transparency guide for active Treasury V2",
+     "url": "https://github.com/TheJollyLaMa/GreenTeaHut_01/pull/44",
+     "updatedAt": "2026-11-03T15:35:11Z",
+     "createdAt": "2026-10-12T16:33:41Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-10-12T17:15:56Z",
+     "closedAt": "2026-10-12T17:15:56Z",
+     "draft": false
+    },
+    {
+     "number": 43,
+     "title": "Activate Treasury V2: on-chain payroll refs and greenhouse storefront",
+     "url": "https://github.com/TheJollyLaMa/GreenTeaHut_01/pull/43",
+     "updatedAt": "2026-11-03T15:35:14Z",
+     "createdAt": "2026-10-12T15:35:36Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-10-12T15:36:38Z",
+     "closedAt": "2026-10-12T15:36:38Z",
+     "draft": false
+    },
+    {
+     "number": 42,
+     "title": "Add Base USDC treasury payroll to the Labor & Services panel",
+     "url": "https://github.com/TheJollyLaMa/GreenTeaHut_01/pull/42",
+     "updatedAt": "2026-10-12T13:15:42Z",
+     "createdAt": "2026-09-16T15:11:49Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-10-12T13:15:42Z",
+     "closedAt": "2026-10-12T13:15:42Z",
+     "draft": false
+    }
+   ],
+   "closed": []
+  },
+  {
+   "repository": "TheJollyLaMa/jolly-sim-siddhi",
+   "state": "available",
+   "counts": {
+    "open": 2,
+    "building": 0,
+    "merged": 0,
+    "closed": 0
+   },
+   "open": [
+    {
+     "number": 3,
+     "title": "Jolly Sim City dovetail: a synthetic cadCAD what-if experiment, separate from observed reality",
+     "url": "https://github.com/TheJollyLaMa/jolly-sim-siddhi/issues/3",
+     "updatedAt": "2026-11-03T11:32:53Z",
+     "createdAt": "2026-11-03T10:54:54Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 2,
+     "title": "Adopt standard Supporter DNFT release workflows",
+     "url": "https://github.com/TheJollyLaMa/jolly-sim-siddhi/issues/2",
+     "updatedAt": "2026-10-23T06:14:04Z",
+     "createdAt": "2026-10-23T06:14:04Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    }
+   ],
+   "building": [],
+   "merged": [],
+   "closed": []
+  },
+  {
+   "repository": "TheJollyLaMa/JollySandbox",
+   "state": "available",
+   "counts": {
+    "open": 0,
+    "building": 1,
+    "merged": 1,
+    "closed": 0
+   },
+   "open": [],
+   "building": [
+    {
+     "number": 1,
+     "title": "Add bounded course ledger rehearsal to JollySandbox",
+     "url": "https://github.com/TheJollyLaMa/JollySandbox/pull/1",
+     "updatedAt": "2026-11-09T00:32:31Z",
+     "createdAt": "2026-11-09T00:32:31Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    }
+   ],
+   "merged": [
+    {
+     "number": 2,
+     "title": "Add friendly website link preview images",
+     "url": "https://github.com/TheJollyLaMa/JollySandbox/pull/2",
+     "updatedAt": "2026-12-07T10:18:54Z",
+     "createdAt": "2026-11-12T17:04:45Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-12T17:06:03Z",
+     "closedAt": "2026-11-12T17:06:03Z",
+     "draft": false
+    }
+   ],
+   "closed": []
+  },
+  {
+   "repository": "TheJollyLaMa/TheGreenTeaParty",
+   "state": "available",
+   "counts": {
+    "open": 1,
+    "building": 1,
+    "merged": 2,
+    "closed": 1
+   },
+   "open": [
+    {
+     "number": 47,
+     "title": "Adopt standard Supporter DNFT release workflows",
+     "url": "https://github.com/TheJollyLaMa/TheGreenTeaParty/issues/47",
+     "updatedAt": "2026-10-23T06:13:58Z",
+     "createdAt": "2026-10-23T06:13:58Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    }
+   ],
+   "building": [
+    {
+     "number": 46,
+     "title": "Add ART contributor payroll flow",
+     "url": "https://github.com/TheJollyLaMa/TheGreenTeaParty/pull/46",
+     "updatedAt": "2026-09-16T15:11:51Z",
+     "createdAt": "2026-09-16T15:11:51Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    }
+   ],
+   "merged": [
+    {
+     "number": 48,
+     "title": "Add friendly website link preview images",
+     "url": "https://github.com/TheJollyLaMa/TheGreenTeaParty/pull/48",
+     "updatedAt": "2026-12-07T10:18:57Z",
+     "createdAt": "2026-11-12T17:04:45Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-11-12T17:06:08Z",
+     "closedAt": "2026-11-12T17:06:09Z",
+     "draft": false
+    },
+    {
+     "number": 45,
+     "title": "Normalize registry-backed project defaults before fractal rendering",
+     "url": "https://github.com/TheJollyLaMa/TheGreenTeaParty/pull/45",
+     "updatedAt": "2026-09-10T23:22:55Z",
+     "createdAt": "2026-08-13T12:03:29Z",
+     "by": "Copilot",
+     "assignees": [
+      "TheJollyLaMa"
+     ],
+     "labels": [],
+     "mergedAt": "2026-09-10T23:22:49Z",
+     "closedAt": "2026-09-10T23:22:49Z",
+     "draft": false
+    }
+   ],
+   "closed": [
+    {
+     "number": 44,
+     "title": "Fractal map does not populate from newly registered registry projects",
+     "url": "https://github.com/TheJollyLaMa/TheGreenTeaParty/issues/44",
+     "updatedAt": "2026-09-10T23:22:50Z",
+     "createdAt": "2026-08-13T12:02:22Z",
+     "by": "TheJollyLaMa",
+     "assignees": [
+      "TheJollyLaMa"
+     ],
+     "labels": [
+      "bug"
+     ],
+     "mergedAt": "",
+     "closedAt": "2026-09-10T23:22:50Z",
+     "draft": false
+    }
+   ]
+  },
+  {
+   "repository": "TheJollyLaMa/UmbrellaAcademy",
+   "state": "available",
+   "counts": {
+    "open": 1,
+    "building": 1,
+    "merged": 0,
+    "closed": 0
+   },
+   "open": [
+    {
+     "number": 1,
+     "title": "Adopt standard Supporter DNFT release workflows",
+     "url": "https://github.com/TheJollyLaMa/UmbrellaAcademy/issues/1",
+     "updatedAt": "2026-10-23T06:14:05Z",
+     "createdAt": "2026-10-23T06:14:05Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    }
+   ],
+   "building": [
+    {
+     "number": 2,
+     "title": "Add contextual DecentHead header to Umbrella Academy",
+     "url": "https://github.com/TheJollyLaMa/UmbrellaAcademy/pull/2",
+     "updatedAt": "2026-11-09T00:32:31Z",
+     "createdAt": "2026-11-09T00:32:31Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": true
+    }
+   ],
+   "merged": [],
+   "closed": []
+  },
+  {
+   "repository": "withinthevacuum/w8w-mandala-algorithm",
+   "state": "available",
+   "counts": {
+    "open": 0,
+    "building": 0,
+    "merged": 0,
+    "closed": 0
+   },
+   "open": [],
+   "building": [],
+   "merged": [],
+   "closed": []
+  }
+ ],
+ "contracts": [
+  {
+   "address": "0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b",
+   "name": "supporter-collection.decentmarket",
+   "label": "DecentNFT v0.2",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/BigNuten_Vanilla",
+     "kind": "use",
+     "role": "BigNuten manifest: decentNft"
+    },
+    {
+     "repository": "TheJollyLaMa/DecentCanopy",
+     "kind": "use",
+     "role": "Creator Supporter flow configuration"
+    },
+    {
+     "repository": "TheJollyLaMa/DecentMarket",
+     "kind": "use",
+     "role": "Market configuration: DNFT"
+    },
+    {
+     "repository": "TheJollyLaMa/DecentBusking",
+     "kind": "use",
+     "role": "Legacy song DNFT collection"
+    },
+    {
+     "repository": "TheJollyLaMa/DecentVoyager",
+     "kind": "use",
+     "role": "Edition reserve and listing record"
+    },
+    {
+     "repository": "TheJollyLaMa/DecentCalendar",
+     "kind": "edition",
+     "role": "Supporter #77 · v0.1.0"
+    },
+    {
+     "repository": "A-Decent-Agency/DBuskRadio",
+     "kind": "edition",
+     "role": "Supporter #74 · v0.2.0"
+    },
+    {
+     "repository": "A-Decent-Agency/DecentJukebox",
+     "kind": "edition",
+     "role": "Supporter #72 · v0.2.0"
+    },
+    {
+     "repository": "A-Decent-Agency/DHearse",
+     "kind": "edition",
+     "role": "Supporter #81 · v0.1.1"
+    },
+    {
+     "repository": "A-Decent-Agency/DMTv",
+     "kind": "edition",
+     "role": "Supporter #82 in dated inventory; not a mint timestamp"
+    },
+    {
+     "repository": "A-Decent-Agency/DVert",
+     "kind": "edition",
+     "role": "Supporter #73 · v0.2.1"
+    },
+    {
+     "repository": "TheJollyLaMa/DecentHead",
+     "kind": "edition",
+     "role": "Supporter #70 · v2.0.0"
+    },
+    {
+     "repository": "TheJollyLaMa/DecentPilgrimages",
+     "kind": "edition",
+     "role": "Supporter #78 · v0.1.1"
+    }
+   ]
+  },
+  {
+   "address": "0x31b07b83e99a9bdf379bf40225b8a80d3804c89d",
+   "name": "sales-escrow.decentmarket",
+   "label": "Supporter sales escrow",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/BigNuten_Vanilla",
+     "kind": "use",
+     "role": "BigNuten manifest: decentEscrow"
+    },
+    {
+     "repository": "TheJollyLaMa/DecentMarket",
+     "kind": "use",
+     "role": "Market configuration: ESCROW"
+    },
+    {
+     "repository": "TheJollyLaMa/DecentBusking",
+     "kind": "use",
+     "role": "Supporter DNFT sales (no listings yet)"
+    },
+    {
+     "repository": "TheJollyLaMa/DecentVoyager",
+     "kind": "use",
+     "role": "Edition reserve and listing record"
+    },
+    {
+     "repository": "TheJollyLaMa/DecentCalendar",
+     "kind": "edition",
+     "role": "Release lists Supporter #77 at listing 7; not live stock"
+    },
+    {
+     "repository": "A-Decent-Agency/DBuskRadio",
+     "kind": "edition",
+     "role": "Release lists Supporter #74 at listing 4; not live stock"
+    },
+    {
+     "repository": "TheJollyLaMa/DecentCanopy",
+     "kind": "edition",
+     "role": "Release lists Supporter #79 at listing 9; not live stock"
+    },
+    {
+     "repository": "A-Decent-Agency/DecentJukebox",
+     "kind": "edition",
+     "role": "Release lists Supporter #72 at listing 2; not live stock"
+    },
+    {
+     "repository": "A-Decent-Agency/DHearse",
+     "kind": "edition",
+     "role": "Release lists Supporter #81 at listing 21; not live stock"
+    },
+    {
+     "repository": "A-Decent-Agency/DVert",
+     "kind": "edition",
+     "role": "Release lists Supporter #73 at listing 3; not live stock"
+    },
+    {
+     "repository": "TheJollyLaMa/DecentHead",
+     "kind": "edition",
+     "role": "Release lists Supporter #70 at listing 0; not live stock"
+    },
+    {
+     "repository": "TheJollyLaMa/DecentPilgrimages",
+     "kind": "edition",
+     "role": "Release lists Supporter #78 at listing 8; not live stock"
+    }
+   ]
+  },
+  {
+   "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+   "name": "USDC",
+   "label": "USDC",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/BigNuten_Vanilla",
+     "kind": "use",
+     "role": "Configured payroll asset"
+    },
+    {
+     "repository": "TheJollyLaMa/GreenTeaHut_01",
+     "kind": "use",
+     "role": "Storefront currency"
+    },
+    {
+     "repository": "TheJollyLaMa/DecentBusking",
+     "kind": "use",
+     "role": "Configured payroll or campaign asset: USDC"
+    },
+    {
+     "repository": "TheJollyLaMa/DecentCanopy",
+     "kind": "use",
+     "role": "Configured payroll or campaign asset: USDC"
+    },
+    {
+     "repository": "TheJollyLaMa/DecentMarket",
+     "kind": "use",
+     "role": "Market configuration: USDC"
+    },
+    {
+     "repository": "TheJollyLaMa/DLang",
+     "kind": "use",
+     "role": "Round asset"
+    }
+   ]
+  },
+  {
+   "address": "0x44c4516768e47cd97cff2561b81a74699f23f8ec",
+   "name": "ART",
+   "label": "ART",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/BigNuten_Vanilla",
+     "kind": "use",
+     "role": "Configured payroll asset"
+    },
+    {
+     "repository": "TheJollyLaMa/ArtFi",
+     "kind": "use",
+     "role": "Settlement asset"
+    },
+    {
+     "repository": "TheJollyLaMa/DecentBusking",
+     "kind": "use",
+     "role": "Configured payroll or campaign asset: ART"
+    },
+    {
+     "repository": "TheJollyLaMa/DecentCanopy",
+     "kind": "use",
+     "role": "Configured payroll or campaign asset: ART"
+    }
+   ]
+  },
+  {
+   "address": "0x25acb773159af5a5c672defe31c7fff6a9a93736",
+   "name": "BNUT",
+   "label": "BNUT",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/BigNuten_Vanilla",
+     "kind": "use",
+     "role": "BigNuten manifest: bnut"
+    },
+    {
+     "repository": "TheJollyLaMa/DecentMarket",
+     "kind": "use",
+     "role": "Market configuration: BNUT"
+    },
+    {
+     "repository": "TheJollyLaMa/DecentBusking",
+     "kind": "use",
+     "role": "Governance and bounty token"
+    },
+    {
+     "repository": "TheJollyLaMa/DecentVoyager",
+     "kind": "use",
+     "role": "Rewards budget asset"
+    }
+   ]
+  },
+  {
+   "address": "0x8ecca903e2a6daa8ccbb933700e4f2c58c44a4b5",
+   "name": "Settlements Router",
+   "label": "Settlements Router",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/BigNuten_Vanilla",
+     "kind": "use",
+     "role": "Repo development: bignuten-repo-dev"
+    },
+    {
+     "repository": "TheJollyLaMa/ArtFi",
+     "kind": "use",
+     "role": "ArtFi treasury interface"
+    },
+    {
+     "repository": "TheJollyLaMa/DecentBusking",
+     "kind": "use",
+     "role": "Payroll fund: dbusk-repo-dev"
+    },
+    {
+     "repository": "TheJollyLaMa/DecentCanopy",
+     "kind": "use",
+     "role": "Payroll fund: decentcanopy-repo-dev"
+    }
+   ]
+  },
+  {
+   "address": "0x3e62ef3e204799ffd658b37b32ff8a359c0af4ad",
+   "name": "creator-minter.decentmarket",
+   "label": "Creator Supporter Minter",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/DecentCanopy",
+     "kind": "use",
+     "role": "Creator Supporter flow configuration"
+    },
+    {
+     "repository": "TheJollyLaMa/DecentMarket",
+     "kind": "deployment",
+     "role": "CreatorSupporterMinter_v0_1"
+    }
+   ]
+  },
+  {
+   "address": "0x64d5adc50e5513975eff7e9ba366b7ee58586fa3",
+   "name": "nft-v03.decentmarket",
+   "label": "DecentNFT v0.3",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/DecentMarket",
+     "kind": "use",
+     "role": "Market configuration: DNFT_BUSKING"
+    },
+    {
+     "repository": "TheJollyLaMa/DecentBusking",
+     "kind": "use",
+     "role": "Song DNFT collection"
+    }
+   ]
+  },
+  {
+   "address": "0xd3244ac3552e983bdf2b9dd5c0fe51410447b778",
+   "name": "ommm.decentlanguage",
+   "label": "Ommm",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/DecentCanopy",
+     "kind": "use",
+     "role": "Configured payroll or campaign asset: Ommm"
+    },
+    {
+     "repository": "TheJollyLaMa/DLang",
+     "kind": "deployment",
+     "role": "Ommm v1 rollout"
+    }
+   ]
+  },
+  {
+   "address": "0xf51d2f7892cf9d49e14df4afdf227a59ee170a51",
+   "name": "requests-v05.djuke",
+   "label": "DJuke v0.5",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/DecentBusking",
+     "kind": "use",
+     "role": "Busking configuration: djukeContractAddress"
+    },
+    {
+     "repository": "A-Decent-Agency/DecentJukebox",
+     "kind": "use",
+     "role": "Widget host configuration, not an independent deployment"
+    }
+   ]
+  },
+  {
+   "address": "0xca55a59bd2c15d0f11ae5f7e7e96bb58eb0b7de5",
+   "name": "rewards.voyager",
+   "label": "Voyager Rewards",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/DecentVoyager",
+     "kind": "deployment",
+     "role": "Funded rewards vault"
+    },
+    {
+     "repository": "A-Decent-Agency/DHearse",
+     "kind": "use",
+     "role": "DHearse #81 funded Voyager rewards"
+    }
+   ]
+  },
+  {
+   "address": "0x77a4d39e1926db9870de6172ab8079c2cfa68946",
+   "name": "seller-listings.decentmarket",
+   "label": "Supporter Seller Listings",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/DecentCanopy",
+     "kind": "use",
+     "role": "Creator Supporter flow configuration"
+    },
+    {
+     "repository": "TheJollyLaMa/DecentMarket",
+     "kind": "deployment",
+     "role": "DecentSupporterListings_v0_1"
+    }
+   ]
+  },
+  {
+   "address": "0xa61869fd9c4376ff1da9e7df48b5ba746d4bd048",
+   "name": "appointments.decentcalendar",
+   "label": "DCal Appointments",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/DecentCalendar",
+     "kind": "deployment",
+     "role": "Calendar appointments-1"
+    }
+   ]
+  },
+  {
+   "address": "0xd7cbf782b95e05b24eb7d90a5ff3dd02b10f4b45",
+   "name": "arena.voyager",
+   "label": "VoyagerArena",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/DecentVoyager",
+     "kind": "deployment",
+     "role": "Voyager rollout"
+    }
+   ]
+  },
+  {
+   "address": "0x4e70ac13ea266d76d872411da8b4e80460af4423",
+   "name": "ArtFi Network Registry",
+   "label": "ArtFi Network Registry",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/ArtFi",
+     "kind": "use",
+     "role": "Network registry"
+    }
+   ]
+  },
+  {
+   "address": "0xb079b367efa71aa4c9358d4a46d72dfd0af4bc44",
+   "name": "booking-rewards.decentcalendar",
+   "label": "DCal Booking Rewards",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/DecentCalendar",
+     "kind": "deployment",
+     "role": "Calendar booking-rewards-1"
+    }
+   ]
+  },
+  {
+   "address": "0x56844e14d2e29fb8d9df04b1f19fb9d732c5063a",
+   "name": "booking.decentcalendar",
+   "label": "DCal Booking",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/DecentCalendar",
+     "kind": "deployment",
+     "role": "Calendar timebox-1"
+    }
+   ]
+  },
+  {
+   "address": "0xc73c9623c6e8e9c43872b1883ae4a290f2badd6f",
+   "name": "campaigns.dvert",
+   "label": "DeVert v0.2",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/DecentBusking",
+     "kind": "use",
+     "role": "Busking configuration: devertContractAddress"
+    }
+   ]
+  },
+  {
+   "address": "0x64ace0bdc76c18fa07dbe2cdc8caab510fb71961",
+   "name": "distributor.decentairdrop",
+   "label": "DecentAirdropV1",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/DecentAirdrop",
+     "kind": "deployment",
+     "role": "Base deployment manifest"
+    }
+   ]
+  },
+  {
+   "address": "0x82a21d2039c239d141a26fa82999bfc2b295aba6",
+   "name": "DMTv video escrow",
+   "label": "DMTv video escrow",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/DecentBusking",
+     "kind": "use",
+     "role": "Busking configuration: dmtvEscrowAddress"
+    }
+   ]
+  },
+  {
+   "address": "0x9c9ae39400b9c723dd395211ab643eac3dfbfc5a",
+   "name": "governance.bignuten",
+   "label": "BigNuten Governance",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/BigNuten_Vanilla",
+     "kind": "deployment",
+     "role": "BigNuten manifest: governance"
+    }
+   ]
+  },
+  {
+   "address": "0xde00a0b54fb76dc453b3a68522c592617430556c",
+   "name": "invitations.decentcalendar",
+   "label": "DCal Invitations",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/DecentCalendar",
+     "kind": "deployment",
+     "role": "Calendar invitations-1"
+    }
+   ]
+  },
+  {
+   "address": "0x3b565e005e2d411e252510eaf367cbb1b1fec5fa",
+   "name": "learning-pool.decentlanguage",
+   "label": "DLang learning pool",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/DLang",
+     "kind": "deployment",
+     "role": "Ommm v1 rollout"
+    }
+   ]
+  },
+  {
+   "address": "0x0670b43b689d51fd04741b52507d4f87c24a5e75",
+   "name": "network-registry.bignuten",
+   "label": "BigNuten Network Registry",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/BigNuten_Vanilla",
+     "kind": "deployment",
+     "role": "BigNuten manifest: networkRegistry"
+    }
+   ]
+  },
+  {
+   "address": "0x3a771295af7f15b68c53251683916b65440ed8d3",
+   "name": "paid-queue.dvert",
+   "label": "DVert paid queue",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/DecentBusking",
+     "kind": "use",
+     "role": "Busking configuration: devertQueueContractAddress"
+    }
+   ]
+  },
+  {
+   "address": "0x64a5ce57c5da4c35688b72366ec505e020ec9ce8",
+   "name": "performance-assets.decentbusking",
+   "label": "Live Performance Assets Escrow",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/DecentBusking",
+     "kind": "deployment",
+     "role": "Market deployment record for Busking: Live Performance Assets Escrow"
+    }
+   ]
+  },
+  {
+   "address": "0x20c08f2e877389d68cfbcf49664211e8ce9554ec",
+   "name": "performance-escrow.decentbusking",
+   "label": "LivePerformanceEscrow",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/DecentBusking",
+     "kind": "use",
+     "role": "Per-booking Friday Live escrow (Phase 1); no admin withdrawal, performer claim /"
+    }
+   ]
+  },
+  {
+   "address": "0xa2e9d9773d924f09460bb427cc959413e7fc0719",
+   "name": "pilots.voyager",
+   "label": "VoyagerPilots",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/DecentVoyager",
+     "kind": "deployment",
+     "role": "Voyager rollout"
+    }
+   ]
+  },
+  {
+   "address": "0x4584c9d9b7c2bfc13b2c762d3ecd2a068d2bed1a",
+   "name": "prizes.voyager",
+   "label": "VoyagerPrizes",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/DecentVoyager",
+     "kind": "deployment",
+     "role": "Voyager rollout"
+    }
+   ]
+  },
+  {
+   "address": "0xf75d1688d01fe29235b3bde450b615e4f3d2254a",
+   "name": "ProjectTreasuryV2",
+   "label": "ProjectTreasuryV2",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/GreenTeaHut_01",
+     "kind": "deployment",
+     "role": "Base treasury V2"
+    }
+   ]
+  },
+  {
+   "address": "0x7a3c23dcaaa4cf3e87a41bef113acfb490e86b91",
+   "name": "RewardNftEscrow",
+   "label": "RewardNftEscrow",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/ArtFi",
+     "kind": "deployment",
+     "role": "Base deployment manifest"
+    }
+   ]
+  },
+  {
+   "address": "0xd0f666df2dd23437f5e4d7eb975295b5885ee15e",
+   "name": "rounds.decentlanguage",
+   "label": "DLang round contract",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/DLang",
+     "kind": "deployment",
+     "role": "Round contract (deployment is not a funded round)"
+    }
+   ]
+  },
+  {
+   "address": "0xf774e24cda0732fa57b167a57d30204842df30dd",
+   "name": "split-tip-router.decentbusking",
+   "label": "Busking Split Tip Router",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/DecentBusking",
+     "kind": "use",
+     "role": "Busking configuration: tipSplitRouterAddress"
+    }
+   ]
+  },
+  {
+   "address": "0x05d1151d75b4369343f983f5f0233bdcec5ba84a",
+   "name": "split-wallet-factory.decentbusking",
+   "label": "Song Split Wallet Factory",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/DecentBusking",
+     "kind": "use",
+     "role": "Busking configuration: songSplitWalletFactory"
+    }
+   ]
+  },
+  {
+   "address": "0xc42d8aae0ef078cae573824ca784da2e9743da6d",
+   "name": "split-wallet-implementation.decentbusking",
+   "label": "Song Split Wallet implementation",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/DecentBusking",
+     "kind": "use",
+     "role": "Busking configuration: songSplitWalletImplementation"
+    }
+   ]
+  },
+  {
+   "address": "0x093d2dbccba612d2b2ad9b620ca4d0a03d98fe11",
+   "name": "sponsored-playlist.djuke",
+   "label": "DJuke sponsored playlist module",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/DecentBusking",
+     "kind": "use",
+     "role": "Immutable v0.5 module; $1 fee release per fourth delivery, unreleased-fee refund"
+    }
+   ]
+  },
+  {
+   "address": "0x66e8db66f074d2eb8910160f374d74958436ce4f",
+   "name": "stamps.voyager",
+   "label": "VoyagerStamps",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/DecentVoyager",
+     "kind": "deployment",
+     "role": "Voyager rollout"
+    }
+   ]
+  },
+  {
+   "address": "0xffd8453ee3b2ff62dc2132dd59a42f9f50447c95",
+   "name": "streak-bet.bignuten",
+   "label": "StreakBet Escrow",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/BigNuten_Vanilla",
+     "kind": "deployment",
+     "role": "Replacement challenge escrow"
+    }
+   ]
+  },
+  {
+   "address": "0x71b6d4e7d6f71a50d7c1638058a13c5655dcaeae",
+   "name": "subscriptions.decentsubscriptions",
+   "label": "DecentSubscriptionsV1",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/DecentSubscriptions",
+     "kind": "deployment",
+     "role": "Base deployment manifest"
+    }
+   ]
+  },
+  {
+   "address": "0xaa0207731e9f836273634f7b08ce87ffaa125183",
+   "name": "tip-router-v01.decentbusking",
+   "label": "Busking Tip Router",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/DecentBusking",
+     "kind": "use",
+     "role": "Busking configuration: tipRouterAddress"
+    }
+   ]
+  },
+  {
+   "address": "0x9ac977ed07953b97575cde424c9bb67b53d9d09e",
+   "name": "treasury.bignuten",
+   "label": "BigNuten Treasury",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/BigNuten_Vanilla",
+     "kind": "deployment",
+     "role": "BigNuten manifest: treasury"
+    }
+   ]
+  },
+  {
+   "address": "0xe693df57df02a037ed462bf6d3cc225067235ed7",
+   "name": "vault.decentescrow",
+   "label": "DecentEscrowV1",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/DecentEscrow",
+     "kind": "deployment",
+     "role": "Base deployment manifest"
+    }
+   ]
+  },
+  {
+   "address": "0x9c700ad2bda94f7a604cd93fec179088259547c8",
+   "name": "voice-pool.decentlanguage",
+   "label": "DLang voice pool",
+   "links": [
+    {
+     "repository": "TheJollyLaMa/DLang",
+     "kind": "deployment",
+     "role": "Ommm v1 rollout"
+    }
+   ]
+  }
+ ]
+}

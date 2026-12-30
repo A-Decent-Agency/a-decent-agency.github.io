@@ -20,6 +20,36 @@ the quote must match that total. An unsent quote for another quantity is archive
 The buyer is DecentMarket's, vendored from DecentCanopy in
 [`vendor/market/`](./vendor/market/NOTICE). Highway editions keep the release-evidenced checkout.
 
+Click an island to enter it. The camera then orbits the world like the landmark
+close-up: drag to turn, right-drag or Shift-drag to pan, scroll to zoom on its
+centre. One mouse-wheel notch zooms about 6% in every camera mode. **Esc** or
+**⤢ City overview** returns to the top-down view.
+
+### Connections, contracts and live work
+
+`scripts/sync-city-connections.mjs` (hourly in `sync-project.yml`) writes
+`data/city-connections.json` from public GitHub data only, using
+[`js/city-connections.js`](./js/city-connections.js). It covers the last 120 days for every
+observed repository and every creator repository in the Canopy snapshot. Bots are
+skipped, and a private or unreadable repository is listed as unavailable with no details.
+
+- **🤝 People** (legend toggle, on by default) draws a line from each person to each
+  repository per kind of work. The kinds are 🤝 commits, 🏷️ assigned or @-mentioned,
+  💬 opened or joined an issue or discussion, and ✅ pull request merged. Canopy creators
+  get one badge over their island; everyone else rings the repository they work on.
+  Click a badge for the person's card.
+- **Contracts** (legend toggle, off by default) floats an ens_eth_breathe beacon
+  for each Base contract high above the worlds that use it. Dashed lines run to those
+  repositories, to people registered with the Canopy payroll bot
+  (`contributor-accounts.json`) and to live Supporter offers. Click a beacon for its
+  BaseScan card.
+- Creator buildings raise cranes for open issues and pull requests. Their cards list
+  the newest work and the connected crew.
+- The landing's **📋 Live planning board** shows the newest building, open and merged
+  work across every repository. The Board and Flight tabs use live issues once the
+  private Project export is more than 14 days old. Older export cards stay
+  available as an archive.
+
 ## Private street study (feature branch only)
 
 Run `node scripts/city-preview.mjs` with the Canopy bridge worktree alongside this
@@ -864,6 +894,11 @@ wayfinding, not evidence of integration, deployment, funding or endorsement.
 
 ### Combined landing experience
 
+The 3D city sits directly under the header, with icon tabs, search and the live
+sync chip in one bar (hover any icon for its name). The intro, live planning
+board, today's flight and the archive chips (◇ Base contracts, 🕰️ Recall,
+❤️ Human needs, 📡 Feeds) follow below it. Longer explanations sit behind ⓘ popovers.
+
 The flight tab includes **Today's flight / where attention could help**, a
 collapsible, read-only suggestion route. **Go to site** charts the existing
 construction destination; **Open source card** opens the normal detail panel.
@@ -967,6 +1002,9 @@ The helper exercises each real-data 3D/2D view; hover/click; filters/pagination;
 - `js/canopy-city.js` — data-driven top-down city of an agency-map registry, shown on DecentCanopy's roof.
 - `js/campus-graph.js`, `js/campus-plan.js`, `js/canopy-registry.js` — typed Canopy/board connections and the same-data 2D site/job plan.
 - `js/progress-feed.js`, `scripts/sync-progress.mjs`, `data/progress.json` — bounded public GitHub observation, validation and approved integration paths.
+- `js/city-connections.js`, `scripts/sync-city-connections.mjs`, `data/city-connections.json` — hourly public people, contract and live-issue feed.
+- `js/city-layer-ui.js`, `js/canopy-neighborhoods.js`, `js/city-lines.js` — Decent City islands, cards, people lines and the contract layer.
+- `js/live-board.js`, `css/landing.css` — the landing's live planning board and compact layout.
 - `js/model.js` — view filters, color semantics, date and relationship parsing.
 - `js/markdown.js` — HTML-escaped, small Markdown subset (no raw HTML/images).
 - `js/editor.js` — versioned map validation/storage, import/export.
