@@ -58,6 +58,17 @@ export function pastCameraOffset(radius, azimuth, elevation) {
     z: -Math.cos(azimuth) * horizontal,
   };
 }
+// Trackpads send dozens of small wheel deltas per swipe, mice a few large ones. Scaling by the
+// capped delta keeps both gentle; a pinch (ctrl+wheel) sends tiny deltas, so it gets a stronger rate.
+export function wheelZoom({ deltaY = 0, deltaMode = 0, ctrlKey = false }, pageHeight = 800) {
+  const pixels = deltaY * (deltaMode === 1 ? 16 : deltaMode === 2 ? pageHeight : 1);
+  return Math.exp(Math.min(100, Math.max(-100, pixels)) * (ctrlKey ? .008 : .0012));
+}
+// The equivalent of `to` closest to `from`, so a camera never spins the long way round.
+export function nearestAngle(from, to) {
+  const turn = Math.PI * 2;
+  return from + (((to - from) % turn + turn * 1.5) % turn - Math.PI);
+}
 export function flightStep(state, keys, seconds, count) {
   const dt = Math.min(.05, Math.max(0, seconds));
   const axis = (a, b) => Number(keys.has(a)) - Number(keys.has(b));

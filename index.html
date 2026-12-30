@@ -124,7 +124,8 @@
           <strong>🏙️ Decent City · prototype layer</strong>
           <p>🏝️ Every Canopy creator gets a floating neighborhood beside the highway, with a street sign in their name.</p>
           <p>🏗️ Each project is a building, under construction or built out from the evidence it brings.</p>
-          <p>🖱️ Drag to pan · right-drag or Shift-drag to turn · scroll to zoom · W A S D to glide.</p>
+          <p>👆 Click an island to step inside it · <b>Esc</b> or <b>⤢ City overview</b> lifts you back out.</p>
+          <p>🖱️ Drag to pan · right-drag or Shift-drag to turn · scroll to zoom where you point · W A S D to glide.</p>
           <p>✎ Click a building, then <b>Customize</b> to redesign your block on GitHub.</p>
         </div>
       </div>
@@ -139,6 +140,10 @@
           <button id="historical-turn" type="button" aria-pressed="false">↶ Turn around / look back</button>
           <button id="historical-open" type="button">Read the old maps</button>
         </aside>
+        <nav id="city-world" class="city-world" aria-label="Decent City" hidden>
+          <span id="city-world-name" role="status">🏝️ Click an island to step inside</span>
+          <button id="city-world-exit" type="button" aria-keyshortcuts="Escape">⤢ City overview <kbd>Esc</kbd></button>
+        </nav>
         <div id="scene" aria-label="Interactive 3D planning board. Drag to orbit, scroll to zoom; choose 2D list for keyboard-accessible cards."></div>
         <section id="studio-panel" aria-label="Make your own diagram" hidden><iframe id="studio-frame" title="Decent local-file planning studio" sandbox="allow-scripts allow-same-origin allow-downloads allow-modals" referrerpolicy="no-referrer"></iframe></section>
         <div class="scene-compass" aria-hidden="true"><span>N</span><div>↗</div><span>DECENT COORDINATES</span></div>

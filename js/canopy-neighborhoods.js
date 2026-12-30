@@ -167,8 +167,15 @@ export async function creatorCity(snapshot, { routeEnd = 1, onError = () => {} }
     root.position.set(anchor.x, anchor.y, anchor.z);
     group.add(root);
     const world = (x, y, z) => new T.Vector3(anchor.x + x, anchor.y + y, anchor.z + z);
+    // The free entrance faces the highway; both forks use the other two.
+    const gap = -anchor.side*Math.PI/3, door = { x: Math.sin(gap), z: -Math.cos(gap) };
     const entry = { ...street, tint, look, hood, anchor, center: world(0, 0, 0) };
-    entry.focus = { target: world(plan.at(-1).x/2, 10, plan.at(-1).z/2), distance: 420 + 70*plan.length, elevation: .78 };
+    // Stepping inside frames every court, seen low from just off the front door.
+    const xs = plan.map(court => court.x), zs = plan.map(court => court.z);
+    const mid = { x: (Math.min(...xs) + Math.max(...xs))/2, z: (Math.min(...zs) + Math.max(...zs))/2 };
+    const reach = Math.max(...plan.map(court => Math.hypot(court.x - mid.x, court.z - mid.z))) + 90;
+    entry.focus = { target: world(mid.x, 8, mid.z), distance: Math.max(175, reach*2), elevation: .55,
+      azimuth: Math.atan2(door.x, door.z) + anchor.side*.55 };
     streets.push(entry);
     const ground = { lawn: '#407864', ...look };
     for (const [index, court] of plan.entries()) {
@@ -192,7 +199,7 @@ export async function creatorCity(snapshot, { routeEnd = 1, onError = () => {} }
         campus.scale.setScalar(scale);
         root.add(campus);
         const place = { ...item, street: entry, block, stage: constructionLabel(model), position: world(lot.x, 0, lot.z),
-          focus: { target: world(lot.x, 14, lot.z), distance: 150 } };
+          focus: { target: world(lot.x, 14, lot.z), distance: 150, elevation: .5, azimuth: entry.focus.azimuth } };
         place.art = art.replaceArt(campus, null, block.design);
         const crane = model.buildCranes ? art.crane(campus, model) : null;
         const front = art.streetFront(campus, model.width, project.color, place, () => {},
@@ -206,24 +213,21 @@ export async function creatorCity(snapshot, { routeEnd = 1, onError = () => {} }
         tag.position.set(lot.x, Math.max(30, model.height*scale + 18), lot.z);
         tag.userData.layerPick = { kind: 'place', place };
         root.add(tag);
-        targets.push(campus, tag);
         places.push(place);
         if (block.error) onError(`${item.name}: ${block.file} could not be read (${block.error}). Showing its starter design.`);
       }
     }
     if (hood.error) onError(`${street.name}: ${hood.file} could not be read (${hood.error}). Showing the default neighborhood.`);
-    // The free entrance faces the highway; both forks use the other two.
-    const gap = -anchor.side*Math.PI/3, door = { x: Math.sin(gap), z: -Math.cos(gap) };
     const sign = streetSign(street, tint);
     sign.position.set(door.x*58, 0, door.z*58);
     sign.rotation.y = Math.atan2(door.x, door.z);
-    sign.userData.layerPick = { kind: 'street', street: entry };
     root.add(sign);
     const banner = label(`✦ ${street.name}`, 'DecentCity neighborhood', tint, 120);
     banner.position.set(0, 96, 0);
-    banner.userData.layerPick = { kind: 'street', street: entry };
     root.add(banner);
-    targets.push(sign, banner);
+    // Any part of the island steps inside it; buildings and speakers keep their own nearer picks.
+    root.userData.layerPick = { kind: 'street', street: entry };
+    targets.push(root);
     entry.banner = banner;
     // The skyway lands on the highway's guide line, level with the island's front door.
     const road = routePoint(Math.max(0, Math.min(routeEnd, -(anchor.z + door.z*70) / 110)));
@@ -234,7 +238,7 @@ export async function creatorCity(snapshot, { routeEnd = 1, onError = () => {} }
   const zs = streets.map(street => street.center.z);
   const overview = {
     target: new T.Vector3(0, -40, streets.length ? (Math.min(...zs) + Math.max(...zs))/2 : -400),
-    distance: Math.max(1250, (streets.length ? Math.max(...zs) - Math.min(...zs) : 0) * .9 + 650), elevation: .78, azimuth: .35
+    distance: Math.max(1250, (streets.length ? Math.max(...zs) - Math.min(...zs) : 0) * .9 + 650), elevation: 1.25, azimuth: .35
   };
   function update(time, camera) {
     // The neighborhood banner is for finding a street from afar; up close it would cover the buildings.
