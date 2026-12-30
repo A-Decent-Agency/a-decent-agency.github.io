@@ -1,0 +1,14 @@
+DecentMarket creator Supporter buyer (served at runtime)
+Source: https://github.com/TheJollyLaMa/DecentMarket (Apache-2.0), as vendored in
+DecentCanopy scripts/vendor/market/ at revision b9ff1d35c24e4c54cb65701578ccb3ae41697591.
+
+supporter-listings.mjs  Unmodified Canopy copy of DecentMarket js/supporter-listings.mjs
+                        (DecentMarket 9fdc4563b00e3020d9feae009d80e0a60627be70, Canopy adaptation).
+supporter-purchase.mjs  Canopy copy of DecentMarket js/supporter-purchase.mjs
+                        (a617442380f7b8f19ac6f8b6ac8e0890c41c9935, including Canopy's
+                        wallet-wrapped receipt check). Office change: ethers is imported
+                        through the page import map instead of Canopy's UMD global.
+
+The Decent City checkout in js/city-supporters.js adapts the dialog flow of DecentCanopy
+scripts/creator-sale-checkout.mjs (same revision) to the Office's DecentHead wallet session.
+The Jolly LaMa / A Decent Agency; Apache-2.0. See LICENSE and NOTICE.upstream.

@@ -602,6 +602,7 @@ await refreshProject();
 scheduleRefresh();
 mountCityLayer({
   notify,
+  session: walletSession,
   async flight() {
     if (sceneFailed) throw new Error('3D is unavailable on this device');
     if (state.tab !== 'flight') selectTab('flight');

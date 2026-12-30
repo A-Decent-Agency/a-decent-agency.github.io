@@ -4,6 +4,19 @@
 
 Plain HTML, CSS, and browser ES modules. No framework, bundler, build step, account, database, or application server. Apache-2.0.
 
+## Decent City layer (live prototype)
+
+**🏙️ Decent City** in the flight toolbar (or `?city=1`) adds a floating island for
+each Canopy creator. It is off by default. Inside a world, **🔗 Share** copies
+`?city=1&world=<neighborhood file>`, a link that opens straight onto that island.
+The slug survives renames; an unknown slug opens the whole City with a notice.
+
+Gold stands hold each creator's Supporter edition, read live from Canopy's Base
+Seller Listings (newest primary offer with stock per project). The stand, its
+price sign or the card's **◇ Support** button starts the wallet steps in one
+press. The buyer is DecentMarket's, vendored from DecentCanopy in
+[`vendor/market/`](./vendor/market/NOTICE). Highway editions keep the release-evidenced checkout.
+
 ## Private street study (feature branch only)
 
 Run `node scripts/city-preview.mjs` with the Canopy bridge worktree alongside this

@@ -119,6 +119,19 @@ export function constructionLabel(model) {
   ].filter(Boolean).join(' · ');
 }
 
+// A world's share name is its neighborhood file, which keeps its address when the creator is renamed.
+export function worldSlug(street) {
+  return /^neighborhoods\/([a-z0-9][a-z0-9-]{0,62})\.json$/.exec(street?.neighborhood ?? '')?.[1] ?? '';
+}
+export function worldLink(href, slug) {
+  const url = new URL(href);
+  url.search = '';
+  url.hash = '';
+  url.searchParams.set('city', '1');
+  if (slug) url.searchParams.set('world', slug);
+  return url.href;
+}
+
 export function canopyURL(id) {
   const url = new URL('https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1');
   if (id) {

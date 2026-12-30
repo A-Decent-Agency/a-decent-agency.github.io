@@ -180,14 +180,23 @@ export function streetFront(group, width, color, place, render, onError) {
   ring(speaker, color, 0, 3, 2, 1.6, .4);
   box(speaker, gold, 0, 5.8, 2, 3, .45, .2);
   if (!place.edition?.image) return;
+  const { stand, animate } = supporterStand(group, width, place.edition.image, render, () => {
+    group.remove(stand);
+    onError(`${place.name}: Supporter artwork unavailable. Mint receipt retained.`);
+  });
+  stand.userData.action = place.showEdition;
+  return animate;
+}
+
+// The Supporter card turns slowly on its post beside the building; without artwork it stays gold.
+export function supporterStand(group, width, image, render = () => {}, onFail = () => {}) {
   const stand = new T.Group();
   stand.name = 'supporter-stand';
-  stand.userData.action = place.showEdition;
   stand.position.set(-width/2-11, 0, 4);
   group.add(stand);
   cylinder(stand, dark, 0, 6, 0, 1, 10);
   const card = box(stand, gold, 0, 19, 0, 18, 18, 1);
-  new T.TextureLoader().load(place.edition.image, texture => {
+  if (image) new T.TextureLoader().load(image, texture => {
     texture.colorSpace = T.SRGBColorSpace;
     for (const side of [-1, 1]) {
       const face = new T.Mesh(new T.PlaneGeometry(16, 16), new T.MeshBasicMaterial({ map: texture }));
@@ -196,12 +205,8 @@ export function streetFront(group, width, color, place, render, onError) {
       card.add(face);
     }
     render();
-  }, undefined, () => {
-    group.remove(stand);
-    onError(`${place.name}: Supporter artwork unavailable. Mint receipt retained.`);
-    render();
-  });
-  return time => { card.rotation.y = .45*Math.sin(time*.7); };
+  }, undefined, () => { onFail(); render(); });
+  return { stand, animate: time => { card.rotation.y = .45*Math.sin(time*.7); } };
 }
 
 export function crane(group, model) {
