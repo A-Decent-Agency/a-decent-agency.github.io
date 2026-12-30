@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { branchPath, cityBounds, cityPlan, courts, canopyURL, constructionLabel, islandAnchor, practiceSlot } from '../js/streets.js';
+import { branchPath, cityBounds, cityPlan, courts, canopyURL, constructionLabel, islandAnchor, practiceSlot, worldLink, worldSlug } from '../js/streets.js';
 import { LOTS_PER_CULDESAC, campusStructure } from '../js/project-campus.js';
 import { extendAddresses } from '../scripts/city-addresses.mjs';
 
@@ -128,6 +128,14 @@ test('the return link carries a Canopy entity, not the display name or a reposit
   assert.equal(url.searchParams.get('entity'), id);
   assert.equal(url.searchParams.get('details'), '1');
   assert.equal(new URL(canopyURL()).searchParams.has('entity'), false);
+});
+
+test('a world link opens one island by its neighborhood file and drops unrelated page state', () => {
+  const street = { name: 'Joseph Goats', neighborhood: 'neighborhoods/joseph-goats.json' };
+  const url = new URL(worldLink('https://a-decent-agency.github.io/?city=1&world=bertux&tab=list#scene', worldSlug(street)));
+  assert.equal(url.href, 'https://a-decent-agency.github.io/?city=1&world=joseph-goats');
+  for (const neighborhood of [undefined, 'neighborhoods/../x.json', 'neighborhoods/Bad Name.json', 'data/joseph-goats.json'])
+    assert.equal(worldSlug({ neighborhood }), '');
 });
 
 test('Office islands stay clear of the highway and each other, with the front door left open toward the road', () => {

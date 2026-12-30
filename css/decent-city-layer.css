@@ -23,6 +23,26 @@
 .city-world[hidden], #workspace.list-mode .city-world { display: none; }
 #workspace.immersive .city-world, #workspace:fullscreen .city-world { top: 64px; }
 #city-world-name { color: var(--cyan); font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-#city-world-exit { display: inline-flex; align-items: center; gap: 8px; padding: 8px 12px; font-size: 13px; white-space: nowrap; }
+#city-world-exit, #city-world-share { display: inline-flex; align-items: center; gap: 8px; padding: 8px 12px; font-size: 13px; white-space: nowrap; }
 #city-world-exit kbd { font: 600 10px/1 'DM Sans', system-ui, sans-serif; padding: 3px 5px; border: 1px solid var(--line); border-radius: 4px; color: var(--muted); }
 .city-place textarea { width: 100%; margin-top: 10px; font-size: 11px; }
+
+.city-support { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 14px 0 4px; }
+#city-place-buy, .city-supporter [data-again] { font-size: 14px; font-weight: 700; padding: 10px 16px; color: #2a1d05; background: var(--gold); border-color: var(--gold); }
+#city-place-buy:hover, .city-supporter [data-again]:hover { background: #f4d99d; }
+#city-place-support-note { font-size: 12px; color: var(--gold); }
+.city-supporter { max-width: 480px; }
+.city-supporter > img { display: block; width: 160px; height: 160px; margin: 0 auto 6px; object-fit: cover; border-radius: 10px; border: 2px solid #e5c58388; }
+.city-supporter h2 { font-size: 26px; margin: 10px 0 6px; }
+.city-supporter .buy-steps { display: flex; gap: 6px; padding: 0; margin: 16px 0 8px; list-style: none; counter-reset: step; }
+.city-supporter .buy-steps li { flex: 1; text-align: center; font-size: 11px; padding: 7px 4px; border-radius: 6px; border: 1px solid var(--line); color: var(--muted); counter-increment: step; }
+.city-supporter .buy-steps li::before { content: counter(step) ' · '; }
+.city-supporter .buy-steps li.done { color: #102922; background: var(--cyan); border-color: var(--cyan); }
+.city-supporter .buy-steps li.done::before { content: '✓ '; }
+.city-supporter .buy-steps li[aria-current] { color: var(--gold); border-color: var(--gold); box-shadow: 0 0 0 1px var(--gold) inset; }
+.city-supporter [data-status] { color: var(--text) !important; min-height: 1.6em; }
+.city-supporter [data-status][role="alert"] { color: var(--rose) !important; }
+.city-supporter [data-receipt] a { display: inline-block; font-weight: 700; color: #102922; background: var(--cyan); border-radius: 6px; padding: 8px 12px; }
+.city-supporter [data-receipt] a:hover { background: #9df5e5; text-decoration: none; }
+.city-supporter [data-recovery] { display: grid; gap: 8px; margin: 10px 0; }
+.city-supporter .city-info { position: absolute; left: 14px; top: 10px; }

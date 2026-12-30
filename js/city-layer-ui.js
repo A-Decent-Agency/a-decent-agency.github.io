@@ -1,12 +1,13 @@
 // Decent City toggle for the Planning Office. Off by default, so the first edition is unchanged.
 import { copyBrief } from './block-studio.js';
-import { canopyURL } from './streets.js';
+import { canopyURL, worldLink, worldSlug } from './streets.js';
+import { mountCreatorCheckout, readWorld } from './city-supporters.js';
 
 const $ = selector => document.querySelector(selector);
 const EDIT_BASE = 'https://github.com/A-Decent-Agency/a-decent-agency.github.io/edit/main/';
 const gateway = url => url?.replace(/^https:\/\/ipfs\.io\/ipfs\//, 'https://gateway.pinata.cloud/ipfs/') || '';
 
-export function mountCityLayer({ flight, notify }) {
+export function mountCityLayer({ flight, notify, session }) {
   const button = $('#city-layer'), camera = $('#flight-camera'), dialog = $('#city-place-dialog');
   let layer = null, building = null, open = null, active = null, panel = false;
   // The site panel belongs to the highway; the City speaks through its buildings instead.
@@ -40,9 +41,10 @@ export function mountCityLayer({ flight, notify }) {
     camera.value = mode;
     camera.dispatchEvent(new Event('change'));
   }
-  function remember(on) {
-    const url = new URL(location.href);
+  function remember(on, street) {
+    const url = new URL(location.href), slug = on ? worldSlug(street) : '';
     if (on) url.searchParams.set('city', '1'); else url.searchParams.delete('city');
+    if (slug) url.searchParams.set('world', slug); else url.searchParams.delete('world');
     history.replaceState(history.state, '', url);
   }
 
@@ -58,31 +60,95 @@ export function mountCityLayer({ flight, notify }) {
       if (layer) scene.showLayer(layer, on);
       setCamera(on ? 'free' : 'flight');
       if (on) scene.flyTo(layer.overview);
+      button.setAttribute('aria-pressed', String(on));
       setWorld(null);
       chip.hidden = !on;
       sitePanel(!on);
-      button.setAttribute('aria-pressed', String(on));
-      remember(on);
       if (on) notify(`🏙️ ${layer.streets.length} creator neighborhoods · ${layer.places.length} projects. Click an island to step inside.`);
+      return true;
     } catch (error) {
       building = null;
       console.error('[Decent City]', error);
       notify(`Decent City could not open (${error.message}). The Planning Office is unchanged.`);
+      return false;
     } finally {
       button.disabled = false;
       button.textContent = '🏙️ Decent City';
     }
   }
-  button.onclick = () => show(button.getAttribute('aria-pressed') !== 'true');
+  button.onclick = async () => { if (await show(button.getAttribute('aria-pressed') !== 'true') && isOn()) prefetch(); };
 
-  const scene = $('#scene'), chip = $('#city-world'), worldName = $('#city-world-name');
+  const scene = $('#scene'), chip = $('#city-world'), worldName = $('#city-world-name'), worldShare = $('#city-world-share');
   const isOn = () => button.getAttribute('aria-pressed') === 'true';
   let world = null;
   function setWorld(street) {
     world = street;
     const count = street?.projects.length;
     worldName.textContent = street ? `✦ ${street.name} · ${count} ${count === 1 ? 'project' : 'projects'}` : '🏝️ Click an island to step inside';
+    worldShare.hidden = !worldSlug(street);
+    remember(isOn(), street);
+    if (street) supporters(street);
   }
+
+  // Each world has its own link, so a creator can send friends straight to their island.
+  async function share(street) {
+    const slug = worldSlug(street);
+    if (!slug) return;
+    const url = worldLink(location.href, slug), title = `${street.name}'s world · Decent City`;
+    if (navigator.share && matchMedia('(pointer: coarse)').matches) {
+      try { await navigator.share({ title, url }); return; }
+      catch (error) { if (error.name === 'AbortError') return; }
+    }
+    try {
+      await navigator.clipboard.writeText(url);
+      notify(`🔗 Link copied · ${title}`);
+    } catch { notify(`🔗 Share this link: ${url}`); }
+  }
+  worldShare.onclick = () => world && share(world);
+
+  // Supporter offers are read live from Base, world by world, and raise a stand beside each building.
+  const sales = new Map();
+  const checkout = mountCreatorCheckout({ dialog: $('#city-supporter-dialog'), session, notify,
+    onBought: street => supporters(street, true) });
+  function supporters(street, fresh = false) {
+    if (!layer || (!fresh && sales.has(street.id))) return sales.get(street.id)?.read;
+    const read = readWorld(street, { fresh }).then(offers => {
+      sales.set(street.id, { state: 'ready', read });
+      for (const place of layer.places) if (place.street === street) {
+        place.offer = offers.get(place.key) ?? null;
+        place.raiseStand(place.offer);
+      }
+    }, error => {
+      console.warn('[Decent City] Supporter offers unavailable', street.name, error);
+      sales.set(street.id, { state: 'error', read });
+    }).finally(() => { if (open?.street === street) supportRow(open); });
+    sales.set(street.id, { state: 'loading', read });
+    if (open?.street === street) supportRow(open);
+    return read;
+  }
+  async function prefetch() {
+    for (const street of [world, ...layer.streets].filter(Boolean)) await supporters(street);
+  }
+  function supportRow(place) {
+    const sale = sales.get(place.street.id), buy = $('#city-place-buy'), note = $('#city-place-support-note');
+    buy.hidden = true;
+    if (!sale || sale.state === 'loading') note.textContent = '◇ Checking Supporter editions on Base…';
+    else if (sale.state === 'error') {
+      buy.hidden = false; buy.dataset.mode = 'retry'; buy.textContent = '↻ Check Supporter edition';
+      note.textContent = 'Base could not be reached just now.';
+    } else if (place.offer) {
+      buy.hidden = false; buy.dataset.mode = 'buy'; buy.textContent = `◇ Support · ${place.offer.price}`;
+      note.textContent = `Supporter #${place.offer.tokenId} · ${place.offer.quantity} left · Base`;
+    } else note.textContent = '◇ No Supporter edition on sale yet.';
+  }
+  function support(place) {
+    if (place.offer) checkout.buy({ place, offer: place.offer, street: place.street });
+  }
+  $('#city-place-buy').onclick = event => {
+    if (!open) return;
+    if (event.currentTarget.dataset.mode === 'retry') supporters(open.street, true);
+    else support(open);
+  };
   function enter(street, focus) {
     setCamera('free');
     setWorld(street);
@@ -110,11 +176,13 @@ export function mountCityLayer({ flight, notify }) {
     enter(street, detail.place?.focus ?? street.focus);
     if (detail.kind === 'listen') speak(detail.place);
     else if (detail.kind === 'place') visit(detail.place);
+    else if (detail.kind === 'buy') support(detail.place);
   });
 
   function script(place) {
     return [`${place.name}, on ${place.street.name} Street.`, place.description, place.stage.split(' · ')[0] + '.',
-      place.edition ? `Supporter edition number ${place.edition.token} stands beside the building.` : ''].filter(Boolean).join(' ');
+      place.offer ? `Supporter edition number ${place.offer.tokenId} waits on the gold stand beside the building, ${place.offer.price} on Base. Press the stand to buy it.`
+        : place.edition ? `Supporter edition number ${place.edition.token} stands beside the building.` : ''].filter(Boolean).join(' ');
   }
   function speak(place) {
     const reader = $('#city-place-listen');
@@ -163,15 +231,24 @@ export function mountCityLayer({ flight, notify }) {
     link('#city-place-repository', place.repository && `https://github.com/${place.repository}`);
     link('#city-place-edit-block', EDIT_BASE + place.block.file);
     link('#city-place-edit-hood', EDIT_BASE + place.street.neighborhood);
+    supportRow(place);
     $('#city-place-listen').textContent = '🔊 Read aloud';
     dialog.querySelector('output').textContent = '';
     dialog.querySelector('textarea').hidden = true;
     if (!dialog.open) dialog.showModal();
   }
   $('#city-place-listen').onclick = () => open && speak(open);
+  $('#city-place-share').onclick = () => open && share(open.street);
   $('#city-place-brief').onclick = () => open && copyBrief(open, dialog,
     open.block.error ? JSON.stringify(open.block.design) : open.block.source);
   dialog.addEventListener('close', () => { if ('speechSynthesis' in window) speechSynthesis.cancel(); });
 
-  if (new URLSearchParams(location.search).get('city') === '1') show(true);
+  const params = new URLSearchParams(location.search), wanted = params.get('world');
+  if (params.get('city') === '1' || wanted) show(true).then(ok => {
+    if (!ok) return;
+    const street = wanted && layer.streets.find(item => worldSlug(item) === wanted);
+    if (street) enter(street, street.focus);
+    else if (wanted) notify(`No world named “${wanted.slice(0, 40)}” in this City snapshot yet. Showing the whole City.`);
+    prefetch();
+  });
 }

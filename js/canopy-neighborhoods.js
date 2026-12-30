@@ -9,6 +9,7 @@ import { routePoint } from './construction-model.js';
 import * as art from './city-art.js';
 
 const gateway = url => url?.replace(/^https:\/\/ipfs\.io\/ipfs\//, 'https://gateway.pinata.cloud/ipfs/') || '';
+const SALE = '#ffd793';
 
 // Design files are deployed beside the page, so a merged edit appears with the next deploy.
 async function readDesign(file, parse, fallback) {
@@ -153,7 +154,7 @@ function landmass(group, from, to, look) {
 // One island per creator. Nothing here changes the highway or its campuses.
 export async function creatorCity(snapshot, { routeEnd = 1, onError = () => {} } = {}) {
   if (snapshot?.version !== 1 || !Array.isArray(snapshot.streets)) throw new Error('Unsupported City snapshot.');
-  const group = new T.Group(), targets = [], places = [], streets = [], motion = [];
+  const group = new T.Group(), targets = [], places = [], streets = [], motion = [], saleSigns = [];
   group.name = 'decent-city-layer';
   const islands = snapshot.streets.filter(street => street.island !== null && street.id !== snapshot.host);
   await Promise.all(islands.map(async street => {
@@ -204,7 +205,31 @@ export async function creatorCity(snapshot, { routeEnd = 1, onError = () => {} }
         const crane = model.buildCranes ? art.crane(campus, model) : null;
         const front = art.streetFront(campus, model.width, project.color, place, () => {},
           message => onError(message));
-        motion.push({ animate: time => { place.art.userData.animate(time); crane?.(time); front?.(time); } });
+        let sale = null;
+        // A live Base offer raises the Supporter card and its price sign; either one buys in one press.
+        place.raiseStand = offer => {
+          if (!offer) { if (sale) sale.stand.visible = false; return; }
+          if (!sale) {
+            sale = art.supporterStand(campus, model.width, offer.image, undefined,
+              () => onError(`${item.name}: Supporter artwork unavailable. The offer stays on its gold card.`));
+            // On the curb's right end, in front of the building, where visitors walk past it.
+            sale.stand.position.set(24, 0, 21);
+            sale.stand.userData.layerPick = { kind: 'buy', place };
+            saleSigns.push({ holder: sale, near: entry.center });
+          }
+          if (sale.sign) {
+            sale.stand.remove(sale.sign);
+            sale.sign.material.map.dispose();
+            sale.sign.material.dispose();
+          }
+          sale.stand.visible = true;
+          sale.sign = label(`◇ ${offer.price}`, `Supporter #${offer.tokenId} · press to buy`, SALE, 30 / scale);
+          sale.sign.position.set(0, 33, 0);
+          sale.sign.userData.layerPick = { kind: 'buy', place };
+          sale.stand.add(sale.sign);
+        };
+        motion.push({ animate: time => { place.art.userData.animate(time); crane?.(time); front?.(time);
+          if (sale) { sale.animate(time); sale.stand.rotation.y = time*.5; } } });
         campus.userData.layerPick = { kind: 'place', place };
         const speaker = campus.getObjectByName('street-speaker'), stand = campus.getObjectByName('supporter-stand');
         if (speaker) speaker.userData.layerPick = { kind: 'listen', place };
@@ -243,6 +268,8 @@ export async function creatorCity(snapshot, { routeEnd = 1, onError = () => {} }
   function update(time, camera) {
     // The neighborhood banner is for finding a street from afar; up close it would cover the buildings.
     for (const street of streets) street.banner.visible = camera.position.distanceTo(street.center) > 520;
+    // Price signs are for shoppers on the street; from afar they would crowd the skyline.
+    for (const { holder, near } of saleSigns) if (holder.sign) holder.sign.visible = camera.position.distanceTo(near) < 700;
     for (const item of motion) {
       if (item.move) item.move(time, camera.position.distanceTo(item.near) < 900);
       else item.animate(time);

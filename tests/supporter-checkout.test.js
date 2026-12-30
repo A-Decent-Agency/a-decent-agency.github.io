@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { purchaseEdition, inspectListing, validateEdition, validateListing, ensureBase, checkoutError, BASE_USDC } from '../js/supporter-checkout.js';
 import { SUPPORTER_ESCROW, SUPPORTER_NFT, isVersionStorefront } from '../js/progress-feed.js';
+import { creatorWallet, matchesOffer, worldOffers } from '../js/city-supporters.js';
 
 const feed = JSON.parse(await readFile(new URL('../data/progress.json', import.meta.url)));
 const repo = feed.repositories.find(entry => entry.repository === 'TheJollyLaMa/DecentHead');
@@ -154,4 +155,20 @@ test('Base add-chain fallback requires explicit switch and propagates denial', a
     if (method === 'eth_chainId') return '0x1';
     throw { code: 4001 };
   } }));
+});
+
+test('each City project raises its creator\'s newest offer with stock, and only that exact quote can be bought', () => {
+  const seller = `0x${'ab'.repeat(20)}`, usdc = `0x${'cd'.repeat(20)}`;
+  const row = (listingId, quantity, projectKey = 'w8w') => ({ listingId, tokenId: '85', projectKey, quantity,
+    priceUnits: '10000000', payToken: usdc, symbol: 'USDC', decimals: 6 });
+  const offers = worldOffers([row('0', '798'), row('2', '0'), row('1', '5'), row('3', '8', 'concerts')]);
+  assert.deepEqual([...offers.keys()], ['w8w', 'concerts']);
+  assert.equal(offers.get('w8w').listingId, '1');
+  assert.equal(offers.get('w8w').price, '10 USDC');
+  assert.equal(creatorWallet({ id: `decent-creator:${seller.toUpperCase().replace('0X', '0x')}` }), seller);
+  assert.equal(creatorWallet({ id: 'decent-project:0x1:key' }), '');
+  const offer = offers.get('w8w'), quote = { ...offer, seller, quantity: '1', total: '10.0' };
+  assert.equal(matchesOffer(offer, quote, seller), true);
+  for (const change of [{ total: '10.000001' }, { seller: usdc }, { quantity: '2' }, { tokenId: '86' }, { symbol: 'ETH' }])
+    assert.equal(matchesOffer(offer, { ...quote, ...change }, seller), false, JSON.stringify(change));
 });
