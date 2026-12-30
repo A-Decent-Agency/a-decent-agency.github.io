@@ -1,6 +1,6 @@
 {
  "version": 1,
- "checkedAt": "2026-12-30T21:48:52.739Z",
+ "checkedAt": "2026-12-30T23:45:04.047Z",
  "windowDays": 120,
  "source": {
   "canopy": "2d598650734d153a2b368c235d5c6de14bd2a9aa"
@@ -388,9 +388,9 @@
    "person": "TheJollyLaMa",
    "repository": "A-Decent-Agency/a-decent-agency.github.io",
    "kind": "integrated",
-   "count": 36,
-   "last": "2026-12-30T20:44:57Z",
-   "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/pull/56"
+   "count": 37,
+   "last": "2026-12-30T22:03:24Z",
+   "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/pull/57"
   },
   {
    "person": "TheJollyLaMa",
@@ -676,7 +676,7 @@
    "person": "TheJollyLaMa",
    "repository": "TheJollyLaMa/DecentBusking",
    "kind": "discussed",
-   "count": 108,
+   "count": 107,
    "last": "2026-12-30T19:42:40Z",
    "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/735"
   },
@@ -908,9 +908,9 @@
    "person": "TheJollyLaMa",
    "repository": "TheJollyLaMa/DecentVoyager",
    "kind": "integrated",
-   "count": 42,
-   "last": "2026-12-30T01:15:28Z",
-   "url": "https://github.com/TheJollyLaMa/DecentVoyager/pull/46"
+   "count": 43,
+   "last": "2026-12-30T22:00:08Z",
+   "url": "https://github.com/TheJollyLaMa/DecentVoyager/pull/47"
   },
   {
    "person": "TheJollyLaMa",
@@ -1113,7 +1113,7 @@
    "counts": {
     "open": 19,
     "building": 0,
-    "merged": 36,
+    "merged": 37,
     "closed": 1
    },
    "open": [
@@ -1211,6 +1211,19 @@
    "building": [],
    "merged": [
     {
+     "number": 57,
+     "title": "Keepsake Qty checkout, quieter connection lines, legacy site links",
+     "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/pull/57",
+     "updatedAt": "2026-12-30T22:03:24Z",
+     "createdAt": "2026-12-30T22:02:44Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-30T22:03:24Z",
+     "closedAt": "2026-12-30T22:03:24Z",
+     "draft": false
+    },
+    {
      "number": 56,
      "title": "Decent City: people and contract lines, orbit worlds, live planning board, city-first landing",
      "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/pull/56",
@@ -1273,19 +1286,6 @@
      "labels": [],
      "mergedAt": "2026-12-30T04:05:43Z",
      "closedAt": "2026-12-30T04:05:43Z",
-     "draft": false
-    },
-    {
-     "number": 51,
-     "title": "Decent City: opt-in creator neighborhoods layer with free roam",
-     "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/pull/51",
-     "updatedAt": "2026-12-30T03:37:09Z",
-     "createdAt": "2026-12-30T03:36:12Z",
-     "by": "TheJollyLaMa",
-     "assignees": [],
-     "labels": [],
-     "mergedAt": "2026-12-30T03:37:09Z",
-     "closedAt": "2026-12-30T03:37:09Z",
      "draft": false
     }
    ],
@@ -1775,7 +1775,7 @@
      "number": 2,
      "title": "Test on Fuji testnet",
      "url": "https://github.com/bertux/decent-names/pull/2",
-     "updatedAt": "2026-12-30T16:09:11Z",
+     "updatedAt": "2026-12-30T22:09:13Z",
      "createdAt": "2026-12-30T13:15:25Z",
      "by": "bertux",
      "assignees": [
@@ -2644,12 +2644,25 @@
    "repository": "TheJollyLaMa/DecentBusking",
    "state": "available",
    "counts": {
-    "open": 12,
+    "open": 13,
     "building": 0,
     "merged": 78,
-    "closed": 10
+    "closed": 9
    },
    "open": [
+    {
+     "number": 736,
+     "title": "Contributor request: reconcile pending USDC rows against Base batch receipts",
+     "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/736",
+     "updatedAt": "2026-12-30T23:26:15Z",
+     "createdAt": "2026-12-30T23:26:15Z",
+     "by": "skyxy13",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
     {
      "number": 735,
      "title": "Explore W8W Architecture for Live Performance Flows & Broadcast Bandwidth",
@@ -2722,22 +2735,6 @@
      "by": "TheJollyLaMa",
      "assignees": [],
      "labels": [],
-     "mergedAt": "",
-     "closedAt": "",
-     "draft": false
-    },
-    {
-     "number": 700,
-     "title": "Implementation: Modularity for the UI",
-     "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/700",
-     "updatedAt": "2026-12-18T18:28:15Z",
-     "createdAt": "2026-12-16T14:36:04Z",
-     "by": "joseacabrerav",
-     "assignees": [],
-     "labels": [
-      "enhancement",
-      "idea-credit: @joseacabrerav"
-     ],
      "mergedAt": "",
      "closedAt": "",
      "draft": false
@@ -3096,7 +3093,7 @@
      "number": 230,
      "title": "CI failing: Refresh Public Repository Activity",
      "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/230",
-     "updatedAt": "2026-12-30T21:26:51Z",
+     "updatedAt": "2026-12-30T23:26:03Z",
      "createdAt": "2026-12-30T13:27:19Z",
      "by": "github-actions[bot]",
      "assignees": [],
@@ -4137,7 +4134,7 @@
    "counts": {
     "open": 3,
     "building": 0,
-    "merged": 42,
+    "merged": 43,
     "closed": 1
    },
    "open": [
@@ -4183,6 +4180,19 @@
    ],
    "building": [],
    "merged": [
+    {
+     "number": 47,
+     "title": "Skip already-claimed Supporters when issuing flight tickets",
+     "url": "https://github.com/TheJollyLaMa/DecentVoyager/pull/47",
+     "updatedAt": "2026-12-30T22:00:10Z",
+     "createdAt": "2026-12-30T21:59:38Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2026-12-30T22:00:08Z",
+     "closedAt": "2026-12-30T22:00:08Z",
+     "draft": false
+    },
     {
      "number": 46,
      "title": "Import contributors registered in any Decent payroll repo",
@@ -4246,19 +4256,6 @@
      "labels": [],
      "mergedAt": "2026-11-13T14:24:46Z",
      "closedAt": "2026-11-13T14:24:47Z",
-     "draft": false
-    },
-    {
-     "number": 41,
-     "title": "Reduce IPFS startup to one core bundle",
-     "url": "https://github.com/TheJollyLaMa/DecentVoyager/pull/41",
-     "updatedAt": "2026-11-13T13:47:06Z",
-     "createdAt": "2026-11-13T13:46:40Z",
-     "by": "TheJollyLaMa",
-     "assignees": [],
-     "labels": [],
-     "mergedAt": "2026-11-13T13:47:06Z",
-     "closedAt": "2026-11-13T13:47:06Z",
      "draft": false
     }
    ],
