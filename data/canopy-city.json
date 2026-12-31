@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "canopy": "2d598650734d153a2b368c235d5c6de14bd2a9aa",
+  "canopy": "4c13d9de481afbe5e9fe7d56b5019a68e1b67afb",
   "host": "decent-creator:0x807061df657a7697c04045da7d16d941861caabc",
   "streets": [
     {
@@ -166,6 +166,30 @@
       "slot": 4,
       "island": 3,
       "neighborhood": "neighborhoods/gustavito.json"
+    },
+    {
+      "id": "decent-creator:0xacd59e854adf632d2322404198624f757c868c97",
+      "name": "Coi",
+      "avatar": "https://gateway.pinata.cloud/ipfs/bafybeiaycnbvwd2jzpgu53mxc7n2xrwt33uo7mxla7fdd27k76bzp35zdi",
+      "header": "https://gateway.pinata.cloud/ipfs/bafkreihyjqptkijcgtovyugbjdnwejme6sr6dpiln3re2mphzyxlp63gsu",
+      "projects": [
+        {
+          "id": "decent-project:0xacd59e854adf632d2322404198624f757c868c97:56212490-7750-4e24-b4e2-183b2eff4541",
+          "key": "56212490-7750-4e24-b4e2-183b2eff4541",
+          "name": "growecosystems",
+          "description": "we build the tools and economies that sustain the people doing the work in between",
+          "image": "https://maroon-improved-elk-171.mypinata.cloud/ipfs/bafkreiashifhyzffdtyex3bbja5yelki5vnfvn2lznfrkris5k2aldm2tu",
+          "website": "https://giveth.io/project/growecosystems-brasil",
+          "edition": null,
+          "repository": "",
+          "evidence": null,
+          "slot": 0,
+          "block": "blocks/growecosystems.json"
+        }
+      ],
+      "slot": 5,
+      "island": 4,
+      "neighborhood": "neighborhoods/coi.json"
     }
   ]
 }
