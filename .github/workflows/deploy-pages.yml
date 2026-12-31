@@ -5,7 +5,7 @@ on:
   pull_request:
     branches: [main]
   workflow_run:
-    workflows: [Sync marathon project]
+    workflows: [Sync marathon project, Refresh go links]
     types: [completed]
   workflow_dispatch:
 permissions:
@@ -41,7 +41,7 @@ jobs:
         run: |
           node --test
           mkdir -p _site
-          cp -R index.html favicon.svg .nojekyll css js data assets studio vendor blocks neighborhoods LICENSE NOTICE _site/
+          cp -R index.html favicon.svg .nojekyll css js data assets studio vendor blocks neighborhoods go LICENSE NOTICE _site/
           node scripts/cache-mint-art.mjs "$PWD/_site/data/mint-art"
       - uses: actions/upload-pages-artifact@v3
         with:

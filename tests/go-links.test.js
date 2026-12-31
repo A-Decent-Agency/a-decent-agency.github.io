@@ -1,0 +1,77 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import vm from 'node:vm';
+import { buildGoLinks, goTarget, renderPage, slugify } from '../scripts/go-links.mjs';
+
+const wallet = digit => `0x${digit.repeat(40)}`;
+const creator = (digit, name, projects = []) => ({ record: { wallet: wallet(digit), name, projects }, publishedAt: `2026-12-0${digit}T00:00:00.000Z` });
+const target = `https://thejollylama.github.io/DecentCanopy/?view=1&entity=decent-creator:${wallet('1')}`;
+
+test('slugs lowercase names, collapse everything else to hyphens and resolve collisions deterministically', () => {
+  assert.equal(slugify('Joseph Goats'), 'joseph-goats');
+  assert.equal(slugify('TheJollyLaMa'), 'thejollylama');
+  assert.equal(slugify('  Café — Green Tea Hut #1! '), 'cafe-green-tea-hut-1');
+  assert.equal(slugify('🌳🌳'), '');
+  const joes = [creator('2', 'Joe!', [{ key: 'a', name: 'Same' }, { key: 'b', name: 'same' }]), creator('1', 'joe'), creator('3', '🌳')];
+  const slugs = input => buildGoLinks({ creators: input }).manifest.links.map(link => [link.slug, link.entity]);
+  const first = slugs(joes);
+  assert.deepEqual(first.map(([slug]) => slug), ['joe', 'joe-2', 'joe-2/same', 'joe-2/same-2', 'creator-333333']);
+  assert.equal(first[0][1], `decent-creator:${wallet('1')}`, 'the earliest publication wins the bare slug');
+  assert.deepEqual(slugs([...joes].reverse()), first, 'input order does not matter');
+  // A slug already issued (and maybe printed on a QR code) stays with its entity.
+  const previous = { links: [{ slug: 'joe', entity: `decent-creator:${wallet('2')}` }] };
+  const sticky = buildGoLinks({ creators: joes, previous }).manifest.links;
+  assert.deepEqual(sticky.slice(0, 2).map(link => [link.slug, link.entity]),
+    [['joe-2', `decent-creator:${wallet('1')}`], ['joe', `decent-creator:${wallet('2')}`]]);
+});
+
+test('redirects merge the visitor query and hash and stay inside the Canopy', () => {
+  assert.equal(goTarget(target, '?ref=alice&entity=evil&view=2', '#map'), `${target}&ref=alice#map`);
+  assert.equal(goTarget(target, '', ''), target);
+  for (const outside of ['http://thejollylama.github.io/DecentCanopy/', 'https://evil.example/DecentCanopy/',
+    'https://thejollylama.github.io/DecentCanopyEvil/', 'https://thejollylama.github.io/DecentCanopy/../evil/',
+    'https://thejollylama.github.io@evil.example/DecentCanopy/', 'javascript:alert(1)', 'not a url']) {
+    assert.equal(goTarget(outside, '?ref=x'), null, outside);
+    assert.throws(() => renderPage({ slug: 'x', name: 'X', target: outside }));
+  }
+  const html = renderPage({ slug: 'x', name: '<img src=x onerror=alert(1)>', creator: 'A&B', target });
+  assert.match(html, /&lt;img src=x onerror=alert\(1\)&gt; by A&amp;B/);
+  assert.doesNotMatch(html, /<img/);
+  assert.match(html, /<meta name="robots" content="noindex">/);
+  assert.match(html, new RegExp(`<link rel="canonical" href="${target.replace('&', '&amp;').replace(/[.?]/g, '\\$&')}">`));
+  assert.match(html, /<noscript><meta http-equiv="refresh" content="0; url=[^"?]+\?view=1&amp;entity=[^"&]+"><\/noscript>/);
+  assert.match(html, /a\.go\{[^}]*color:#ffffff;[^}]*text-decoration:none\}/);
+  assert.match(html, /🌳/);
+  // The inline script really redirects with the visitor's referral.
+  let replaced = null;
+  const script = /<script>([\s\S]*?)<\/script>/.exec(html)[1];
+  vm.runInNewContext(script, { URL, URLSearchParams, location: { search: '?ref=alice', hash: '#top', replace: url => { replaced = url; } } });
+  assert.equal(replaced, `${target}&ref=alice#top`);
+});
+
+test('the manifest has the shared shape and every committed link has its page', () => {
+  const { manifest, pages } = buildGoLinks({ creators: [creator('1', 'Ada', [{ key: 'k-1', name: 'Loom' }, { key: 'bad key', name: 'Skip' }])],
+    now: new Date('2026-12-31T00:00:00.000Z') });
+  assert.deepEqual(manifest, { version: 1, generatedAt: '2026-12-31T00:00:00.000Z', links: [
+    { slug: 'ada', kind: 'creator', name: 'Ada', entity: `decent-creator:${wallet('1')}`, target },
+    { slug: 'ada/loom', kind: 'project', name: 'Loom', entity: `decent-project:${wallet('1')}:k-1`,
+      target: `https://thejollylama.github.io/DecentCanopy/?view=1&entity=decent-project:${wallet('1')}:k-1` }
+  ] });
+  assert.deepEqual(pages.map(page => page.path).sort(), ['ada/index.html', 'ada/loom/index.html']);
+  assert.equal(buildGoLinks({ creators: [creator('1', 'Ada', [{ key: 'k-1', name: 'Loom' }])], previous: manifest }).manifest.generatedAt,
+    manifest.generatedAt, 'an unchanged run keeps its timestamp, so the workflow commits nothing');
+
+  const committed = JSON.parse(readFileSync(new URL('../go/index.json', import.meta.url), 'utf8'));
+  assert.deepEqual(Object.keys(committed), ['version', 'generatedAt', 'links']);
+  assert.equal(committed.version, 1);
+  assert.ok(Number.isFinite(Date.parse(committed.generatedAt)));
+  assert.equal(new Set(committed.links.map(link => link.slug)).size, committed.links.length);
+  for (const link of committed.links) {
+    assert.deepEqual(Object.keys(link), ['slug', 'kind', 'name', 'entity', 'target']);
+    assert.match(link.slug, link.kind === 'creator' ? /^[a-z0-9-]+$/ : /^[a-z0-9-]+\/[a-z0-9-]+$/);
+    assert.match(link.entity, link.kind === 'creator' ? /^decent-creator:0x[0-9a-f]{40}$/ : /^decent-project:0x[0-9a-f]{40}:[\w-]{1,50}$/);
+    assert.equal(link.target, `https://thejollylama.github.io/DecentCanopy/?view=1&entity=${link.entity}`);
+    assert.ok(readFileSync(new URL(`../go/${link.slug}/index.html`, import.meta.url), 'utf8').includes(JSON.stringify(link.target)), link.slug);
+  }
+});

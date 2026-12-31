@@ -597,6 +597,24 @@ To wire a repository:
 
 Without the secret (and for fork PRs, which receive no secrets) the notifier logs a notice and skips; the hourly sync still catches up. The payload names only the repository and event type.
 
+### Short links (`/go/`)
+
+`https://decentagency.space/go/<creator>/` and `/go/<creator>/<project>/` open that creator or project on the Canopy
+(`?view=1&entity=decent-creator:<wallet>` or `decent-project:<wallet>:<key>`). The creator QR codes encode them, so a
+printed code keeps working when the destination moves. `go/index.json` lists every link as
+`{version: 1, generatedAt, links: [{slug, kind, name, entity, target}]}`; Pages serves it with `access-control-allow-origin: *`.
+
+- `scripts/build-go-links.mjs` reads Canopy's `data/decent-creators.json` at the current Canopy `main` commit, verifies every
+  wallet signature with the vendored Canopy records and rewrites `go/`. Pass a file or URL to use another copy. Pure rules
+  live in `scripts/go-links.mjs`.
+- Slug: the name lowercased, accents dropped, everything else collapsed to `-`. An earlier-published creator keeps a contested
+  slug; later ones get `-2`, `-3`. An issued slug stays with its creator or project while its name still matches.
+- Each page redirects at once with `location.replace`, keeping the visitor's query (for example `?ref=alice`) and hash; the
+  link's own `view` and `entity` win. Without JavaScript a `<noscript>` meta refresh opens the plain target. Targets must be
+  https under `https://thejollylama.github.io/DecentCanopy/`.
+- **Refresh go links** (`.github/workflows/go-links.yml`) runs daily, on demand and on a `repository_dispatch` of type
+  `canopy-creators-updated`, and commits only changed pages. **Deploy Planning Office** runs after it.
+
 ## Run locally
 
 From this repository:

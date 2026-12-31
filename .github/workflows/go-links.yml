@@ -1,0 +1,37 @@
+name: Refresh go links
+# Static /go/<creator>/ and /go/<creator>/<project>/ short links from the verified Canopy creator index.
+# "Deploy Planning Office" runs after this workflow (workflow_run), because commits pushed with GITHUB_TOKEN do not trigger push events.
+on:
+  schedule:
+    - cron: '41 5 * * *'
+  workflow_dispatch:
+  # DecentCanopy can dispatch this after data/decent-creators.json changes.
+  repository_dispatch:
+    types: [canopy-creators-updated]
+permissions:
+  contents: write
+concurrency:
+  group: go-links
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Install pinned signature verifier
+        run: npm ci --no-audit --no-fund
+      - name: Regenerate go links from verified Canopy creators
+        run: node scripts/build-go-links.mjs
+      - name: Commit only changed go links
+        run: |
+          node --test
+          if [ -n "$(git status --porcelain -- go)" ]; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add -A -- go
+            git commit -m "Refresh go links" -m "Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>"
+            git push || { git pull --rebase && git push; }
+          fi
