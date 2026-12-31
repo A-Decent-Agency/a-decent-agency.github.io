@@ -2,22 +2,27 @@
   "format": "decentagency-city-pin",
   "version": 1,
   "provider": "Pinata",
-  "name": "decentagency.space City 4a498912f2ebb2dcfc855932093c66f9c5cf730a",
-  "cid": "bafybeibwqbxpukzbba3jvjb4apj2u3s43562xbc4ila663chjneqhzniti",
-  "uri": "ipfs://bafybeibwqbxpukzbba3jvjb4apj2u3s43562xbc4ila663chjneqhzniti",
-  "gateway": "https://bafybeibwqbxpukzbba3jvjb4apj2u3s43562xbc4ila663chjneqhzniti.ipfs.dweb.link/",
+  "name": "decentagency.space City 4db303c0ae37f6afd53bc742d885e67c4e8504fe",
+  "cid": "bafybeiau65apflncpvcojohugzaozk4p6xpah4ht3g5oih7wakschacz2m",
+  "uri": "ipfs://bafybeiau65apflncpvcojohugzaozk4p6xpah4ht3g5oih7wakschacz2m",
+  "gateway": "https://bafybeiau65apflncpvcojohugzaozk4p6xpah4ht3g5oih7wakschacz2m.ipfs.dweb.link/",
   "urls": {
-    "dweb": "https://bafybeibwqbxpukzbba3jvjb4apj2u3s43562xbc4ila663chjneqhzniti.ipfs.dweb.link/",
-    "inbrowser": "https://bafybeibwqbxpukzbba3jvjb4apj2u3s43562xbc4ila663chjneqhzniti.ipfs.inbrowser.link/",
-    "pinata": "https://gateway.pinata.cloud/ipfs/bafybeibwqbxpukzbba3jvjb4apj2u3s43562xbc4ila663chjneqhzniti/"
+    "dweb": "https://bafybeiau65apflncpvcojohugzaozk4p6xpah4ht3g5oih7wakschacz2m.ipfs.dweb.link/",
+    "inbrowser": "https://bafybeiau65apflncpvcojohugzaozk4p6xpah4ht3g5oih7wakschacz2m.ipfs.inbrowser.link/",
+    "pinata": "https://gateway.pinata.cloud/ipfs/bafybeiau65apflncpvcojohugzaozk4p6xpah4ht3g5oih7wakschacz2m/"
   },
-  "sha": "4a498912f2ebb2dcfc855932093c66f9c5cf730a",
-  "pinnedAt": "2026-12-31T13:03:15.204Z",
-  "deployRun": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/actions/runs/52969331946",
-  "siteSha256": "5f505a8c186a73f6a903e16833b1015daed443698fd4ca0c31dba61b3b5054e9",
-  "fileCount": 3273,
-  "bytes": 109343456,
+  "sha": "4db303c0ae37f6afd53bc742d885e67c4e8504fe",
+  "pinnedAt": "2026-12-31T13:06:02.401Z",
+  "deployRun": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/actions/runs/52969718276",
+  "siteSha256": "0d3b5f66ccbf3edac2455065b3b51523d32ec55a8929ffb6b4e7a1963ee46a50",
+  "fileCount": 3275,
+  "bytes": 109349442,
   "recent": [
+    {
+      "cid": "bafybeiau65apflncpvcojohugzaozk4p6xpah4ht3g5oih7wakschacz2m",
+      "pinnedAt": "2026-12-31T13:06:02.401Z",
+      "sha": "4db303c0ae37f6afd53bc742d885e67c4e8504fe"
+    },
     {
       "cid": "bafybeibwqbxpukzbba3jvjb4apj2u3s43562xbc4ila663chjneqhzniti",
       "pinnedAt": "2026-12-31T13:03:15.204Z",
