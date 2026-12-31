@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T11:55:13.517Z",
+  "generatedAt": "2026-12-31T13:04:29.439Z",
   "links": [
     {
       "slug": "thejollylama",
@@ -120,6 +120,20 @@
       "name": "Regen Good Roots",
       "entity": "decent-project:0x6543c99d0e073c140fd08a741c6cfdcd1449da94:6053e615-2080-4a85-bd96-1c03735d1844",
       "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=decent-project:0x6543c99d0e073c140fd08a741c6cfdcd1449da94:6053e615-2080-4a85-bd96-1c03735d1844&details=1"
+    },
+    {
+      "slug": "coi",
+      "kind": "creator",
+      "name": "Coi",
+      "entity": "decent-creator:0xacd59e854adf632d2322404198624f757c868c97",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=decent-creator:0xacd59e854adf632d2322404198624f757c868c97&details=1"
+    },
+    {
+      "slug": "coi/growecosystems",
+      "kind": "project",
+      "name": "growecosystems",
+      "entity": "decent-project:0xacd59e854adf632d2322404198624f757c868c97:56212490-7750-4e24-b4e2-183b2eff4541",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=decent-project:0xacd59e854adf632d2322404198624f757c868c97:56212490-7750-4e24-b4e2-183b2eff4541&details=1"
     }
   ]
 }
