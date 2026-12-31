@@ -615,6 +615,19 @@ printed code keeps working when the destination moves. `go/index.json` lists eve
 - **Refresh go links** (`.github/workflows/go-links.yml`) runs daily, on demand and on a `repository_dispatch` of type
   `canopy-creators-updated`, and commits only changed pages. **Deploy Planning Office** runs after it.
 
+### IPFS mirror
+
+GitHub Pages stays primary; IPFS is the resilient mirror ([#59](https://github.com/A-Decent-Agency/a-decent-agency.github.io/issues/59)). After each successful **Deploy Planning Office** run on `main`, **Pin City to IPFS** (`.github/workflows/pin-city-ipfs.yml`) downloads that run's `github-pages` artifact, so it pins exactly what Pages served. `scripts/pin-site.mjs` (adapted from DecentCanopy `scripts/pinSite.js`) uploads it to Pinata as one CIDv1 folder named `decentagency.space City <sha>`. It records `cid`, `sha`, `pinnedAt`, `gateway` and recent versions in `ipfs-site.json`. An unchanged site is not pinned again. The three newest versions stay pinned; older ones are released unless DecentCanopy `data/agency-pins.json` protects them. `ipfs-site.json` is not part of the Pages assembly, and its `[skip ci]` commit is pushed with `GITHUB_TOKEN`, so it never triggers another deploy. Run it manually from Actions, optionally with a deploy `run_id` or `force`.
+
+Then `scripts/dnslink.mjs` sets TXT `_dnslink.decentagency.space` to `dnslink=/ipfs/<cid>` (TTL 300) through the Cloudflare API v4, updating the existing record or creating one. That makes `/ipns/decentagency.space` resolve to the latest City.
+
+Actions secrets (org or repository):
+
+- `PINATA_JWT`: Pinata JWT with `pinFileToIPFS` and `unpin` (or admin) scope.
+- `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ZONE_ID`: a token scoped to the `decentagency.space` zone with **Zone > DNS > Edit** only, never account-wide or registrar access.
+
+Each missing secret produces a notice and skips its step; the run still succeeds. A manual run without `PINATA_JWT` dry-runs the artifact (file count, size, digest). DNSLink stays dormant until DNS moves to Cloudflare and both Cloudflare secrets exist.
+
 ## Run locally
 
 From this repository:

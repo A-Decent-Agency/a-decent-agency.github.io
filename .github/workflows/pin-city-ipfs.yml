@@ -1,0 +1,154 @@
+name: Pin City to IPFS
+# Mirrors exactly what GitHub Pages deployed (the github-pages artifact) to IPFS, then points DNSLink at it.
+# Adapted from DecentCanopy .github/workflows/pin-site-ipfs.yml. Missing secrets leave it dormant with a notice.
+on:
+  workflow_run:
+    workflows: [Deploy Planning Office]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: Deploy Planning Office run ID to pin (default is the latest successful main deploy)
+        required: false
+        default: ''
+      force:
+        description: Pin again even if the deployed site has not changed
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: city-ipfs-pin
+  cancel-in-progress: false
+jobs:
+  pin:
+    if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event != 'pull_request')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check pinning secrets
+        id: secrets
+        env:
+          PINATA_JWT: ${{ secrets.PINATA_JWT }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ZONE_ID: ${{ secrets.CLOUDFLARE_ZONE_ID }}
+        run: |
+          if [ -z "$PINATA_JWT" ]; then
+            echo '::notice title=City IPFS pin skipped::PINATA_JWT is missing. Add the Pinata JWT as an Actions secret named PINATA_JWT to pin decentagency.space to IPFS.'
+            echo 'pin=false' >> "$GITHUB_OUTPUT"
+          else
+            echo 'pin=true' >> "$GITHUB_OUTPUT"
+          fi
+          missing=''
+          [ -n "$CLOUDFLARE_API_TOKEN" ] || missing='CLOUDFLARE_API_TOKEN'
+          [ -n "$CLOUDFLARE_ZONE_ID" ] || missing="${missing:+$missing and }CLOUDFLARE_ZONE_ID"
+          if [ -n "$missing" ]; then
+            echo "::notice title=DNSLink skipped::$missing missing. Add the zone-scoped Cloudflare secrets to publish _dnslink.decentagency.space."
+            echo 'dnslink=false' >> "$GITHUB_OUTPUT"
+          else
+            echo 'dnslink=true' >> "$GITHUB_OUTPUT"
+          fi
+
+      # A manual run without PINATA_JWT still dry-runs the artifact so the pipeline is proven before the secret exists.
+      - name: Find the deployed Pages artifact
+        id: deploy
+        if: steps.secrets.outputs.pin == 'true' || github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT_RUN_ID: ${{ github.event.workflow_run.id }}
+          INPUT_RUN_ID: ${{ inputs.run_id }}
+        run: |
+          set -euo pipefail
+          candidates="${EVENT_RUN_ID:-${INPUT_RUN_ID:-}}"
+          if [ -n "$candidates" ] && ! [[ "$candidates" =~ ^[0-9]+$ ]]; then
+            echo '::error::run_id must be a numeric Actions run ID.'; exit 1
+          fi
+          if [ -z "$candidates" ]; then
+            candidates=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/deploy-pages.yml/runs?branch=main&status=success&per_page=20" \
+              --jq '.workflow_runs[] | select(.event != "pull_request") | .id')
+          fi
+          for id in $candidates; do
+            run=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id" \
+              --jq 'select((.path | startswith(".github/workflows/deploy-pages.yml")) and .head_branch == "main" and .conclusion == "success" and .event != "pull_request") | "\(.head_sha) \(.html_url)"')
+            [ -n "$run" ] || continue
+            artifact=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id/artifacts?name=github-pages" --jq '[.artifacts[] | select(.expired | not)][0].id // empty')
+            if [ -n "$artifact" ]; then
+              read -r sha url <<< "$run"
+              echo "Pinning the Pages artifact of $url (commit $sha)"
+              { echo 'found=true'; echo "run_id=$id"; echo "sha=$sha"; echo "url=$url"; } >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          done
+          echo '::notice title=City IPFS pin skipped::No unexpired github-pages artifact from a successful main deploy (the deploy job was skipped or its one-day artifact expired).'
+          echo 'found=false' >> "$GITHUB_OUTPUT"
+
+      - name: Download the deployed Pages artifact
+        if: steps.deploy.outputs.found == 'true'
+        uses: actions/download-artifact@v4
+        with:
+          name: github-pages
+          run-id: ${{ steps.deploy.outputs.run_id }}
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/city-artifact
+
+      - name: Unpack the site
+        if: steps.deploy.outputs.found == 'true'
+        run: |
+          mkdir -p "$RUNNER_TEMP/city-site"
+          tar -xf "$RUNNER_TEMP/city-artifact/artifact.tar" -C "$RUNNER_TEMP/city-site"
+
+      - name: Checkout main
+        if: steps.deploy.outputs.found == 'true'
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Node.js
+        if: steps.deploy.outputs.found == 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Dry run (no PINATA_JWT)
+        if: steps.deploy.outputs.found == 'true' && steps.secrets.outputs.pin != 'true'
+        env:
+          CITY_SHA: ${{ steps.deploy.outputs.sha }}
+        run: node scripts/pin-site.mjs --dry-run "$RUNNER_TEMP/city-site"
+
+      - name: Pin the City as one IPFS folder
+        id: pin
+        if: steps.deploy.outputs.found == 'true' && steps.secrets.outputs.pin == 'true'
+        env:
+          PINATA_JWT: ${{ secrets.PINATA_JWT }}
+          FORCE_PIN: ${{ inputs.force && 'true' || 'false' }}
+          CITY_SHA: ${{ steps.deploy.outputs.sha }}
+          DEPLOY_RUN_URL: ${{ steps.deploy.outputs.url }}
+        run: node scripts/pin-site.mjs "$RUNNER_TEMP/city-site"
+
+      # Pushes made with GITHUB_TOKEN never trigger Deploy Planning Office; [skip ci] guards against token changes.
+      # ipfs-site.json is not in the Pages assembly, so recording a pin never changes the next pinned site.
+      - name: Commit City pin manifest
+        if: steps.pin.outputs.changed == 'true'
+        env:
+          CID: ${{ steps.pin.outputs.cid }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add ipfs-site.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Pin City to IPFS $CID [skip ci]" -m "Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>"
+          for attempt in 1 2 3; do
+            if git pull --rebase origin main && git push origin HEAD:main; then exit 0; fi
+            sleep $((attempt * 10))
+          done
+          echo '::error::Could not push ipfs-site.json to main.'
+          exit 1
+
+      - name: Publish DNSLink
+        if: steps.pin.outcome == 'success' && steps.secrets.outputs.dnslink == 'true'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ZONE_ID: ${{ secrets.CLOUDFLARE_ZONE_ID }}
+        run: node scripts/dnslink.mjs
