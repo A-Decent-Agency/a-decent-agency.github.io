@@ -1,0 +1,27 @@
+{
+  "format": "decentagency-city-pin",
+  "version": 1,
+  "provider": "Pinata",
+  "name": "decentagency.space City a607bf438593c781de4baf5d7fed717171ee16d8",
+  "cid": "bafybeibvn3lergoqmzfe5wy7vqzqzypdsfu7ylplheiixodrwg453qrmky",
+  "uri": "ipfs://bafybeibvn3lergoqmzfe5wy7vqzqzypdsfu7ylplheiixodrwg453qrmky",
+  "gateway": "https://bafybeibvn3lergoqmzfe5wy7vqzqzypdsfu7ylplheiixodrwg453qrmky.ipfs.dweb.link/",
+  "urls": {
+    "dweb": "https://bafybeibvn3lergoqmzfe5wy7vqzqzypdsfu7ylplheiixodrwg453qrmky.ipfs.dweb.link/",
+    "inbrowser": "https://bafybeibvn3lergoqmzfe5wy7vqzqzypdsfu7ylplheiixodrwg453qrmky.ipfs.inbrowser.link/",
+    "pinata": "https://gateway.pinata.cloud/ipfs/bafybeibvn3lergoqmzfe5wy7vqzqzypdsfu7ylplheiixodrwg453qrmky/"
+  },
+  "sha": "a607bf438593c781de4baf5d7fed717171ee16d8",
+  "pinnedAt": "2026-12-31T11:07:19.087Z",
+  "deployRun": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/actions/runs/52953315776",
+  "siteSha256": "f39323c269de7faf487910e8404835ba38543f79643d4980acd13c991679ea6a",
+  "fileCount": 3271,
+  "bytes": 109332705,
+  "recent": [
+    {
+      "cid": "bafybeibvn3lergoqmzfe5wy7vqzqzypdsfu7ylplheiixodrwg453qrmky",
+      "pinnedAt": "2026-12-31T11:07:19.087Z",
+      "sha": "a607bf438593c781de4baf5d7fed717171ee16d8"
+    }
+  ]
+}
