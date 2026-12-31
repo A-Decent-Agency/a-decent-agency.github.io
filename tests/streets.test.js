@@ -132,8 +132,8 @@ test('the return link carries a Canopy entity, not the display name or a reposit
 
 test('a world link opens one island by its neighborhood file and drops unrelated page state', () => {
   const street = { name: 'Joseph Goats', neighborhood: 'neighborhoods/joseph-goats.json' };
-  const url = new URL(worldLink('https://a-decent-agency.github.io/?city=1&world=bertux&tab=list#scene', worldSlug(street)));
-  assert.equal(url.href, 'https://a-decent-agency.github.io/?city=1&world=joseph-goats');
+  const url = new URL(worldLink('https://decentagency.space/?city=1&world=bertux&tab=list#scene', worldSlug(street)));
+  assert.equal(url.href, 'https://decentagency.space/?city=1&world=joseph-goats');
   for (const neighborhood of [undefined, 'neighborhoods/../x.json', 'neighborhoods/Bad Name.json', 'data/joseph-goats.json'])
     assert.equal(worldSlug({ neighborhood }), '');
 });

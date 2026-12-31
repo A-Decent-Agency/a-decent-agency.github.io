@@ -41,10 +41,10 @@ test('every real published site is addressable, including the approved DCal chec
   const snapshot = JSON.parse(await readFile(new URL('../data/project.json', import.meta.url)));
   const route = constructionSites(snapshot.items, { includeContext: true });
   for (const site of route) {
-    const link = siteAddress('https://a-decent-agency.github.io/', site.id);
+    const link = siteAddress('https://decentagency.space/', site.id);
     assert.equal(resolveSiteAddress(link, route).site.id, site.id);
     for (const card of site.items) {
-      const cardLink = siteAddress('https://a-decent-agency.github.io/', site.id, card.id);
+      const cardLink = siteAddress('https://decentagency.space/', site.id, card.id);
       assert.equal(resolveSiteAddress(cardLink, route).card.id, card.id);
     }
   }

@@ -519,8 +519,8 @@ The sharing dialog provides a selectable URL and a **Copy link** button; blocked
 clipboard access leaves the address visible with an explicit error. Card links
 add `&card=<published card ID>` to open the card at its site.
 
-For example, [DecentHead](https://a-decent-agency.github.io/?site=project%3Athejollylama%2Fdecenthead)
-and the [DCal public blueprint checkpoint](https://a-decent-agency.github.io/?site=PVTI_lADODD7ovc4Bn91hzhELHuo)
+For example, [DecentHead](https://decentagency.space/?site=project%3Athejollylama%2Fdecenthead)
+and the [DCal public blueprint checkpoint](https://decentagency.space/?site=PVTI_lADODD7ovc4Bn91hzhELHuo)
 can be opened directly. DCal's checkpoint is the approved public plan, not a
 completed standalone Calendar campus.
 
