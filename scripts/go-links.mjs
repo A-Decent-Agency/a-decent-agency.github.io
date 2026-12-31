@@ -46,7 +46,8 @@ export function goTarget(target, search = '', hash = '') {
   return allowed(url) ? url.href : null;
 }
 
-export const canopyTarget = entity => `${CANOPY_BASE}?view=1&entity=${entity}`;
+// Same deep link as DecentCanopy creator-qr-rules.mjs deepLink(): creators map, focused entity, details panel open.
+export const canopyTarget = entity => `${CANOPY_BASE}?canopy=creators&view=1&entity=${entity}&details=1`;
 
 export function renderPage({ slug, name, target, creator }) {
   if (goTarget(target) !== target) throw new Error(`Refusing go/${slug}: target is outside the Canopy.`);
