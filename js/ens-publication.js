@@ -603,7 +603,7 @@ export const ENS_PUBLICATION = {
       "records": {
         "avatar": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/djuke-avatar.png",
         "header": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/djuke-header.png",
-        "url": "https://a-decent-agency.github.io/DecentJukebox/",
+        "url": "https://decentagency.space/DecentJukebox/",
         "com.github": "A-Decent-Agency/DecentJukebox",
         "supporter": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/72",
         "description": "DJuke — the embeddable DecentJukebox widget: queue and play community music in any Decent host.",
@@ -629,7 +629,7 @@ export const ENS_PUBLICATION = {
       "records": {
         "avatar": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/dvert-avatar.png",
         "header": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/dvert-header.png",
-        "url": "https://a-decent-agency.github.io/DVert/",
+        "url": "https://decentagency.space/DVert/",
         "com.github": "A-Decent-Agency/DVert",
         "supporter": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/73",
         "description": "DVert — the cloneable Decent advertising widget: a DecentHead-session embed with a paid queue and campaign controls.",
@@ -655,7 +655,7 @@ export const ENS_PUBLICATION = {
       "records": {
         "avatar": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/dbusk-avatar.png",
         "header": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/dbusk-header.png",
-        "url": "https://a-decent-agency.github.io/DBuskRadio/",
+        "url": "https://decentagency.space/DBuskRadio/",
         "com.github": "A-Decent-Agency/DBuskRadio",
         "supporter": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/74",
         "description": "DBusk — the cloneable DBusk radio widget: streaming, now-playing and community voting for Decent hosts.",
@@ -838,7 +838,7 @@ export const ENS_PUBLICATION = {
       "records": {
         "avatar": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/dhearse-avatar.png",
         "header": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/dhearse-header.png",
-        "url": "https://a-decent-agency.github.io/DHearse/",
+        "url": "https://decentagency.space/DHearse/",
         "com.github": "A-Decent-Agency/DHearse",
         "supporter": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/81",
         "description": "Dhearse — your private rehearsal room: a customizable, audio-only rehearsal widget for Decent apps.",
@@ -864,7 +864,7 @@ export const ENS_PUBLICATION = {
       "records": {
         "avatar": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/dmtv-avatar.png",
         "header": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/dmtv-header.png",
-        "url": "https://a-decent-agency.github.io/DMTv/",
+        "url": "https://decentagency.space/DMTv/",
         "com.github": "A-Decent-Agency/DMTv",
         "supporter": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/82",
         "description": "DMTv — music videos from DecentBusking's community radio, on any page. The embeddable Decent Music TeleVision widget.",
