@@ -6,7 +6,7 @@ import { buildGoLinks, goTarget, renderPage, slugify } from '../scripts/go-links
 
 const wallet = digit => `0x${digit.repeat(40)}`;
 const creator = (digit, name, projects = []) => ({ record: { wallet: wallet(digit), name, projects }, publishedAt: `2026-12-0${digit}T00:00:00.000Z` });
-const target = `https://thejollylama.github.io/DecentCanopy/?view=1&entity=decent-creator:${wallet('1')}`;
+const target = `https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=decent-creator:${wallet('1')}&details=1`;
 
 test('slugs lowercase names, collapse everything else to hyphens and resolve collisions deterministically', () => {
   assert.equal(slugify('Joseph Goats'), 'joseph-goats');
@@ -27,7 +27,7 @@ test('slugs lowercase names, collapse everything else to hyphens and resolve col
 });
 
 test('redirects merge the visitor query and hash and stay inside the Canopy', () => {
-  assert.equal(goTarget(target, '?ref=alice&entity=evil&view=2', '#map'), `${target}&ref=alice#map`);
+  assert.equal(goTarget(target, '?ref=alice&entity=evil&view=2&canopy=artizen&details=0', '#map'), `${target}&ref=alice#map`);
   assert.equal(goTarget(target, '', ''), target);
   for (const outside of ['http://thejollylama.github.io/DecentCanopy/', 'https://evil.example/DecentCanopy/',
     'https://thejollylama.github.io/DecentCanopyEvil/', 'https://thejollylama.github.io/DecentCanopy/../evil/',
@@ -39,8 +39,8 @@ test('redirects merge the visitor query and hash and stay inside the Canopy', ()
   assert.match(html, /&lt;img src=x onerror=alert\(1\)&gt; by A&amp;B/);
   assert.doesNotMatch(html, /<img/);
   assert.match(html, /<meta name="robots" content="noindex">/);
-  assert.match(html, new RegExp(`<link rel="canonical" href="${target.replace('&', '&amp;').replace(/[.?]/g, '\\$&')}">`));
-  assert.match(html, /<noscript><meta http-equiv="refresh" content="0; url=[^"?]+\?view=1&amp;entity=[^"&]+"><\/noscript>/);
+  assert.match(html, new RegExp(`<link rel="canonical" href="${target.replaceAll('&', '&amp;').replace(/[.?]/g, '\\$&')}">`));
+  assert.match(html, /<noscript><meta http-equiv="refresh" content="0; url=[^"?]+\?canopy=creators&amp;view=1&amp;entity=[^"&]+&amp;details=1"><\/noscript>/);
   assert.match(html, /a\.go\{[^}]*color:#ffffff;[^}]*text-decoration:none\}/);
   assert.match(html, /🌳/);
   // The inline script really redirects with the visitor's referral.
@@ -56,7 +56,7 @@ test('the manifest has the shared shape and every committed link has its page', 
   assert.deepEqual(manifest, { version: 1, generatedAt: '2026-12-31T00:00:00.000Z', links: [
     { slug: 'ada', kind: 'creator', name: 'Ada', entity: `decent-creator:${wallet('1')}`, target },
     { slug: 'ada/loom', kind: 'project', name: 'Loom', entity: `decent-project:${wallet('1')}:k-1`,
-      target: `https://thejollylama.github.io/DecentCanopy/?view=1&entity=decent-project:${wallet('1')}:k-1` }
+      target: `https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=decent-project:${wallet('1')}:k-1&details=1` }
   ] });
   assert.deepEqual(pages.map(page => page.path).sort(), ['ada/index.html', 'ada/loom/index.html']);
   assert.equal(buildGoLinks({ creators: [creator('1', 'Ada', [{ key: 'k-1', name: 'Loom' }])], previous: manifest }).manifest.generatedAt,
@@ -71,7 +71,7 @@ test('the manifest has the shared shape and every committed link has its page', 
     assert.deepEqual(Object.keys(link), ['slug', 'kind', 'name', 'entity', 'target']);
     assert.match(link.slug, link.kind === 'creator' ? /^[a-z0-9-]+$/ : /^[a-z0-9-]+\/[a-z0-9-]+$/);
     assert.match(link.entity, link.kind === 'creator' ? /^decent-creator:0x[0-9a-f]{40}$/ : /^decent-project:0x[0-9a-f]{40}:[\w-]{1,50}$/);
-    assert.equal(link.target, `https://thejollylama.github.io/DecentCanopy/?view=1&entity=${link.entity}`);
+    assert.equal(link.target, `https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=${link.entity}&details=1`);
     assert.ok(readFileSync(new URL(`../go/${link.slug}/index.html`, import.meta.url), 'utf8').includes(JSON.stringify(link.target)), link.slug);
   }
 });

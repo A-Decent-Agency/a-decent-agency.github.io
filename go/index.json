@@ -1,125 +1,125 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T10:57:52.888Z",
+  "generatedAt": "2026-12-31T11:55:13.517Z",
   "links": [
     {
       "slug": "thejollylama",
       "kind": "creator",
       "name": "TheJollyLaMa",
       "entity": "decent-creator:0x807061df657a7697c04045da7d16d941861caabc",
-      "target": "https://thejollylama.github.io/DecentCanopy/?view=1&entity=decent-creator:0x807061df657a7697c04045da7d16d941861caabc"
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=decent-creator:0x807061df657a7697c04045da7d16d941861caabc&details=1"
     },
     {
       "slug": "thejollylama/decentcanopy",
       "kind": "project",
       "name": "DecentCanopy",
       "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:0e78af11-6bb7-4907-aeb4-23f6ce3ed0e6",
-      "target": "https://thejollylama.github.io/DecentCanopy/?view=1&entity=decent-project:0x807061df657a7697c04045da7d16d941861caabc:0e78af11-6bb7-4907-aeb4-23f6ce3ed0e6"
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=decent-project:0x807061df657a7697c04045da7d16d941861caabc:0e78af11-6bb7-4907-aeb4-23f6ce3ed0e6&details=1"
     },
     {
       "slug": "thejollylama/decentbusking",
       "kind": "project",
       "name": "DecentBusking",
       "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:cd695985-650e-472e-8f3b-64cbb9a7f682",
-      "target": "https://thejollylama.github.io/DecentCanopy/?view=1&entity=decent-project:0x807061df657a7697c04045da7d16d941861caabc:cd695985-650e-472e-8f3b-64cbb9a7f682"
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=decent-project:0x807061df657a7697c04045da7d16d941861caabc:cd695985-650e-472e-8f3b-64cbb9a7f682&details=1"
     },
     {
       "slug": "thejollylama/thegreenteaparty",
       "kind": "project",
       "name": "TheGreenTeaParty",
       "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:bb15e18e-41de-4f79-9479-9ebcc3e5e467",
-      "target": "https://thejollylama.github.io/DecentCanopy/?view=1&entity=decent-project:0x807061df657a7697c04045da7d16d941861caabc:bb15e18e-41de-4f79-9479-9ebcc3e5e467"
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=decent-project:0x807061df657a7697c04045da7d16d941861caabc:bb15e18e-41de-4f79-9479-9ebcc3e5e467&details=1"
     },
     {
       "slug": "thejollylama/bignuten",
       "kind": "project",
       "name": "BigNuten",
       "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:b5053fb2-dfa8-4716-a53f-d7c8376daf6b",
-      "target": "https://thejollylama.github.io/DecentCanopy/?view=1&entity=decent-project:0x807061df657a7697c04045da7d16d941861caabc:b5053fb2-dfa8-4716-a53f-d7c8376daf6b"
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=decent-project:0x807061df657a7697c04045da7d16d941861caabc:b5053fb2-dfa8-4716-a53f-d7c8376daf6b&details=1"
     },
     {
       "slug": "thejollylama/artfi",
       "kind": "project",
       "name": "ArtFi",
       "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:28377fac-88b3-46a0-8d04-5939caf3868e",
-      "target": "https://thejollylama.github.io/DecentCanopy/?view=1&entity=decent-project:0x807061df657a7697c04045da7d16d941861caabc:28377fac-88b3-46a0-8d04-5939caf3868e"
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=decent-project:0x807061df657a7697c04045da7d16d941861caabc:28377fac-88b3-46a0-8d04-5939caf3868e&details=1"
     },
     {
       "slug": "thejollylama/qart-code",
       "kind": "project",
       "name": "qArt-code",
       "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:606f2aed-eb5b-40bb-841f-1abadca8f811",
-      "target": "https://thejollylama.github.io/DecentCanopy/?view=1&entity=decent-project:0x807061df657a7697c04045da7d16d941861caabc:606f2aed-eb5b-40bb-841f-1abadca8f811"
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=decent-project:0x807061df657a7697c04045da7d16d941861caabc:606f2aed-eb5b-40bb-841f-1abadca8f811&details=1"
     },
     {
       "slug": "thejollylama/green-tea-hut-1",
       "kind": "project",
       "name": "Green Tea Hut #1",
       "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:d7b0625b-6c51-4e32-acfc-9fb8491e1b01",
-      "target": "https://thejollylama.github.io/DecentCanopy/?view=1&entity=decent-project:0x807061df657a7697c04045da7d16d941861caabc:d7b0625b-6c51-4e32-acfc-9fb8491e1b01"
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=decent-project:0x807061df657a7697c04045da7d16d941861caabc:d7b0625b-6c51-4e32-acfc-9fb8491e1b01&details=1"
     },
     {
       "slug": "thejollylama/dlang",
       "kind": "project",
       "name": "DLang",
       "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:office-dlang",
-      "target": "https://thejollylama.github.io/DecentCanopy/?view=1&entity=decent-project:0x807061df657a7697c04045da7d16d941861caabc:office-dlang"
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=decent-project:0x807061df657a7697c04045da7d16d941861caabc:office-dlang&details=1"
     },
     {
       "slug": "withinthevacuum",
       "kind": "creator",
       "name": "Withinthevacuum",
       "entity": "decent-creator:0x405bb3cdf23833bb27bad6629b7cd4f01688235f",
-      "target": "https://thejollylama.github.io/DecentCanopy/?view=1&entity=decent-creator:0x405bb3cdf23833bb27bad6629b7cd4f01688235f"
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=decent-creator:0x405bb3cdf23833bb27bad6629b7cd4f01688235f&details=1"
     },
     {
       "slug": "withinthevacuum/w8w-mandala-algorithm",
       "kind": "project",
       "name": "W8W Mandala Algorithm",
       "entity": "decent-project:0x405bb3cdf23833bb27bad6629b7cd4f01688235f:c3ca1e7b-28e0-4a72-be70-10e04a5354ec",
-      "target": "https://thejollylama.github.io/DecentCanopy/?view=1&entity=decent-project:0x405bb3cdf23833bb27bad6629b7cd4f01688235f:c3ca1e7b-28e0-4a72-be70-10e04a5354ec"
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=decent-project:0x405bb3cdf23833bb27bad6629b7cd4f01688235f:c3ca1e7b-28e0-4a72-be70-10e04a5354ec&details=1"
     },
     {
       "slug": "joseph-goats",
       "kind": "creator",
       "name": "Joseph Goats",
       "entity": "decent-creator:0xe4fa0660aa101c000afd65fec97aa7ec7a544533",
-      "target": "https://thejollylama.github.io/DecentCanopy/?view=1&entity=decent-creator:0xe4fa0660aa101c000afd65fec97aa7ec7a544533"
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=decent-creator:0xe4fa0660aa101c000afd65fec97aa7ec7a544533&details=1"
     },
     {
       "slug": "joseph-goats/impact-concerts",
       "kind": "project",
       "name": "Impact Concerts",
       "entity": "decent-project:0xe4fa0660aa101c000afd65fec97aa7ec7a544533:2a3501b7-4f19-4b34-8442-73dfd1e952ee",
-      "target": "https://thejollylama.github.io/DecentCanopy/?view=1&entity=decent-project:0xe4fa0660aa101c000afd65fec97aa7ec7a544533:2a3501b7-4f19-4b34-8442-73dfd1e952ee"
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=decent-project:0xe4fa0660aa101c000afd65fec97aa7ec7a544533:2a3501b7-4f19-4b34-8442-73dfd1e952ee&details=1"
     },
     {
       "slug": "bertux",
       "kind": "creator",
       "name": "bertux",
       "entity": "decent-creator:0x476e2651bf97de8a26e4a05a9c8e00a6efa1390c",
-      "target": "https://thejollylama.github.io/DecentCanopy/?view=1&entity=decent-creator:0x476e2651bf97de8a26e4a05a9c8e00a6efa1390c"
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=decent-creator:0x476e2651bf97de8a26e4a05a9c8e00a6efa1390c&details=1"
     },
     {
       "slug": "bertux/good-name-service",
       "kind": "project",
       "name": "Good Name Service",
       "entity": "decent-project:0x476e2651bf97de8a26e4a05a9c8e00a6efa1390c:aebefcea-6bfd-41b1-8d8e-6c0a033f0c23",
-      "target": "https://thejollylama.github.io/DecentCanopy/?view=1&entity=decent-project:0x476e2651bf97de8a26e4a05a9c8e00a6efa1390c:aebefcea-6bfd-41b1-8d8e-6c0a033f0c23"
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=decent-project:0x476e2651bf97de8a26e4a05a9c8e00a6efa1390c:aebefcea-6bfd-41b1-8d8e-6c0a033f0c23&details=1"
     },
     {
       "slug": "gustavito",
       "kind": "creator",
       "name": "Gustavito",
       "entity": "decent-creator:0x6543c99d0e073c140fd08a741c6cfdcd1449da94",
-      "target": "https://thejollylama.github.io/DecentCanopy/?view=1&entity=decent-creator:0x6543c99d0e073c140fd08a741c6cfdcd1449da94"
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=decent-creator:0x6543c99d0e073c140fd08a741c6cfdcd1449da94&details=1"
     },
     {
       "slug": "gustavito/regen-good-roots",
       "kind": "project",
       "name": "Regen Good Roots",
       "entity": "decent-project:0x6543c99d0e073c140fd08a741c6cfdcd1449da94:6053e615-2080-4a85-bd96-1c03735d1844",
-      "target": "https://thejollylama.github.io/DecentCanopy/?view=1&entity=decent-project:0x6543c99d0e073c140fd08a741c6cfdcd1449da94:6053e615-2080-4a85-bd96-1c03735d1844"
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=decent-project:0x6543c99d0e073c140fd08a741c6cfdcd1449da94:6053e615-2080-4a85-bd96-1c03735d1844&details=1"
     }
   ]
 }
