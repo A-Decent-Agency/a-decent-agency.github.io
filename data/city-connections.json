@@ -1,6 +1,6 @@
 {
  "version": 1,
- "checkedAt": "2026-12-30T23:45:04.047Z",
+ "checkedAt": "2026-12-31T06:42:00.577Z",
  "windowDays": 120,
  "source": {
   "canopy": "2d598650734d153a2b368c235d5c6de14bd2a9aa"
@@ -740,7 +740,7 @@
    "person": "TheJollyLaMa",
    "repository": "TheJollyLaMa/DecentCanopy",
    "kind": "discussed",
-   "count": 86,
+   "count": 84,
    "last": "2026-12-30T13:26:43Z",
    "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/229"
   },
@@ -756,9 +756,9 @@
    "person": "TheJollyLaMa",
    "repository": "TheJollyLaMa/DecentCanopy",
    "kind": "tagged",
-   "count": 9,
-   "last": "2026-12-30T18:19:12Z",
-   "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/233"
+   "count": 11,
+   "last": "2026-12-31T01:24:32Z",
+   "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/236"
   },
   {
    "person": "TheJollyLaMa",
@@ -2654,7 +2654,7 @@
      "number": 736,
      "title": "Contributor request: reconcile pending USDC rows against Base batch receipts",
      "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/736",
-     "updatedAt": "2026-12-30T23:26:15Z",
+     "updatedAt": "2026-12-30T23:53:42Z",
      "createdAt": "2026-12-30T23:26:15Z",
      "by": "skyxy13",
      "assignees": [],
@@ -3090,11 +3090,41 @@
    },
    "open": [
     {
+     "number": 234,
+     "title": "CI failing: Refresh Supporter DNFTs",
+     "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/234",
+     "updatedAt": "2026-12-31T06:37:21Z",
+     "createdAt": "2026-12-30T18:30:02Z",
+     "by": "github-actions[bot]",
+     "assignees": [],
+     "labels": [
+      "ci-watch"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
      "number": 230,
      "title": "CI failing: Refresh Public Repository Activity",
      "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/230",
-     "updatedAt": "2026-12-30T23:26:03Z",
+     "updatedAt": "2026-12-31T06:37:18Z",
      "createdAt": "2026-12-30T13:27:19Z",
+     "by": "github-actions[bot]",
+     "assignees": [],
+     "labels": [
+      "ci-watch"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 237,
+     "title": "CI failing: Refresh Canopy Radar",
+     "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/237",
+     "updatedAt": "2026-12-31T06:37:16Z",
+     "createdAt": "2026-12-31T01:26:18Z",
      "by": "github-actions[bot]",
      "assignees": [],
      "labels": [
@@ -3108,7 +3138,7 @@
      "number": 235,
      "title": "CI failing: Refresh Canopy pin manifest",
      "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/235",
-     "updatedAt": "2026-12-30T19:25:57Z",
+     "updatedAt": "2026-12-31T01:26:13Z",
      "createdAt": "2026-12-30T19:25:57Z",
      "by": "github-actions[bot]",
      "assignees": [],
@@ -3120,16 +3150,16 @@
      "draft": false
     },
     {
-     "number": 234,
-     "title": "CI failing: Refresh Supporter DNFTs",
-     "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/234",
-     "updatedAt": "2026-12-30T18:30:02Z",
-     "createdAt": "2026-12-30T18:30:02Z",
-     "by": "github-actions[bot]",
-     "assignees": [],
-     "labels": [
-      "ci-watch"
+     "number": 236,
+     "title": "Contributor request: mixed batch settlement tests for #226",
+     "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/236",
+     "updatedAt": "2026-12-31T01:24:32Z",
+     "createdAt": "2026-12-31T00:57:18Z",
+     "by": "CalibratedGhosts",
+     "assignees": [
+      "TheJollyLaMa"
      ],
+     "labels": [],
      "mergedAt": "",
      "closedAt": "",
      "draft": false
@@ -3145,40 +3175,6 @@
       "TheJollyLaMa"
      ],
      "labels": [],
-     "mergedAt": "",
-     "closedAt": "",
-     "draft": false
-    },
-    {
-     "number": 232,
-     "title": "CI failing: Pin Canopy Data to IPFS",
-     "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/232",
-     "updatedAt": "2026-12-30T15:27:29Z",
-     "createdAt": "2026-12-30T15:27:29Z",
-     "by": "github-actions[bot]",
-     "assignees": [],
-     "labels": [
-      "ci-watch"
-     ],
-     "mergedAt": "",
-     "closedAt": "",
-     "draft": false
-    },
-    {
-     "number": 223,
-     "title": "Neighbor code: help Canopy projects find code they can reuse from each other (GitNexus)",
-     "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/223",
-     "updatedAt": "2026-12-30T14:47:42Z",
-     "createdAt": "2026-12-30T00:53:10Z",
-     "by": "TheJollyLaMa",
-     "assignees": [
-      "TheJollyLaMa"
-     ],
-     "labels": [
-      "enhancement",
-      "idea-credit: @bertux",
-      "bounty: 10 USDC"
-     ],
      "mergedAt": "",
      "closedAt": "",
      "draft": false
