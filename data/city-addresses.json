@@ -105,6 +105,11 @@
           "id": "decent-project:0xacd59e854adf632d2322404198624f757c868c97:56212490-7750-4e24-b4e2-183b2eff4541",
           "slot": 0,
           "block": "blocks/growecosystems.json"
+        },
+        {
+          "id": "decent-project:0xacd59e854adf632d2322404198624f757c868c97:4e9fc44a-4d12-4149-ab78-9da01d8d7f63",
+          "slot": 1,
+          "block": "blocks/greenpill-brasil.json"
         }
       ]
     }

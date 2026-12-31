@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-31T12:59:18.971Z",
+  "checkedAt": "2026-12-31T15:23:31.884Z",
   "repositories": [
     {
       "repository": "A-Decent-Agency/a-decent-agency.github.io",
       "state": "available",
-      "checkedAt": "2026-12-31T12:59:18.971Z",
+      "checkedAt": "2026-12-31T15:23:31.884Z",
       "error": "",
-      "pushedAt": "2026-12-31T11:58:14Z",
+      "pushedAt": "2026-12-31T13:06:11Z",
       "release": null,
       "mergedPulls": [
         {
@@ -42,7 +42,7 @@
         }
       ],
       "issues": null,
-      "codeBytes": 1029389,
+      "codeBytes": 1034639,
       "versions": [],
       "versionsTruncated": false,
       "structures": [
@@ -66,7 +66,7 @@
     {
       "repository": "A-Decent-Agency/DBuskRadio",
       "state": "available",
-      "checkedAt": "2026-12-31T12:59:18.971Z",
+      "checkedAt": "2026-12-31T15:23:31.884Z",
       "error": "",
       "pushedAt": "2026-12-31T11:05:41Z",
       "release": {
@@ -138,7 +138,7 @@
     {
       "repository": "A-Decent-Agency/DVert",
       "state": "available",
-      "checkedAt": "2026-12-31T12:59:18.971Z",
+      "checkedAt": "2026-12-31T15:23:31.884Z",
       "error": "",
       "pushedAt": "2026-12-31T11:05:37Z",
       "release": {
@@ -210,7 +210,7 @@
     {
       "repository": "A-Decent-Agency/DHearse",
       "state": "available",
-      "checkedAt": "2026-12-31T12:59:18.971Z",
+      "checkedAt": "2026-12-31T15:23:31.884Z",
       "error": "",
       "pushedAt": "2026-12-31T11:05:57Z",
       "release": {
@@ -264,7 +264,7 @@
     {
       "repository": "TheJollyLaMa/DecentAgency",
       "state": "available",
-      "checkedAt": "2026-12-31T12:59:18.971Z",
+      "checkedAt": "2026-12-31T15:23:31.884Z",
       "error": "",
       "pushedAt": "2026-10-27T18:02:26Z",
       "release": null,
@@ -294,15 +294,27 @@
     {
       "repository": "TheJollyLaMa/DecentCanopy",
       "state": "available",
-      "checkedAt": "2026-12-31T12:59:18.971Z",
+      "checkedAt": "2026-12-31T15:23:31.884Z",
       "error": "",
-      "pushedAt": "2026-12-31T12:56:08Z",
+      "pushedAt": "2026-12-31T15:14:25Z",
       "release": {
         "tag": "v0.1.0",
         "url": "https://github.com/TheJollyLaMa/DecentCanopy/releases/tag/v0.1.0",
         "publishedAt": "2026-11-05T11:33:17Z"
       },
       "mergedPulls": [
+        {
+          "number": 255,
+          "title": "One person, one referral: named invites, browser alert and steward same-person hints",
+          "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/255",
+          "mergedAt": "2026-12-31T14:08:36Z"
+        },
+        {
+          "number": 253,
+          "title": "Never show or publish the Artizen logo",
+          "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/253",
+          "mergedAt": "2026-12-31T13:44:39Z"
+        },
         {
           "number": 251,
           "title": "Document the ready-to-resume Render relay fallback",
@@ -320,22 +332,10 @@
           "title": "Add ✍️ Sign all to fill the decentagency.eth tree in one review",
           "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/250",
           "mergedAt": "2026-12-31T12:20:56Z"
-        },
-        {
-          "number": 248,
-          "title": "Run the relay as a Cloudflare Worker alongside Render",
-          "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/248",
-          "mergedAt": "2026-12-31T12:02:46Z"
-        },
-        {
-          "number": 247,
-          "title": "📦 Refresh sites: weekly Agency site pins + one-signature ENS round",
-          "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/247",
-          "mergedAt": "2026-12-31T11:26:48Z"
         }
       ],
       "issues": null,
-      "codeBytes": 4053585,
+      "codeBytes": 4142781,
       "versions": [
         {
           "tag": "v0.1.0",
@@ -442,15 +442,27 @@
     {
       "repository": "TheJollyLaMa/DecentBusking",
       "state": "available",
-      "checkedAt": "2026-12-31T12:59:18.971Z",
+      "checkedAt": "2026-12-31T15:23:31.884Z",
       "error": "",
-      "pushedAt": "2026-12-31T11:14:05Z",
+      "pushedAt": "2026-12-31T15:02:54Z",
       "release": {
         "tag": "v1.0.0",
         "url": "https://github.com/TheJollyLaMa/DecentBusking/releases/tag/v1.0.0",
         "publishedAt": "2026-10-26T00:12:09Z"
       },
       "mergedPulls": [
+        {
+          "number": 746,
+          "title": "Referrals: tolerate a fast creator device clock in first-project checks",
+          "url": "https://github.com/TheJollyLaMa/DecentBusking/pull/746",
+          "mergedAt": "2026-12-31T15:02:53Z"
+        },
+        {
+          "number": 745,
+          "title": "Promotions: one person, one referral on split Canopy offers",
+          "url": "https://github.com/TheJollyLaMa/DecentBusking/pull/745",
+          "mergedAt": "2026-12-31T13:54:15Z"
+        },
         {
           "number": 741,
           "title": "Accept DBusker project links from the old Agency host",
@@ -468,22 +480,10 @@
           "title": "Keep radio votes open to the audible end; preload broadcast videos",
           "url": "https://github.com/TheJollyLaMa/DecentBusking/pull/739",
           "mergedAt": "2026-12-31T10:50:14Z"
-        },
-        {
-          "number": 738,
-          "title": "Allow decentagency.space radio votes",
-          "url": "https://github.com/TheJollyLaMa/DecentBusking/pull/738",
-          "mergedAt": "2026-12-31T08:52:41Z"
-        },
-        {
-          "number": 737,
-          "title": "Show hash-only settle with a copy button for sibling payouts",
-          "url": "https://github.com/TheJollyLaMa/DecentBusking/pull/737",
-          "mergedAt": "2026-12-31T07:53:55Z"
         }
       ],
       "issues": null,
-      "codeBytes": 11188568,
+      "codeBytes": 11196661,
       "versions": [
         {
           "tag": "v1.0.0",
@@ -560,7 +560,7 @@
     {
       "repository": "TheJollyLaMa/BigNuten_Vanilla",
       "state": "available",
-      "checkedAt": "2026-12-31T12:59:18.971Z",
+      "checkedAt": "2026-12-31T15:23:31.884Z",
       "error": "",
       "pushedAt": "2026-12-30T01:29:51Z",
       "release": {
@@ -768,7 +768,7 @@
     {
       "repository": "A-Decent-Agency/DecentJukebox",
       "state": "available",
-      "checkedAt": "2026-12-31T12:59:18.971Z",
+      "checkedAt": "2026-12-31T15:23:31.884Z",
       "error": "",
       "pushedAt": "2026-12-31T11:05:46Z",
       "release": {
@@ -871,7 +871,7 @@
     {
       "repository": "TheJollyLaMa/TheGreenTeaParty",
       "state": "available",
-      "checkedAt": "2026-12-31T12:59:18.971Z",
+      "checkedAt": "2026-12-31T15:23:31.884Z",
       "error": "",
       "pushedAt": "2026-12-07T10:18:56Z",
       "release": null,
@@ -916,7 +916,7 @@
     {
       "repository": "TheJollyLaMa/GreenTeaHut_01",
       "state": "available",
-      "checkedAt": "2026-12-31T12:59:18.971Z",
+      "checkedAt": "2026-12-31T15:23:31.884Z",
       "error": "",
       "pushedAt": "2026-12-30T01:19:15Z",
       "release": null,
@@ -961,11 +961,29 @@
     {
       "repository": "TheJollyLaMa/ArtFi",
       "state": "available",
-      "checkedAt": "2026-12-31T12:59:18.971Z",
+      "checkedAt": "2026-12-31T15:23:31.884Z",
       "error": "",
-      "pushedAt": "2026-12-30T01:19:12Z",
+      "pushedAt": "2026-12-31T14:00:46Z",
       "release": null,
       "mergedPulls": [
+        {
+          "number": 70,
+          "title": "Deploy Pages even when no network index can be rebuilt or reused",
+          "url": "https://github.com/TheJollyLaMa/ArtFi/pull/70",
+          "mergedAt": "2026-12-31T14:00:45Z"
+        },
+        {
+          "number": 69,
+          "title": "Deploy Pages with the last published index when Base RPC refuses the rebuild",
+          "url": "https://github.com/TheJollyLaMa/ArtFi/pull/69",
+          "mergedAt": "2026-12-31T13:57:31Z"
+        },
+        {
+          "number": 68,
+          "title": "Remove the Artizen logo; use DecentLending art",
+          "url": "https://github.com/TheJollyLaMa/ArtFi/pull/68",
+          "mergedAt": "2026-12-31T13:49:34Z"
+        },
         {
           "number": 67,
           "title": "Import contributors registered in any Decent payroll repo",
@@ -977,28 +995,10 @@
           "title": "Add shared RewardNftEscrow sidecar for campaign NFT rewards",
           "url": "https://github.com/TheJollyLaMa/ArtFi/pull/66",
           "mergedAt": "2026-11-29T01:38:06Z"
-        },
-        {
-          "number": 64,
-          "title": "Add friendly website link preview images",
-          "url": "https://github.com/TheJollyLaMa/ArtFi/pull/64",
-          "mergedAt": "2026-11-12T17:05:23Z"
-        },
-        {
-          "number": 63,
-          "title": "Record GrannyLyn wallet-only trial invitation",
-          "url": "https://github.com/TheJollyLaMa/ArtFi/pull/63",
-          "mergedAt": "2026-11-05T16:45:44Z"
-        },
-        {
-          "number": 60,
-          "title": "Refresh ENS README branding and About QR",
-          "url": "https://github.com/TheJollyLaMa/ArtFi/pull/60",
-          "mergedAt": "2026-09-27T18:35:40Z"
         }
       ],
       "issues": null,
-      "codeBytes": 556202,
+      "codeBytes": 555652,
       "versions": [],
       "versionsTruncated": false,
       "structures": []
@@ -1006,7 +1006,7 @@
     {
       "repository": "TheJollyLaMa/jolly-sim-siddhi",
       "state": "available",
-      "checkedAt": "2026-12-31T12:59:18.971Z",
+      "checkedAt": "2026-12-31T15:23:31.884Z",
       "error": "",
       "pushedAt": "2026-10-21T13:13:02Z",
       "release": null,
@@ -1020,7 +1020,7 @@
     {
       "repository": "TheJollyLaMa/Arduino_Smarthome",
       "state": "available",
-      "checkedAt": "2026-12-31T12:59:18.971Z",
+      "checkedAt": "2026-12-31T15:23:31.884Z",
       "error": "",
       "pushedAt": "2026-12-07T10:17:55Z",
       "release": null,
@@ -1041,7 +1041,7 @@
     {
       "repository": "cadCAD-org/cadCAD",
       "state": "available",
-      "checkedAt": "2026-12-31T12:59:18.971Z",
+      "checkedAt": "2026-12-31T15:23:31.884Z",
       "error": "",
       "pushedAt": "2024-04-19T13:58:36Z",
       "release": {
@@ -1090,7 +1090,7 @@
     {
       "repository": "TheJollyLaMa/UmbrellaAcademy",
       "state": "available",
-      "checkedAt": "2026-12-31T12:59:18.971Z",
+      "checkedAt": "2026-12-31T15:23:31.884Z",
       "error": "",
       "pushedAt": "2026-11-09T00:31:54Z",
       "release": null,
@@ -1104,7 +1104,7 @@
     {
       "repository": "TheJollyLaMa/AJollyDecentCodeCamp",
       "state": "available",
-      "checkedAt": "2026-12-31T12:59:18.971Z",
+      "checkedAt": "2026-12-31T15:23:31.884Z",
       "error": "",
       "pushedAt": "2026-11-09T00:31:53Z",
       "release": null,
@@ -1118,7 +1118,7 @@
     {
       "repository": "TheJollyLaMa/JollySandbox",
       "state": "available",
-      "checkedAt": "2026-12-31T12:59:18.971Z",
+      "checkedAt": "2026-12-31T15:23:31.884Z",
       "error": "",
       "pushedAt": "2026-12-07T10:18:53Z",
       "release": null,
@@ -1139,7 +1139,7 @@
     {
       "repository": "TheJollyLaMa/DecentSubscriptions",
       "state": "available",
-      "checkedAt": "2026-12-31T12:59:18.971Z",
+      "checkedAt": "2026-12-31T15:23:31.884Z",
       "error": "",
       "pushedAt": "2026-12-07T10:18:41Z",
       "release": null,
@@ -1194,7 +1194,7 @@
     {
       "repository": "TheJollyLaMa/DecentPilgrimages",
       "state": "available",
-      "checkedAt": "2026-12-31T12:59:18.971Z",
+      "checkedAt": "2026-12-31T15:23:31.884Z",
       "error": "",
       "pushedAt": "2026-12-30T01:19:18Z",
       "release": {
@@ -1336,7 +1336,7 @@
     {
       "repository": "TheJollyLaMa/DecentHead",
       "state": "available",
-      "checkedAt": "2026-12-31T12:59:18.971Z",
+      "checkedAt": "2026-12-31T15:23:31.884Z",
       "error": "",
       "pushedAt": "2026-12-07T10:18:31Z",
       "release": {
@@ -1424,7 +1424,7 @@
     {
       "repository": "TheJollyLaMa/DecentMarket",
       "state": "available",
-      "checkedAt": "2026-12-31T12:59:18.971Z",
+      "checkedAt": "2026-12-31T15:23:31.884Z",
       "error": "",
       "pushedAt": "2026-12-31T11:06:17Z",
       "release": {
@@ -1512,7 +1512,7 @@
     {
       "repository": "TheJollyLaMa/DecentEscrow",
       "state": "available",
-      "checkedAt": "2026-12-31T12:59:18.971Z",
+      "checkedAt": "2026-12-31T15:23:31.884Z",
       "error": "",
       "pushedAt": "2026-12-07T10:18:28Z",
       "release": null,
@@ -1567,7 +1567,7 @@
     {
       "repository": "TheJollyLaMa/DecentInvoice",
       "state": "available",
-      "checkedAt": "2026-12-31T12:59:18.971Z",
+      "checkedAt": "2026-12-31T15:23:31.884Z",
       "error": "",
       "pushedAt": "2026-12-07T10:18:33Z",
       "release": null,
@@ -1610,7 +1610,7 @@
     {
       "repository": "TheJollyLaMa/DecentAirdrop",
       "state": "available",
-      "checkedAt": "2026-12-31T12:59:18.971Z",
+      "checkedAt": "2026-12-31T15:23:31.884Z",
       "error": "",
       "pushedAt": "2026-12-07T10:18:09Z",
       "release": null,
@@ -1680,7 +1680,7 @@
     {
       "repository": "TheJollyLaMa/DecentCalendar",
       "state": "available",
-      "checkedAt": "2026-12-31T12:59:18.971Z",
+      "checkedAt": "2026-12-31T15:23:31.884Z",
       "error": "",
       "pushedAt": "2026-12-31T11:06:10Z",
       "release": {
@@ -1858,7 +1858,7 @@
     {
       "repository": "TheJollyLaMa/Decent_NDA",
       "state": "available",
-      "checkedAt": "2026-12-31T12:59:18.971Z",
+      "checkedAt": "2026-12-31T15:23:31.884Z",
       "error": "",
       "pushedAt": "2026-12-07T10:18:03Z",
       "release": null,
@@ -1901,7 +1901,7 @@
     {
       "repository": "TheJollyLaMa/Decent_UCAN_Play",
       "state": "available",
-      "checkedAt": "2026-12-31T12:59:18.971Z",
+      "checkedAt": "2026-12-31T15:23:31.884Z",
       "error": "",
       "pushedAt": "2026-12-07T10:18:07Z",
       "release": null,
@@ -1950,7 +1950,7 @@
     {
       "repository": "TheJollyLaMa/DLang",
       "state": "available",
-      "checkedAt": "2026-12-31T12:59:18.971Z",
+      "checkedAt": "2026-12-31T15:23:31.884Z",
       "error": "",
       "pushedAt": "2026-12-28T14:24:44Z",
       "release": null,
@@ -1995,7 +1995,7 @@
     {
       "repository": "TheJollyLaMa/BabelBet",
       "state": "available",
-      "checkedAt": "2026-12-31T12:59:18.971Z",
+      "checkedAt": "2026-12-31T15:23:31.884Z",
       "error": "",
       "pushedAt": "2026-11-09T00:31:48Z",
       "release": null,
@@ -2055,7 +2055,7 @@
     {
       "repository": "TheJollyLaMa/DecentVoyager",
       "state": "available",
-      "checkedAt": "2026-12-31T12:59:18.971Z",
+      "checkedAt": "2026-12-31T15:23:31.884Z",
       "error": "",
       "pushedAt": "2026-12-30T22:00:10Z",
       "release": {
@@ -2127,7 +2127,7 @@
     {
       "repository": "A-Decent-Agency/DMTv",
       "state": "available",
-      "checkedAt": "2026-12-31T12:59:18.971Z",
+      "checkedAt": "2026-12-31T15:23:31.884Z",
       "error": "",
       "pushedAt": "2026-12-31T11:05:51Z",
       "release": {
