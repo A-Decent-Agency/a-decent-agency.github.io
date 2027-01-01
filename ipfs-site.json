@@ -2,22 +2,27 @@
   "format": "decentagency-city-pin",
   "version": 1,
   "provider": "Pinata",
-  "name": "decentagency.space City ce47598c54bb10a254e79a9ad0b4e23ec36f3769",
-  "cid": "bafybeicjw65xslnqldfhxovow6nnwki3enzmoz3zz6iwatra6ld4xcqmuq",
-  "uri": "ipfs://bafybeicjw65xslnqldfhxovow6nnwki3enzmoz3zz6iwatra6ld4xcqmuq",
-  "gateway": "https://bafybeicjw65xslnqldfhxovow6nnwki3enzmoz3zz6iwatra6ld4xcqmuq.ipfs.dweb.link/",
+  "name": "decentagency.space City 14c8934ae9c1fc7ace957d21f88a59f0ef3734fd",
+  "cid": "bafybeibmtxvcuhntnnj325yekfscy5xyzxq7qlxoifcsu6ejtcuyxfgc24",
+  "uri": "ipfs://bafybeibmtxvcuhntnnj325yekfscy5xyzxq7qlxoifcsu6ejtcuyxfgc24",
+  "gateway": "https://bafybeibmtxvcuhntnnj325yekfscy5xyzxq7qlxoifcsu6ejtcuyxfgc24.ipfs.dweb.link/",
   "urls": {
-    "dweb": "https://bafybeicjw65xslnqldfhxovow6nnwki3enzmoz3zz6iwatra6ld4xcqmuq.ipfs.dweb.link/",
-    "inbrowser": "https://bafybeicjw65xslnqldfhxovow6nnwki3enzmoz3zz6iwatra6ld4xcqmuq.ipfs.inbrowser.link/",
-    "pinata": "https://gateway.pinata.cloud/ipfs/bafybeicjw65xslnqldfhxovow6nnwki3enzmoz3zz6iwatra6ld4xcqmuq/"
+    "dweb": "https://bafybeibmtxvcuhntnnj325yekfscy5xyzxq7qlxoifcsu6ejtcuyxfgc24.ipfs.dweb.link/",
+    "inbrowser": "https://bafybeibmtxvcuhntnnj325yekfscy5xyzxq7qlxoifcsu6ejtcuyxfgc24.ipfs.inbrowser.link/",
+    "pinata": "https://gateway.pinata.cloud/ipfs/bafybeibmtxvcuhntnnj325yekfscy5xyzxq7qlxoifcsu6ejtcuyxfgc24/"
   },
-  "sha": "ce47598c54bb10a254e79a9ad0b4e23ec36f3769",
-  "pinnedAt": "2027-01-01T02:52:45.668Z",
-  "deployRun": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/actions/runs/53078444857",
-  "siteSha256": "6e9899a91338b12e1340b24d9e3eaf77db1fb3899580b956d7a390b80b3f0eda",
+  "sha": "14c8934ae9c1fc7ace957d21f88a59f0ef3734fd",
+  "pinnedAt": "2027-01-01T11:22:14.946Z",
+  "deployRun": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/actions/runs/53131285523",
+  "siteSha256": "e320b91dc59d79d74c59e9643a9b91dbe9f149c066224ac4676e0803fb878017",
   "fileCount": 3276,
-  "bytes": 109353765,
+  "bytes": 109353915,
   "recent": [
+    {
+      "cid": "bafybeibmtxvcuhntnnj325yekfscy5xyzxq7qlxoifcsu6ejtcuyxfgc24",
+      "pinnedAt": "2027-01-01T11:22:14.946Z",
+      "sha": "14c8934ae9c1fc7ace957d21f88a59f0ef3734fd"
+    },
     {
       "cid": "bafybeicjw65xslnqldfhxovow6nnwki3enzmoz3zz6iwatra6ld4xcqmuq",
       "pinnedAt": "2027-01-01T02:52:45.668Z",
@@ -27,11 +32,6 @@
       "cid": "bafybeief7tihyqu6ufpy3zwaiogzaczznsmvdznigtd7bgys23hz7o4d6e",
       "pinnedAt": "2026-12-31T21:58:24.720Z",
       "sha": "8a96751c2caba149ee53c53489a91e946a67903c"
-    },
-    {
-      "cid": "bafybeihyo4e26m4b2lnpsyvrikmv5mciwxnmmkhe7cjagjlbusxw5bpxyi",
-      "pinnedAt": "2026-12-31T15:27:52.886Z",
-      "sha": "6fe6f048bb88d103d245fe12314d827f02738655"
     },
     {
       "cid": "bafybeieqbf5go64lqxu6vk5pkqjsquvxnepqii74zsthyxejla5erx4lxi",
