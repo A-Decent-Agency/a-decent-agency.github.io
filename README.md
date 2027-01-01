@@ -597,12 +597,21 @@ To wire a repository:
 
 Without the secret (and for fork PRs, which receive no secrets) the notifier logs a notice and skips; the hourly sync still catches up. The payload names only the repository and event type.
 
-### Short links (`/go/`)
+### [Canopy directory and short links](https://decentagency.space/go/)
 
 `https://decentagency.space/go/<creator>/` and `/go/<creator>/<project>/` open that creator or project on the Canopy
 (`?view=1&entity=decent-creator:<wallet>` or `decent-project:<wallet>:<key>`). The creator QR codes encode them, so a
 printed code keeps working when the destination moves. `go/index.json` lists every link as
-`{version: 1, generatedAt, links: [{slug, kind, name, entity, target}]}`; Pages serves it with `access-control-allow-origin: *`.
+`{version: 1, generatedAt, links: [{slug, kind, name, entity, target, declared?}]}`; Pages serves it with `access-control-allow-origin: *`.
+The directory and City link to these same routes. Optional `declared` fields are public signed profile
+data: `ens`, `website`, `repositories` and Base `ledgers` (chain ID, address, label). They are not redirect
+targets, resolver readbacks, verified deployments or permissions. The redirect keeps wallet storage and
+OAuth on the current Canopy origin; **Share view** can still reproduce a particular camera and filters.
+
+Join integrations by `entity` (creator wallet, plus project key for projects), never by name or slug.
+Good Name Service resolution should preserve the source and verification time separately. A CREATE2
+prediction needs chain, factory, salt and init-code hash; it is not a deployed contract or proof of a
+creator's authority. Neither integration is enabled by publishing this directory.
 
 - `scripts/build-go-links.mjs` reads Canopy's `data/decent-creators.json` at the current Canopy `main` commit, verifies every
   wallet signature with the vendored Canopy records and rewrites `go/`. Pass a file or URL to use another copy. Pure rules

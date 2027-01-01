@@ -18,7 +18,7 @@ async function readConnections() {
 
 export function mountCityLayer({ flight, notify, session }) {
   const button = $('#city-layer'), camera = $('#flight-camera'), dialog = $('#city-place-dialog');
-  let layer = null, building = null, open = null, active = null, panel = false, lines = null, feed = null;
+  let layer = null, building = null, open = null, active = null, panel = false, lines = null, feed = null, directory = null;
   const peopleButton = $('#layer-people'), contractButton = $('#layer-contracts');
   const pressed = control => control.getAttribute('aria-pressed') === 'true';
   // The site panel belongs to the highway; the City speaks through its buildings instead.
@@ -30,14 +30,20 @@ export function mountCityLayer({ flight, notify, session }) {
   }
 
   async function build(scene) {
-    const [{ creatorCity }, linesModule, snapshot, connections] = await Promise.all([
+    const [{ creatorCity }, linesModule, snapshot, connections, links] = await Promise.all([
       import('./canopy-neighborhoods.js'), import('./city-lines.js'),
       fetch(new URL('../data/canopy-city.json', import.meta.url), { cache: 'no-cache' }).then(response => {
         if (!response.ok) throw new Error(`City snapshot HTTP ${response.status}`);
         return response.json();
       }),
-      readConnections()
+      readConnections(),
+      fetch(new URL('../go/index.json', import.meta.url), { cache: 'no-cache', signal: AbortSignal.timeout(4000) })
+        .then(response => {
+          if (!response.ok) throw Error(`Directory HTTP ${response.status}`);
+          return response.json();
+        }).catch(error => { console.warn('[Decent City] Using direct Canopy links', error); return null; })
     ]);
+    directory = links;
     feed = connections;
     const problems = [];
     const city = await creatorCity(snapshot, {
@@ -330,7 +336,7 @@ export function mountCityLayer({ flight, notify, session }) {
       }
       edition.append(`◇ Base Supporter #${place.edition.token} · receipt ↗`);
     }
-    link('#city-place-canopy', canopyURL(place.id));
+    link('#city-place-canopy', canopyURL(place.id, directory));
     link('#city-place-website', place.website);
     link('#city-place-repository', place.repository && `https://github.com/${place.repository}`);
     link('#city-place-edit-block', EDIT_BASE + place.block.file);
