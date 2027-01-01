@@ -132,7 +132,16 @@ export function worldLink(href, slug) {
   return url.href;
 }
 
-export function canopyURL(id) {
+export function canopyURL(id, directory) {
+  if (id && directory?.version === 1 && Array.isArray(directory.links)) {
+    const link = directory.links.find(item => item?.entity === id);
+    const parts = typeof link?.slug === 'string' ? link.slug.split('/') : [];
+    const kind = id.startsWith('decent-project:') ? 'project' : 'creator';
+    if (link?.kind === kind && parts.length === (kind === 'creator' ? 1 : 2) &&
+        parts.every(s => /^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$/.test(s))) {
+      return `https://decentagency.space/go/${link.slug}/`;
+    }
+  }
   const url = new URL('https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1');
   if (id) {
     url.searchParams.set('entity', id);

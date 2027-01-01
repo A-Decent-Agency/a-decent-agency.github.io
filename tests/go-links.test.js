@@ -2,7 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import vm from 'node:vm';
-import { buildGoLinks, goTarget, renderPage, slugify } from '../scripts/go-links.mjs';
+import { buildGoLinks, goTarget, renderDirectory, renderPage, slugify } from '../scripts/go-links.mjs';
+import { canopyURL } from '../js/streets.js';
 
 const wallet = digit => `0x${digit.repeat(40)}`;
 const creator = (digit, name, projects = []) => ({ record: { wallet: wallet(digit), name, projects }, publishedAt: `2026-12-0${digit}T00:00:00.000Z` });
@@ -63,15 +64,32 @@ test('the manifest has the shared shape and every committed link has its page', 
     manifest.generatedAt, 'an unchanged run keeps its timestamp, so the workflow commits nothing');
 
   const committed = JSON.parse(readFileSync(new URL('../go/index.json', import.meta.url), 'utf8'));
+  const directory = readFileSync(new URL('../go/index.html', import.meta.url), 'utf8');
+  assert.equal(renderDirectory(committed), directory);
   assert.deepEqual(Object.keys(committed), ['version', 'generatedAt', 'links']);
   assert.equal(committed.version, 1);
   assert.ok(Number.isFinite(Date.parse(committed.generatedAt)));
   assert.equal(new Set(committed.links.map(link => link.slug)).size, committed.links.length);
   for (const link of committed.links) {
-    assert.deepEqual(Object.keys(link), ['slug', 'kind', 'name', 'entity', 'target']);
+    const shared = canopyURL(link.entity, committed);
+    assert.equal(shared, `https://decentagency.space/go/${link.slug}/`);
+    assert.ok(directory.includes(`href="${shared}"`));
     assert.match(link.slug, link.kind === 'creator' ? /^[a-z0-9-]+$/ : /^[a-z0-9-]+\/[a-z0-9-]+$/);
     assert.match(link.entity, link.kind === 'creator' ? /^decent-creator:0x[0-9a-f]{40}$/ : /^decent-project:0x[0-9a-f]{40}:[\w-]{1,50}$/);
     assert.equal(link.target, `https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=${link.entity}&details=1`);
     assert.ok(readFileSync(new URL(`../go/${link.slug}/index.html`, import.meta.url), 'utf8').includes(JSON.stringify(link.target)), link.slug);
   }
+});
+
+test('signed names and repositories stay under their own project; redirect destinations never use them', () => {
+  const project = { key: 'k', name: '<Orbit>', ens: 'orbit.eth', website: 'https://orbit.example/', repositories: ['https://github.com/team/orbit'] };
+  const { manifest } = buildGoLinks({ creators: [creator('1', 'Ada', [project])] });
+  const row = manifest.links[1], html = renderDirectory(manifest);
+  assert.equal(row.declared.ens, project.ens);
+  assert.match(html, /&lt;Orbit&gt;/);
+  assert.match(html, /https:\/\/app.ens.domains\/orbit.eth/);
+  assert.match(html, /https:\/\/github.com\/team\/orbit/);
+  assert.equal(canopyURL(row.entity, manifest), 'https://decentagency.space/go/ada/orbit/');
+  row.slug = 'ada/%2f';
+  assert.equal(new URL(canopyURL(row.entity, manifest)).searchParams.get('entity'), row.entity);
 });

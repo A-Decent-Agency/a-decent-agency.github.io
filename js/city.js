@@ -8,7 +8,7 @@ const $ = selector => document.querySelector(selector);
 const canvas = $('canvas'), book = $('dialog'), status = $('footer output');
 const hint = 'Drag to pan · Select a street to visit or a building to read';
 const places = new Map(), labels = [];
-let selected, reading, notice;
+let selected, reading, notice, directoryLinks;
 $('header a').href = canopyURL();
 const gateway = url => url.replace(/^https:\/\/ipfs\.io\/ipfs\//, 'https://gateway.pinata.cloud/ipfs/');
 
@@ -34,7 +34,7 @@ function selectPlace(place) {
   const url = new URL(location.href);
   url.searchParams.set('entity', place.id);
   history.replaceState(null, '', url);
-  $('header a').href = canopyURL(place.practice || place.street?.practice ? null : place.id);
+  $('header a').href = canopyURL(place.practice || place.street?.practice ? null : place.id, directoryLinks);
 }
 
 function openBook(place) {
@@ -695,6 +695,7 @@ async function start() {
   const response = await fetch('/pilot');
   if (!response.ok) throw new Error(`Pilot unavailable (${response.status})`);
   const pilot = await response.json();
+  directoryLinks = pilot.directory;
   notice = pilot.notice;
   const plan = prepare(pilot);
   const context = canvas.getContext('webgl2', { alpha: true, antialias: true, powerPreference: 'low-power' });

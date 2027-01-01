@@ -112,7 +112,8 @@ createServer(async (request, response) => {
   if (path === '/pilot') {
     try {
       await current();
-      const body = { streets: city.streets, ...designs(), capacity: LOTS_PER_CULDESAC, canopy: city.commit, notice };
+      const directory = JSON.parse(readFileSync(new URL('../go/index.json', import.meta.url), 'utf8'));
+      const body = { streets: city.streets, ...designs(), capacity: LOTS_PER_CULDESAC, canopy: city.commit, notice, directory };
       response.writeHead(200, { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' });
       return response.end(JSON.stringify(body));
     } catch (error) {

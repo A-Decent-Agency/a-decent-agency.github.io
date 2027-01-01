@@ -1,6 +1,7 @@
 // Static short links: /go/<creator>/ and /go/<creator>/<project>/ redirect to Canopy deep links.
 // Pure helpers; scripts/build-go-links.mjs fetches and verifies the Canopy index and writes go/.
 import { escapeHTML } from '../js/markdown.js';
+import records from './vendor/canopy/creator-records.cjs';
 
 export const CANOPY_BASE = 'https://thejollylama.github.io/DecentCanopy/';
 export const GO_BASE = 'https://decentagency.space/go/';
@@ -48,6 +49,46 @@ export function goTarget(target, search = '', hash = '') {
 
 // Same deep link as DecentCanopy creator-qr-rules.mjs deepLink(): creators map, focused entity, details panel open.
 export const canopyTarget = entity => `${CANOPY_BASE}?canopy=creators&view=1&entity=${entity}&details=1`;
+
+// Keep signed declarations separate from the redirect and from any future ownership proofs.
+function declarations(record, project) {
+  const ens = project ? project.ens : records.creatorIdentity(record).ens;
+  const website = (project || record).website;
+  const ledgers = project ? records.projectLedgers(record, project.key) : [];
+  const declared = { ...(ens && { ens }), ...(website && { website }),
+    ...(project?.repositories?.length && { repositories: project.repositories }), ...(ledgers.length && { ledgers }) };
+  return Object.keys(declared).length ? { declared } : {};
+}
+
+export function renderDirectory({ links }) {
+  const rows = links.map(({ kind, name, slug, declared = {} }) => {
+    const { ens, website, repositories = [], ledgers = [] } = declared;
+    const tag = kind === 'creator' ? 'h2' : 'h3';
+    const site = website && new URL(website);
+    if (site && (site.protocol !== 'https:' || site.username || site.password)) throw Error('Invalid public website.');
+    const refs = [
+      ens && `<a href="https://app.ens.domains/${encodeURIComponent(ens)}">${escapeHTML(ens)}</a>`,
+      site && `<a href="${escapeHTML(site.href)}">${escapeHTML(site.hostname)} ↗</a>`,
+      ...repositories.map(repo => `<a href="${escapeHTML(records.repository(repo))}">${escapeHTML(repo.slice(19))} ↗</a>`),
+      ...ledgers.map(l => `<a href="https://basescan.org/address/${encodeURIComponent(l.address)}">Base · ${escapeHTML(l.label)} ↗</a>`)
+    ].filter(Boolean);
+    return `<article class="${kind}"><${tag}><a href="${GO_BASE}${slug}/">${escapeHTML(name)} <small>/go/${slug}/</small></a></${tag}>${refs.join(' ')}</article>`;
+  });
+  return `<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>Canopy directory · A Decent Agency</title>
+<style>
+body{max-width:56rem;margin:3rem auto;padding:0 1rem;background:#081f19;color:#e7f6eb;font:1rem/1.55 system-ui;overflow-wrap:anywhere}
+a{display:inline-block;color:#aff3cf;text-underline-offset:.22em;padding:.35rem .5rem .35rem 0}
+a:hover,a:focus-visible{color:#fff;outline:2px solid #fde68a}h2,h3{margin:0}h2 a,h3 a{color:#ffe7a0;text-decoration:none}
+small{display:block;font:normal .9rem/1.6 monospace;color:#d1e4d9}article{padding:.6rem 1rem}
+.creator{margin-top:2rem;background:#183d31;border-radius:1rem}.project{margin-left:1rem;border-left:2px solid #477868}
+</style></head><body><main><a href="../">← A Decent Agency</a><h1>Canopy directory</h1>
+<p>Choose a creator or project to open its Canopy panel. Names, sites, repositories and Base contracts are declared by creators, not proof of ownership.</p>
+${rows.join('\n')}
+<a href="./index.json">Directory JSON ↗</a></main></body></html>
+`;
+}
 
 export function renderPage({ slug, name, target, creator }) {
   if (goTarget(target) !== target) throw new Error(`Refusing go/${slug}: target is outside the Canopy.`);
@@ -107,7 +148,7 @@ export function buildGoLinks({ creators, publications = [], previous = null, now
   const links = [], pages = [];
   for (const { record } of people) {
     const entity = `decent-creator:${record.wallet}`, slug = creatorSlugs.get(entity);
-    links.push({ slug, kind: 'creator', name: record.name, entity, target: canopyTarget(entity) });
+    links.push({ slug, kind: 'creator', name: record.name, entity, target: canopyTarget(entity), ...declarations(record) });
     const projects = (record.projects ?? []).filter(project => KEY.test(project?.key ?? ''));
     const prefix = `${slug}/`, nested = new Map([...issued].filter(([, value]) => value.startsWith(prefix))
       .map(([id, value]) => [id, value.slice(prefix.length)]));
@@ -116,7 +157,7 @@ export function buildGoLinks({ creators, publications = [], previous = null, now
     })), nested);
     for (const project of projects) {
       const id = `decent-project:${record.wallet}:${project.key}`;
-      links.push({ slug: `${slug}/${projectSlugs.get(id)}`, kind: 'project', name: project.name, entity: id, target: canopyTarget(id) });
+      links.push({ slug: `${slug}/${projectSlugs.get(id)}`, kind: 'project', name: project.name, entity: id, target: canopyTarget(id), ...declarations(record, project) });
       pages.push({ slug: `${slug}/${projectSlugs.get(id)}`, name: project.name, target: canopyTarget(id), creator: record.name });
     }
     pages.push({ slug, name: record.name, target: canopyTarget(entity) });

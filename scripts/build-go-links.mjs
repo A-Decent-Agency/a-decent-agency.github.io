@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 import { verifyMessage } from 'ethers';
 import records from './vendor/canopy/creator-records.cjs';
 import { CANOPY_REPO } from './canopy-city-data.mjs';
-import { buildGoLinks } from './go-links.mjs';
+import { buildGoLinks, renderDirectory } from './go-links.mjs';
 
 const GO = fileURLToPath(new URL('../go', import.meta.url)), NEXT = `${GO}.next`;
 
@@ -44,6 +44,7 @@ for (const { path, html } of pages) {
 }
 mkdirSync(NEXT, { recursive: true });
 writeFileSync(`${NEXT}/index.json`, `${JSON.stringify(manifest, null, 2)}\n`);
+writeFileSync(`${NEXT}/index.html`, renderDirectory(manifest));
 rmSync(GO, { recursive: true, force: true });
 renameSync(NEXT, GO);
 console.log(`Go links from ${label}: ${manifest.links.length} links.`);
