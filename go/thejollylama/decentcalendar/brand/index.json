@@ -1,0 +1,90 @@
+{
+  "format": "decent-brand-v1",
+  "scope": "project",
+  "name": "DecentCalendar",
+  "slug": "thejollylama/decentcalendar",
+  "entity": "office-project:calendar",
+  "url": "https://decentagency.space/go/thejollylama/decentcalendar/brand/",
+  "manifest": "https://decentagency.space/go/thejollylama/decentcalendar/brand/index.json",
+  "proposedENS": "brand.decentcalendar.thejollylama.decentagency.eth",
+  "status": "Proposal only · no ENS record written",
+  "agency": "https://decentagency.space/go/brand/",
+  "creator": {
+    "name": "TheJollyLaMa",
+    "slug": "thejollylama",
+    "url": "https://decentagency.space/go/thejollylama/brand/"
+  },
+  "assets": [
+    {
+      "id": "ens:dcal.decentagency.eth:avatar",
+      "role": "avatar",
+      "title": "DecentCalendar avatar · dcal",
+      "project": "calendar",
+      "ens": "dcal.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/dcal-avatar.webp",
+      "original": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/dcal-avatar.png",
+      "sha256": "a9cfd48d68720264df7d19f58a238a35b8096d75314f8c1485d1a75158e1857d",
+      "previewSha256": "2887d9703f5e5bede861324269cd5ca5a79199f4b2165385bec8641c92a39727",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "ens:decentcalendar.decentagency.eth:avatar",
+      "role": "avatar",
+      "title": "DecentCalendar avatar · decentcalendar",
+      "project": "calendar",
+      "ens": "decentcalendar.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/decentcalendar-avatar.webp",
+      "original": "ipfs://bafybeicish7wmiwukbleu6qgtcljcjjosjtuzufhkq64l5uxbcdb2m7ylm/avatar.png",
+      "sha256": "e9dbc6577c574349ef3130373ddc96688dc5745286ae38d4dba4a6754e3c4ffa",
+      "previewSha256": "bc74d07f6b96f00e9e823721fdf32483d29d69bbc0a1758b62897354473ebdf0",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "ens:dcal.decentagency.eth:header",
+      "role": "header",
+      "title": "DecentCalendar header · dcal",
+      "project": "calendar",
+      "ens": "dcal.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/dcal-header.webp",
+      "original": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/dcal-header.png",
+      "sha256": "c8e73eb0ccab4dd2cf6e9040f7d5364c3d25c8b132940930131f2f05e4cd26f1",
+      "previewSha256": "36e4160015bb221339f7e56a8cc02134ed41cd095d57bdfc9c19d47768f81f9f",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "ens:decentcalendar.decentagency.eth:header",
+      "role": "header",
+      "title": "DecentCalendar header · decentcalendar",
+      "project": "calendar",
+      "ens": "decentcalendar.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/decentcalendar-header.webp",
+      "original": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/decentcalendar-header.png",
+      "sha256": "ceecd55d5e5f2a49b5695e6debf0e02029bd2f1982fa59fc37d18dcfb4af72c5",
+      "previewSha256": "b102140bd5e068f9c101d5d1c71f0dd5577fb7a17571080d47661b249fa85a61",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "catalog:calendar-clock",
+      "role": "icon",
+      "title": "DecentCalendar clock",
+      "project": "calendar",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/creator-canopy/logos/calendar-clock.webp",
+      "format": "webp",
+      "source": "Agency icon catalog",
+      "license": "Agency artwork · license not separately recorded",
+      "note": "Project-concept emblem from the Canopy design study, not an official logo."
+    }
+  ]
+}

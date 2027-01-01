@@ -1,0 +1,87 @@
+{
+  "format": "decent-brand-v1",
+  "scope": "project",
+  "name": "ArtFi",
+  "slug": "thejollylama/artfi",
+  "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:28377fac-88b3-46a0-8d04-5939caf3868e",
+  "url": "https://decentagency.space/go/thejollylama/artfi/brand/",
+  "manifest": "https://decentagency.space/go/thejollylama/artfi/brand/index.json",
+  "proposedENS": "brand.artfi.thejollylama.decentagency.eth",
+  "status": "Proposal only · no ENS record written",
+  "agency": "https://decentagency.space/go/brand/",
+  "creator": {
+    "name": "TheJollyLaMa",
+    "slug": "thejollylama",
+    "url": "https://decentagency.space/go/thejollylama/brand/"
+  },
+  "assets": [
+    {
+      "id": "ens:decentlending.decentagency.eth:avatar",
+      "role": "avatar",
+      "title": "DecentLending / DLend avatar · decentlending",
+      "project": "artfi",
+      "ens": "decentlending.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/decentlending-avatar.webp",
+      "original": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/decentlending-avatar.png",
+      "sha256": "73b75afbe5d83669c9b6b716de650844b6ba5142c4d4bc8cef86c11ac74e9277",
+      "previewSha256": "d7440c9f297bd1b22f80b48f052f966500eb5a4d98118b7011ab61e41bf66928",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "ens:dlend.decentagency.eth:avatar",
+      "role": "avatar",
+      "title": "DecentLending / DLend avatar · dlend",
+      "project": "artfi",
+      "ens": "dlend.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/dlend-avatar.webp",
+      "original": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/dlend-avatar.png",
+      "sha256": "e9aab8e179bc734192efccddfeb0e789b08975e16fc966f4db653657fa0e54b7",
+      "previewSha256": "6708628379b026f797099a3bd3848fff453d003fbadc25751fbac6b8fc51085c",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "ens:decentlending.decentagency.eth:header",
+      "role": "header",
+      "title": "DecentLending / DLend header · decentlending",
+      "project": "artfi",
+      "ens": "decentlending.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/decentlending-header.webp",
+      "original": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/decentlending-header.png",
+      "sha256": "b9638e919a549655da02501a7ed4762580e721319392b4960a688510b25b7333",
+      "previewSha256": "7a49f511f86988db571ab1dd518d34cb4f0af2ac9f62406079c6ed4d87d87a94",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "ens:dlend.decentagency.eth:header",
+      "role": "header",
+      "title": "DecentLending / DLend header · dlend",
+      "project": "artfi",
+      "ens": "dlend.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/dlend-header.webp",
+      "original": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/dlend-header.png",
+      "sha256": "1a6dd5594b86a97028cfb33309a573922b2b9f6de51d686e18cec7b9846c652e",
+      "previewSha256": "dd6f0fd5fa2a2ea3b16bf7f9f9efc32eef3099d64735993ace14e62f20863c1c",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "signed:decent-project:0x807061df657a7697c04045da7d16d941861caabc:28377fac-88b3-46a0-8d04-5939caf3868e:image",
+      "role": "image",
+      "title": "ArtFi image",
+      "project": "artfi",
+      "preview": "https://euc.li/artfi.thejollylama.eth",
+      "source": "Signed creator record"
+    }
+  ]
+}

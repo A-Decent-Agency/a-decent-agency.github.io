@@ -1,0 +1,49 @@
+{
+  "format": "decent-brand-v1",
+  "scope": "project",
+  "name": "DecentJukebox",
+  "slug": "thejollylama/djuke",
+  "entity": "office-project:decent-jukebox",
+  "url": "https://decentagency.space/go/thejollylama/djuke/brand/",
+  "manifest": "https://decentagency.space/go/thejollylama/djuke/brand/index.json",
+  "proposedENS": "brand.djuke.thejollylama.decentagency.eth",
+  "status": "Proposal only · no ENS record written",
+  "agency": "https://decentagency.space/go/brand/",
+  "creator": {
+    "name": "TheJollyLaMa",
+    "slug": "thejollylama",
+    "url": "https://decentagency.space/go/thejollylama/brand/"
+  },
+  "assets": [
+    {
+      "id": "ens:djuke.decentagency.eth:avatar",
+      "role": "avatar",
+      "title": "DJuke avatar",
+      "project": "decent-jukebox",
+      "ens": "djuke.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/djuke-avatar.webp",
+      "original": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/djuke-avatar.png",
+      "sha256": "713cc2b64ea742ea82b8e999372a7f4d5143e5be961a82c9240a60175698e35b",
+      "previewSha256": "47b83a1ef73e9f729f491f0c0f161be40beec3c68be3565dde465ba1c498a268",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "ens:djuke.decentagency.eth:header",
+      "role": "header",
+      "title": "DJuke header",
+      "project": "decent-jukebox",
+      "ens": "djuke.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/djuke-header.webp",
+      "original": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/djuke-header.png",
+      "sha256": "3bf0c2376316a594369b7a273548348f64efe0d39133c7dd30256e4838b7bd3c",
+      "previewSha256": "ed187beb56674db6c1d4c58876f15d21cf877db7167f2e90efe65d3682b6a8bb",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    }
+  ]
+}

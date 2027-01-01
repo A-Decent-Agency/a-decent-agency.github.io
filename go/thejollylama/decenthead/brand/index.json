@@ -1,0 +1,60 @@
+{
+  "format": "decent-brand-v1",
+  "scope": "project",
+  "name": "DecentHead",
+  "slug": "thejollylama/decenthead",
+  "entity": "office-project:head",
+  "url": "https://decentagency.space/go/thejollylama/decenthead/brand/",
+  "manifest": "https://decentagency.space/go/thejollylama/decenthead/brand/index.json",
+  "proposedENS": "brand.decenthead.thejollylama.decentagency.eth",
+  "status": "Proposal only · no ENS record written",
+  "agency": "https://decentagency.space/go/brand/",
+  "creator": {
+    "name": "TheJollyLaMa",
+    "slug": "thejollylama",
+    "url": "https://decentagency.space/go/thejollylama/brand/"
+  },
+  "assets": [
+    {
+      "id": "ens:decenthead.decentagency.eth:avatar",
+      "role": "avatar",
+      "title": "DecentHead avatar",
+      "project": "head",
+      "ens": "decenthead.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/decenthead-avatar.webp",
+      "original": "ipfs://bafybeie6yd4kiyr7amfkmoop56xtc6wuz46hwizv6wkkvoaw3fqcdkk5xm/img/ens/head-avatar.png",
+      "sha256": "01678be5f2e467d9bd39a34df9a566ee65d5fdfd8d314c486616774af08e458b",
+      "previewSha256": "a9dd11e7f7b51f380cfc426845c13686351c0455ce42ade0cc9d4a3e4927bcd5",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "ens:decenthead.decentagency.eth:header",
+      "role": "header",
+      "title": "DecentHead header",
+      "project": "head",
+      "ens": "decenthead.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/decenthead-header.webp",
+      "original": "ipfs://bafybeie6yd4kiyr7amfkmoop56xtc6wuz46hwizv6wkkvoaw3fqcdkk5xm/img/ens/head-header.png",
+      "sha256": "319c29bb14893ebea69e48ae77603992f4dfb2ceefdfde5fb3ba4b8fc5026915",
+      "previewSha256": "23b6b253ecd83c889fa93d17a909d97a2cb449d6e48d0a3580eebea63e8b5e36",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "catalog:head-circuit",
+      "role": "icon",
+      "title": "DecentHead circuit head",
+      "project": "head",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/creator-canopy/logos/head-circuit.webp",
+      "format": "webp",
+      "source": "Agency icon catalog",
+      "license": "Agency artwork · license not separately recorded",
+      "note": "Project-concept emblem from the Canopy design study, not an official logo."
+    }
+  ]
+}

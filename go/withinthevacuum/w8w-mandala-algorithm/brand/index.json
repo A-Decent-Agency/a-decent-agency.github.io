@@ -1,0 +1,37 @@
+{
+  "format": "decent-brand-v1",
+  "scope": "project",
+  "name": "W8W Mandala Algorithm",
+  "slug": "withinthevacuum/w8w-mandala-algorithm",
+  "entity": "decent-project:0x405bb3cdf23833bb27bad6629b7cd4f01688235f:c3ca1e7b-28e0-4a72-be70-10e04a5354ec",
+  "url": "https://decentagency.space/go/withinthevacuum/w8w-mandala-algorithm/brand/",
+  "manifest": "https://decentagency.space/go/withinthevacuum/w8w-mandala-algorithm/brand/index.json",
+  "proposedENS": "brand.w8w-mandala-algorithm.withinthevacuum.decentagency.eth",
+  "status": "Proposal only · no ENS record written",
+  "agency": "https://decentagency.space/go/brand/",
+  "creator": {
+    "name": "Withinthevacuum",
+    "slug": "withinthevacuum",
+    "url": "https://decentagency.space/go/withinthevacuum/brand/"
+  },
+  "assets": [
+    {
+      "id": "signed:decent-project:0x405bb3cdf23833bb27bad6629b7cd4f01688235f:c3ca1e7b-28e0-4a72-be70-10e04a5354ec:banner",
+      "role": "banner",
+      "title": "W8W Mandala Algorithm banner",
+      "project": "decent-project:0x405bb3cdf23833bb27bad6629b7cd4f01688235f:c3ca1e7b-28e0-4a72-be70-10e04a5354ec",
+      "preview": "https://gateway.pinata.cloud/ipfs/bafybeiervahwqlivdhroqw6l6wyq7sjwpng4pjcpebwk5ybubvqi2w5qkq",
+      "original": "ipfs://bafybeiervahwqlivdhroqw6l6wyq7sjwpng4pjcpebwk5ybubvqi2w5qkq",
+      "source": "Signed creator record"
+    },
+    {
+      "id": "signed:decent-project:0x405bb3cdf23833bb27bad6629b7cd4f01688235f:c3ca1e7b-28e0-4a72-be70-10e04a5354ec:image",
+      "role": "image",
+      "title": "W8W Mandala Algorithm image",
+      "project": "decent-project:0x405bb3cdf23833bb27bad6629b7cd4f01688235f:c3ca1e7b-28e0-4a72-be70-10e04a5354ec",
+      "preview": "https://gateway.pinata.cloud/ipfs/bafkreih7y3ap3apicauqvhtrz5vzdsr2xu2wriehxzavnikpdilk2hpf24",
+      "original": "ipfs://bafkreih7y3ap3apicauqvhtrz5vzdsr2xu2wriehxzavnikpdilk2hpf24",
+      "source": "Signed creator record"
+    }
+  ]
+}

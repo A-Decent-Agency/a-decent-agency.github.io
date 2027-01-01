@@ -1,0 +1,37 @@
+{
+  "format": "decent-brand-v1",
+  "scope": "project",
+  "name": "GreenPill Brasil",
+  "slug": "coi/greenpill-brasil",
+  "entity": "decent-project:0xacd59e854adf632d2322404198624f757c868c97:4e9fc44a-4d12-4149-ab78-9da01d8d7f63",
+  "url": "https://decentagency.space/go/coi/greenpill-brasil/brand/",
+  "manifest": "https://decentagency.space/go/coi/greenpill-brasil/brand/index.json",
+  "proposedENS": "brand.greenpill-brasil.coi.decentagency.eth",
+  "status": "Proposal only · no ENS record written",
+  "agency": "https://decentagency.space/go/brand/",
+  "creator": {
+    "name": "Coi",
+    "slug": "coi",
+    "url": "https://decentagency.space/go/coi/brand/"
+  },
+  "assets": [
+    {
+      "id": "signed:decent-project:0xacd59e854adf632d2322404198624f757c868c97:4e9fc44a-4d12-4149-ab78-9da01d8d7f63:banner",
+      "role": "banner",
+      "title": "GreenPill Brasil banner",
+      "project": "decent-project:0xacd59e854adf632d2322404198624f757c868c97:4e9fc44a-4d12-4149-ab78-9da01d8d7f63",
+      "preview": "https://giveth.mypinata.cloud/ipfs/QmS6bgBiwwvquHK1nwGxedh1pY7jpdZUnvChX3qseaEvGC",
+      "original": "ipfs://QmS6bgBiwwvquHK1nwGxedh1pY7jpdZUnvChX3qseaEvGC",
+      "source": "Signed creator record"
+    },
+    {
+      "id": "signed:decent-project:0xacd59e854adf632d2322404198624f757c868c97:4e9fc44a-4d12-4149-ab78-9da01d8d7f63:image",
+      "role": "image",
+      "title": "GreenPill Brasil image",
+      "project": "decent-project:0xacd59e854adf632d2322404198624f757c868c97:4e9fc44a-4d12-4149-ab78-9da01d8d7f63",
+      "preview": "https://maroon-improved-elk-171.mypinata.cloud/ipfs/bafkreighix6roz6vfp3qiyrcyh6xevmhauqsqoatm7wqdhaihuag5dgxwa",
+      "original": "ipfs://bafkreighix6roz6vfp3qiyrcyh6xevmhauqsqoatm7wqdhaihuag5dgxwa",
+      "source": "Signed creator record"
+    }
+  ]
+}

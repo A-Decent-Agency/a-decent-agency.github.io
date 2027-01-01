@@ -1,0 +1,28 @@
+{
+  "format": "decent-brand-v1",
+  "scope": "project",
+  "name": "Impact Concerts",
+  "slug": "joseph-goats/impact-concerts",
+  "entity": "decent-project:0xe4fa0660aa101c000afd65fec97aa7ec7a544533:2a3501b7-4f19-4b34-8442-73dfd1e952ee",
+  "url": "https://decentagency.space/go/joseph-goats/impact-concerts/brand/",
+  "manifest": "https://decentagency.space/go/joseph-goats/impact-concerts/brand/index.json",
+  "proposedENS": "brand.impact-concerts.joseph-goats.decentagency.eth",
+  "status": "Proposal only · no ENS record written",
+  "agency": "https://decentagency.space/go/brand/",
+  "creator": {
+    "name": "Joseph Goats",
+    "slug": "joseph-goats",
+    "url": "https://decentagency.space/go/joseph-goats/brand/"
+  },
+  "assets": [
+    {
+      "id": "signed:decent-project:0xe4fa0660aa101c000afd65fec97aa7ec7a544533:2a3501b7-4f19-4b34-8442-73dfd1e952ee:image",
+      "role": "image",
+      "title": "Impact Concerts image",
+      "project": "decent-project:0xe4fa0660aa101c000afd65fec97aa7ec7a544533:2a3501b7-4f19-4b34-8442-73dfd1e952ee",
+      "preview": "https://gateway.pinata.cloud/ipfs/bafkreiaxa5gm2enlcs2tczxwid6onhbxdhx23ow27ldvd2oaap4374cunu",
+      "original": "ipfs://bafkreiaxa5gm2enlcs2tczxwid6onhbxdhx23ow27ldvd2oaap4374cunu",
+      "source": "Signed creator record"
+    }
+  ]
+}

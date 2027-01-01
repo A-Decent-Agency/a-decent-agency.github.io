@@ -1,0 +1,60 @@
+{
+  "format": "decent-brand-v1",
+  "scope": "project",
+  "name": "DecentMarket",
+  "slug": "thejollylama/decentmarket",
+  "entity": "office-project:market",
+  "url": "https://decentagency.space/go/thejollylama/decentmarket/brand/",
+  "manifest": "https://decentagency.space/go/thejollylama/decentmarket/brand/index.json",
+  "proposedENS": "brand.decentmarket.thejollylama.decentagency.eth",
+  "status": "Proposal only · no ENS record written",
+  "agency": "https://decentagency.space/go/brand/",
+  "creator": {
+    "name": "TheJollyLaMa",
+    "slug": "thejollylama",
+    "url": "https://decentagency.space/go/thejollylama/brand/"
+  },
+  "assets": [
+    {
+      "id": "ens:decentmarket.decentagency.eth:avatar",
+      "role": "avatar",
+      "title": "DecentMarket avatar",
+      "project": "market",
+      "ens": "decentmarket.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/decentmarket-avatar.webp",
+      "original": "ipfs://bafybeieu4ypnyluhjokrpjyjcr6rcguwokvawsgrq7qqcaa264vc2qqt34/img/ens/market-avatar.png",
+      "sha256": "9c8f1a44d13c38e52e6ebf1063c1afd5b746031ab2c79ed77ca999c4d93ec0f5",
+      "previewSha256": "9f932915a1795b674d8c254d98f26c9900626c475e8e52d9121a0fbe3f294c1b",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "ens:decentmarket.decentagency.eth:header",
+      "role": "header",
+      "title": "DecentMarket header",
+      "project": "market",
+      "ens": "decentmarket.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/decentmarket-header.webp",
+      "original": "ipfs://bafybeieu4ypnyluhjokrpjyjcr6rcguwokvawsgrq7qqcaa264vc2qqt34/img/ens/market-header.png",
+      "sha256": "44ee9af151294091bb238a8e9c1be4a5bc74957898d8beeb32710bb2c18dd40a",
+      "previewSha256": "e858fca9406795fadc27fe860ea7df7034b8413c51eb9f4b86212c5a041740c0",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "catalog:market-stall",
+      "role": "icon",
+      "title": "DecentMarket stall",
+      "project": "market",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/creator-canopy/logos/market-stall.webp",
+      "format": "webp",
+      "source": "Agency icon catalog",
+      "license": "Agency artwork · license not separately recorded",
+      "note": "Project-concept emblem from the Canopy design study, not an official logo."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "format": "decent-brand-v1",
+  "scope": "project",
+  "name": "DecentPilgrimages",
+  "slug": "thejollylama/decentpilgrimages",
+  "entity": "office-project:pilgrimages",
+  "url": "https://decentagency.space/go/thejollylama/decentpilgrimages/brand/",
+  "manifest": "https://decentagency.space/go/thejollylama/decentpilgrimages/brand/index.json",
+  "proposedENS": "brand.decentpilgrimages.thejollylama.decentagency.eth",
+  "status": "Proposal only · no ENS record written",
+  "agency": "https://decentagency.space/go/brand/",
+  "creator": {
+    "name": "TheJollyLaMa",
+    "slug": "thejollylama",
+    "url": "https://decentagency.space/go/thejollylama/brand/"
+  },
+  "assets": [
+    {
+      "id": "ens:decentpilgrimages.decentagency.eth:avatar",
+      "role": "avatar",
+      "title": "DecentPilgrimages avatar",
+      "project": "pilgrimages",
+      "ens": "decentpilgrimages.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/decentpilgrimages-avatar.webp",
+      "original": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/decentpilgrimages-avatar.png",
+      "sha256": "c2b62bddc78193c5da0377932248a4ad6afbea918363d2d316e9cdcf81d909f9",
+      "previewSha256": "3071ab613753bb65099717128ca264a68e1c50ad814f6188c033aa398333ad8e",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "ens:decentpilgrimages.decentagency.eth:header",
+      "role": "header",
+      "title": "DecentPilgrimages header",
+      "project": "pilgrimages",
+      "ens": "decentpilgrimages.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/decentpilgrimages-header.webp",
+      "original": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/decentpilgrimages-header.png",
+      "sha256": "84af293a3694dde15acc7d398b107383cc4c1da8cc4f046b3cc59c0d128ab639",
+      "previewSha256": "f15e6f9f71ce40e2f6e7eac5469a9297e73ef1bc6bb7f98084d7f5242f89edf0",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "catalog:pilgrim-path",
+      "role": "icon",
+      "title": "DecentPilgrimages path",
+      "project": "pilgrimages",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/creator-canopy/logos/pilgrim-path.webp",
+      "format": "webp",
+      "source": "Agency icon catalog",
+      "license": "Agency artwork · license not separately recorded",
+      "note": "Project-concept emblem from the Canopy design study, not an official logo."
+    }
+  ]
+}

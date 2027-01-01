@@ -1,0 +1,139 @@
+{
+  "format": "decent-brand-v1",
+  "scope": "creator",
+  "name": "TheJollyLaMa",
+  "slug": "thejollylama",
+  "entity": "decent-creator:0x807061df657a7697c04045da7d16d941861caabc",
+  "url": "https://decentagency.space/go/thejollylama/brand/",
+  "manifest": "https://decentagency.space/go/thejollylama/brand/index.json",
+  "proposedENS": "brand.thejollylama.decentagency.eth",
+  "status": "Proposal only · no ENS record written",
+  "agency": "https://decentagency.space/go/brand/",
+  "projects": [
+    {
+      "name": "DecentCanopy",
+      "slug": "thejollylama/decentcanopy",
+      "url": "https://decentagency.space/go/thejollylama/decentcanopy/brand/",
+      "assets": 3
+    },
+    {
+      "name": "DecentBusking",
+      "slug": "thejollylama/decentbusking",
+      "url": "https://decentagency.space/go/thejollylama/decentbusking/brand/",
+      "assets": 4
+    },
+    {
+      "name": "TheGreenTeaParty",
+      "slug": "thejollylama/thegreenteaparty",
+      "url": "https://decentagency.space/go/thejollylama/thegreenteaparty/brand/",
+      "assets": 1
+    },
+    {
+      "name": "BigNuten",
+      "slug": "thejollylama/bignuten",
+      "url": "https://decentagency.space/go/thejollylama/bignuten/brand/",
+      "assets": 6
+    },
+    {
+      "name": "ArtFi",
+      "slug": "thejollylama/artfi",
+      "url": "https://decentagency.space/go/thejollylama/artfi/brand/",
+      "assets": 5
+    },
+    {
+      "name": "qArt-code",
+      "slug": "thejollylama/qart-code",
+      "url": "https://decentagency.space/go/thejollylama/qart-code/brand/",
+      "assets": 4
+    },
+    {
+      "name": "Green Tea Hut #1",
+      "slug": "thejollylama/green-tea-hut-1",
+      "url": "https://decentagency.space/go/thejollylama/green-tea-hut-1/brand/",
+      "assets": 1
+    },
+    {
+      "name": "DLang",
+      "slug": "thejollylama/dlang",
+      "url": "https://decentagency.space/go/thejollylama/dlang/brand/",
+      "assets": 4
+    },
+    {
+      "name": "DBuskRadio widget",
+      "slug": "thejollylama/dbusk",
+      "url": "https://decentagency.space/go/thejollylama/dbusk/brand/",
+      "assets": 3
+    },
+    {
+      "name": "DVert widget",
+      "slug": "thejollylama/dvert",
+      "url": "https://decentagency.space/go/thejollylama/dvert/brand/",
+      "assets": 3
+    },
+    {
+      "name": "DHearse",
+      "slug": "thejollylama/dhearse",
+      "url": "https://decentagency.space/go/thejollylama/dhearse/brand/",
+      "assets": 3
+    },
+    {
+      "name": "DecentJukebox",
+      "slug": "thejollylama/djuke",
+      "url": "https://decentagency.space/go/thejollylama/djuke/brand/",
+      "assets": 2
+    },
+    {
+      "name": "DecentPilgrimages",
+      "slug": "thejollylama/decentpilgrimages",
+      "url": "https://decentagency.space/go/thejollylama/decentpilgrimages/brand/",
+      "assets": 3
+    },
+    {
+      "name": "DecentHead",
+      "slug": "thejollylama/decenthead",
+      "url": "https://decentagency.space/go/thejollylama/decenthead/brand/",
+      "assets": 3
+    },
+    {
+      "name": "DecentMarket",
+      "slug": "thejollylama/decentmarket",
+      "url": "https://decentagency.space/go/thejollylama/decentmarket/brand/",
+      "assets": 3
+    },
+    {
+      "name": "DecentCalendar",
+      "slug": "thejollylama/decentcalendar",
+      "url": "https://decentagency.space/go/thejollylama/decentcalendar/brand/",
+      "assets": 5
+    },
+    {
+      "name": "Decent Voyager",
+      "slug": "thejollylama/voyager",
+      "url": "https://decentagency.space/go/thejollylama/voyager/brand/",
+      "assets": 3
+    },
+    {
+      "name": "DMTv",
+      "slug": "thejollylama/dmtv",
+      "url": "https://decentagency.space/go/thejollylama/dmtv/brand/",
+      "assets": 5
+    },
+    {
+      "name": "DecentOutReach",
+      "slug": "thejollylama/decentoutreach",
+      "url": "https://decentagency.space/go/thejollylama/decentoutreach/brand/",
+      "assets": 2
+    }
+  ],
+  "assets": [
+    {
+      "id": "signed:decent-creator:0x807061df657a7697c04045da7d16d941861caabc:avatar",
+      "role": "avatar",
+      "title": "TheJollyLaMa avatar",
+      "project": "",
+      "preview": "https://ipfs.io/ipfs/bafkreicdvtxkjiz36nfiulfs47shwx6fgp5i7n5l3dnyhv5pd7mbs3hmie",
+      "original": "ipfs://bafkreicdvtxkjiz36nfiulfs47shwx6fgp5i7n5l3dnyhv5pd7mbs3hmie",
+      "source": "Signed creator record"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "format": "decent-brand-v1",
+  "scope": "creator",
+  "name": "Gustavito",
+  "slug": "gustavito",
+  "entity": "decent-creator:0x6543c99d0e073c140fd08a741c6cfdcd1449da94",
+  "url": "https://decentagency.space/go/gustavito/brand/",
+  "manifest": "https://decentagency.space/go/gustavito/brand/index.json",
+  "proposedENS": "brand.gustavito.decentagency.eth",
+  "status": "Proposal only · no ENS record written",
+  "agency": "https://decentagency.space/go/brand/",
+  "projects": [
+    {
+      "name": "Regen Good Roots",
+      "slug": "gustavito/regen-good-roots",
+      "url": "https://decentagency.space/go/gustavito/regen-good-roots/brand/",
+      "assets": 1
+    }
+  ],
+  "assets": [
+    {
+      "id": "signed:decent-creator:0x6543c99d0e073c140fd08a741c6cfdcd1449da94:avatar",
+      "role": "avatar",
+      "title": "Gustavito avatar",
+      "project": "",
+      "preview": "https://gateway.pinata.cloud/ipfs/bafkreige4bogplk2xojqbsu23zxr5eoet3a2ipihux5ke6uoqgy4q6z6rq",
+      "original": "ipfs://bafkreige4bogplk2xojqbsu23zxr5eoet3a2ipihux5ke6uoqgy4q6z6rq",
+      "source": "Signed creator record"
+    },
+    {
+      "id": "signed:decent-creator:0x6543c99d0e073c140fd08a741c6cfdcd1449da94:header",
+      "role": "header",
+      "title": "Gustavito header",
+      "project": "",
+      "preview": "https://gateway.pinata.cloud/ipfs/bafkreifgro3skfvy2kgy4twyw4qbgun7jrlbcjpuahfpzggunof5np7rui",
+      "original": "ipfs://bafkreifgro3skfvy2kgy4twyw4qbgun7jrlbcjpuahfpzggunof5np7rui",
+      "source": "Signed creator record"
+    }
+  ]
+}

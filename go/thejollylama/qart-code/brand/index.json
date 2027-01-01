@@ -1,0 +1,67 @@
+{
+  "format": "decent-brand-v1",
+  "scope": "project",
+  "name": "qArt-code",
+  "slug": "thejollylama/qart-code",
+  "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:606f2aed-eb5b-40bb-841f-1abadca8f811",
+  "url": "https://decentagency.space/go/thejollylama/qart-code/brand/",
+  "manifest": "https://decentagency.space/go/thejollylama/qart-code/brand/index.json",
+  "proposedENS": "brand.qart-code.thejollylama.decentagency.eth",
+  "status": "Proposal only · no ENS record written",
+  "agency": "https://decentagency.space/go/brand/",
+  "creator": {
+    "name": "TheJollyLaMa",
+    "slug": "thejollylama",
+    "url": "https://decentagency.space/go/thejollylama/brand/"
+  },
+  "assets": [
+    {
+      "id": "ens:qartcode.decentagency.eth:avatar",
+      "role": "avatar",
+      "title": "qArt-code avatar",
+      "project": "qart-code",
+      "ens": "qartcode.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/qartcode-avatar.webp",
+      "original": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/qartcode-avatar.png",
+      "sha256": "0ccfd1c07c55a50226db451e944aa664904a0628746bb53e6b88e122b71f9a8a",
+      "previewSha256": "3bea24cf16afec9d82293e7cd7b49d44dbc6c02da2843df49370ad75e3e18a12",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "ens:qartcode.decentagency.eth:header",
+      "role": "header",
+      "title": "qArt-code header",
+      "project": "qart-code",
+      "ens": "qartcode.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/qartcode-header.webp",
+      "original": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/qartcode-header.png",
+      "sha256": "a0debaeb03ea4185d353ad8c69d3fb94c094d00a8043ab85f28280aff9278ee7",
+      "previewSha256": "7630882a130fccd8fdbedd0757cd493f268b689066b3891b72e6314eb7f52f13",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "signed:decent-project:0x807061df657a7697c04045da7d16d941861caabc:606f2aed-eb5b-40bb-841f-1abadca8f811:image",
+      "role": "image",
+      "title": "qArt-code image",
+      "project": "qart-code",
+      "preview": "https://euc.li/qart-code.thejollylama.eth",
+      "source": "Signed creator record"
+    },
+    {
+      "id": "catalog:qart-icon",
+      "role": "icon",
+      "title": "qArt-code icon",
+      "project": "qart-code",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/qart-icon.webp",
+      "format": "webp",
+      "source": "Agency icon catalog",
+      "license": "Agency artwork · license not separately recorded"
+    }
+  ]
+}

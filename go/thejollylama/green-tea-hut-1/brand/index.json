@@ -1,0 +1,27 @@
+{
+  "format": "decent-brand-v1",
+  "scope": "project",
+  "name": "Green Tea Hut #1",
+  "slug": "thejollylama/green-tea-hut-1",
+  "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:d7b0625b-6c51-4e32-acfc-9fb8491e1b01",
+  "url": "https://decentagency.space/go/thejollylama/green-tea-hut-1/brand/",
+  "manifest": "https://decentagency.space/go/thejollylama/green-tea-hut-1/brand/index.json",
+  "proposedENS": "brand.green-tea-hut-1.thejollylama.decentagency.eth",
+  "status": "Proposal only · no ENS record written",
+  "agency": "https://decentagency.space/go/brand/",
+  "creator": {
+    "name": "TheJollyLaMa",
+    "slug": "thejollylama",
+    "url": "https://decentagency.space/go/thejollylama/brand/"
+  },
+  "assets": [
+    {
+      "id": "signed:decent-project:0x807061df657a7697c04045da7d16d941861caabc:d7b0625b-6c51-4e32-acfc-9fb8491e1b01:image",
+      "role": "image",
+      "title": "Green Tea Hut #1 image",
+      "project": "green-tea-hut",
+      "preview": "https://euc.li/green-tea-hut-001.thegreenteaparty.thejollylama.eth",
+      "source": "Signed creator record"
+    }
+  ]
+}

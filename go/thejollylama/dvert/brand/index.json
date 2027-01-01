@@ -1,0 +1,60 @@
+{
+  "format": "decent-brand-v1",
+  "scope": "project",
+  "name": "DVert widget",
+  "slug": "thejollylama/dvert",
+  "entity": "office-project:dvert",
+  "url": "https://decentagency.space/go/thejollylama/dvert/brand/",
+  "manifest": "https://decentagency.space/go/thejollylama/dvert/brand/index.json",
+  "proposedENS": "brand.dvert.thejollylama.decentagency.eth",
+  "status": "Proposal only · no ENS record written",
+  "agency": "https://decentagency.space/go/brand/",
+  "creator": {
+    "name": "TheJollyLaMa",
+    "slug": "thejollylama",
+    "url": "https://decentagency.space/go/thejollylama/brand/"
+  },
+  "assets": [
+    {
+      "id": "ens:dvert.decentagency.eth:avatar",
+      "role": "avatar",
+      "title": "DVert avatar",
+      "project": "dvert",
+      "ens": "dvert.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/dvert-avatar.webp",
+      "original": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/dvert-avatar.png",
+      "sha256": "c51b25a988eebc4718dc6f252e436c612791a949d4ebfc05cf203bde6cd26222",
+      "previewSha256": "be54d1cf6d892d3079cec362044cf377b2b0c5bba1abde461f3a3821964f3efe",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "ens:dvert.decentagency.eth:header",
+      "role": "header",
+      "title": "DVert header",
+      "project": "dvert",
+      "ens": "dvert.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/dvert-header.webp",
+      "original": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/dvert-header.png",
+      "sha256": "d9273dae00a59e08b293a0c445240dd69daa5dfcb916e2eee92691b2d5f93fd9",
+      "previewSha256": "26f48cffe8b9054370409592c479fbb6f5386f0e698b29e6482773a31bf0a9db",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "catalog:dvert-horn",
+      "role": "icon",
+      "title": "DVert horn",
+      "project": "dvert",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/creator-canopy/logos/dvert-horn.webp",
+      "format": "webp",
+      "source": "Agency icon catalog",
+      "license": "Agency artwork · license not separately recorded",
+      "note": "Project-concept emblem from the Canopy design study, not an official logo."
+    }
+  ]
+}

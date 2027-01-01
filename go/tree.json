@@ -6,63 +6,117 @@
       "slug": "thejollylama",
       "name": "TheJollyLaMa",
       "kind": "creator",
-      "proposedENS": "thejollylama.decentagency.eth"
+      "proposedENS": "thejollylama.decentagency.eth",
+      "brand": {
+        "url": "https://decentagency.space/go/thejollylama/brand/",
+        "manifest": "https://decentagency.space/go/thejollylama/brand/index.json",
+        "proposedENS": "brand.thejollylama.decentagency.eth",
+        "assets": 1
+      }
     },
     {
       "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:0e78af11-6bb7-4907-aeb4-23f6ce3ed0e6",
       "slug": "thejollylama/decentcanopy",
       "name": "DecentCanopy",
       "kind": "project",
-      "proposedENS": "decentcanopy.thejollylama.decentagency.eth"
+      "proposedENS": "decentcanopy.thejollylama.decentagency.eth",
+      "brand": {
+        "url": "https://decentagency.space/go/thejollylama/decentcanopy/brand/",
+        "manifest": "https://decentagency.space/go/thejollylama/decentcanopy/brand/index.json",
+        "proposedENS": "brand.decentcanopy.thejollylama.decentagency.eth",
+        "assets": 3
+      }
     },
     {
       "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:cd695985-650e-472e-8f3b-64cbb9a7f682",
       "slug": "thejollylama/decentbusking",
       "name": "DecentBusking",
       "kind": "project",
-      "proposedENS": "decentbusking.thejollylama.decentagency.eth"
+      "proposedENS": "decentbusking.thejollylama.decentagency.eth",
+      "brand": {
+        "url": "https://decentagency.space/go/thejollylama/decentbusking/brand/",
+        "manifest": "https://decentagency.space/go/thejollylama/decentbusking/brand/index.json",
+        "proposedENS": "brand.decentbusking.thejollylama.decentagency.eth",
+        "assets": 4
+      }
     },
     {
       "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:bb15e18e-41de-4f79-9479-9ebcc3e5e467",
       "slug": "thejollylama/thegreenteaparty",
       "name": "TheGreenTeaParty",
       "kind": "project",
-      "proposedENS": "thegreenteaparty.thejollylama.decentagency.eth"
+      "proposedENS": "thegreenteaparty.thejollylama.decentagency.eth",
+      "brand": {
+        "url": "https://decentagency.space/go/thejollylama/thegreenteaparty/brand/",
+        "manifest": "https://decentagency.space/go/thejollylama/thegreenteaparty/brand/index.json",
+        "proposedENS": "brand.thegreenteaparty.thejollylama.decentagency.eth",
+        "assets": 1
+      }
     },
     {
       "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:b5053fb2-dfa8-4716-a53f-d7c8376daf6b",
       "slug": "thejollylama/bignuten",
       "name": "BigNuten",
       "kind": "project",
-      "proposedENS": "bignuten.thejollylama.decentagency.eth"
+      "proposedENS": "bignuten.thejollylama.decentagency.eth",
+      "brand": {
+        "url": "https://decentagency.space/go/thejollylama/bignuten/brand/",
+        "manifest": "https://decentagency.space/go/thejollylama/bignuten/brand/index.json",
+        "proposedENS": "brand.bignuten.thejollylama.decentagency.eth",
+        "assets": 6
+      }
     },
     {
       "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:28377fac-88b3-46a0-8d04-5939caf3868e",
       "slug": "thejollylama/artfi",
       "name": "ArtFi",
       "kind": "project",
-      "proposedENS": "artfi.thejollylama.decentagency.eth"
+      "proposedENS": "artfi.thejollylama.decentagency.eth",
+      "brand": {
+        "url": "https://decentagency.space/go/thejollylama/artfi/brand/",
+        "manifest": "https://decentagency.space/go/thejollylama/artfi/brand/index.json",
+        "proposedENS": "brand.artfi.thejollylama.decentagency.eth",
+        "assets": 5
+      }
     },
     {
       "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:606f2aed-eb5b-40bb-841f-1abadca8f811",
       "slug": "thejollylama/qart-code",
       "name": "qArt-code",
       "kind": "project",
-      "proposedENS": "qart-code.thejollylama.decentagency.eth"
+      "proposedENS": "qart-code.thejollylama.decentagency.eth",
+      "brand": {
+        "url": "https://decentagency.space/go/thejollylama/qart-code/brand/",
+        "manifest": "https://decentagency.space/go/thejollylama/qart-code/brand/index.json",
+        "proposedENS": "brand.qart-code.thejollylama.decentagency.eth",
+        "assets": 4
+      }
     },
     {
       "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:d7b0625b-6c51-4e32-acfc-9fb8491e1b01",
       "slug": "thejollylama/green-tea-hut-1",
       "name": "Green Tea Hut #1",
       "kind": "project",
-      "proposedENS": "green-tea-hut-1.thejollylama.decentagency.eth"
+      "proposedENS": "green-tea-hut-1.thejollylama.decentagency.eth",
+      "brand": {
+        "url": "https://decentagency.space/go/thejollylama/green-tea-hut-1/brand/",
+        "manifest": "https://decentagency.space/go/thejollylama/green-tea-hut-1/brand/index.json",
+        "proposedENS": "brand.green-tea-hut-1.thejollylama.decentagency.eth",
+        "assets": 1
+      }
     },
     {
       "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:office-dlang",
       "slug": "thejollylama/dlang",
       "name": "DLang",
       "kind": "project",
-      "proposedENS": "dlang.thejollylama.decentagency.eth"
+      "proposedENS": "dlang.thejollylama.decentagency.eth",
+      "brand": {
+        "url": "https://decentagency.space/go/thejollylama/dlang/brand/",
+        "manifest": "https://decentagency.space/go/thejollylama/dlang/brand/index.json",
+        "proposedENS": "brand.dlang.thejollylama.decentagency.eth",
+        "assets": 4
+      }
     },
     {
       "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:office-decent-baskets",
@@ -76,77 +130,143 @@
       "slug": "withinthevacuum",
       "name": "Withinthevacuum",
       "kind": "creator",
-      "proposedENS": "withinthevacuum.decentagency.eth"
+      "proposedENS": "withinthevacuum.decentagency.eth",
+      "brand": {
+        "url": "https://decentagency.space/go/withinthevacuum/brand/",
+        "manifest": "https://decentagency.space/go/withinthevacuum/brand/index.json",
+        "proposedENS": "brand.withinthevacuum.decentagency.eth",
+        "assets": 2
+      }
     },
     {
       "entity": "decent-project:0x405bb3cdf23833bb27bad6629b7cd4f01688235f:c3ca1e7b-28e0-4a72-be70-10e04a5354ec",
       "slug": "withinthevacuum/w8w-mandala-algorithm",
       "name": "W8W Mandala Algorithm",
       "kind": "project",
-      "proposedENS": "w8w-mandala-algorithm.withinthevacuum.decentagency.eth"
+      "proposedENS": "w8w-mandala-algorithm.withinthevacuum.decentagency.eth",
+      "brand": {
+        "url": "https://decentagency.space/go/withinthevacuum/w8w-mandala-algorithm/brand/",
+        "manifest": "https://decentagency.space/go/withinthevacuum/w8w-mandala-algorithm/brand/index.json",
+        "proposedENS": "brand.w8w-mandala-algorithm.withinthevacuum.decentagency.eth",
+        "assets": 2
+      }
     },
     {
       "entity": "decent-creator:0xe4fa0660aa101c000afd65fec97aa7ec7a544533",
       "slug": "joseph-goats",
       "name": "Joseph Goats",
       "kind": "creator",
-      "proposedENS": "joseph-goats.decentagency.eth"
+      "proposedENS": "joseph-goats.decentagency.eth",
+      "brand": {
+        "url": "https://decentagency.space/go/joseph-goats/brand/",
+        "manifest": "https://decentagency.space/go/joseph-goats/brand/index.json",
+        "proposedENS": "brand.joseph-goats.decentagency.eth",
+        "assets": 2
+      }
     },
     {
       "entity": "decent-project:0xe4fa0660aa101c000afd65fec97aa7ec7a544533:2a3501b7-4f19-4b34-8442-73dfd1e952ee",
       "slug": "joseph-goats/impact-concerts",
       "name": "Impact Concerts",
       "kind": "project",
-      "proposedENS": "impact-concerts.joseph-goats.decentagency.eth"
+      "proposedENS": "impact-concerts.joseph-goats.decentagency.eth",
+      "brand": {
+        "url": "https://decentagency.space/go/joseph-goats/impact-concerts/brand/",
+        "manifest": "https://decentagency.space/go/joseph-goats/impact-concerts/brand/index.json",
+        "proposedENS": "brand.impact-concerts.joseph-goats.decentagency.eth",
+        "assets": 1
+      }
     },
     {
       "entity": "decent-creator:0x476e2651bf97de8a26e4a05a9c8e00a6efa1390c",
       "slug": "bertux",
       "name": "bertux",
       "kind": "creator",
-      "proposedENS": "bertux.decentagency.eth"
+      "proposedENS": "bertux.decentagency.eth",
+      "brand": {
+        "url": "https://decentagency.space/go/bertux/brand/",
+        "manifest": "https://decentagency.space/go/bertux/brand/index.json",
+        "proposedENS": "brand.bertux.decentagency.eth",
+        "assets": 2
+      }
     },
     {
       "entity": "decent-project:0x476e2651bf97de8a26e4a05a9c8e00a6efa1390c:aebefcea-6bfd-41b1-8d8e-6c0a033f0c23",
       "slug": "bertux/good-name-service",
       "name": "Good Name Service",
       "kind": "project",
-      "proposedENS": "good-name-service.bertux.decentagency.eth"
+      "proposedENS": "good-name-service.bertux.decentagency.eth",
+      "brand": {
+        "url": "https://decentagency.space/go/bertux/good-name-service/brand/",
+        "manifest": "https://decentagency.space/go/bertux/good-name-service/brand/index.json",
+        "proposedENS": "brand.good-name-service.bertux.decentagency.eth",
+        "assets": 1
+      }
     },
     {
       "entity": "decent-creator:0x6543c99d0e073c140fd08a741c6cfdcd1449da94",
       "slug": "gustavito",
       "name": "Gustavito",
       "kind": "creator",
-      "proposedENS": "gustavito.decentagency.eth"
+      "proposedENS": "gustavito.decentagency.eth",
+      "brand": {
+        "url": "https://decentagency.space/go/gustavito/brand/",
+        "manifest": "https://decentagency.space/go/gustavito/brand/index.json",
+        "proposedENS": "brand.gustavito.decentagency.eth",
+        "assets": 2
+      }
     },
     {
       "entity": "decent-project:0x6543c99d0e073c140fd08a741c6cfdcd1449da94:6053e615-2080-4a85-bd96-1c03735d1844",
       "slug": "gustavito/regen-good-roots",
       "name": "Regen Good Roots",
       "kind": "project",
-      "proposedENS": "regen-good-roots.gustavito.decentagency.eth"
+      "proposedENS": "regen-good-roots.gustavito.decentagency.eth",
+      "brand": {
+        "url": "https://decentagency.space/go/gustavito/regen-good-roots/brand/",
+        "manifest": "https://decentagency.space/go/gustavito/regen-good-roots/brand/index.json",
+        "proposedENS": "brand.regen-good-roots.gustavito.decentagency.eth",
+        "assets": 1
+      }
     },
     {
       "entity": "decent-creator:0xacd59e854adf632d2322404198624f757c868c97",
       "slug": "coi",
       "name": "Coi",
       "kind": "creator",
-      "proposedENS": "coi.decentagency.eth"
+      "proposedENS": "coi.decentagency.eth",
+      "brand": {
+        "url": "https://decentagency.space/go/coi/brand/",
+        "manifest": "https://decentagency.space/go/coi/brand/index.json",
+        "proposedENS": "brand.coi.decentagency.eth",
+        "assets": 2
+      }
     },
     {
       "entity": "decent-project:0xacd59e854adf632d2322404198624f757c868c97:56212490-7750-4e24-b4e2-183b2eff4541",
       "slug": "coi/growecosystems",
       "name": "growecosystems",
       "kind": "project",
-      "proposedENS": "growecosystems.coi.decentagency.eth"
+      "proposedENS": "growecosystems.coi.decentagency.eth",
+      "brand": {
+        "url": "https://decentagency.space/go/coi/growecosystems/brand/",
+        "manifest": "https://decentagency.space/go/coi/growecosystems/brand/index.json",
+        "proposedENS": "brand.growecosystems.coi.decentagency.eth",
+        "assets": 2
+      }
     },
     {
       "entity": "decent-project:0xacd59e854adf632d2322404198624f757c868c97:4e9fc44a-4d12-4149-ab78-9da01d8d7f63",
       "slug": "coi/greenpill-brasil",
       "name": "GreenPill Brasil",
       "kind": "project",
-      "proposedENS": "greenpill-brasil.coi.decentagency.eth"
+      "proposedENS": "greenpill-brasil.coi.decentagency.eth",
+      "brand": {
+        "url": "https://decentagency.space/go/coi/greenpill-brasil/brand/",
+        "manifest": "https://decentagency.space/go/coi/greenpill-brasil/brand/index.json",
+        "proposedENS": "brand.greenpill-brasil.coi.decentagency.eth",
+        "assets": 2
+      }
     }
   ],
   "projects": [
@@ -175,7 +295,13 @@
         "dbusk.decentagency.eth"
       ],
       "entity": "office-project:dbusk-radio",
-      "slug": "thejollylama/dbusk"
+      "slug": "thejollylama/dbusk",
+      "brand": {
+        "url": "https://decentagency.space/go/thejollylama/dbusk/brand/",
+        "manifest": "https://decentagency.space/go/thejollylama/dbusk/brand/index.json",
+        "proposedENS": "brand.dbusk.thejollylama.decentagency.eth",
+        "assets": 3
+      }
     },
     {
       "id": "dvert",
@@ -186,7 +312,13 @@
         "dvert.decentagency.eth"
       ],
       "entity": "office-project:dvert",
-      "slug": "thejollylama/dvert"
+      "slug": "thejollylama/dvert",
+      "brand": {
+        "url": "https://decentagency.space/go/thejollylama/dvert/brand/",
+        "manifest": "https://decentagency.space/go/thejollylama/dvert/brand/index.json",
+        "proposedENS": "brand.dvert.thejollylama.decentagency.eth",
+        "assets": 3
+      }
     },
     {
       "id": "dhearse",
@@ -197,7 +329,13 @@
         "dhearse.decentagency.eth"
       ],
       "entity": "office-project:dhearse",
-      "slug": "thejollylama/dhearse"
+      "slug": "thejollylama/dhearse",
+      "brand": {
+        "url": "https://decentagency.space/go/thejollylama/dhearse/brand/",
+        "manifest": "https://decentagency.space/go/thejollylama/dhearse/brand/index.json",
+        "proposedENS": "brand.dhearse.thejollylama.decentagency.eth",
+        "assets": 3
+      }
     },
     {
       "id": "decent-agency",
@@ -216,7 +354,13 @@
         "decentcanopy.decentagency.eth"
       ],
       "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:0e78af11-6bb7-4907-aeb4-23f6ce3ed0e6",
-      "slug": "thejollylama/decentcanopy"
+      "slug": "thejollylama/decentcanopy",
+      "brand": {
+        "url": "https://decentagency.space/go/thejollylama/decentcanopy/brand/",
+        "manifest": "https://decentagency.space/go/thejollylama/decentcanopy/brand/index.json",
+        "proposedENS": "brand.decentcanopy.thejollylama.decentagency.eth",
+        "assets": 3
+      }
     },
     {
       "id": "decent-busking",
@@ -227,7 +371,13 @@
         "decentbusking.decentagency.eth"
       ],
       "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:cd695985-650e-472e-8f3b-64cbb9a7f682",
-      "slug": "thejollylama/decentbusking"
+      "slug": "thejollylama/decentbusking",
+      "brand": {
+        "url": "https://decentagency.space/go/thejollylama/decentbusking/brand/",
+        "manifest": "https://decentagency.space/go/thejollylama/decentbusking/brand/index.json",
+        "proposedENS": "brand.decentbusking.thejollylama.decentagency.eth",
+        "assets": 4
+      }
     },
     {
       "id": "big-nuten",
@@ -239,7 +389,13 @@
         "bnute.decentagency.eth"
       ],
       "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:b5053fb2-dfa8-4716-a53f-d7c8376daf6b",
-      "slug": "thejollylama/bignuten"
+      "slug": "thejollylama/bignuten",
+      "brand": {
+        "url": "https://decentagency.space/go/thejollylama/bignuten/brand/",
+        "manifest": "https://decentagency.space/go/thejollylama/bignuten/brand/index.json",
+        "proposedENS": "brand.bignuten.thejollylama.decentagency.eth",
+        "assets": 6
+      }
     },
     {
       "id": "decent-jukebox",
@@ -250,7 +406,13 @@
         "djuke.decentagency.eth"
       ],
       "entity": "office-project:decent-jukebox",
-      "slug": "thejollylama/djuke"
+      "slug": "thejollylama/djuke",
+      "brand": {
+        "url": "https://decentagency.space/go/thejollylama/djuke/brand/",
+        "manifest": "https://decentagency.space/go/thejollylama/djuke/brand/index.json",
+        "proposedENS": "brand.djuke.thejollylama.decentagency.eth",
+        "assets": 2
+      }
     },
     {
       "id": "green-tea-party",
@@ -259,7 +421,13 @@
       "status": "Signed project",
       "names": [],
       "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:bb15e18e-41de-4f79-9479-9ebcc3e5e467",
-      "slug": "thejollylama/thegreenteaparty"
+      "slug": "thejollylama/thegreenteaparty",
+      "brand": {
+        "url": "https://decentagency.space/go/thejollylama/thegreenteaparty/brand/",
+        "manifest": "https://decentagency.space/go/thejollylama/thegreenteaparty/brand/index.json",
+        "proposedENS": "brand.thegreenteaparty.thejollylama.decentagency.eth",
+        "assets": 1
+      }
     },
     {
       "id": "green-tea-hut",
@@ -268,7 +436,13 @@
       "status": "Signed project",
       "names": [],
       "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:d7b0625b-6c51-4e32-acfc-9fb8491e1b01",
-      "slug": "thejollylama/green-tea-hut-1"
+      "slug": "thejollylama/green-tea-hut-1",
+      "brand": {
+        "url": "https://decentagency.space/go/thejollylama/green-tea-hut-1/brand/",
+        "manifest": "https://decentagency.space/go/thejollylama/green-tea-hut-1/brand/index.json",
+        "proposedENS": "brand.green-tea-hut-1.thejollylama.decentagency.eth",
+        "assets": 1
+      }
     },
     {
       "id": "artfi",
@@ -280,7 +454,13 @@
         "dlend.decentagency.eth"
       ],
       "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:28377fac-88b3-46a0-8d04-5939caf3868e",
-      "slug": "thejollylama/artfi"
+      "slug": "thejollylama/artfi",
+      "brand": {
+        "url": "https://decentagency.space/go/thejollylama/artfi/brand/",
+        "manifest": "https://decentagency.space/go/thejollylama/artfi/brand/index.json",
+        "proposedENS": "brand.artfi.thejollylama.decentagency.eth",
+        "assets": 5
+      }
     },
     {
       "id": "jacobs-ladder",
@@ -371,7 +551,13 @@
         "decentpilgrimages.decentagency.eth"
       ],
       "entity": "office-project:pilgrimages",
-      "slug": "thejollylama/decentpilgrimages"
+      "slug": "thejollylama/decentpilgrimages",
+      "brand": {
+        "url": "https://decentagency.space/go/thejollylama/decentpilgrimages/brand/",
+        "manifest": "https://decentagency.space/go/thejollylama/decentpilgrimages/brand/index.json",
+        "proposedENS": "brand.decentpilgrimages.thejollylama.decentagency.eth",
+        "assets": 3
+      }
     },
     {
       "id": "head",
@@ -382,7 +568,13 @@
         "decenthead.decentagency.eth"
       ],
       "entity": "office-project:head",
-      "slug": "thejollylama/decenthead"
+      "slug": "thejollylama/decenthead",
+      "brand": {
+        "url": "https://decentagency.space/go/thejollylama/decenthead/brand/",
+        "manifest": "https://decentagency.space/go/thejollylama/decenthead/brand/index.json",
+        "proposedENS": "brand.decenthead.thejollylama.decentagency.eth",
+        "assets": 3
+      }
     },
     {
       "id": "canvas",
@@ -411,7 +603,13 @@
         "decentmarket.decentagency.eth"
       ],
       "entity": "office-project:market",
-      "slug": "thejollylama/decentmarket"
+      "slug": "thejollylama/decentmarket",
+      "brand": {
+        "url": "https://decentagency.space/go/thejollylama/decentmarket/brand/",
+        "manifest": "https://decentagency.space/go/thejollylama/decentmarket/brand/index.json",
+        "proposedENS": "brand.decentmarket.thejollylama.decentagency.eth",
+        "assets": 3
+      }
     },
     {
       "id": "escrow",
@@ -462,7 +660,13 @@
         "dcal.decentagency.eth"
       ],
       "entity": "office-project:calendar",
-      "slug": "thejollylama/decentcalendar"
+      "slug": "thejollylama/decentcalendar",
+      "brand": {
+        "url": "https://decentagency.space/go/thejollylama/decentcalendar/brand/",
+        "manifest": "https://decentagency.space/go/thejollylama/decentcalendar/brand/index.json",
+        "proposedENS": "brand.decentcalendar.thejollylama.decentagency.eth",
+        "assets": 5
+      }
     },
     {
       "id": "nda",
@@ -500,7 +704,13 @@
         "dlang.decentagency.eth"
       ],
       "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:office-dlang",
-      "slug": "thejollylama/dlang"
+      "slug": "thejollylama/dlang",
+      "brand": {
+        "url": "https://decentagency.space/go/thejollylama/dlang/brand/",
+        "manifest": "https://decentagency.space/go/thejollylama/dlang/brand/index.json",
+        "proposedENS": "brand.dlang.thejollylama.decentagency.eth",
+        "assets": 4
+      }
     },
     {
       "id": "babel-bet",
@@ -541,7 +751,13 @@
         "voyager.decentagency.eth"
       ],
       "entity": "office-project:asteroid",
-      "slug": "thejollylama/voyager"
+      "slug": "thejollylama/voyager",
+      "brand": {
+        "url": "https://decentagency.space/go/thejollylama/voyager/brand/",
+        "manifest": "https://decentagency.space/go/thejollylama/voyager/brand/index.json",
+        "proposedENS": "brand.voyager.thejollylama.decentagency.eth",
+        "assets": 3
+      }
     },
     {
       "id": "dmtv",
@@ -553,7 +769,13 @@
       ],
       "repository": "A-Decent-Agency/DMTv",
       "entity": "office-project:dmtv",
-      "slug": "thejollylama/dmtv"
+      "slug": "thejollylama/dmtv",
+      "brand": {
+        "url": "https://decentagency.space/go/thejollylama/dmtv/brand/",
+        "manifest": "https://decentagency.space/go/thejollylama/dmtv/brand/index.json",
+        "proposedENS": "brand.dmtv.thejollylama.decentagency.eth",
+        "assets": 5
+      }
     },
     {
       "id": "decent-wills",
@@ -583,7 +805,13 @@
       ],
       "repository": "TheJollyLaMa/qArt-code",
       "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:606f2aed-eb5b-40bb-841f-1abadca8f811",
-      "slug": "thejollylama/qart-code"
+      "slug": "thejollylama/qart-code",
+      "brand": {
+        "url": "https://decentagency.space/go/thejollylama/qart-code/brand/",
+        "manifest": "https://decentagency.space/go/thejollylama/qart-code/brand/index.json",
+        "proposedENS": "brand.qart-code.thejollylama.decentagency.eth",
+        "assets": 4
+      }
     },
     {
       "id": "decent-outreach",
@@ -593,7 +821,13 @@
         "decentoutreach.decentagency.eth"
       ],
       "entity": "office-project:decent-outreach",
-      "slug": "thejollylama/decentoutreach"
+      "slug": "thejollylama/decentoutreach",
+      "brand": {
+        "url": "https://decentagency.space/go/thejollylama/decentoutreach/brand/",
+        "manifest": "https://decentagency.space/go/thejollylama/decentoutreach/brand/index.json",
+        "proposedENS": "brand.decentoutreach.thejollylama.decentagency.eth",
+        "assets": 2
+      }
     },
     {
       "id": "dreach",
@@ -5038,6 +5272,14 @@
     }
   ],
   "publicationBlock": 26575293,
+  "brand": {
+    "url": "https://decentagency.space/go/brand/",
+    "manifest": "https://decentagency.space/go/brand/index.json",
+    "proposedENS": "brand.decentagency.eth",
+    "assets": 117,
+    "creators": 6,
+    "projects": 39
+  },
   "basketPlan": {
     "standard": "eip155:8453/erc721",
     "canonical": "<creator>/<project>/supporter/basket/<collection>/<id>",

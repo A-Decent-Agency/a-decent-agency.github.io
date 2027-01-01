@@ -1,0 +1,46 @@
+{
+  "format": "decent-brand-v1",
+  "scope": "creator",
+  "name": "Coi",
+  "slug": "coi",
+  "entity": "decent-creator:0xacd59e854adf632d2322404198624f757c868c97",
+  "url": "https://decentagency.space/go/coi/brand/",
+  "manifest": "https://decentagency.space/go/coi/brand/index.json",
+  "proposedENS": "brand.coi.decentagency.eth",
+  "status": "Proposal only · no ENS record written",
+  "agency": "https://decentagency.space/go/brand/",
+  "projects": [
+    {
+      "name": "growecosystems",
+      "slug": "coi/growecosystems",
+      "url": "https://decentagency.space/go/coi/growecosystems/brand/",
+      "assets": 2
+    },
+    {
+      "name": "GreenPill Brasil",
+      "slug": "coi/greenpill-brasil",
+      "url": "https://decentagency.space/go/coi/greenpill-brasil/brand/",
+      "assets": 2
+    }
+  ],
+  "assets": [
+    {
+      "id": "signed:decent-creator:0xacd59e854adf632d2322404198624f757c868c97:avatar",
+      "role": "avatar",
+      "title": "Coi avatar",
+      "project": "",
+      "preview": "https://gateway.pinata.cloud/ipfs/bafybeiaycnbvwd2jzpgu53mxc7n2xrwt33uo7mxla7fdd27k76bzp35zdi",
+      "original": "ipfs://bafybeiaycnbvwd2jzpgu53mxc7n2xrwt33uo7mxla7fdd27k76bzp35zdi",
+      "source": "Signed creator record"
+    },
+    {
+      "id": "signed:decent-creator:0xacd59e854adf632d2322404198624f757c868c97:header",
+      "role": "header",
+      "title": "Coi header",
+      "project": "",
+      "preview": "https://gateway.pinata.cloud/ipfs/bafkreihyjqptkijcgtovyugbjdnwejme6sr6dpiln3re2mphzyxlp63gsu",
+      "original": "ipfs://bafkreihyjqptkijcgtovyugbjdnwejme6sr6dpiln3re2mphzyxlp63gsu",
+      "source": "Signed creator record"
+    }
+  ]
+}

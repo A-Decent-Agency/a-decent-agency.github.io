@@ -1,0 +1,40 @@
+{
+  "format": "decent-brand-v1",
+  "scope": "creator",
+  "name": "bertux",
+  "slug": "bertux",
+  "entity": "decent-creator:0x476e2651bf97de8a26e4a05a9c8e00a6efa1390c",
+  "url": "https://decentagency.space/go/bertux/brand/",
+  "manifest": "https://decentagency.space/go/bertux/brand/index.json",
+  "proposedENS": "brand.bertux.decentagency.eth",
+  "status": "Proposal only · no ENS record written",
+  "agency": "https://decentagency.space/go/brand/",
+  "projects": [
+    {
+      "name": "Good Name Service",
+      "slug": "bertux/good-name-service",
+      "url": "https://decentagency.space/go/bertux/good-name-service/brand/",
+      "assets": 1
+    }
+  ],
+  "assets": [
+    {
+      "id": "signed:decent-creator:0x476e2651bf97de8a26e4a05a9c8e00a6efa1390c:avatar",
+      "role": "avatar",
+      "title": "bertux avatar",
+      "project": "",
+      "preview": "https://gateway.pinata.cloud/ipfs/bafkreib5f7esxurmqjnx6e3y2qllurc3phidva5gcn2z6nh6a6lknm4m4q",
+      "original": "ipfs://bafkreib5f7esxurmqjnx6e3y2qllurc3phidva5gcn2z6nh6a6lknm4m4q",
+      "source": "Signed creator record"
+    },
+    {
+      "id": "signed:decent-creator:0x476e2651bf97de8a26e4a05a9c8e00a6efa1390c:header",
+      "role": "header",
+      "title": "bertux header",
+      "project": "",
+      "preview": "https://gateway.pinata.cloud/ipfs/bafkreiaurflfclpfhqzwhmqsasqpegiictpvq6hwjunkqrhm3xjplbkjrq",
+      "original": "ipfs://bafkreiaurflfclpfhqzwhmqsasqpegiictpvq6hwjunkqrhm3xjplbkjrq",
+      "source": "Signed creator record"
+    }
+  ]
+}

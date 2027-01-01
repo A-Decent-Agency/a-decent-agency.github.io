@@ -1,0 +1,58 @@
+{
+  "format": "decent-brand-v1",
+  "scope": "project",
+  "name": "DecentCanopy",
+  "slug": "thejollylama/decentcanopy",
+  "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:0e78af11-6bb7-4907-aeb4-23f6ce3ed0e6",
+  "url": "https://decentagency.space/go/thejollylama/decentcanopy/brand/",
+  "manifest": "https://decentagency.space/go/thejollylama/decentcanopy/brand/index.json",
+  "proposedENS": "brand.decentcanopy.thejollylama.decentagency.eth",
+  "status": "Proposal only · no ENS record written",
+  "agency": "https://decentagency.space/go/brand/",
+  "creator": {
+    "name": "TheJollyLaMa",
+    "slug": "thejollylama",
+    "url": "https://decentagency.space/go/thejollylama/brand/"
+  },
+  "assets": [
+    {
+      "id": "ens:decentcanopy.decentagency.eth:avatar",
+      "role": "avatar",
+      "title": "DecentCanopy avatar",
+      "project": "decent-canopy",
+      "ens": "decentcanopy.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/decentcanopy-avatar.webp",
+      "original": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/decentcanopy-avatar.png",
+      "sha256": "b371c904abc57bcd7761b3c89d43d491d49f7b24dc9eb5937c133973fa10ec3a",
+      "previewSha256": "5bee7d5179803c54aabad507e8ab7b87940a753170000b94c1c4424eebfc5dca",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "ens:decentcanopy.decentagency.eth:header",
+      "role": "header",
+      "title": "DecentCanopy header",
+      "project": "decent-canopy",
+      "ens": "decentcanopy.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/decentcanopy-header.webp",
+      "original": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/decentcanopy-header.png",
+      "sha256": "f14c4a338e78067dce419d87e834d988dce534684276ae6206368e0a7a83a9ff",
+      "previewSha256": "8aaa29f68b70d2d39433e819f2f3bd7f26d89378509613aefbbffe0a7cfab47e",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "signed:decent-project:0x807061df657a7697c04045da7d16d941861caabc:0e78af11-6bb7-4907-aeb4-23f6ce3ed0e6:image",
+      "role": "image",
+      "title": "DecentCanopy image",
+      "project": "decent-canopy",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/favicon.png",
+      "format": "png",
+      "source": "Signed creator record"
+    }
+  ]
+}

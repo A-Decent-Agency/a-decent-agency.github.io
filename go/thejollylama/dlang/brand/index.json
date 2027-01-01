@@ -1,0 +1,79 @@
+{
+  "format": "decent-brand-v1",
+  "scope": "project",
+  "name": "DLang",
+  "slug": "thejollylama/dlang",
+  "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:office-dlang",
+  "url": "https://decentagency.space/go/thejollylama/dlang/brand/",
+  "manifest": "https://decentagency.space/go/thejollylama/dlang/brand/index.json",
+  "proposedENS": "brand.dlang.thejollylama.decentagency.eth",
+  "status": "Proposal only · no ENS record written",
+  "agency": "https://decentagency.space/go/brand/",
+  "creator": {
+    "name": "TheJollyLaMa",
+    "slug": "thejollylama",
+    "url": "https://decentagency.space/go/thejollylama/brand/"
+  },
+  "assets": [
+    {
+      "id": "ens:decentlanguage.decentagency.eth:avatar",
+      "role": "avatar",
+      "title": "DecentLanguage avatar · decentlanguage",
+      "project": "dlang",
+      "ens": "decentlanguage.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/decentlanguage-avatar.webp",
+      "original": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/decentlanguage-avatar.png",
+      "sha256": "f7e4f095aa31f7040d5b74d0ff77e120bf81b281273312fa9ea4f9c8f90bb7dd",
+      "previewSha256": "6842e11a278cee0461548126d16cfa249c946f29ef8f4dbab4486dc4cdf7b5cf",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "ens:dlang.decentagency.eth:avatar",
+      "role": "avatar",
+      "title": "DecentLanguage avatar · dlang",
+      "project": "dlang",
+      "ens": "dlang.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/dlang-avatar.webp",
+      "original": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/dlang-avatar.png",
+      "sha256": "79b1230e8c076407d4b0bbddf6d8c1d54bedcfefd2fc274d35d740fa46855b35",
+      "previewSha256": "2ef61908afd135adaf89c86ee63c58c17b5c20a77c4ee4df55bd71fd937439a8",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "ens:decentlanguage.decentagency.eth:header",
+      "role": "header",
+      "title": "DecentLanguage header · decentlanguage",
+      "project": "dlang",
+      "ens": "decentlanguage.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/decentlanguage-header.webp",
+      "original": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/decentlanguage-header.png",
+      "sha256": "2e93a1afe05427ea89dd0c9acd4217c18ddb3bf9cd51bfc60548dc90b6496ac7",
+      "previewSha256": "79961036b86a83f0d095584f64e2fe42e2778c034f9121b22de2ed39ab5bed11",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "ens:dlang.decentagency.eth:header",
+      "role": "header",
+      "title": "DecentLanguage header · dlang",
+      "project": "dlang",
+      "ens": "dlang.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/dlang-header.webp",
+      "original": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/dlang-header.png",
+      "sha256": "30c0ee2dc7fe88d3032910e8442e35cab0d461e31c515cfcbe3086516efc4133",
+      "previewSha256": "b40bc80ee27146fd76ea7d217908e8b12eb1c31318b8fef8530ec9dc1ef0d9ef",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    }
+  ]
+}

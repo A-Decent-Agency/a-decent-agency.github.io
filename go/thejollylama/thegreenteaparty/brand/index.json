@@ -1,0 +1,28 @@
+{
+  "format": "decent-brand-v1",
+  "scope": "project",
+  "name": "TheGreenTeaParty",
+  "slug": "thejollylama/thegreenteaparty",
+  "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:bb15e18e-41de-4f79-9479-9ebcc3e5e467",
+  "url": "https://decentagency.space/go/thejollylama/thegreenteaparty/brand/",
+  "manifest": "https://decentagency.space/go/thejollylama/thegreenteaparty/brand/index.json",
+  "proposedENS": "brand.thegreenteaparty.thejollylama.decentagency.eth",
+  "status": "Proposal only · no ENS record written",
+  "agency": "https://decentagency.space/go/brand/",
+  "creator": {
+    "name": "TheJollyLaMa",
+    "slug": "thejollylama",
+    "url": "https://decentagency.space/go/thejollylama/brand/"
+  },
+  "assets": [
+    {
+      "id": "signed:decent-project:0x807061df657a7697c04045da7d16d941861caabc:bb15e18e-41de-4f79-9479-9ebcc3e5e467:image",
+      "role": "image",
+      "title": "TheGreenTeaParty image",
+      "project": "green-tea-party",
+      "preview": "https://thejollylama.github.io/TheGreenTeaParty/assets/GreenTeaParty_underground.jpeg",
+      "format": "jpg",
+      "source": "Signed creator record"
+    }
+  ]
+}

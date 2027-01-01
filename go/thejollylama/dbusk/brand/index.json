@@ -1,0 +1,62 @@
+{
+  "format": "decent-brand-v1",
+  "scope": "project",
+  "name": "DBuskRadio widget",
+  "slug": "thejollylama/dbusk",
+  "entity": "office-project:dbusk-radio",
+  "url": "https://decentagency.space/go/thejollylama/dbusk/brand/",
+  "manifest": "https://decentagency.space/go/thejollylama/dbusk/brand/index.json",
+  "proposedENS": "brand.dbusk.thejollylama.decentagency.eth",
+  "status": "Proposal only · no ENS record written",
+  "agency": "https://decentagency.space/go/brand/",
+  "creator": {
+    "name": "TheJollyLaMa",
+    "slug": "thejollylama",
+    "url": "https://decentagency.space/go/thejollylama/brand/"
+  },
+  "assets": [
+    {
+      "id": "ens:dbusk.decentagency.eth:avatar",
+      "role": "avatar",
+      "title": "DBusk avatar",
+      "project": "dbusk-radio",
+      "ens": "dbusk.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/dbusk-avatar.webp",
+      "original": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/dbusk-avatar.png",
+      "sha256": "1951d2398e13f32550c434f6b253984666f0875458715a1b5704d20bf36d4fc6",
+      "previewSha256": "05fa11a1f880ebcb1aa68d846e2aebd19fe2ab2625bca97d89820dd6734476c4",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "ens:dbusk.decentagency.eth:header",
+      "role": "header",
+      "title": "DBusk header",
+      "project": "dbusk-radio",
+      "ens": "dbusk.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/dbusk-header.webp",
+      "original": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/dbusk-header.png",
+      "sha256": "5ac6cfc37b1c326373092ba6acadfe7368ff7633234346e23096e4865fe81c77",
+      "previewSha256": "59b335170fbe3f33620f73b1716dae1c52ff559058d9736a229079e126e1f6e2",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "catalog:dbusker-radio-portrait",
+      "role": "icon",
+      "title": "DBuskRadio portrait with signal badge",
+      "project": "dbusk-radio",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/creator-canopy/logos/dbusker-radio-portrait.webp",
+      "format": "webp",
+      "source": "Agency icon catalog",
+      "attribution": "The Jolly LaMa / A Decent Agency",
+      "license": "CC BY 4.0 (portrait only)",
+      "notice": "https://github.com/TheJollyLaMa/DecentBusking/blob/58dffd702b77492dab3874a2697973955d6212ae/NOTICE",
+      "note": "The DBusker portrait covered by that license plus a small signal badge from the DBuskRadio site preview; the badge's license is not separately recorded."
+    }
+  ]
+}

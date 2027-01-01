@@ -1,0 +1,92 @@
+{
+  "format": "decent-brand-v1",
+  "scope": "project",
+  "name": "DMTv",
+  "slug": "thejollylama/dmtv",
+  "entity": "office-project:dmtv",
+  "url": "https://decentagency.space/go/thejollylama/dmtv/brand/",
+  "manifest": "https://decentagency.space/go/thejollylama/dmtv/brand/index.json",
+  "proposedENS": "brand.dmtv.thejollylama.decentagency.eth",
+  "status": "Proposal only · no ENS record written",
+  "agency": "https://decentagency.space/go/brand/",
+  "creator": {
+    "name": "TheJollyLaMa",
+    "slug": "thejollylama",
+    "url": "https://decentagency.space/go/thejollylama/brand/"
+  },
+  "assets": [
+    {
+      "id": "ens:decentmusictelevision.decentagency.eth:avatar",
+      "role": "avatar",
+      "title": "DMTv avatar · decentmusictelevision",
+      "project": "dmtv",
+      "ens": "decentmusictelevision.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/decentmusictelevision-avatar.webp",
+      "original": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/decentmusictelevision-avatar.png",
+      "sha256": "072906597625807778fa16d871a536d7ff0b9d0f572a24a7617fb7b53a3c3282",
+      "previewSha256": "e0cc38975bd3cc8eed69a1a1ac085dc960d7bfa6237644911f2a4a646b52b0e3",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "ens:dmtv.decentagency.eth:avatar",
+      "role": "avatar",
+      "title": "DMTv avatar · dmtv",
+      "project": "dmtv",
+      "ens": "dmtv.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/dmtv-avatar.webp",
+      "original": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/dmtv-avatar.png",
+      "sha256": "4de98a110e025e661db6f793a7da9e4cd4cb7c407c60348133b0a638c3b1d1c4",
+      "previewSha256": "542b696762dbd9691293738496d2f00338b8cf2eceeddc4b5074ebd78ed8084e",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "ens:decentmusictelevision.decentagency.eth:header",
+      "role": "header",
+      "title": "DMTv header · decentmusictelevision",
+      "project": "dmtv",
+      "ens": "decentmusictelevision.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/decentmusictelevision-header.webp",
+      "original": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/decentmusictelevision-header.png",
+      "sha256": "9973d3d661acdc225d00c29f6fd7125491015966ab31ae2044bde013157a895a",
+      "previewSha256": "85d64b6b9e915389e3a47b0181806e0c54e2dd1db2239628b30c3d28778a11f1",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "ens:dmtv.decentagency.eth:header",
+      "role": "header",
+      "title": "DMTv header · dmtv",
+      "project": "dmtv",
+      "ens": "dmtv.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/dmtv-header.webp",
+      "original": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/dmtv-header.png",
+      "sha256": "48b3ed73a69cb4cc4781cc9908bbc060c22dd57e4cdaaea7bde61977a55534c2",
+      "previewSha256": "4179010a1316ec683e217511e17e4b24fec24e1429621ab755e6956ca08d1038",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "catalog:dmtv-sketch",
+      "role": "icon",
+      "title": "DMTv television sketch",
+      "project": "dmtv",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/creator-canopy/logos/dmtv-sketch.webp",
+      "format": "webp",
+      "source": "Agency icon catalog",
+      "attribution": "The Jolly LaMa / A Decent Agency",
+      "license": "CC BY 4.0",
+      "notice": "https://github.com/TheJollyLaMa/DecentBusking/blob/58dffd702b77492dab3874a2697973955d6212ae/NOTICE",
+      "note": "The DecentBusking television sketch, cropped to a transparent silhouette."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "format": "decent-brand-v1",
+  "scope": "project",
+  "name": "growecosystems",
+  "slug": "coi/growecosystems",
+  "entity": "decent-project:0xacd59e854adf632d2322404198624f757c868c97:56212490-7750-4e24-b4e2-183b2eff4541",
+  "url": "https://decentagency.space/go/coi/growecosystems/brand/",
+  "manifest": "https://decentagency.space/go/coi/growecosystems/brand/index.json",
+  "proposedENS": "brand.growecosystems.coi.decentagency.eth",
+  "status": "Proposal only · no ENS record written",
+  "agency": "https://decentagency.space/go/brand/",
+  "creator": {
+    "name": "Coi",
+    "slug": "coi",
+    "url": "https://decentagency.space/go/coi/brand/"
+  },
+  "assets": [
+    {
+      "id": "signed:decent-project:0xacd59e854adf632d2322404198624f757c868c97:56212490-7750-4e24-b4e2-183b2eff4541:banner",
+      "role": "banner",
+      "title": "growecosystems banner",
+      "project": "decent-project:0xacd59e854adf632d2322404198624f757c868c97:56212490-7750-4e24-b4e2-183b2eff4541",
+      "preview": "https://gateway.pinata.cloud/ipfs/bafkreiaicm5xgiohk7fxa7nxzo6qtlhzryjgl73oeta4xl6sdpfpbvyvsi",
+      "original": "ipfs://bafkreiaicm5xgiohk7fxa7nxzo6qtlhzryjgl73oeta4xl6sdpfpbvyvsi",
+      "source": "Signed creator record"
+    },
+    {
+      "id": "signed:decent-project:0xacd59e854adf632d2322404198624f757c868c97:56212490-7750-4e24-b4e2-183b2eff4541:image",
+      "role": "image",
+      "title": "growecosystems image",
+      "project": "decent-project:0xacd59e854adf632d2322404198624f757c868c97:56212490-7750-4e24-b4e2-183b2eff4541",
+      "preview": "https://maroon-improved-elk-171.mypinata.cloud/ipfs/bafkreiashifhyzffdtyex3bbja5yelki5vnfvn2lznfrkris5k2aldm2tu",
+      "original": "ipfs://bafkreiashifhyzffdtyex3bbja5yelki5vnfvn2lznfrkris5k2aldm2tu",
+      "source": "Signed creator record"
+    }
+  ]
+}

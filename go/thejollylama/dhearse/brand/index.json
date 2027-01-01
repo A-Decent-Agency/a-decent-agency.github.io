@@ -1,0 +1,60 @@
+{
+  "format": "decent-brand-v1",
+  "scope": "project",
+  "name": "DHearse",
+  "slug": "thejollylama/dhearse",
+  "entity": "office-project:dhearse",
+  "url": "https://decentagency.space/go/thejollylama/dhearse/brand/",
+  "manifest": "https://decentagency.space/go/thejollylama/dhearse/brand/index.json",
+  "proposedENS": "brand.dhearse.thejollylama.decentagency.eth",
+  "status": "Proposal only · no ENS record written",
+  "agency": "https://decentagency.space/go/brand/",
+  "creator": {
+    "name": "TheJollyLaMa",
+    "slug": "thejollylama",
+    "url": "https://decentagency.space/go/thejollylama/brand/"
+  },
+  "assets": [
+    {
+      "id": "ens:dhearse.decentagency.eth:avatar",
+      "role": "avatar",
+      "title": "DHearse avatar",
+      "project": "dhearse",
+      "ens": "dhearse.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/dhearse-avatar.webp",
+      "original": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/dhearse-avatar.png",
+      "sha256": "59d7acdc2aeb32e890bc72da51bf862c1ec4a368cc2c10ac2e5f80802c1e4852",
+      "previewSha256": "63a19fd40ea59266d4a83bc6bf6768f344c5d41bcb36adbab27d404b592306c5",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "ens:dhearse.decentagency.eth:header",
+      "role": "header",
+      "title": "DHearse header",
+      "project": "dhearse",
+      "ens": "dhearse.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/dhearse-header.webp",
+      "original": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/dhearse-header.png",
+      "sha256": "a2d5684a93038f8e14902951077e396506407bdd45fbac93776e62720d060ca0",
+      "previewSha256": "895bdb70790c3bebcc73d8a1df23783b617ed026020aed8a8f5a8b4070a5df22",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "catalog:rehearsal-mic",
+      "role": "icon",
+      "title": "DHearse rehearsal microphone",
+      "project": "dhearse",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/creator-canopy/logos/rehearsal-mic.webp",
+      "format": "webp",
+      "source": "Agency icon catalog",
+      "license": "Agency artwork · license not separately recorded",
+      "note": "Project-concept emblem from the Canopy design study, not an official logo."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "format": "decent-brand-v1",
+  "scope": "project",
+  "name": "Decent Voyager",
+  "slug": "thejollylama/voyager",
+  "entity": "office-project:asteroid",
+  "url": "https://decentagency.space/go/thejollylama/voyager/brand/",
+  "manifest": "https://decentagency.space/go/thejollylama/voyager/brand/index.json",
+  "proposedENS": "brand.voyager.thejollylama.decentagency.eth",
+  "status": "Proposal only · no ENS record written",
+  "agency": "https://decentagency.space/go/brand/",
+  "creator": {
+    "name": "TheJollyLaMa",
+    "slug": "thejollylama",
+    "url": "https://decentagency.space/go/thejollylama/brand/"
+  },
+  "assets": [
+    {
+      "id": "ens:voyager.decentagency.eth:avatar",
+      "role": "avatar",
+      "title": "Decent Voyager avatar",
+      "project": "asteroid",
+      "ens": "voyager.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/voyager-avatar.webp",
+      "original": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/voyager-avatar.png",
+      "sha256": "5789a728d7760defee05713a33effce58087afae7b9692509cb31342f8ec5296",
+      "previewSha256": "c7d3bb7e05096e9f181693de1f23679eebc8958a90d59d2b2121ef58bc0c4819",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "ens:voyager.decentagency.eth:header",
+      "role": "header",
+      "title": "Decent Voyager header",
+      "project": "asteroid",
+      "ens": "voyager.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/voyager-header.webp",
+      "original": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/voyager-header.png",
+      "sha256": "2e53f96ee400b5273a6ddba6d6ee67d984e6939f59f92a912ecfb36ab1bb95b9",
+      "previewSha256": "47b996a359b120e1720a5c234d49030d53f1f74b45873a1290fde33800620d86",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "catalog:voyager-ship",
+      "role": "icon",
+      "title": "Decent Voyager ship",
+      "project": "asteroid",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/creator-canopy/logos/voyager-ship.webp",
+      "format": "webp",
+      "source": "Agency icon catalog",
+      "license": "Agency artwork · license not separately recorded",
+      "note": "Project-concept emblem from the Canopy design study, not an official logo."
+    }
+  ]
+}

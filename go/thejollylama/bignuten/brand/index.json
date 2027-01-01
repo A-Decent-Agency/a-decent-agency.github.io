@@ -1,0 +1,101 @@
+{
+  "format": "decent-brand-v1",
+  "scope": "project",
+  "name": "BigNuten",
+  "slug": "thejollylama/bignuten",
+  "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:b5053fb2-dfa8-4716-a53f-d7c8376daf6b",
+  "url": "https://decentagency.space/go/thejollylama/bignuten/brand/",
+  "manifest": "https://decentagency.space/go/thejollylama/bignuten/brand/index.json",
+  "proposedENS": "brand.bignuten.thejollylama.decentagency.eth",
+  "status": "Proposal only · no ENS record written",
+  "agency": "https://decentagency.space/go/brand/",
+  "creator": {
+    "name": "TheJollyLaMa",
+    "slug": "thejollylama",
+    "url": "https://decentagency.space/go/thejollylama/brand/"
+  },
+  "assets": [
+    {
+      "id": "ens:bignuten.decentagency.eth:avatar",
+      "role": "avatar",
+      "title": "BigNuten avatar · bignuten",
+      "project": "big-nuten",
+      "ens": "bignuten.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/bignuten-avatar.webp",
+      "original": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/bignuten-avatar.png",
+      "sha256": "1a94a08fb70b2920daa1106cc83079466b3d979e9b1890e87052af73754afbfa",
+      "previewSha256": "bae94b3e14e5c8720217efa5a1ea971f8898aef72d41658de43ea45310363b61",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "ens:bnute.decentagency.eth:avatar",
+      "role": "avatar",
+      "title": "BigNuten avatar · bnute",
+      "project": "big-nuten",
+      "ens": "bnute.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/bnute-avatar.webp",
+      "original": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/bnute-avatar.png",
+      "sha256": "8b76a6770171cf8ebadf64b43ea66118ebd99c2b9fa4a5ccbf978e2fc5b0eceb",
+      "previewSha256": "bae94b3e14e5c8720217efa5a1ea971f8898aef72d41658de43ea45310363b61",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "ens:bignuten.decentagency.eth:header",
+      "role": "header",
+      "title": "BigNuten header · bignuten",
+      "project": "big-nuten",
+      "ens": "bignuten.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/bignuten-header.webp",
+      "original": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/bignuten-header.png",
+      "sha256": "004ee65c44ed4d8f2c74323bd5a5d68dac7a233ab5b078e308836393f07f1183",
+      "previewSha256": "518250634edf00d13cb230f8e7685f1e1b8029e91f9a6260ece565122758a08b",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "ens:bnute.decentagency.eth:header",
+      "role": "header",
+      "title": "BigNuten header · bnute",
+      "project": "big-nuten",
+      "ens": "bnute.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/bnute-header.webp",
+      "original": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/bnute-header.png",
+      "sha256": "1292b5cf7728c45049201414d0a65d1afcb3ca536349c9dd2b72595c002ab11d",
+      "previewSha256": "949f3c2b50e1ac1f81fb7c8003599e7dc52043aef402c8bc59e1f3ded126e13e",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "signed:decent-project:0x807061df657a7697c04045da7d16d941861caabc:b5053fb2-dfa8-4716-a53f-d7c8376daf6b:image",
+      "role": "image",
+      "title": "BigNuten image",
+      "project": "big-nuten",
+      "preview": "https://thejollylama.github.io/BigNuten_Vanilla/img/BigNuten.png",
+      "format": "png",
+      "source": "Signed creator record"
+    },
+    {
+      "id": "catalog:bignuten-chakra",
+      "role": "icon",
+      "title": "BigNuten chakra badge",
+      "project": "big-nuten",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/creator-canopy/logos/bignuten-chakra.webp",
+      "format": "webp",
+      "source": "Agency icon catalog",
+      "attribution": "The Jolly LaMa / A Decent Agency",
+      "license": "CC BY 4.0",
+      "notice": "https://thejollylama.github.io/DecentCanopy/assets/creator-canopy/logos/bignuten-NOTICE.txt",
+      "note": "Adapted from the original BigNuten drawing: cropped, with chakra lights on a midnight-blue ground."
+    }
+  ]
+}

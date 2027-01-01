@@ -1,0 +1,40 @@
+{
+  "format": "decent-brand-v1",
+  "scope": "creator",
+  "name": "Withinthevacuum",
+  "slug": "withinthevacuum",
+  "entity": "decent-creator:0x405bb3cdf23833bb27bad6629b7cd4f01688235f",
+  "url": "https://decentagency.space/go/withinthevacuum/brand/",
+  "manifest": "https://decentagency.space/go/withinthevacuum/brand/index.json",
+  "proposedENS": "brand.withinthevacuum.decentagency.eth",
+  "status": "Proposal only · no ENS record written",
+  "agency": "https://decentagency.space/go/brand/",
+  "projects": [
+    {
+      "name": "W8W Mandala Algorithm",
+      "slug": "withinthevacuum/w8w-mandala-algorithm",
+      "url": "https://decentagency.space/go/withinthevacuum/w8w-mandala-algorithm/brand/",
+      "assets": 2
+    }
+  ],
+  "assets": [
+    {
+      "id": "signed:decent-creator:0x405bb3cdf23833bb27bad6629b7cd4f01688235f:avatar",
+      "role": "avatar",
+      "title": "Withinthevacuum avatar",
+      "project": "",
+      "preview": "https://gateway.pinata.cloud/ipfs/bafkreie5cux7vd3tvrcz7e2lwpewjgsibgvrlshbdvm67k4vrsx6vhh7oi",
+      "original": "ipfs://bafkreie5cux7vd3tvrcz7e2lwpewjgsibgvrlshbdvm67k4vrsx6vhh7oi",
+      "source": "Signed creator record"
+    },
+    {
+      "id": "signed:decent-creator:0x405bb3cdf23833bb27bad6629b7cd4f01688235f:header",
+      "role": "header",
+      "title": "Withinthevacuum header",
+      "project": "",
+      "preview": "https://gateway.pinata.cloud/ipfs/bafybeiervahwqlivdhroqw6l6wyq7sjwpng4pjcpebwk5ybubvqi2w5qkq",
+      "original": "ipfs://bafybeiervahwqlivdhroqw6l6wyq7sjwpng4pjcpebwk5ybubvqi2w5qkq",
+      "source": "Signed creator record"
+    }
+  ]
+}

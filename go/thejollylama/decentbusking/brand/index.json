@@ -1,0 +1,71 @@
+{
+  "format": "decent-brand-v1",
+  "scope": "project",
+  "name": "DecentBusking",
+  "slug": "thejollylama/decentbusking",
+  "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:cd695985-650e-472e-8f3b-64cbb9a7f682",
+  "url": "https://decentagency.space/go/thejollylama/decentbusking/brand/",
+  "manifest": "https://decentagency.space/go/thejollylama/decentbusking/brand/index.json",
+  "proposedENS": "brand.decentbusking.thejollylama.decentagency.eth",
+  "status": "Proposal only · no ENS record written",
+  "agency": "https://decentagency.space/go/brand/",
+  "creator": {
+    "name": "TheJollyLaMa",
+    "slug": "thejollylama",
+    "url": "https://decentagency.space/go/thejollylama/brand/"
+  },
+  "assets": [
+    {
+      "id": "ens:decentbusking.decentagency.eth:avatar",
+      "role": "avatar",
+      "title": "DecentBusking avatar",
+      "project": "decent-busking",
+      "ens": "decentbusking.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/decentbusking-avatar.webp",
+      "original": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/decentbusking-avatar.png",
+      "sha256": "9aab2363cb73f5df78fd3905d0e0d604f5f51b2a8cd3e7d0bdcff7585b491ff2",
+      "previewSha256": "d2e4506c6412db5ec3d896cc9a336e4332b989ac73417da6725e1df790aabced",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "ens:decentbusking.decentagency.eth:header",
+      "role": "header",
+      "title": "DecentBusking header",
+      "project": "decent-busking",
+      "ens": "decentbusking.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/decentbusking-header.webp",
+      "original": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/decentbusking-header.png",
+      "sha256": "1f126c9e0d26804410bcbf08259b77708e434517f8291b6cb2cf462197419aae",
+      "previewSha256": "4d2b8bd0e55ac654fadfe748a1d76be19103b056812a71ed17fb2bd1f86562ff",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "signed:decent-project:0x807061df657a7697c04045da7d16d941861caabc:cd695985-650e-472e-8f3b-64cbb9a7f682:image",
+      "role": "image",
+      "title": "DecentBusking image",
+      "project": "decent-busking",
+      "preview": "https://thejollylama.github.io/DecentBusking/img/DBusker_in_Town_Square.jpeg",
+      "format": "jpg",
+      "source": "Signed creator record"
+    },
+    {
+      "id": "catalog:dbusker-portrait",
+      "role": "icon",
+      "title": "DBusker portrait",
+      "project": "decent-busking",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/creator-canopy/logos/dbusker-portrait.webp",
+      "format": "webp",
+      "source": "Agency icon catalog",
+      "attribution": "The Jolly LaMa / A Decent Agency",
+      "license": "CC BY 4.0",
+      "notice": "https://github.com/TheJollyLaMa/DecentBusking/blob/58dffd702b77492dab3874a2697973955d6212ae/NOTICE",
+      "note": "The approved DBusker face, adapted in resolution and format."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "format": "decent-brand-v1",
+  "scope": "project",
+  "name": "DecentOutReach",
+  "slug": "thejollylama/decentoutreach",
+  "entity": "office-project:decent-outreach",
+  "url": "https://decentagency.space/go/thejollylama/decentoutreach/brand/",
+  "manifest": "https://decentagency.space/go/thejollylama/decentoutreach/brand/index.json",
+  "proposedENS": "brand.decentoutreach.thejollylama.decentagency.eth",
+  "status": "Proposal only · no ENS record written",
+  "agency": "https://decentagency.space/go/brand/",
+  "creator": {
+    "name": "TheJollyLaMa",
+    "slug": "thejollylama",
+    "url": "https://decentagency.space/go/thejollylama/brand/"
+  },
+  "assets": [
+    {
+      "id": "ens:decentoutreach.decentagency.eth:avatar",
+      "role": "avatar",
+      "title": "DecentOutReach avatar",
+      "project": "decent-outreach",
+      "ens": "decentoutreach.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/decentoutreach-avatar.webp",
+      "original": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/decentoutreach-avatar.png",
+      "sha256": "f135403effa7a141b3ef2b7b660360a1189470bf9b618d12cda4d07f37e775ce",
+      "previewSha256": "61b2217fe0fad155538c9edaeda17d947467751848f944f696747c1e2f28bc4f",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "ens:decentoutreach.decentagency.eth:header",
+      "role": "header",
+      "title": "DecentOutReach header",
+      "project": "decent-outreach",
+      "ens": "decentoutreach.decentagency.eth",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/ens-projects/decentoutreach-header.webp",
+      "original": "ipfs://bafybeicl2yyesg7fxgbnoks4mvs6yr6gbgqevp6z22qdvgodm4dwt7mr5i/decentoutreach-header.png",
+      "sha256": "0c6bc669fc5b80ee308e541b5f90dc85b470573164a55fd0ef1d6ebf00eb8060",
+      "previewSha256": "239f580d2622cb7e49337ffdfe5bcea29b1474f2395b611b0b184a16dc7d0792",
+      "format": "webp",
+      "originalFormat": "png",
+      "source": "ENS publication",
+      "license": "Agency artwork · license not separately recorded"
+    }
+  ]
+}
