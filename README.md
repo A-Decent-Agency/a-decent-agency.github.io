@@ -626,13 +626,26 @@ edition children. These are proposals, not resolver readbacks or changes to exis
 reviewed collection, verified custody and a purchase panel before issuing the two aliases in `basketPlan`.
 Neither asset approvals nor ENS writes are part of generation.
 
+**Brand folders.** Tell a person or AI tool: *use the icons in
+[`https://decentagency.space/go/brand/index.json`](https://decentagency.space/go/brand/index.json)*. Each scope has a
+`decent-brand-v1` manifest and a gallery: `/go/brand/` (the Agency, with every creator and project grouped),
+`/go/<creator>/brand/` and `/go/<creator>/<project>/brand/`, emitted only when the node has at least one asset.
+Assets come from `publication.profiles[<ens name>].artwork` in Canopy `data/ens-publication.json` (avatar, header,
+with `sourceSha256`), the fields the vendored signed-record validator already normalizes (creator avatar and header,
+project image and banner) and the reviewed icon list `data/brand-assets.json`. Licenses and attribution appear only
+where Canopy's `art-credits.txt` and NOTICE files state them; the seven concept emblems are flagged as not official
+logos. Retired Artizen banyan/tree artwork is never listed. Proposed ENS names are `brand.decentagency.eth` and
+`brand.<proposed project name>`; nothing is written. `brand` is a reserved slug, so no creator or project is issued it
+(issued slugs never move). Edit `data/brand-assets.json` to add an icon: it is read offline and appears on the next run.
+Projects with artwork but no issued slug appear only as groups in the Agency manifest.
+
 Reuse: DecentCanopy `409d0d34` `office-projects.mjs` and `creator-mint-proof.mjs` supply the identity
 rules; the Base ledger verifier is vendored unchanged. Agency emblems and the two OutReach sessions
 cover #70–84, then confirmed creator-minter project hashes at Base block 78178712 cover #85–90.
 The daily build reads later registrations at one confirmed Base height. A missing signed parent or
 lost issued edition fails the refresh rather than relabeling a printed link. A local build with an
 explicit creator file uses sibling Canopy data and the last discovered bindings, without live chain reads.
-Check with `node --test tests/go-links.test.js`.
+Check with `node --test tests/go-links.test.js tests/agency-brand.test.js`.
 
 - `scripts/build-go-links.mjs` reads Canopy's `data/decent-creators.json` at the current Canopy `main` commit, verifies every
   wallet signature with the vendored Canopy records and rewrites `go/`. Pass a file or URL to use another copy. Pure rules
