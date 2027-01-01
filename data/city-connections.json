@@ -1,6 +1,6 @@
 {
  "version": 1,
- "checkedAt": "2026-12-31T21:56:27.909Z",
+ "checkedAt": "2027-01-01T02:50:55.598Z",
  "windowDays": 120,
  "source": {
   "canopy": "b26514a03ff059890c15b36476f652f2af8bdfba"
@@ -767,15 +767,15 @@
    "repository": "TheJollyLaMa/DecentBusking",
    "kind": "integrated",
    "count": 81,
-   "last": "2026-12-31T15:02:53Z",
-   "url": "https://github.com/TheJollyLaMa/DecentBusking/pull/746"
+   "last": "2027-01-01T01:02:31Z",
+   "url": "https://github.com/TheJollyLaMa/DecentBusking/pull/747"
   },
   {
    "person": "TheJollyLaMa",
    "repository": "TheJollyLaMa/DecentBusking",
    "kind": "tagged",
    "count": 5,
-   "last": "2026-12-31T15:03:11Z",
+   "last": "2027-01-01T01:02:50Z",
    "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/409"
   },
   {
@@ -831,15 +831,15 @@
    "repository": "TheJollyLaMa/DecentCanopy",
    "kind": "integrated",
    "count": 62,
-   "last": "2026-12-31T19:32:45Z",
-   "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/262"
+   "last": "2027-01-01T00:21:13Z",
+   "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/264"
   },
   {
    "person": "TheJollyLaMa",
    "repository": "TheJollyLaMa/DecentCanopy",
    "kind": "tagged",
    "count": 15,
-   "last": "2026-12-31T19:59:20Z",
+   "last": "2027-01-01T00:21:14Z",
    "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/263"
   },
   {
@@ -1159,8 +1159,8 @@
    "person": "withinthevacuum",
    "repository": "TheJollyLaMa/DecentCanopy",
    "kind": "tagged",
-   "count": 1,
-   "last": "2026-12-31T19:59:20Z",
+   "count": 2,
+   "last": "2027-01-01T00:21:14Z",
    "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/263"
   },
   {
@@ -1945,7 +1945,7 @@
      "number": 2,
      "title": "Test on Fuji testnet",
      "url": "https://github.com/bertux/decent-names/pull/2",
-     "updatedAt": "2026-12-31T18:16:51Z",
+     "updatedAt": "2027-01-01T02:50:35Z",
      "createdAt": "2026-12-30T13:15:25Z",
      "by": "bertux",
      "assignees": [
@@ -2931,6 +2931,19 @@
    "building": [],
    "merged": [
     {
+     "number": 747,
+     "title": "Feature Coi’s two editions on the New Year poster [skip render]",
+     "url": "https://github.com/TheJollyLaMa/DecentBusking/pull/747",
+     "updatedAt": "2027-01-01T01:02:31Z",
+     "createdAt": "2027-01-01T01:00:55Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2027-01-01T01:02:31Z",
+     "closedAt": "2027-01-01T01:02:31Z",
+     "draft": false
+    },
+    {
      "number": 746,
      "title": "Referrals: tolerate a fast creator device clock in first-project checks",
      "url": "https://github.com/TheJollyLaMa/DecentBusking/pull/746",
@@ -2993,19 +3006,6 @@
      "labels": [],
      "mergedAt": "2026-12-31T10:50:14Z",
      "closedAt": "2026-12-31T10:50:14Z",
-     "draft": false
-    },
-    {
-     "number": 738,
-     "title": "Allow decentagency.space radio votes",
-     "url": "https://github.com/TheJollyLaMa/DecentBusking/pull/738",
-     "updatedAt": "2026-12-31T08:52:43Z",
-     "createdAt": "2026-12-31T08:50:29Z",
-     "by": "TheJollyLaMa",
-     "assignees": [],
-     "labels": [],
-     "mergedAt": "2026-12-31T08:52:41Z",
-     "closedAt": "2026-12-31T08:52:41Z",
      "draft": false
     }
    ],
@@ -3271,28 +3271,12 @@
    "repository": "TheJollyLaMa/DecentCanopy",
    "state": "available",
    "counts": {
-    "open": 20,
+    "open": 19,
     "building": 1,
     "merged": 62,
-    "closed": 17
+    "closed": 18
    },
    "open": [
-    {
-     "number": 263,
-     "title": "Declutter Whole Canopy: independent layer buttons and a W8W-inspired mandala layout",
-     "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/263",
-     "updatedAt": "2026-12-31T19:59:20Z",
-     "createdAt": "2026-12-31T19:46:20Z",
-     "by": "TheJollyLaMa",
-     "assignees": [],
-     "labels": [
-      "enhancement",
-      "idea-credit: @withinthevacuum"
-     ],
-     "mergedAt": "",
-     "closedAt": "",
-     "draft": false
-    },
     {
      "number": 261,
      "title": "Praça ↔ Canopy: connect grant leads beside Outreach and offer a map of the Mural",
@@ -3370,6 +3354,19 @@
      "mergedAt": "",
      "closedAt": "",
      "draft": false
+    },
+    {
+     "number": 229,
+     "title": "About modal & header: surface canopyrepo-dev-fund, fix File an Issue contrast, add circular icon toolbar, remove Admin dev-fund block",
+     "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/229",
+     "updatedAt": "2026-12-31T12:32:10Z",
+     "createdAt": "2026-12-30T13:26:43Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
     }
    ],
    "building": [
@@ -3388,6 +3385,19 @@
     }
    ],
    "merged": [
+    {
+     "number": 264,
+     "title": "Give Whole Canopy independent layers and a creator mandala",
+     "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/264",
+     "updatedAt": "2027-01-01T00:21:13Z",
+     "createdAt": "2027-01-01T00:20:43Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2027-01-01T00:21:13Z",
+     "closedAt": "2027-01-01T00:21:13Z",
+     "draft": false
+    },
     {
      "number": 262,
      "title": "Drop funding links on Radar and add Karma and Filecoin",
@@ -3452,22 +3462,25 @@
      "mergedAt": "2026-12-31T16:49:39Z",
      "closedAt": "2026-12-31T16:49:39Z",
      "draft": false
-    },
-    {
-     "number": 255,
-     "title": "One person, one referral: named invites, browser alert and steward same-person hints",
-     "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/255",
-     "updatedAt": "2026-12-31T15:00:37Z",
-     "createdAt": "2026-12-31T14:06:50Z",
-     "by": "TheJollyLaMa",
-     "assignees": [],
-     "labels": [],
-     "mergedAt": "2026-12-31T14:08:36Z",
-     "closedAt": "2026-12-31T14:08:36Z",
-     "draft": false
     }
    ],
    "closed": [
+    {
+     "number": 263,
+     "title": "Declutter Whole Canopy: independent layer buttons and a W8W-inspired mandala layout",
+     "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/263",
+     "updatedAt": "2027-01-01T00:21:14Z",
+     "createdAt": "2026-12-31T19:46:20Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [
+      "enhancement",
+      "idea-credit: @withinthevacuum"
+     ],
+     "mergedAt": "",
+     "closedAt": "2027-01-01T00:21:14Z",
+     "draft": false
+    },
     {
      "number": 235,
      "title": "CI failing: Refresh Canopy pin manifest",
@@ -3496,21 +3509,6 @@
      ],
      "mergedAt": "",
      "closedAt": "2026-12-31T12:31:31Z",
-     "draft": false
-    },
-    {
-     "number": 232,
-     "title": "CI failing: Pin Canopy Data to IPFS",
-     "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/232",
-     "updatedAt": "2026-12-31T11:26:36Z",
-     "createdAt": "2026-12-30T15:27:29Z",
-     "by": "github-actions[bot]",
-     "assignees": [],
-     "labels": [
-      "ci-watch"
-     ],
-     "mergedAt": "",
-     "closedAt": "2026-12-31T11:26:35Z",
      "draft": false
     }
    ]
