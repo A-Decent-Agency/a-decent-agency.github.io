@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T18:00:07.988Z",
+  "generatedAt": "2027-01-01T20:02:49.119Z",
   "links": [
     {
       "slug": "thejollylama",
@@ -104,6 +104,13 @@
           "https://github.com/thejollylama/dlang"
         ]
       }
+    },
+    {
+      "slug": "thejollylama/decentbaskets",
+      "kind": "project",
+      "name": "DecentBaskets",
+      "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:office-decent-baskets",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=decent-project:0x807061df657a7697c04045da7d16d941861caabc:office-decent-baskets&details=1"
     },
     {
       "slug": "withinthevacuum",
@@ -325,10 +332,6 @@
     {
       "entity": "office-project:market",
       "slug": "thejollylama/decentmarket"
-    },
-    {
-      "entity": "office-project:decent-baskets",
-      "slug": "decentcanopy/decentbaskets"
     },
     {
       "entity": "office-project:calendar",

@@ -65,6 +65,13 @@
       "proposedENS": "dlang.thejollylama.decentagency.eth"
     },
     {
+      "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:office-decent-baskets",
+      "slug": "thejollylama/decentbaskets",
+      "name": "DecentBaskets",
+      "kind": "project",
+      "proposedENS": "decentbaskets.thejollylama.decentagency.eth"
+    },
+    {
       "entity": "decent-creator:0x405bb3cdf23833bb27bad6629b7cd4f01688235f",
       "slug": "withinthevacuum",
       "name": "Withinthevacuum",
@@ -431,7 +438,7 @@
       "name": "DecentBaskets",
       "status": "Prototype · not deployed",
       "names": [],
-      "entity": "office-project:decent-baskets",
+      "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:office-decent-baskets",
       "slug": "decentcanopy/decentbaskets",
       "proposedENS": "decentbaskets.decentcanopy.decentagency.eth"
     },
