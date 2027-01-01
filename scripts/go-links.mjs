@@ -60,19 +60,21 @@ function declarations(record, project) {
   return Object.keys(declared).length ? { declared } : {};
 }
 
-export function renderDirectory({ links }, tree = '') {
-  const rows = links.map(({ kind, name, slug, declared = {} }) => {
+export function renderDirectory({ links, editions = [] }, tree = '') {
+  const rows = links.map(({ kind, name, slug, declared = {}, entity }) => {
     const { ens, website, repositories = [], ledgers = [] } = declared;
     const tag = kind === 'creator' ? 'h2' : 'h3';
     const site = website && new URL(website);
     if (site && (site.protocol !== 'https:' || site.username || site.password)) throw Error('Invalid public website.');
     const refs = [
+      editions.some(e => e.parent===entity) && `<a href="${GO_BASE}${slug}/supporter/">Supporters →</a>`,
       ens && `<a href="https://app.ens.domains/${encodeURIComponent(ens)}">${escapeHTML(ens)}</a>`,
       site && `<a href="${escapeHTML(site.href)}">${escapeHTML(site.hostname)} ↗</a>`,
       ...repositories.map(repo => `<a href="${escapeHTML(records.repository(repo))}">${escapeHTML(repo.slice(19))} ↗</a>`),
       ...ledgers.map(l => `<a href="https://basescan.org/address/${encodeURIComponent(l.address)}">Base · ${escapeHTML(l.label)} ↗</a>`)
     ].filter(Boolean);
-    return `<article class="${kind}"><${tag}><a href="${GO_BASE}${slug}/">${escapeHTML(name)} <small>/go/${slug}/</small></a></${tag}>${refs.join(' ')}</article>`;
+    const proposed = `${slug.split('/').reverse().join('.')}.decentagency.eth`;
+    return `<article class="${kind}"><${tag}><a href="${GO_BASE}${slug}/">${escapeHTML(name)} <small>/go/${slug}/</small></a></${tag}><small>Proposed: ${escapeHTML(proposed)}</small>${refs.join(' ')}</article>`;
   });
   return `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">

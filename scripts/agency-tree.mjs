@@ -1,4 +1,3 @@
-import { id } from 'ethers';
 import { escapeHTML as esc } from '../js/markdown.js';
 import { CREATOR_SALE } from '../js/city-supporters.js';
 import { HOST } from './canopy-city-data.mjs';
@@ -28,7 +27,7 @@ const proposal = slug => `${slug.split('/').reverse().join('.')}.decentagency.et
 const repoPattern = /^[a-z0-9-]+\/[a-z0-9_][a-z0-9_.-]*$/i;
 const baseAddress = /^0x[a-f0-9]{40}$/i;
 
-export function buildTree({ links, map, publication, directory, inventory, board, city, recall, progress, discovered = [] }) {
+export function buildTree({ links, map, publication, directory, inventory, board, city, recall, progress, discovered = [], hashEntity }) {
   const byEntity = new Map(links.map(link => [link.entity, link]));
   const people = links.map(({entity, slug, name, kind}) => ({entity, slug, name, kind, proposedENS: proposal(slug)}));
   const projects = new Map(map.projects.map(p => [p.id, { id:p.id, name:p.name, repository:p.repo,
@@ -112,17 +111,32 @@ export function buildTree({ links, map, publication, directory, inventory, board
     addEdition(String(70+i), p, 'Agency emblem or OutReach session');
   });
   series.forEach((key, i) => addEdition(String(85+i), byEntity.get(`decent-project:${key}`), 'Creator minter'));
-  const hashes = new Map(links.filter(l => l.kind === 'project').map(l => [id(l.entity),l]));
+  const hashes = new Map(links.filter(l => l.kind === 'project').map(l => [hashEntity(l.entity),l]));
   for (const { tokenId, projectHash } of discovered) {
     if (!/^[1-9]\d*$/.test(tokenId) || BigInt(tokenId) < 91n || !hashes.has(projectHash)) throw Error('Unbound creator edition');
     addEdition(tokenId, hashes.get(projectHash), 'Creator minter');
   }
   const baskets = projects.get('decent-baskets');
   if (baskets) {
+    const canopy = projects.get('decent-canopy');
+    page('decentcanopy', canopy.name, canopy.entity);
     baskets.slug = 'decentcanopy/decentbaskets';
     page(baskets.slug, baskets.name, baskets.entity);
     baskets.proposedENS = proposal(baskets.slug);
     baskets.status = 'Prototype · not deployed';
+  }
+  const parents = new Map([...projects.values(), ...people].map(p=>[p.entity,p]));
+  for (const entity of new Set(editions.map(e=>e.parent))) {
+    const p = parents.get(entity), children = editions.filter(e=>e.parent===entity);
+    pages.push({path:`${p.slug}/supporter/index.html`,html:`<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${esc(p.name)} · Supporters</title>
+<style>body{margin:2rem auto;padding:1rem;max-width:46rem;background:#081f19;color:#fff;font:1rem/1.6 system-ui;overflow-wrap:anywhere}
+a{color:#aff3cf;display:inline-block;padding:.6rem;text-underline-offset:.22em}a:focus-visible{outline:2px solid gold}</style></head>
+<body><a href="../../../">← Directory</a> / <a href="../">${esc(p.name)}</a><h1>Supporter editions</h1>
+${children.map(e=>`<p><a href="${GO_BASE}${e.slug}/">${esc(e.name)} →</a></p>`).join('\n')}
+</body></html>
+`});
   }
   return { pages, editions, tree:{ version:1, people, projects:[...projects.values()], work,
     repositories:[...repos.values()].sort((a,b) => a.repository.localeCompare(b.repository, 'en')),
@@ -142,7 +156,8 @@ export function renderTree(tree) {
 ${group('Supporters',tree.editions,e => `${a(`${GO_BASE}${e.slug}/`,e.name)}<small>/go/${esc(e.slug)}/ · Proposed: ${esc(e.proposedENS)}</small>`)}</div>
 <div id="pipeline">${group('Agency projects & references',tree.projects,p =>
     `${p.slug ? a(`${GO_BASE}${p.slug}/`,p.name) : esc(p.name)} · ${esc(p.status)}
-    <small>${esc([p.repository,...p.names,p.proposedENS && `Proposed: ${p.proposedENS}`].filter(Boolean).join(' · '))}</small>`)}</div>
+    ${tree.editions.some(e=>e.parent===p.entity) ? a(`${GO_BASE}${p.slug}/supporter/`,'Supporters →') : ''}<small>${esc(
+      [p.repository,...p.names,p.proposedENS && `Proposed: ${p.proposedENS}`].filter(Boolean).join(' · '))}</small>`)}</div>
 <div id="work">${group('Planning Office',tree.work,w => `${a(w.url,w.title)}<small>${esc([w.repository,w.kind,w.workstream,w.status].filter(Boolean).join(' · '))}</small>`)}</div>
 <div id="repos">${group('Repositories',tree.repositories,r => `${a(`https://github.com/${r.repository}`,r.repository)}<small>${esc(r.sources.join(' · '))}</small>`)}</div>
 <div id="contracts"><p>Catalog references, not a live deployment or ENS check.</p>${group('Base addresses',tree.contracts,c =>
@@ -156,6 +171,7 @@ search.oninput = () => {
     row.hidden = !row.textContent.toLowerCase().includes(query);
     if (!row.hidden) count++;
   }
+  for (const section of document.querySelectorAll('main > div:has(section)')) section.hidden = !section.querySelector('article:not([hidden])');
   document.getElementById('matches').textContent = query ? count + ' matches' : '';
 };
 </script>`;

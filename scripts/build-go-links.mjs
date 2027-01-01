@@ -65,7 +65,7 @@ const { manifest, pages } = buildGoLinks({
 });
 const local = file => JSON.parse(readFileSync(new URL(`../data/${file}.json`,import.meta.url),'utf8'));
 const discovered = process.argv[2] ? previous?.discovered || [] : await discover();
-const { pages: extra, editions, tree } = buildTree({links:manifest.links,map,publication,directory,inventory,discovered,
+const { pages: extra, editions, tree } = buildTree({links:manifest.links,map,publication,directory,inventory,discovered,hashEntity:id,
   board:local('project'),city:local('city-connections'),recall:local('project-recall'),progress:local('progress')});
 for (const prior of previous?.editions || []) {
   if (!editions.some(e => e.entity === prior.entity && e.slug === prior.slug)) throw Error(`Refusing to drop issued route ${prior.slug}`);

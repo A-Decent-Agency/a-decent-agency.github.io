@@ -94,6 +94,8 @@ test('each exact Base edition keeps its own entity, referral and seller pin acro
     assert.match(edition.slug,new RegExp(`^[a-z0-9-]+/[a-z0-9-]+/supporter/${token}$`));
     assert.equal(edition.proposedENS,`${edition.slug.split('/').reverse().join('.')}.decentagency.eth`);
     const html = readFileSync(new URL(`../go/${edition.slug}/index.html`,import.meta.url),'utf8');
+    const shelf = readFileSync(new URL(`../go/${edition.slug}/../index.html`,import.meta.url),'utf8');
+    assert.ok(shelf.includes(`href="https://decentagency.space/go/${edition.slug}/"`));
     let url;
     vm.runInNewContext(/<script>([\s\S]*?)<\/script>/.exec(html)[1],{URL,URLSearchParams,location:{
       search:'?ref=alice&entity=other&holderOffer=0&offerMarket=market&focus=0',replace:value=>{url=new URL(value);}}});
