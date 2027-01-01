@@ -1,6 +1,6 @@
 {
  "version": 1,
- "checkedAt": "2027-01-01T02:50:55.598Z",
+ "checkedAt": "2027-01-01T11:20:27.022Z",
  "windowDays": 120,
  "source": {
   "canopy": "b26514a03ff059890c15b36476f652f2af8bdfba"
@@ -831,8 +831,8 @@
    "repository": "TheJollyLaMa/DecentCanopy",
    "kind": "integrated",
    "count": 62,
-   "last": "2027-01-01T00:21:13Z",
-   "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/264"
+   "last": "2027-01-01T09:06:59Z",
+   "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/265"
   },
   {
    "person": "TheJollyLaMa",
@@ -1945,7 +1945,7 @@
      "number": 2,
      "title": "Test on Fuji testnet",
      "url": "https://github.com/bertux/decent-names/pull/2",
-     "updatedAt": "2027-01-01T02:50:35Z",
+     "updatedAt": "2027-01-01T03:17:24Z",
      "createdAt": "2026-12-30T13:15:25Z",
      "by": "bertux",
      "assignees": [
@@ -3271,10 +3271,10 @@
    "repository": "TheJollyLaMa/DecentCanopy",
    "state": "available",
    "counts": {
-    "open": 19,
+    "open": 18,
     "building": 1,
     "merged": 62,
-    "closed": 18
+    "closed": 19
    },
    "open": [
     {
@@ -3356,13 +3356,15 @@
      "draft": false
     },
     {
-     "number": 229,
-     "title": "About modal & header: surface canopyrepo-dev-fund, fix File an Issue contrast, add circular icon toolbar, remove Admin dev-fund block",
-     "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/229",
-     "updatedAt": "2026-12-31T12:32:10Z",
-     "createdAt": "2026-12-30T13:26:43Z",
-     "by": "TheJollyLaMa",
-     "assignees": [],
+     "number": 236,
+     "title": "Contributor request: mixed batch settlement tests for #226",
+     "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/236",
+     "updatedAt": "2026-12-31T01:24:32Z",
+     "createdAt": "2026-12-31T00:57:18Z",
+     "by": "CalibratedGhosts",
+     "assignees": [
+      "TheJollyLaMa"
+     ],
      "labels": [],
      "mergedAt": "",
      "closedAt": "",
@@ -3385,6 +3387,19 @@
     }
    ],
    "merged": [
+    {
+     "number": 265,
+     "title": "Bring development funding and Supporter checkout to Canopy’s header",
+     "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/265",
+     "updatedAt": "2027-01-01T09:08:55Z",
+     "createdAt": "2027-01-01T09:06:24Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2027-01-01T09:06:59Z",
+     "closedAt": "2027-01-01T09:06:59Z",
+     "draft": false
+    },
     {
      "number": 264,
      "title": "Give Whole Canopy independent layers and a creator mandala",
@@ -3449,22 +3464,22 @@
      "mergedAt": "2026-12-31T17:16:03Z",
      "closedAt": "2026-12-31T17:16:03Z",
      "draft": false
-    },
-    {
-     "number": 257,
-     "title": "Add Octant to the Radar as a verified funding program",
-     "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/257",
-     "updatedAt": "2026-12-31T16:49:41Z",
-     "createdAt": "2026-12-31T16:48:54Z",
-     "by": "TheJollyLaMa",
-     "assignees": [],
-     "labels": [],
-     "mergedAt": "2026-12-31T16:49:39Z",
-     "closedAt": "2026-12-31T16:49:39Z",
-     "draft": false
     }
    ],
    "closed": [
+    {
+     "number": 229,
+     "title": "About modal & header: surface canopyrepo-dev-fund, fix File an Issue contrast, add circular icon toolbar, remove Admin dev-fund block",
+     "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/229",
+     "updatedAt": "2027-01-01T09:07:00Z",
+     "createdAt": "2026-12-30T13:26:43Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "2027-01-01T09:07:00Z",
+     "draft": false
+    },
     {
      "number": 263,
      "title": "Declutter Whole Canopy: independent layer buttons and a W8W-inspired mandala layout",
@@ -3494,21 +3509,6 @@
      ],
      "mergedAt": "",
      "closedAt": "2026-12-31T13:27:10Z",
-     "draft": false
-    },
-    {
-     "number": 234,
-     "title": "CI failing: Refresh Supporter DNFTs",
-     "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/234",
-     "updatedAt": "2026-12-31T12:31:31Z",
-     "createdAt": "2026-12-30T18:30:02Z",
-     "by": "github-actions[bot]",
-     "assignees": [],
-     "labels": [
-      "ci-watch"
-     ],
-     "mergedAt": "",
-     "closedAt": "2026-12-31T12:31:31Z",
      "draft": false
     }
    ]
