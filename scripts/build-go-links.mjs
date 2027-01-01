@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url';
 import { Contract, JsonRpcProvider, ZeroHash, id, verifyMessage } from 'ethers';
 import { CREATOR_SALE } from '../js/city-supporters.js';
 import { buildTree, renderTree } from './agency-tree.mjs';
+import { brandSlugs, curatedAssets } from './agency-brand.mjs';
 import records from './vendor/canopy/creator-records.cjs';
 import ledger from './vendor/canopy/base-inventory.cjs';
 import { CANOPY_REPO } from './canopy-city-data.mjs';
@@ -66,7 +67,8 @@ const { manifest, pages } = buildGoLinks({
 const local = file => JSON.parse(readFileSync(new URL(`../data/${file}.json`,import.meta.url),'utf8'));
 const discovered = process.argv[2] ? previous?.discovered || [] : await discover();
 const { pages: extra, editions, tree } = buildTree({links:manifest.links,map,publication,directory,inventory,discovered,hashEntity:id,
-  board:local('project'),city:local('city-connections'),recall:local('project-recall'),progress:local('progress')});
+  board:local('project'),city:local('city-connections'),recall:local('project-recall'),progress:local('progress'),
+  records:creators.map(({record}) => record),curated:curatedAssets(local('brand-assets'))});
 for (const prior of previous?.editions || []) {
   if (!editions.some(e => e.entity === prior.entity && e.slug === prior.slug)) throw Error(`Refusing to drop issued route ${prior.slug}`);
 }
@@ -83,7 +85,7 @@ for (const { path, html } of pages) {
 mkdirSync(NEXT, { recursive: true });
 writeFileSync(`${NEXT}/index.json`, `${JSON.stringify(manifest, null, 2)}\n`);
 writeFileSync(`${NEXT}/tree.json`, `${JSON.stringify(tree, null, 2)}\n`);
-writeFileSync(`${NEXT}/index.html`, renderDirectory(manifest,renderTree(tree)));
+writeFileSync(`${NEXT}/index.html`, renderDirectory(manifest,renderTree(tree),brandSlugs(tree)));
 rmSync(GO, { recursive: true, force: true });
 renameSync(NEXT, GO);
-console.log(`From ${label}: ${manifest.links.length} signed links, ${editions.length} Supporters, ${tree.projects.length} projects, ${tree.repositories.length} repositories, ${tree.contracts.length} addresses, ${tree.work.length} Office cards.`);
+console.log(`From ${label}: ${manifest.links.length} signed links, ${editions.length} Supporters, ${tree.projects.length} projects, ${tree.repositories.length} repositories, ${tree.contracts.length} addresses, ${tree.work.length} Office cards, ${tree.brand?.assets ?? 0} brand assets on ${extra.filter(f => f.path.endsWith('brand/index.html')).length} brand pages.`);

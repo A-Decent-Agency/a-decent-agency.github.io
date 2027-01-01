@@ -1,6 +1,7 @@
 import { escapeHTML as esc } from '../js/markdown.js';
 import { CREATOR_SALE } from '../js/city-supporters.js';
 import { HOST } from './canopy-city-data.mjs';
+import { buildBrand } from './agency-brand.mjs';
 import { canopyTarget, GO_BASE, renderPage } from './go-links.mjs';
 
 const collection = CREATOR_SALE.collectionAddress.toLowerCase();
@@ -27,7 +28,7 @@ const proposal = slug => `${slug.split('/').reverse().join('.')}.decentagency.et
 const repoPattern = /^[a-z0-9-]+\/[a-z0-9_][a-z0-9_.-]*$/i;
 const baseAddress = /^0x[a-f0-9]{40}$/i;
 
-export function buildTree({ links, map, publication, directory, inventory, board, city, recall, progress, discovered = [], hashEntity }) {
+export function buildTree({ links, map, publication, directory, inventory, board, city, recall, progress, discovered = [], hashEntity, records: signedRecords = [], curated = [] }) {
   const byEntity = new Map(links.map(link => [link.entity, link]));
   const people = links.map(({entity, slug, name, kind}) => ({entity, slug, name, kind, proposedENS: proposal(slug)}));
   const projects = new Map(map.projects.map(p => [p.id, { id:p.id, name:p.name, repository:p.repo,
@@ -86,11 +87,14 @@ export function buildTree({ links, map, publication, directory, inventory, board
     contracts.set(address, row);
   }
   const pages = [], editions = [], used = new Set(links.map(l => l.slug));
-  function page(slug, name, entity, focus = false) {
+  function claim(slug) {
     if (used.has(slug) || !slug.split('/').every(s => /^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$/.test(s))) {
       throw Error(`Ambiguous Agency path: ${slug}`);
     }
     used.add(slug);
+  }
+  function page(slug, name, entity, focus = false) {
+    claim(slug);
     const target = canopyTarget(entity) + (focus ? '&focus=1' : '');
     pages.push({path:`${slug}/index.html`, html:renderPage({slug,name,target})});
     return target;
@@ -125,6 +129,9 @@ export function buildTree({ links, map, publication, directory, inventory, board
     baskets.proposedENS = proposal(baskets.slug);
     baskets.status = 'Prototype · not deployed';
   }
+  const brand = buildBrand({ links, projects:[...projects.values()], publication, records:signedRecords, curated, proposal, claim });
+  pages.push(...brand.files);
+  for (const p of [...people, ...projects.values()]) if (brand.pointers.has(p.slug)) p.brand = brand.pointers.get(p.slug);
   const parents = new Map([...projects.values(), ...people].map(p=>[p.entity,p]));
   for (const entity of new Set(editions.map(e=>e.parent))) {
     const p = parents.get(entity), children = editions.filter(e=>e.parent===entity);
@@ -133,14 +140,15 @@ export function buildTree({ links, map, publication, directory, inventory, board
 <title>${esc(p.name)} · Supporters</title>
 <style>body{margin:2rem auto;padding:1rem;max-width:46rem;background:#081f19;color:#fff;font:1rem/1.6 system-ui;overflow-wrap:anywhere}
 a{color:#aff3cf;display:inline-block;padding:.6rem;text-underline-offset:.22em}a:focus-visible{outline:2px solid gold}</style></head>
-<body><a href="../../../">← Directory</a> / <a href="../">${esc(p.name)}</a><h1>Supporter editions</h1>
+<body><a href="../../../">← Directory</a> / <a href="../">${esc(p.name)}</a><h1>Supporter editions</h1>${p.brand ? `
+<p><a href="${p.brand.url}">🎨 Brand →</a></p>` : ''}
 ${children.map(e=>`<p><a href="${GO_BASE}${e.slug}/">${esc(e.name)} →</a></p>`).join('\n')}
 </body></html>
 `});
   }
   return { pages, editions, tree:{ version:1, people, projects:[...projects.values()], work,
     repositories:[...repos.values()].sort((a,b) => a.repository.localeCompare(b.repository, 'en')),
-    contracts:[...contracts.values()], editions, publicationBlock:publication.verifiedBlock,
+    contracts:[...contracts.values()], editions, publicationBlock:publication.verifiedBlock, ...(brand.agency && { brand:brand.agency }),
     basketPlan:{ standard:'eip155:8453/erc721', canonical:'<creator>/<project>/supporter/basket/<collection>/<id>',
       alias:'decentcanopy/decentbaskets/<collection>/<id>', status:'Reserved only · no deployed collection' } } };
 }
@@ -149,14 +157,15 @@ export function renderTree(tree) {
   const a = (url, text) => `<a href="${esc(url)}">${esc(text)}</a>`;
   const group = (name, rows, render) => `<section><h2>${name} · ${rows.length}</h2>${rows.map(row =>
     `<article class="project">${render(row)}</article>`).join('\n')}</section>`;
-  return `<nav><a href="#people">Creators</a> · <a href="#supporters">Supporters</a> · <a href="#pipeline">Projects</a> · <a href="#work">Work</a> · <a href="#repos">Repositories</a> · <a href="#contracts">Contracts</a> · <a href="./tree.json">Tree JSON</a></nav>
+  return `<nav><a href="#people">Creators</a> · <a href="#supporters">Supporters</a> · <a href="#pipeline">Projects</a> · <a href="#work">Work</a> · <a href="#repos">Repositories</a> · <a href="#contracts">Contracts</a>${tree.brand ? ` · <a href="${GO_BASE}brand/">🎨 Brand</a>` : ''} · <a href="./tree.json">Tree JSON</a></nav>
 <label>Find in the Agency <input type="search" placeholder="Name, edition, ENS, repository…" id="find"></label>
-<p id="matches" role="status"></p>
+<p id="matches" role="status"></p>${tree.brand ? `
+<div id="brand"><p>${a(tree.brand.url,'🎨 Brand')} · ${tree.brand.assets} icons, avatars and banners for the Agency, ${tree.brand.creators} creators and ${tree.brand.projects} projects. ${a(tree.brand.manifest,'Manifest JSON ↗')}</p></div>` : ''}
 <div id="supporters"><p>Open an exact Base edition to see its current offers. A mint is not necessarily for sale. Proposed names require ENS review.</p>
 ${group('Supporters',tree.editions,e => `${a(`${GO_BASE}${e.slug}/`,e.name)}<small>/go/${esc(e.slug)}/ · Proposed: ${esc(e.proposedENS)}</small>`)}</div>
 <div id="pipeline">${group('Agency projects & references',tree.projects,p =>
     `${p.slug ? a(`${GO_BASE}${p.slug}/`,p.name) : esc(p.name)} · ${esc(p.status)}
-    ${tree.editions.some(e=>e.parent===p.entity) ? a(`${GO_BASE}${p.slug}/supporter/`,'Supporters →') : ''}<small>${esc(
+    ${tree.editions.some(e=>e.parent===p.entity) ? a(`${GO_BASE}${p.slug}/supporter/`,'Supporters →') : ''}${p.brand ? a(p.brand.url,'🎨 Brand →') : ''}<small>${esc(
       [p.repository,...p.names,p.proposedENS && `Proposed: ${p.proposedENS}`].filter(Boolean).join(' · '))}</small>`)}</div>
 <div id="work">${group('Planning Office',tree.work,w => `${a(w.url,w.title)}<small>${esc([w.repository,w.kind,w.workstream,w.status].filter(Boolean).join(' · '))}</small>`)}</div>
 <div id="repos">${group('Repositories',tree.repositories,r => `${a(`https://github.com/${r.repository}`,r.repository)}<small>${esc(r.sources.join(' · '))}</small>`)}</div>

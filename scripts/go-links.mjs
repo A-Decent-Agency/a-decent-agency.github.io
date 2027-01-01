@@ -13,6 +13,8 @@ export function slugify(name) {
 }
 
 // Earlier items win a contested slug. A slug already issued to the same entity is kept, so printed codes never move.
+// Reserved words are never issued to anyone new: /go/brand/ and /go/<slug>/brand/ belong to the brand folders.
+export const RESERVED = new Set(['brand']);
 export function assignSlugs(items, previous = new Map()) {
   const taken = new Set(), slugs = new Map();
   for (const { entity, base } of items) {
@@ -25,7 +27,7 @@ export function assignSlugs(items, previous = new Map()) {
   for (const { entity, base } of items) {
     if (slugs.has(entity)) continue;
     let slug = base;
-    for (let n = 2; taken.has(slug); n++) slug = `${base.slice(0,62-String(n).length)}-${n}`;
+    for (let n = 2; taken.has(slug) || RESERVED.has(slug); n++) slug = `${base.slice(0,62-String(n).length)}-${n}`;
     taken.add(slug);
     slugs.set(entity, slug);
   }
@@ -60,13 +62,14 @@ function declarations(record, project) {
   return Object.keys(declared).length ? { declared } : {};
 }
 
-export function renderDirectory({ links, editions = [] }, tree = '') {
+export function renderDirectory({ links, editions = [] }, tree = '', brands = new Set()) {
   const rows = links.map(({ kind, name, slug, declared = {}, entity }) => {
     const { ens, website, repositories = [], ledgers = [] } = declared;
     const tag = kind === 'creator' ? 'h2' : 'h3';
     const site = website && new URL(website);
     if (site && (site.protocol !== 'https:' || site.username || site.password)) throw Error('Invalid public website.');
     const refs = [
+      brands.has(slug) && `<a href="${GO_BASE}${slug}/brand/">🎨 Brand →</a>`,
       editions.some(e => e.parent===entity) && `<a href="${GO_BASE}${slug}/supporter/">Supporters →</a>`,
       ens && `<a href="https://app.ens.domains/${encodeURIComponent(ens)}">${escapeHTML(ens)}</a>`,
       site && `<a href="${escapeHTML(site.href)}">${escapeHTML(site.hostname)} ↗</a>`,

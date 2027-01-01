@@ -5,6 +5,7 @@ import vm from 'node:vm';
 import { buildGoLinks, goTarget, renderDirectory, renderPage, slugify } from '../scripts/go-links.mjs';
 import { canopyURL } from '../js/streets.js';
 import { renderTree } from '../scripts/agency-tree.mjs';
+import { brandSlugs } from '../scripts/agency-brand.mjs';
 
 const wallet = digit => `0x${digit.repeat(40)}`;
 const creator = (digit, name, projects = []) => ({ record: { wallet: wallet(digit), name, projects }, publishedAt: `2026-12-0${digit}T00:00:00.000Z` });
@@ -68,7 +69,7 @@ test('the manifest has the shared shape and every committed link has its page', 
   const committed = JSON.parse(readFileSync(new URL('../go/index.json', import.meta.url), 'utf8'));
   const directory = readFileSync(new URL('../go/index.html', import.meta.url), 'utf8');
   const tree = JSON.parse(readFileSync(new URL('../go/tree.json', import.meta.url), 'utf8'));
-  assert.equal(renderDirectory(committed,renderTree(tree)), directory);
+  assert.equal(renderDirectory(committed,renderTree(tree),brandSlugs(tree)), directory);
   assert.deepEqual(Object.keys(committed), ['version', 'generatedAt', 'links', 'catalog', 'editions', 'discovered']);
   assert.equal(committed.version, 1);
   assert.ok(Number.isFinite(Date.parse(committed.generatedAt)));

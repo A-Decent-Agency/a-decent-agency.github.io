@@ -1,0 +1,157 @@
+{
+  "format": "decent-brand-assets-v1",
+  "note": "Reviewed Canopy icon files for the Agency brand folder (go/brand/). Credits come from Canopy assets/creator-canopy/logos/art-credits.txt and its NOTICE files. Unknown licenses stay unrecorded. Retired Artizen tree artwork is excluded. The generator reads this file only; it never fetches these URLs.",
+  "assets": [
+    {
+      "id": "catalog:airdrop-wheel",
+      "role": "icon",
+      "title": "DecentAirdrop neon umbrella wheel",
+      "url": "https://thejollylama.github.io/DecentCanopy/assets/creator-canopy/logos/airdrop-wheel.webp",
+      "project": "airdrop",
+      "format": "webp",
+      "attribution": "The Jolly LaMa / A Decent Agency",
+      "license": "CC BY 4.0",
+      "notice": "https://thejollylama.github.io/DecentCanopy/assets/creator-canopy/logos/airdrop-NOTICE.txt",
+      "note": "Trimmed and resized from the original artwork. DecentAirdrop code is Apache-2.0; keep the NOTICE with redistributions."
+    },
+    {
+      "id": "catalog:bignuten-chakra",
+      "role": "icon",
+      "title": "BigNuten chakra badge",
+      "url": "https://thejollylama.github.io/DecentCanopy/assets/creator-canopy/logos/bignuten-chakra.webp",
+      "project": "big-nuten",
+      "format": "webp",
+      "attribution": "The Jolly LaMa / A Decent Agency",
+      "license": "CC BY 4.0",
+      "notice": "https://thejollylama.github.io/DecentCanopy/assets/creator-canopy/logos/bignuten-NOTICE.txt",
+      "note": "Adapted from the original BigNuten drawing: cropped, with chakra lights on a midnight-blue ground."
+    },
+    {
+      "id": "catalog:calendar-clock",
+      "role": "icon",
+      "title": "DecentCalendar clock",
+      "url": "https://thejollylama.github.io/DecentCanopy/assets/creator-canopy/logos/calendar-clock.webp",
+      "project": "calendar",
+      "format": "webp",
+      "license": "Agency artwork · license not separately recorded",
+      "note": "Project-concept emblem from the Canopy design study, not an official logo."
+    },
+    {
+      "id": "catalog:dbusker-portrait",
+      "role": "icon",
+      "title": "DBusker portrait",
+      "url": "https://thejollylama.github.io/DecentCanopy/assets/creator-canopy/logos/dbusker-portrait.webp",
+      "project": "decent-busking",
+      "format": "webp",
+      "attribution": "The Jolly LaMa / A Decent Agency",
+      "license": "CC BY 4.0",
+      "notice": "https://github.com/TheJollyLaMa/DecentBusking/blob/58dffd702b77492dab3874a2697973955d6212ae/NOTICE",
+      "note": "The approved DBusker face, adapted in resolution and format."
+    },
+    {
+      "id": "catalog:dbusker-radio-portrait",
+      "role": "icon",
+      "title": "DBuskRadio portrait with signal badge",
+      "url": "https://thejollylama.github.io/DecentCanopy/assets/creator-canopy/logos/dbusker-radio-portrait.webp",
+      "project": "dbusk-radio",
+      "format": "webp",
+      "attribution": "The Jolly LaMa / A Decent Agency",
+      "license": "CC BY 4.0 (portrait only)",
+      "notice": "https://github.com/TheJollyLaMa/DecentBusking/blob/58dffd702b77492dab3874a2697973955d6212ae/NOTICE",
+      "note": "The DBusker portrait covered by that license plus a small signal badge from the DBuskRadio site preview; the badge's license is not separately recorded."
+    },
+    {
+      "id": "catalog:dmtv-sketch",
+      "role": "icon",
+      "title": "DMTv television sketch",
+      "url": "https://thejollylama.github.io/DecentCanopy/assets/creator-canopy/logos/dmtv-sketch.webp",
+      "project": "dmtv",
+      "format": "webp",
+      "attribution": "The Jolly LaMa / A Decent Agency",
+      "license": "CC BY 4.0",
+      "notice": "https://github.com/TheJollyLaMa/DecentBusking/blob/58dffd702b77492dab3874a2697973955d6212ae/NOTICE",
+      "note": "The DecentBusking television sketch, cropped to a transparent silhouette."
+    },
+    {
+      "id": "catalog:dvert-horn",
+      "role": "icon",
+      "title": "DVert horn",
+      "url": "https://thejollylama.github.io/DecentCanopy/assets/creator-canopy/logos/dvert-horn.webp",
+      "project": "dvert",
+      "format": "webp",
+      "license": "Agency artwork · license not separately recorded",
+      "note": "Project-concept emblem from the Canopy design study, not an official logo."
+    },
+    {
+      "id": "catalog:ens-breathe-still",
+      "role": "icon",
+      "title": "ENS breathing mark (still)",
+      "url": "https://thejollylama.github.io/DecentCanopy/assets/Ens_Eth_Breathe-still.png",
+      "project": "",
+      "format": "png",
+      "attribution": "The Jolly LaMa / A Decent Agency",
+      "license": "CC BY 4.0",
+      "notice": "https://github.com/TheJollyLaMa/DecentHead/blob/7aacde655426c05d9e6fef5b7c778ffd5491b4cc/NOTICE",
+      "note": "Unmodified reduced-motion version of the ETH/ENS contract mark shown in wallet displays."
+    },
+    {
+      "id": "catalog:head-circuit",
+      "role": "icon",
+      "title": "DecentHead circuit head",
+      "url": "https://thejollylama.github.io/DecentCanopy/assets/creator-canopy/logos/head-circuit.webp",
+      "project": "head",
+      "format": "webp",
+      "license": "Agency artwork · license not separately recorded",
+      "note": "Project-concept emblem from the Canopy design study, not an official logo."
+    },
+    {
+      "id": "catalog:market-stall",
+      "role": "icon",
+      "title": "DecentMarket stall",
+      "url": "https://thejollylama.github.io/DecentCanopy/assets/creator-canopy/logos/market-stall.webp",
+      "project": "market",
+      "format": "webp",
+      "license": "Agency artwork · license not separately recorded",
+      "note": "Project-concept emblem from the Canopy design study, not an official logo."
+    },
+    {
+      "id": "catalog:pilgrim-path",
+      "role": "icon",
+      "title": "DecentPilgrimages path",
+      "url": "https://thejollylama.github.io/DecentCanopy/assets/creator-canopy/logos/pilgrim-path.webp",
+      "project": "pilgrimages",
+      "format": "webp",
+      "license": "Agency artwork · license not separately recorded",
+      "note": "Project-concept emblem from the Canopy design study, not an official logo."
+    },
+    {
+      "id": "catalog:qart-icon",
+      "role": "icon",
+      "title": "qArt-code icon",
+      "url": "https://thejollylama.github.io/DecentCanopy/assets/qart-icon.webp",
+      "project": "qart-code",
+      "format": "webp",
+      "license": "Agency artwork · license not separately recorded"
+    },
+    {
+      "id": "catalog:rehearsal-mic",
+      "role": "icon",
+      "title": "DHearse rehearsal microphone",
+      "url": "https://thejollylama.github.io/DecentCanopy/assets/creator-canopy/logos/rehearsal-mic.webp",
+      "project": "dhearse",
+      "format": "webp",
+      "license": "Agency artwork · license not separately recorded",
+      "note": "Project-concept emblem from the Canopy design study, not an official logo."
+    },
+    {
+      "id": "catalog:voyager-ship",
+      "role": "icon",
+      "title": "Decent Voyager ship",
+      "url": "https://thejollylama.github.io/DecentCanopy/assets/creator-canopy/logos/voyager-ship.webp",
+      "project": "asteroid",
+      "format": "webp",
+      "license": "Agency artwork · license not separately recorded",
+      "note": "Project-concept emblem from the Canopy design study, not an official logo."
+    }
+  ]
+}
