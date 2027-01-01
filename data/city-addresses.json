@@ -69,6 +69,11 @@
           "id": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:office-dlang",
           "slot": 7,
           "block": "blocks/dlang.json"
+        },
+        {
+          "id": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:office-decent-baskets",
+          "slot": 8,
+          "block": "blocks/decentbaskets.json"
         }
       ]
     },

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "canopy": "b26514a03ff059890c15b36476f652f2af8bdfba",
+  "canopy": "4cfc173a0216063b0bce08a381af3876073bed71",
   "host": "decent-creator:0x807061df657a7697c04045da7d16d941861caabc",
   "streets": [
     {
@@ -113,6 +113,13 @@
           "name": "DLang",
           "repository": "TheJollyLaMa/DLang",
           "block": "blocks/dlang.json"
+        },
+        {
+          "id": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:office-decent-baskets",
+          "slot": 8,
+          "name": "DecentBaskets",
+          "repository": "",
+          "block": "blocks/decentbaskets.json"
         }
       ],
       "slot": 2,

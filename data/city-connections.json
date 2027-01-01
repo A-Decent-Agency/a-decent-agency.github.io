@@ -1,9 +1,9 @@
 {
  "version": 1,
- "checkedAt": "2027-01-01T11:20:27.022Z",
+ "checkedAt": "2027-01-01T19:59:30.662Z",
  "windowDays": 120,
  "source": {
-  "canopy": "b26514a03ff059890c15b36476f652f2af8bdfba"
+  "canopy": "4cfc173a0216063b0bce08a381af3876073bed71"
  },
  "people": [
   {
@@ -164,9 +164,9 @@
    "person": "bertux",
    "repository": "A-Decent-Agency/a-decent-agency.github.io",
    "kind": "tagged",
-   "count": 3,
-   "last": "2026-12-31T10:28:57Z",
-   "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/issues/58"
+   "count": 4,
+   "last": "2027-01-01T19:35:47Z",
+   "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/issues/58#issuecomment-8289223145"
   },
   {
    "person": "bertux",
@@ -211,9 +211,17 @@
   {
    "person": "bertux",
    "repository": "TheJollyLaMa/DecentCanopy",
+   "kind": "discussed",
+   "count": 2,
+   "last": "2027-01-01T19:40:06Z",
+   "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/254#issuecomment-8289304535"
+  },
+  {
+   "person": "bertux",
+   "repository": "TheJollyLaMa/DecentCanopy",
    "kind": "tagged",
-   "count": 6,
-   "last": "2026-12-31T15:00:36Z",
+   "count": 7,
+   "last": "2027-01-01T19:40:06Z",
    "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/254"
   },
   {
@@ -261,8 +269,8 @@
    "repository": "TheJollyLaMa/DecentCanopy",
    "kind": "tagged",
    "count": 2,
-   "last": "2026-12-31T19:42:12Z",
-   "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/261"
+   "last": "2027-01-01T19:40:06Z",
+   "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/254"
   },
   {
    "person": "danlessa",
@@ -438,9 +446,9 @@
    "person": "TheJollyLaMa",
    "repository": "A-Decent-Agency/a-decent-agency.github.io",
    "kind": "integrated",
-   "count": 42,
-   "last": "2026-12-31T11:56:13Z",
-   "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/pull/64"
+   "count": 44,
+   "last": "2027-01-01T18:09:01Z",
+   "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/pull/66"
   },
   {
    "person": "TheJollyLaMa",
@@ -759,23 +767,23 @@
    "repository": "TheJollyLaMa/DecentBusking",
    "kind": "discussed",
    "count": 104,
-   "last": "2026-12-31T13:17:08Z",
-   "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/744"
+   "last": "2027-01-01T19:06:20Z",
+   "url": "https://github.com/TheJollyLaMa/DecentBusking/pull/749"
   },
   {
    "person": "TheJollyLaMa",
    "repository": "TheJollyLaMa/DecentBusking",
    "kind": "integrated",
    "count": 81,
-   "last": "2027-01-01T01:02:31Z",
-   "url": "https://github.com/TheJollyLaMa/DecentBusking/pull/747"
+   "last": "2027-01-01T17:53:34Z",
+   "url": "https://github.com/TheJollyLaMa/DecentBusking/pull/748"
   },
   {
    "person": "TheJollyLaMa",
    "repository": "TheJollyLaMa/DecentBusking",
    "kind": "tagged",
    "count": 5,
-   "last": "2027-01-01T01:02:50Z",
+   "last": "2027-01-01T17:54:06Z",
    "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/409"
   },
   {
@@ -831,16 +839,16 @@
    "repository": "TheJollyLaMa/DecentCanopy",
    "kind": "integrated",
    "count": 62,
-   "last": "2027-01-01T09:06:59Z",
-   "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/265"
+   "last": "2027-01-01T19:53:51Z",
+   "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/270"
   },
   {
    "person": "TheJollyLaMa",
    "repository": "TheJollyLaMa/DecentCanopy",
    "kind": "tagged",
-   "count": 15,
-   "last": "2027-01-01T00:21:14Z",
-   "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/263"
+   "count": 16,
+   "last": "2027-01-01T19:36:58Z",
+   "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/222#issuecomment-8289245795"
   },
   {
    "person": "TheJollyLaMa",
@@ -910,9 +918,9 @@
    "person": "TheJollyLaMa",
    "repository": "TheJollyLaMa/DecentMarket",
    "kind": "discussed",
-   "count": 34,
-   "last": "2026-12-13T13:17:17Z",
-   "url": "https://github.com/TheJollyLaMa/DecentMarket/issues/102#issuecomment-7672988886"
+   "count": 35,
+   "last": "2027-01-01T17:55:20Z",
+   "url": "https://github.com/TheJollyLaMa/DecentMarket/pull/114"
   },
   {
    "person": "TheJollyLaMa",
@@ -1211,10 +1219,25 @@
    "counts": {
     "open": 21,
     "building": 0,
-    "merged": 42,
+    "merged": 44,
     "closed": 1
    },
    "open": [
+    {
+     "number": 58,
+     "title": "Bring decentagency.space back as the Agency home + findyour.* forwards",
+     "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/issues/58",
+     "updatedAt": "2027-01-01T19:35:47Z",
+     "createdAt": "2026-12-31T07:56:20Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [
+      "enhancement"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
     {
      "number": 59,
      "title": "Domain-first architecture: make decentagency.space home for the whole ecosystem",
@@ -1225,21 +1248,6 @@
      "assignees": [],
      "labels": [
       "documentation",
-      "enhancement"
-     ],
-     "mergedAt": "",
-     "closedAt": "",
-     "draft": false
-    },
-    {
-     "number": 58,
-     "title": "Bring decentagency.space back as the Agency home + findyour.* forwards",
-     "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/issues/58",
-     "updatedAt": "2026-12-31T10:28:57Z",
-     "createdAt": "2026-12-31T07:56:20Z",
-     "by": "TheJollyLaMa",
-     "assignees": [],
-     "labels": [
       "enhancement"
      ],
      "mergedAt": "",
@@ -1310,6 +1318,32 @@
    "building": [],
    "merged": [
     {
+     "number": 66,
+     "title": "Index the public pipeline and issue exact Base Supporter links",
+     "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/pull/66",
+     "updatedAt": "2027-01-01T18:09:01Z",
+     "createdAt": "2027-01-01T18:06:12Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2027-01-01T18:09:01Z",
+     "closedAt": "2027-01-01T18:09:01Z",
+     "draft": false
+    },
+    {
+     "number": 65,
+     "title": "Publish the Canopy directory and use Agency routes in City",
+     "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/pull/65",
+     "updatedAt": "2027-01-01T17:04:46Z",
+     "createdAt": "2027-01-01T16:51:34Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2027-01-01T16:52:44Z",
+     "closedAt": "2027-01-01T16:52:44Z",
+     "draft": false
+    },
+    {
      "number": 64,
      "title": "Open the creator/project panel from /go short links",
      "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/pull/64",
@@ -1359,32 +1393,6 @@
      "labels": [],
      "mergedAt": "2026-12-31T11:02:21Z",
      "closedAt": "2026-12-31T11:02:21Z",
-     "draft": false
-    },
-    {
-     "number": 60,
-     "title": "Static /go/ short links for Canopy creators and projects",
-     "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/pull/60",
-     "updatedAt": "2026-12-31T11:00:00Z",
-     "createdAt": "2026-12-31T10:59:26Z",
-     "by": "TheJollyLaMa",
-     "assignees": [],
-     "labels": [],
-     "mergedAt": "2026-12-31T11:00:00Z",
-     "closedAt": "2026-12-31T11:00:00Z",
-     "draft": false
-    },
-    {
-     "number": 57,
-     "title": "Keepsake Qty checkout, quieter connection lines, legacy site links",
-     "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/pull/57",
-     "updatedAt": "2026-12-30T22:03:24Z",
-     "createdAt": "2026-12-30T22:02:44Z",
-     "by": "TheJollyLaMa",
-     "assignees": [],
-     "labels": [],
-     "mergedAt": "2026-12-30T22:03:24Z",
-     "closedAt": "2026-12-30T22:03:24Z",
      "draft": false
     }
    ],
@@ -1945,7 +1953,7 @@
      "number": 2,
      "title": "Test on Fuji testnet",
      "url": "https://github.com/bertux/decent-names/pull/2",
-     "updatedAt": "2027-01-01T03:17:24Z",
+     "updatedAt": "2027-01-01T18:25:22Z",
      "createdAt": "2026-12-30T13:15:25Z",
      "by": "bertux",
      "assignees": [
@@ -2829,9 +2837,9 @@
    "state": "available",
    "counts": {
     "open": 14,
-    "building": 0,
+    "building": 1,
     "merged": 81,
-    "closed": 5
+    "closed": 4
    },
    "open": [
     {
@@ -2928,8 +2936,35 @@
      "draft": false
     }
    ],
-   "building": [],
+   "building": [
+    {
+     "number": 749,
+     "title": "Introduce Purana for confirmed Canopy mints, sales and resales",
+     "url": "https://github.com/TheJollyLaMa/DecentBusking/pull/749",
+     "updatedAt": "2027-01-01T19:06:20Z",
+     "createdAt": "2027-01-01T19:06:20Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    }
+   ],
    "merged": [
+    {
+     "number": 748,
+     "title": "Feature qArt-code #90 on the New Year poster [skip render]",
+     "url": "https://github.com/TheJollyLaMa/DecentBusking/pull/748",
+     "updatedAt": "2027-01-01T17:53:34Z",
+     "createdAt": "2027-01-01T17:51:33Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2027-01-01T17:53:34Z",
+     "closedAt": "2027-01-01T17:53:34Z",
+     "draft": false
+    },
     {
      "number": 747,
      "title": "Feature Coi’s two editions on the New Year poster [skip render]",
@@ -2993,19 +3028,6 @@
      "labels": [],
      "mergedAt": "2026-12-31T11:06:04Z",
      "closedAt": "2026-12-31T11:06:04Z",
-     "draft": false
-    },
-    {
-     "number": 739,
-     "title": "Keep radio votes open to the audible end; preload broadcast videos",
-     "url": "https://github.com/TheJollyLaMa/DecentBusking/pull/739",
-     "updatedAt": "2026-12-31T10:50:14Z",
-     "createdAt": "2026-12-31T10:44:46Z",
-     "by": "TheJollyLaMa",
-     "assignees": [],
-     "labels": [],
-     "mergedAt": "2026-12-31T10:50:14Z",
-     "closedAt": "2026-12-31T10:50:14Z",
      "draft": false
     }
    ],
@@ -3278,6 +3300,37 @@
    },
    "open": [
     {
+     "number": 254,
+     "title": "One person, one referral: explore proof-of-personhood for Canopy onboarding",
+     "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/254",
+     "updatedAt": "2027-01-01T19:40:06Z",
+     "createdAt": "2026-12-31T13:46:58Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [
+      "enhancement",
+      "help wanted"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
+     "number": 222,
+     "title": "Let creators route Supporter token purchases to their Giveth project during QF rounds",
+     "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/222",
+     "updatedAt": "2027-01-01T19:36:58Z",
+     "createdAt": "2026-12-29T21:01:57Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [
+      "enhancement"
+     ],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": false
+    },
+    {
      "number": 261,
      "title": "Praça ↔ Canopy: connect grant leads beside Outreach and offer a map of the Mural",
      "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/261",
@@ -3294,22 +3347,6 @@
      "draft": false
     },
     {
-     "number": 254,
-     "title": "One person, one referral: explore proof-of-personhood for Canopy onboarding",
-     "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/254",
-     "updatedAt": "2026-12-31T15:00:36Z",
-     "createdAt": "2026-12-31T13:46:58Z",
-     "by": "TheJollyLaMa",
-     "assignees": [],
-     "labels": [
-      "enhancement",
-      "help wanted"
-     ],
-     "mergedAt": "",
-     "closedAt": "",
-     "draft": false
-    },
-    {
      "number": 256,
      "title": "Joint projects: let several creators or a Safe multisig share one Canopy project",
      "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/256",
@@ -3320,21 +3357,6 @@
      "labels": [
       "enhancement",
       "idea-credit: @bertux"
-     ],
-     "mergedAt": "",
-     "closedAt": "",
-     "draft": false
-    },
-    {
-     "number": 222,
-     "title": "Let creators route Supporter token purchases to their Giveth project during QF rounds",
-     "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/222",
-     "updatedAt": "2026-12-31T14:09:49Z",
-     "createdAt": "2026-12-29T21:01:57Z",
-     "by": "TheJollyLaMa",
-     "assignees": [],
-     "labels": [
-      "enhancement"
      ],
      "mergedAt": "",
      "closedAt": "",
@@ -3388,6 +3410,71 @@
    ],
    "merged": [
     {
+     "number": 270,
+     "title": "Save project edits together with one final publication signature",
+     "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/270",
+     "updatedAt": "2027-01-01T19:53:51Z",
+     "createdAt": "2027-01-01T19:53:19Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2027-01-01T19:53:51Z",
+     "closedAt": "2027-01-01T19:53:51Z",
+     "draft": false
+    },
+    {
+     "number": 269,
+     "title": "Guide mint and listing together and page project editors",
+     "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/269",
+     "updatedAt": "2027-01-01T19:11:37Z",
+     "createdAt": "2027-01-01T19:06:30Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2027-01-01T19:11:37Z",
+     "closedAt": "2027-01-01T19:11:37Z",
+     "draft": false
+    },
+    {
+     "number": 268,
+     "title": "Automate Supporter fees and add creator basket drafts",
+     "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/268",
+     "updatedAt": "2027-01-01T18:07:10Z",
+     "createdAt": "2027-01-01T18:06:12Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2027-01-01T18:07:10Z",
+     "closedAt": "2027-01-01T18:07:10Z",
+     "draft": false
+    },
+    {
+     "number": 267,
+     "title": "Use Agency links, frame creator artwork and resume saved editions",
+     "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/267",
+     "updatedAt": "2027-01-01T17:04:47Z",
+     "createdAt": "2027-01-01T16:59:27Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2027-01-01T17:03:06Z",
+     "closedAt": "2027-01-01T17:03:06Z",
+     "draft": false
+    },
+    {
+     "number": 266,
+     "title": "Explain Supporter proceeds, keep GIF faces and light up About",
+     "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/266",
+     "updatedAt": "2027-01-01T15:48:15Z",
+     "createdAt": "2027-01-01T15:46:16Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "2027-01-01T15:46:45Z",
+     "closedAt": "2027-01-01T15:46:45Z",
+     "draft": false
+    },
+    {
      "number": 265,
      "title": "Bring development funding and Supporter checkout to Canopy’s header",
      "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/265",
@@ -3398,71 +3485,6 @@
      "labels": [],
      "mergedAt": "2027-01-01T09:06:59Z",
      "closedAt": "2027-01-01T09:06:59Z",
-     "draft": false
-    },
-    {
-     "number": 264,
-     "title": "Give Whole Canopy independent layers and a creator mandala",
-     "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/264",
-     "updatedAt": "2027-01-01T00:21:13Z",
-     "createdAt": "2027-01-01T00:20:43Z",
-     "by": "TheJollyLaMa",
-     "assignees": [],
-     "labels": [],
-     "mergedAt": "2027-01-01T00:21:13Z",
-     "closedAt": "2027-01-01T00:21:13Z",
-     "draft": false
-    },
-    {
-     "number": 262,
-     "title": "Drop funding links on Radar and add Karma and Filecoin",
-     "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/262",
-     "updatedAt": "2026-12-31T19:32:45Z",
-     "createdAt": "2026-12-31T19:32:02Z",
-     "by": "TheJollyLaMa",
-     "assignees": [],
-     "labels": [],
-     "mergedAt": "2026-12-31T19:32:45Z",
-     "closedAt": "2026-12-31T19:32:45Z",
-     "draft": false
-    },
-    {
-     "number": 260,
-     "title": "Keep fresh Base offers available on devices with clock drift",
-     "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/260",
-     "updatedAt": "2026-12-31T17:57:55Z",
-     "createdAt": "2026-12-31T17:57:03Z",
-     "by": "TheJollyLaMa",
-     "assignees": [],
-     "labels": [],
-     "mergedAt": "2026-12-31T17:57:54Z",
-     "closedAt": "2026-12-31T17:57:54Z",
-     "draft": false
-    },
-    {
-     "number": 259,
-     "title": "Bind Supporter checkout receipts to the exact wallet operation",
-     "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/259",
-     "updatedAt": "2026-12-31T17:28:35Z",
-     "createdAt": "2026-12-31T17:27:31Z",
-     "by": "TheJollyLaMa",
-     "assignees": [],
-     "labels": [],
-     "mergedAt": "2026-12-31T17:28:33Z",
-     "closedAt": "2026-12-31T17:28:33Z",
-     "draft": false
-    },
-    {
-     "number": 258,
-     "title": "Verify bundler-relayed Supporter purchase receipts",
-     "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/258",
-     "updatedAt": "2026-12-31T17:28:32Z",
-     "createdAt": "2026-12-31T17:15:33Z",
-     "by": "TheJollyLaMa",
-     "assignees": [],
-     "labels": [],
-     "mergedAt": "2026-12-31T17:16:03Z",
-     "closedAt": "2026-12-31T17:16:03Z",
      "draft": false
     }
    ],
@@ -3817,7 +3839,7 @@
    "state": "available",
    "counts": {
     "open": 9,
-    "building": 4,
+    "building": 5,
     "merged": 53,
     "closed": 2
    },
@@ -3914,6 +3936,19 @@
    ],
    "building": [
     {
+     "number": 114,
+     "title": "Prototype transferable DecentBaskets with redemption and resale",
+     "url": "https://github.com/TheJollyLaMa/DecentMarket/pull/114",
+     "updatedAt": "2027-01-01T18:03:25Z",
+     "createdAt": "2027-01-01T17:55:20Z",
+     "by": "TheJollyLaMa",
+     "assignees": [],
+     "labels": [],
+     "mergedAt": "",
+     "closedAt": "",
+     "draft": true
+    },
+    {
      "number": 96,
      "title": "Prototype BuskingCollectiveMinter sidecar (DecentBusking #404)",
      "url": "https://github.com/TheJollyLaMa/DecentMarket/pull/96",
@@ -3945,19 +3980,6 @@
      "url": "https://github.com/TheJollyLaMa/DecentMarket/pull/87",
      "updatedAt": "2026-11-25T10:33:52Z",
      "createdAt": "2026-11-23T14:55:48Z",
-     "by": "TheJollyLaMa",
-     "assignees": [],
-     "labels": [],
-     "mergedAt": "",
-     "closedAt": "",
-     "draft": true
-    },
-    {
-     "number": 88,
-     "title": "Add restricted Supporter creator permissions in NFT v0.4 (#47)",
-     "url": "https://github.com/TheJollyLaMa/DecentMarket/pull/88",
-     "updatedAt": "2026-11-25T10:33:50Z",
-     "createdAt": "2026-11-23T14:56:04Z",
      "by": "TheJollyLaMa",
      "assignees": [],
      "labels": [],
