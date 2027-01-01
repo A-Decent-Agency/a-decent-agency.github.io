@@ -1,0 +1,5040 @@
+{
+  "version": 1,
+  "people": [
+    {
+      "entity": "decent-creator:0x807061df657a7697c04045da7d16d941861caabc",
+      "slug": "thejollylama",
+      "name": "TheJollyLaMa",
+      "kind": "creator",
+      "proposedENS": "thejollylama.decentagency.eth"
+    },
+    {
+      "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:0e78af11-6bb7-4907-aeb4-23f6ce3ed0e6",
+      "slug": "thejollylama/decentcanopy",
+      "name": "DecentCanopy",
+      "kind": "project",
+      "proposedENS": "decentcanopy.thejollylama.decentagency.eth"
+    },
+    {
+      "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:cd695985-650e-472e-8f3b-64cbb9a7f682",
+      "slug": "thejollylama/decentbusking",
+      "name": "DecentBusking",
+      "kind": "project",
+      "proposedENS": "decentbusking.thejollylama.decentagency.eth"
+    },
+    {
+      "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:bb15e18e-41de-4f79-9479-9ebcc3e5e467",
+      "slug": "thejollylama/thegreenteaparty",
+      "name": "TheGreenTeaParty",
+      "kind": "project",
+      "proposedENS": "thegreenteaparty.thejollylama.decentagency.eth"
+    },
+    {
+      "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:b5053fb2-dfa8-4716-a53f-d7c8376daf6b",
+      "slug": "thejollylama/bignuten",
+      "name": "BigNuten",
+      "kind": "project",
+      "proposedENS": "bignuten.thejollylama.decentagency.eth"
+    },
+    {
+      "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:28377fac-88b3-46a0-8d04-5939caf3868e",
+      "slug": "thejollylama/artfi",
+      "name": "ArtFi",
+      "kind": "project",
+      "proposedENS": "artfi.thejollylama.decentagency.eth"
+    },
+    {
+      "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:606f2aed-eb5b-40bb-841f-1abadca8f811",
+      "slug": "thejollylama/qart-code",
+      "name": "qArt-code",
+      "kind": "project",
+      "proposedENS": "qart-code.thejollylama.decentagency.eth"
+    },
+    {
+      "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:d7b0625b-6c51-4e32-acfc-9fb8491e1b01",
+      "slug": "thejollylama/green-tea-hut-1",
+      "name": "Green Tea Hut #1",
+      "kind": "project",
+      "proposedENS": "green-tea-hut-1.thejollylama.decentagency.eth"
+    },
+    {
+      "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:office-dlang",
+      "slug": "thejollylama/dlang",
+      "name": "DLang",
+      "kind": "project",
+      "proposedENS": "dlang.thejollylama.decentagency.eth"
+    },
+    {
+      "entity": "decent-creator:0x405bb3cdf23833bb27bad6629b7cd4f01688235f",
+      "slug": "withinthevacuum",
+      "name": "Withinthevacuum",
+      "kind": "creator",
+      "proposedENS": "withinthevacuum.decentagency.eth"
+    },
+    {
+      "entity": "decent-project:0x405bb3cdf23833bb27bad6629b7cd4f01688235f:c3ca1e7b-28e0-4a72-be70-10e04a5354ec",
+      "slug": "withinthevacuum/w8w-mandala-algorithm",
+      "name": "W8W Mandala Algorithm",
+      "kind": "project",
+      "proposedENS": "w8w-mandala-algorithm.withinthevacuum.decentagency.eth"
+    },
+    {
+      "entity": "decent-creator:0xe4fa0660aa101c000afd65fec97aa7ec7a544533",
+      "slug": "joseph-goats",
+      "name": "Joseph Goats",
+      "kind": "creator",
+      "proposedENS": "joseph-goats.decentagency.eth"
+    },
+    {
+      "entity": "decent-project:0xe4fa0660aa101c000afd65fec97aa7ec7a544533:2a3501b7-4f19-4b34-8442-73dfd1e952ee",
+      "slug": "joseph-goats/impact-concerts",
+      "name": "Impact Concerts",
+      "kind": "project",
+      "proposedENS": "impact-concerts.joseph-goats.decentagency.eth"
+    },
+    {
+      "entity": "decent-creator:0x476e2651bf97de8a26e4a05a9c8e00a6efa1390c",
+      "slug": "bertux",
+      "name": "bertux",
+      "kind": "creator",
+      "proposedENS": "bertux.decentagency.eth"
+    },
+    {
+      "entity": "decent-project:0x476e2651bf97de8a26e4a05a9c8e00a6efa1390c:aebefcea-6bfd-41b1-8d8e-6c0a033f0c23",
+      "slug": "bertux/good-name-service",
+      "name": "Good Name Service",
+      "kind": "project",
+      "proposedENS": "good-name-service.bertux.decentagency.eth"
+    },
+    {
+      "entity": "decent-creator:0x6543c99d0e073c140fd08a741c6cfdcd1449da94",
+      "slug": "gustavito",
+      "name": "Gustavito",
+      "kind": "creator",
+      "proposedENS": "gustavito.decentagency.eth"
+    },
+    {
+      "entity": "decent-project:0x6543c99d0e073c140fd08a741c6cfdcd1449da94:6053e615-2080-4a85-bd96-1c03735d1844",
+      "slug": "gustavito/regen-good-roots",
+      "name": "Regen Good Roots",
+      "kind": "project",
+      "proposedENS": "regen-good-roots.gustavito.decentagency.eth"
+    },
+    {
+      "entity": "decent-creator:0xacd59e854adf632d2322404198624f757c868c97",
+      "slug": "coi",
+      "name": "Coi",
+      "kind": "creator",
+      "proposedENS": "coi.decentagency.eth"
+    },
+    {
+      "entity": "decent-project:0xacd59e854adf632d2322404198624f757c868c97:56212490-7750-4e24-b4e2-183b2eff4541",
+      "slug": "coi/growecosystems",
+      "name": "growecosystems",
+      "kind": "project",
+      "proposedENS": "growecosystems.coi.decentagency.eth"
+    },
+    {
+      "entity": "decent-project:0xacd59e854adf632d2322404198624f757c868c97:4e9fc44a-4d12-4149-ab78-9da01d8d7f63",
+      "slug": "coi/greenpill-brasil",
+      "name": "GreenPill Brasil",
+      "kind": "project",
+      "proposedENS": "greenpill-brasil.coi.decentagency.eth"
+    }
+  ],
+  "projects": [
+    {
+      "id": "decent-settlements-router",
+      "name": "DecentSettlementsRouter",
+      "repository": "TheJollyLaMa/ArtFi",
+      "status": "Planning inventory",
+      "names": [],
+      "entity": "office-project:decent-settlements-router"
+    },
+    {
+      "id": "planning-office",
+      "name": "Agency Planning Office",
+      "repository": "A-Decent-Agency/a-decent-agency.github.io",
+      "status": "Planning inventory",
+      "names": [],
+      "entity": "office-project:planning-office"
+    },
+    {
+      "id": "dbusk-radio",
+      "name": "DBuskRadio widget",
+      "repository": "A-Decent-Agency/DBuskRadio",
+      "status": "Planning inventory",
+      "names": [
+        "dbusk.decentagency.eth"
+      ],
+      "entity": "office-project:dbusk-radio",
+      "slug": "thejollylama/dbusk"
+    },
+    {
+      "id": "dvert",
+      "name": "DVert widget",
+      "repository": "A-Decent-Agency/DVert",
+      "status": "Planning inventory",
+      "names": [
+        "dvert.decentagency.eth"
+      ],
+      "entity": "office-project:dvert",
+      "slug": "thejollylama/dvert"
+    },
+    {
+      "id": "dhearse",
+      "name": "DHearse",
+      "repository": "A-Decent-Agency/DHearse",
+      "status": "Planning inventory",
+      "names": [
+        "dhearse.decentagency.eth"
+      ],
+      "entity": "office-project:dhearse",
+      "slug": "thejollylama/dhearse"
+    },
+    {
+      "id": "decent-agency",
+      "name": "DecentAgency",
+      "repository": "TheJollyLaMa/DecentAgency",
+      "status": "Planning inventory",
+      "names": [],
+      "entity": "office-project:decent-agency"
+    },
+    {
+      "id": "decent-canopy",
+      "name": "DecentCanopy",
+      "repository": "TheJollyLaMa/DecentCanopy",
+      "status": "Signed project",
+      "names": [
+        "decentcanopy.decentagency.eth"
+      ],
+      "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:0e78af11-6bb7-4907-aeb4-23f6ce3ed0e6",
+      "slug": "thejollylama/decentcanopy"
+    },
+    {
+      "id": "decent-busking",
+      "name": "DecentBusking",
+      "repository": "TheJollyLaMa/DecentBusking",
+      "status": "Signed project",
+      "names": [
+        "decentbusking.decentagency.eth"
+      ],
+      "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:cd695985-650e-472e-8f3b-64cbb9a7f682",
+      "slug": "thejollylama/decentbusking"
+    },
+    {
+      "id": "big-nuten",
+      "name": "BigNuten_Vanilla",
+      "repository": "TheJollyLaMa/BigNuten_Vanilla",
+      "status": "Signed project",
+      "names": [
+        "bignuten.decentagency.eth",
+        "bnute.decentagency.eth"
+      ],
+      "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:b5053fb2-dfa8-4716-a53f-d7c8376daf6b",
+      "slug": "thejollylama/bignuten"
+    },
+    {
+      "id": "decent-jukebox",
+      "name": "DecentJukebox",
+      "repository": "A-Decent-Agency/DecentJukebox",
+      "status": "Planning inventory",
+      "names": [
+        "djuke.decentagency.eth"
+      ],
+      "entity": "office-project:decent-jukebox",
+      "slug": "thejollylama/djuke"
+    },
+    {
+      "id": "green-tea-party",
+      "name": "TheGreenTeaParty",
+      "repository": "TheJollyLaMa/TheGreenTeaParty",
+      "status": "Signed project",
+      "names": [],
+      "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:bb15e18e-41de-4f79-9479-9ebcc3e5e467",
+      "slug": "thejollylama/thegreenteaparty"
+    },
+    {
+      "id": "green-tea-hut",
+      "name": "GreenTeaHut_01",
+      "repository": "TheJollyLaMa/GreenTeaHut_01",
+      "status": "Signed project",
+      "names": [],
+      "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:d7b0625b-6c51-4e32-acfc-9fb8491e1b01",
+      "slug": "thejollylama/green-tea-hut-1"
+    },
+    {
+      "id": "artfi",
+      "name": "DecentLending / DLend (ArtFi)",
+      "repository": "TheJollyLaMa/ArtFi",
+      "status": "Signed project",
+      "names": [
+        "decentlending.decentagency.eth",
+        "dlend.decentagency.eth"
+      ],
+      "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:28377fac-88b3-46a0-8d04-5939caf3868e",
+      "slug": "thejollylama/artfi"
+    },
+    {
+      "id": "jacobs-ladder",
+      "name": "JacobsLadder26",
+      "status": "Planning inventory",
+      "names": [],
+      "entity": "office-project:jacobs-ladder"
+    },
+    {
+      "id": "decent-maker",
+      "name": "DecentMaker",
+      "status": "Planning inventory",
+      "names": [],
+      "entity": "office-project:decent-maker"
+    },
+    {
+      "id": "jolly-sim-siddhi",
+      "name": "Jolly Sim Siddhi",
+      "repository": "TheJollyLaMa/jolly-sim-siddhi",
+      "status": "Planning inventory",
+      "names": [
+        "jollysimsiddhi.decentagency.eth"
+      ],
+      "entity": "office-project:jolly-sim-siddhi"
+    },
+    {
+      "id": "arduino-smarthome",
+      "name": "Arduino Smarthome",
+      "repository": "TheJollyLaMa/Arduino_Smarthome",
+      "status": "Planning inventory",
+      "names": [
+        "decentsmarthome.decentagency.eth"
+      ],
+      "entity": "office-project:arduino-smarthome"
+    },
+    {
+      "id": "cadcad",
+      "name": "cadCAD",
+      "repository": "cadCAD-org/cadCAD",
+      "status": "External reference",
+      "names": [],
+      "entity": "office-project:cadcad"
+    },
+    {
+      "id": "umbrella-academy",
+      "name": "TheUmbrellaAcademy",
+      "repository": "TheJollyLaMa/UmbrellaAcademy",
+      "status": "Planning inventory",
+      "names": [
+        "umbrellaacademy.decentagency.eth"
+      ],
+      "entity": "office-project:umbrella-academy"
+    },
+    {
+      "id": "code-camp",
+      "name": "AJollyDecentCodeCamp",
+      "repository": "TheJollyLaMa/AJollyDecentCodeCamp",
+      "status": "Planning inventory",
+      "names": [
+        "decentcodecamp.decentagency.eth"
+      ],
+      "entity": "office-project:code-camp"
+    },
+    {
+      "id": "jolly-sandbox",
+      "name": "JollySandbox",
+      "repository": "TheJollyLaMa/JollySandbox",
+      "status": "Planning inventory",
+      "names": [],
+      "entity": "office-project:jolly-sandbox"
+    },
+    {
+      "id": "subscriptions",
+      "name": "DecentSubscriptions",
+      "repository": "TheJollyLaMa/DecentSubscriptions",
+      "status": "Planning inventory",
+      "names": [
+        "decentsubscriptions.decentagency.eth"
+      ],
+      "entity": "office-project:subscriptions"
+    },
+    {
+      "id": "pilgrimages",
+      "name": "DecentPilgrimages",
+      "repository": "TheJollyLaMa/DecentPilgrimages",
+      "status": "Planning inventory",
+      "names": [
+        "decentpilgrimages.decentagency.eth"
+      ],
+      "entity": "office-project:pilgrimages",
+      "slug": "thejollylama/decentpilgrimages"
+    },
+    {
+      "id": "head",
+      "name": "DecentHead",
+      "repository": "TheJollyLaMa/DecentHead",
+      "status": "Planning inventory",
+      "names": [
+        "decenthead.decentagency.eth"
+      ],
+      "entity": "office-project:head",
+      "slug": "thejollylama/decenthead"
+    },
+    {
+      "id": "canvas",
+      "name": "DecentCanvas",
+      "status": "Planning inventory",
+      "names": [
+        "decentcanvas.decentagency.eth"
+      ],
+      "entity": "office-project:canvas"
+    },
+    {
+      "id": "footer",
+      "name": "DecentFooter",
+      "status": "Planning inventory",
+      "names": [
+        "decentfoot.decentagency.eth"
+      ],
+      "entity": "office-project:footer"
+    },
+    {
+      "id": "market",
+      "name": "DecentMarket",
+      "repository": "TheJollyLaMa/DecentMarket",
+      "status": "Planning inventory",
+      "names": [
+        "decentmarket.decentagency.eth"
+      ],
+      "entity": "office-project:market",
+      "slug": "thejollylama/decentmarket"
+    },
+    {
+      "id": "escrow",
+      "name": "DecentEscrow",
+      "repository": "TheJollyLaMa/DecentEscrow",
+      "status": "Planning inventory",
+      "names": [
+        "decentescrow.decentagency.eth"
+      ],
+      "entity": "office-project:escrow"
+    },
+    {
+      "id": "invoice",
+      "name": "DecentInvoice",
+      "repository": "TheJollyLaMa/DecentInvoice",
+      "status": "Planning inventory",
+      "names": [
+        "decentinvoice.decentagency.eth"
+      ],
+      "entity": "office-project:invoice"
+    },
+    {
+      "id": "decent-baskets",
+      "name": "DecentBaskets",
+      "status": "Prototype · not deployed",
+      "names": [],
+      "entity": "office-project:decent-baskets",
+      "slug": "decentcanopy/decentbaskets",
+      "proposedENS": "decentbaskets.decentcanopy.decentagency.eth"
+    },
+    {
+      "id": "airdrop",
+      "name": "DecentAirdrop",
+      "repository": "TheJollyLaMa/DecentAirdrop",
+      "status": "Planning inventory",
+      "names": [
+        "decentairdrop.decentagency.eth"
+      ],
+      "entity": "office-project:airdrop"
+    },
+    {
+      "id": "calendar",
+      "name": "DecentCalendar",
+      "repository": "TheJollyLaMa/DecentCalendar",
+      "status": "Planning inventory",
+      "names": [
+        "decentcalendar.decentagency.eth",
+        "dcal.decentagency.eth"
+      ],
+      "entity": "office-project:calendar",
+      "slug": "thejollylama/decentcalendar"
+    },
+    {
+      "id": "nda",
+      "name": "Decent_NDA",
+      "repository": "TheJollyLaMa/Decent_NDA",
+      "status": "Planning inventory",
+      "names": [
+        "decentnda.decentagency.eth",
+        "dnda.decentagency.eth"
+      ],
+      "entity": "office-project:nda"
+    },
+    {
+      "id": "ucann",
+      "name": "Decent_UCANN_Play",
+      "repository": "TheJollyLaMa/Decent_UCAN_Play",
+      "status": "Planning inventory",
+      "names": [],
+      "entity": "office-project:ucann"
+    },
+    {
+      "id": "duo-duel",
+      "name": "DuoDuel",
+      "status": "Planning inventory",
+      "names": [],
+      "entity": "office-project:duo-duel"
+    },
+    {
+      "id": "dlang",
+      "name": "DLang",
+      "repository": "TheJollyLaMa/DLang",
+      "status": "Signed project",
+      "names": [
+        "decentlanguage.decentagency.eth",
+        "dlang.decentagency.eth"
+      ],
+      "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:office-dlang",
+      "slug": "thejollylama/dlang"
+    },
+    {
+      "id": "babel-bet",
+      "name": "BabelBet",
+      "repository": "TheJollyLaMa/BabelBet",
+      "status": "Planning inventory",
+      "names": [],
+      "entity": "office-project:babel-bet"
+    },
+    {
+      "id": "babel-prototype",
+      "name": "BabelBet_OG_Prototype",
+      "repository": "TheJollyLaMa/BabelBet",
+      "status": "Planning inventory",
+      "names": [],
+      "entity": "office-project:babel-prototype"
+    },
+    {
+      "id": "joker",
+      "name": "TheJokerWillPlay",
+      "status": "Planning inventory",
+      "names": [],
+      "entity": "office-project:joker"
+    },
+    {
+      "id": "bean",
+      "name": "Bean",
+      "status": "Planning inventory",
+      "names": [],
+      "entity": "office-project:bean"
+    },
+    {
+      "id": "asteroid",
+      "name": "Decent Voyager",
+      "repository": "TheJollyLaMa/DecentVoyager",
+      "status": "Planning inventory",
+      "names": [
+        "voyager.decentagency.eth"
+      ],
+      "entity": "office-project:asteroid",
+      "slug": "thejollylama/voyager"
+    },
+    {
+      "id": "dmtv",
+      "name": "DMTv",
+      "status": "ENS catalog",
+      "names": [
+        "dmtv.decentagency.eth",
+        "decentmusictelevision.decentagency.eth"
+      ],
+      "repository": "A-Decent-Agency/DMTv",
+      "entity": "office-project:dmtv",
+      "slug": "thejollylama/dmtv"
+    },
+    {
+      "id": "decent-wills",
+      "name": "DecentWills",
+      "status": "ENS catalog",
+      "names": [
+        "decentwills.decentagency.eth",
+        "dwills.decentagency.eth"
+      ],
+      "entity": "office-project:decent-wills"
+    },
+    {
+      "id": "the-rabbit-hole",
+      "name": "The Rabbit Hole",
+      "status": "ENS catalog",
+      "names": [
+        "the-rabbit-hole.decentagency.eth"
+      ],
+      "entity": "office-project:the-rabbit-hole"
+    },
+    {
+      "id": "qart-code",
+      "name": "qArt-code",
+      "status": "Signed project",
+      "names": [
+        "qartcode.decentagency.eth"
+      ],
+      "repository": "TheJollyLaMa/qArt-code",
+      "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:606f2aed-eb5b-40bb-841f-1abadca8f811",
+      "slug": "thejollylama/qart-code"
+    },
+    {
+      "id": "decent-outreach",
+      "name": "DecentOutReach",
+      "status": "ENS catalog",
+      "names": [
+        "decentoutreach.decentagency.eth"
+      ],
+      "entity": "office-project:decent-outreach",
+      "slug": "thejollylama/decentoutreach"
+    },
+    {
+      "id": "dreach",
+      "name": "DReach",
+      "status": "ENS catalog",
+      "names": [
+        "dreach.decentagency.eth"
+      ],
+      "entity": "office-project:dreach"
+    }
+  ],
+  "work": [
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOGUY",
+      "title": "Portfolio: DecentAgency",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277748038",
+      "kind": "Portfolio",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": "TheJollyLaMa/DecentAgency"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOGZs",
+      "title": "Portfolio: DecentCanopy",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277748123",
+      "kind": "Portfolio",
+      "status": "In Progress",
+      "workstream": "Inventory",
+      "repository": "TheJollyLaMa/DecentCanopy"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOGeI",
+      "title": "Portfolio: DecentBusking",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277748194",
+      "kind": "Portfolio",
+      "status": "In Progress",
+      "workstream": "Inventory",
+      "repository": "TheJollyLaMa/DecentBusking"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOGi4",
+      "title": "Portfolio: BigNuten_Vanilla",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277748270",
+      "kind": "Portfolio",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": "TheJollyLaMa/BigNuten_Vanilla"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOGnY",
+      "title": "Portfolio: DecentJukebox",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277748342",
+      "kind": "Portfolio",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": "A-Decent-Agency/DecentJukebox"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOGr4",
+      "title": "Portfolio: TheGreenTeaParty",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277748414",
+      "kind": "Portfolio",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": "TheJollyLaMa/TheGreenTeaParty"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOGvk",
+      "title": "Portfolio: GreenTeaHut_01",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277748473",
+      "kind": "Portfolio",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": "TheJollyLaMa/GreenTeaHut_01"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOG1k",
+      "title": "Portfolio: ArtFi",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277748569",
+      "kind": "Portfolio",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": "TheJollyLaMa/ArtFi"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOG68",
+      "title": "Portfolio: JacobsLadder26",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277748655",
+      "kind": "Portfolio",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOG_k",
+      "title": "Portfolio: DecentMaker",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277748729",
+      "kind": "Portfolio",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOHEA",
+      "title": "Portfolio: JollySimSiddhi",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277748800",
+      "kind": "Portfolio",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": "TheJollyLaMa/jolly-sim-siddhi"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOHJU",
+      "title": "Portfolio: Arduino Smarthome",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277748885",
+      "kind": "Portfolio",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": "TheJollyLaMa/Arduino_Smarthome"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOHOM",
+      "title": "Portfolio: cadCAD",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277748963",
+      "kind": "Portfolio",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": "cadCAD-org/cadCAD"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOHSU",
+      "title": "Portfolio: TheUmbrellaAcademy",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277749029",
+      "kind": "Portfolio",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": "TheJollyLaMa/UmbrellaAcademy"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOHYI",
+      "title": "Portfolio: AJollyDecentCodeCamp",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277749122",
+      "kind": "Portfolio",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": "TheJollyLaMa/AJollyDecentCodeCamp"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOHd8",
+      "title": "Portfolio: JollySandbox",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277749215",
+      "kind": "Portfolio",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": "TheJollyLaMa/JollySandbox"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOHi8",
+      "title": "Portfolio: DecentSubscriptions",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277749295",
+      "kind": "Portfolio",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": "TheJollyLaMa/DecentSubscriptions"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOHnA",
+      "title": "Portfolio: DecentPilgrimages",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277749360",
+      "kind": "Portfolio",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": "TheJollyLaMa/DecentPilgrimages"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOHro",
+      "title": "Portfolio: DecentHead",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277749434",
+      "kind": "Portfolio",
+      "status": "In Progress",
+      "workstream": "Storage and recovery",
+      "repository": "TheJollyLaMa/DecentHead"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOHvc",
+      "title": "Portfolio: DecentCanvas",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277749495",
+      "kind": "Portfolio",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOHz8",
+      "title": "Portfolio: DecentFooter",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277749567",
+      "kind": "Portfolio",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOH4g",
+      "title": "Portfolio: DecentMarket",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277749640",
+      "kind": "Portfolio",
+      "status": "In Progress",
+      "workstream": "Community and funding",
+      "repository": "TheJollyLaMa/DecentMarket"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOH9w",
+      "title": "Portfolio: DecentEscrow",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277749724",
+      "kind": "Portfolio",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": "TheJollyLaMa/DecentEscrow"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOICc",
+      "title": "Portfolio: DecentInvoice",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277749799",
+      "kind": "Portfolio",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": "TheJollyLaMa/DecentInvoice"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOIH4",
+      "title": "Portfolio: DecentAirdrop",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277749886",
+      "kind": "Portfolio",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": "TheJollyLaMa/DecentAirdrop"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOIMk",
+      "title": "Portfolio: DecentCalendar",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277749961",
+      "kind": "Portfolio",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOIRI",
+      "title": "Portfolio: Decent_NDA",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277750034",
+      "kind": "Portfolio",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": "TheJollyLaMa/Decent_NDA"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOIUc",
+      "title": "Portfolio: Decent_UCANN_Play",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277750087",
+      "kind": "Portfolio",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": "TheJollyLaMa/Decent_UCAN_Play"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOIY8",
+      "title": "Portfolio: DuoDuel",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277750159",
+      "kind": "Portfolio",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOIdk",
+      "title": "Portfolio: BabelBet",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277750233",
+      "kind": "Portfolio",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": "TheJollyLaMa/BabelBet"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOIjQ",
+      "title": "Portfolio: BabelBet_OG_Prototype",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277750324",
+      "kind": "Portfolio",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": "TheJollyLaMa/BabelBet"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOIog",
+      "title": "Portfolio: TheJokerWillPlay",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277750408",
+      "kind": "Portfolio",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOIu8",
+      "title": "Portfolio: Bean",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277750511",
+      "kind": "Portfolio",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOI2A",
+      "title": "Portfolio: Asteroid",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277750624",
+      "kind": "Portfolio",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOI9I",
+      "title": "Epic: Build DecentCanopy as a reusable project, fund, and interaction platform",
+      "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/9",
+      "kind": "Issue",
+      "status": "Todo",
+      "workstream": "Canopy self-service",
+      "repository": "TheJollyLaMa/DecentCanopy"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOI-w",
+      "title": "Platform: Define a reusable public project, fund, contract, and evidence schema",
+      "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/17",
+      "kind": "Issue",
+      "status": "Todo",
+      "workstream": "Canopy self-service",
+      "repository": "TheJollyLaMa/DecentCanopy"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOI_Y",
+      "title": "Platform: Add opt-in creator and steward forms for projects, funds, and evidence",
+      "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/12",
+      "kind": "Issue",
+      "status": "Todo",
+      "workstream": "Canopy self-service",
+      "repository": "TheJollyLaMa/DecentCanopy"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOJAA",
+      "title": "Integration: Add DecentBusking public ledger and fund adapter as a reference project",
+      "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/14",
+      "kind": "Issue",
+      "status": "Todo",
+      "workstream": "Public evidence",
+      "repository": "TheJollyLaMa/DecentCanopy"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOJAs",
+      "title": "Platform: Visualize evidence-backed project, fund, contract, and creator connections",
+      "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/13",
+      "kind": "Issue",
+      "status": "Todo",
+      "workstream": "Canopy self-service",
+      "repository": "TheJollyLaMa/DecentCanopy"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOJBc",
+      "title": "Integration: Route Canopy JukeLoop playback through the supported radio media endpoint",
+      "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/15",
+      "kind": "Issue",
+      "status": "Todo",
+      "workstream": "Public evidence",
+      "repository": "TheJollyLaMa/DecentCanopy"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOJCA",
+      "title": "Platform: Document participation, data provenance, and reusable integration onboarding",
+      "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/16",
+      "kind": "Issue",
+      "status": "Todo",
+      "workstream": "Canopy self-service",
+      "repository": "TheJollyLaMa/DecentCanopy"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOJCs",
+      "title": "Feature: Let creators and stewards connect GitHub and link repositories",
+      "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/11",
+      "kind": "Issue",
+      "status": "Todo",
+      "workstream": "Canopy self-service",
+      "repository": "TheJollyLaMa/DecentCanopy"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOJDc",
+      "title": "Epic: Integrate ArtFi as a discoverable funding and relationship layer in DecentCanopy",
+      "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/10",
+      "kind": "Issue",
+      "status": "Todo",
+      "workstream": "Public evidence",
+      "repository": "TheJollyLaMa/DecentCanopy"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOJGg",
+      "title": "ArtFi: Verify contract deployments, funding flow, permissions, and event sources",
+      "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/20",
+      "kind": "Issue",
+      "status": "Todo",
+      "workstream": "Public evidence",
+      "repository": "TheJollyLaMa/DecentCanopy"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOJHE",
+      "title": "ArtFi: Add an evidence-linked ArtFi project blip to creator profiles",
+      "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/18",
+      "kind": "Issue",
+      "status": "Todo",
+      "workstream": "Public evidence",
+      "repository": "TheJollyLaMa/DecentCanopy"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOJHw",
+      "title": "ArtFi: Build a dedicated canopy view for public funding interactions",
+      "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/19",
+      "kind": "Issue",
+      "status": "Todo",
+      "workstream": "Public evidence",
+      "repository": "TheJollyLaMa/DecentCanopy"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOJIQ",
+      "title": "ArtFi: Explain and safely link creator giving and receiving flows",
+      "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/22",
+      "kind": "Issue",
+      "status": "Todo",
+      "workstream": "Public evidence",
+      "repository": "TheJollyLaMa/DecentCanopy"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOJIo",
+      "title": "ArtFi: Add end-to-end tests and contributor guidance for the integration",
+      "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/21",
+      "kind": "Issue",
+      "status": "Todo",
+      "workstream": "Public evidence",
+      "repository": "TheJollyLaMa/DecentCanopy"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOJ9c",
+      "title": "Map ecosystem code offers, expressed needs, and candidate crossovers",
+      "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/24",
+      "kind": "Pull request",
+      "status": "Done",
+      "workstream": "Coordination",
+      "repository": "TheJollyLaMa/DecentCanopy"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOKDA",
+      "title": "Investigate website radio silence: browser rejects recording with DEMUXER_ERROR_NO_SUPPORTED_STREAMS",
+      "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/244",
+      "kind": "Issue",
+      "status": "Done",
+      "workstream": "Busking operations",
+      "repository": "TheJollyLaMa/DecentBusking"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOKJk",
+      "title": "Admin calendar: announce scheduled events to the Discord community",
+      "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/242",
+      "kind": "Issue",
+      "status": "Done",
+      "workstream": "Busking operations",
+      "repository": "TheJollyLaMa/DecentBusking"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOKPo",
+      "title": "Live Performance readiness: escrowed performer pay, admin approval, performer claim, public Live Performers fund",
+      "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/210",
+      "kind": "Issue",
+      "status": "Done",
+      "workstream": "Busking operations",
+      "repository": "TheJollyLaMa/DecentBusking"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOKTg",
+      "title": "Live Performance admin panel: escrow bookings, payment decisions, and public cancellations (extends #210)",
+      "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/223",
+      "kind": "Issue",
+      "status": "Done",
+      "workstream": "Busking operations",
+      "repository": "TheJollyLaMa/DecentBusking"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOKXk",
+      "title": "Epic: Adapt DecentBusking buildout patterns for BigNuten rewards and data",
+      "url": "https://github.com/TheJollyLaMa/BigNuten_Vanilla/issues/337",
+      "kind": "Issue",
+      "status": "Done",
+      "workstream": "Storage and recovery",
+      "repository": "TheJollyLaMa/BigNuten_Vanilla"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOKZc",
+      "title": "Feature: Make bounty payroll replay-safe and receipt-verified",
+      "url": "https://github.com/TheJollyLaMa/BigNuten_Vanilla/issues/338",
+      "kind": "Issue",
+      "status": "Done",
+      "workstream": "Economics",
+      "repository": "TheJollyLaMa/BigNuten_Vanilla"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOKaQ",
+      "title": "Security: Scope and protect wallet-authorized IPFS uploads",
+      "url": "https://github.com/TheJollyLaMa/BigNuten_Vanilla/issues/339",
+      "kind": "Issue",
+      "status": "Done",
+      "workstream": "Storage and recovery",
+      "repository": "TheJollyLaMa/BigNuten_Vanilla"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOKac",
+      "title": "Feature: Clarify treasury coverage, reservations, and verified payments",
+      "url": "https://github.com/TheJollyLaMa/BigNuten_Vanilla/issues/340",
+      "kind": "Issue",
+      "status": "Done",
+      "workstream": "Economics",
+      "repository": "TheJollyLaMa/BigNuten_Vanilla"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOKa4",
+      "title": "Feature: Strengthen snapshot recovery and durable activity history",
+      "url": "https://github.com/TheJollyLaMa/BigNuten_Vanilla/issues/341",
+      "kind": "Issue",
+      "status": "Done",
+      "workstream": "Storage and recovery",
+      "repository": "TheJollyLaMa/BigNuten_Vanilla"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOKbQ",
+      "title": "Feature: Define explicit lifecycle for funded requests and bounty work",
+      "url": "https://github.com/TheJollyLaMa/BigNuten_Vanilla/issues/342",
+      "kind": "Issue",
+      "status": "Done",
+      "workstream": "Economics",
+      "repository": "TheJollyLaMa/BigNuten_Vanilla"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOK3Q",
+      "title": "M0 — Establish the Agency Marathon",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277752692",
+      "kind": "Milestone",
+      "status": "Done",
+      "workstream": "Coordination",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOK78",
+      "title": "M1 — Reuse-first portfolio desk; mock visitor validation",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277752767",
+      "kind": "Milestone",
+      "status": "Done",
+      "workstream": "Canopy self-service",
+      "repository": "TheJollyLaMa/DecentCanopy"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOK_4",
+      "title": "M2 — Repository activity becomes visible",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277752830",
+      "kind": "Milestone",
+      "status": "In Progress",
+      "workstream": "Canopy self-service",
+      "repository": "TheJollyLaMa/DecentCanopy"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOLGQ",
+      "title": "M3 — Creators author offers, needs and connections",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277752932",
+      "kind": "Milestone",
+      "status": "Todo",
+      "workstream": "Canopy self-service",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOLNc",
+      "title": "M4 — Two real providers exercise public evidence",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277753047",
+      "kind": "Milestone",
+      "status": "Todo",
+      "workstream": "Public evidence",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOLRk",
+      "title": "M5 — Restore dependable BigNuten backup/recovery",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277753113",
+      "kind": "Milestone",
+      "status": "In Progress",
+      "workstream": "Storage and recovery",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOLW4",
+      "title": "M6 — Approved public roadmap bridge into Canopy",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277753198",
+      "kind": "Milestone",
+      "status": "Todo",
+      "workstream": "Coordination",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOLcA",
+      "title": "Crossover: DecentCanopy -> ArtFi (public-discovery)",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277753280",
+      "kind": "Crossover",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOLhA",
+      "title": "Crossover: ArtFi -> DecentCanopy (artfi-funded-settlement-and-registry)",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277753360",
+      "kind": "Crossover",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOLns",
+      "title": "Crossover: DecentBusking -> ArtFi (fund-ledgers)",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277753467",
+      "kind": "Crossover",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOLu8",
+      "title": "Crossover: GreenTeaHut_01 -> DecentBusking (green-tea-hut-treasury)",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277753583",
+      "kind": "Crossover",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOL0s",
+      "title": "Crossover: Asteroid -> DecentBusking (ast-game)",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277753675",
+      "kind": "Crossover",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOL7M",
+      "title": "Crossover: Asteroid -> JollySimSiddhi (ast-game)",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277753779",
+      "kind": "Crossover",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOL_8",
+      "title": "Crossover: JollySandbox -> AJollyDecentCodeCamp (jolly-sandbox-payout-demo)",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277753855",
+      "kind": "Crossover",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOMFo",
+      "title": "Crossover: DecentBusking -> DecentCanopy (radio-media-proxy)",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277753946",
+      "kind": "Crossover",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOMM4",
+      "title": "Crossover: DecentBusking -> BigNuten_Vanilla (scoped-uploads)",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277754062",
+      "kind": "Crossover",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOMR8",
+      "title": "Crossover: DecentBusking -> BigNuten_Vanilla (durable-checkpoints)",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277754143",
+      "kind": "Crossover",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCOMXo",
+      "title": "Crossover: DecentBusking -> DecentCanopy (fund-ledgers)",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277754234",
+      "kind": "Crossover",
+      "status": "Todo",
+      "workstream": "Inventory",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCONAU",
+      "title": "Add DecentAgency map and public GitHub repository linking",
+      "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/23",
+      "kind": "Pull request",
+      "status": "Done",
+      "workstream": "Canopy self-service",
+      "repository": "TheJollyLaMa/DecentCanopy"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCONIY",
+      "title": "Decouple from web3.storage and implement provider-agnostic user-owned data architecture",
+      "url": "https://github.com/TheJollyLaMa/BigNuten_Vanilla/issues/328",
+      "kind": "Issue",
+      "status": "Done",
+      "workstream": "Storage and recovery",
+      "repository": "TheJollyLaMa/BigNuten_Vanilla"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCONPQ",
+      "title": "Create feature branch and integrate Pinata provider for IPFS backup/restore",
+      "url": "https://github.com/TheJollyLaMa/BigNuten_Vanilla/issues/330",
+      "kind": "Issue",
+      "status": "Done",
+      "workstream": "Storage and recovery",
+      "repository": "TheJollyLaMa/BigNuten_Vanilla"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCONUk",
+      "title": "Bug: Water intake not persisted to local storage / IPFS snapshot export",
+      "url": "https://github.com/TheJollyLaMa/BigNuten_Vanilla/issues/257",
+      "kind": "Issue",
+      "status": "Done",
+      "workstream": "Storage and recovery",
+      "repository": "TheJollyLaMa/BigNuten_Vanilla"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCP5yY",
+      "title": "Shared IPFS — host adapter contract and conformance matrix",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277866278",
+      "kind": "Milestone",
+      "status": "In Progress",
+      "workstream": "Storage and recovery",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCP52o",
+      "title": "Crossover: Busking + BigNuten -> DecentHead provider controls",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277866346",
+      "kind": "Crossover",
+      "status": "In Progress",
+      "workstream": "Storage and recovery",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCP56w",
+      "title": "Crossover: Canopy -> DecentHead public replication and reward adapters",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277866412",
+      "kind": "Crossover",
+      "status": "In Progress",
+      "workstream": "Storage and recovery",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCP5-k",
+      "title": "Shared IPFS — inventory and migrate embedded header consumers",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=277866473",
+      "kind": "Milestone",
+      "status": "In Progress",
+      "workstream": "Storage and recovery",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZpa8",
+      "title": "Reuse: Header shell, wallet connect and IPFS button",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278504879",
+      "kind": "Shared solution",
+      "status": "In Progress",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZpgA",
+      "title": "Reuse: Footer and community links",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278504960",
+      "kind": "Shared solution",
+      "status": "In Progress",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZpmw",
+      "title": "Reuse: IPFS user data layer (backup/restore, provider choice: Pinata default / own key / IPFS Desktop)",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278505068",
+      "kind": "Shared solution",
+      "status": "Todo",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZpvc",
+      "title": "Reuse: Community pinning and pinning rewards",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278505207",
+      "kind": "Shared solution",
+      "status": "Todo",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZp3I",
+      "title": "Reuse: Payroll and bounty ledgers",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278505330",
+      "kind": "Shared solution",
+      "status": "Todo",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZp9o",
+      "title": "Reuse: Public treasury, fund ledger and evidence schema",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278505434",
+      "kind": "Shared solution",
+      "status": "Todo",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZqEc",
+      "title": "Reuse: Escrow (work orders, sales, bookings, performer pay)",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278505543",
+      "kind": "Shared solution",
+      "status": "Todo",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZqKc",
+      "title": "Reuse: Invoices, funded requests and bounty lifecycle",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278505639",
+      "kind": "Shared solution",
+      "status": "Todo",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZqP0",
+      "title": "Reuse: Subscriptions and memberships",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278505725",
+      "kind": "Shared solution",
+      "status": "Todo",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZqVY",
+      "title": "Reuse: Calendar, scheduling and booking",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278505814",
+      "kind": "Shared solution",
+      "status": "Todo",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZqdE",
+      "title": "Reuse: Sponsored challenge and claim pools (body, learning, place, play)",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278505937",
+      "kind": "Shared solution",
+      "status": "Todo",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZqhw",
+      "title": "Reuse: Marketplace, product NFTs and media catalog",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278506012",
+      "kind": "Shared solution",
+      "status": "In Progress",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZqn0",
+      "title": "Reuse: Encrypted private data and keys",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278506109",
+      "kind": "Shared solution",
+      "status": "Todo",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZqsY",
+      "title": "Reuse: Wallet and chain configuration (ethers version, default chain, contract registry)",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278506182",
+      "kind": "Shared solution",
+      "status": "Todo",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZqxU",
+      "title": "Reuse: 3D scenes, games and visual modules",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278506261",
+      "kind": "Shared solution",
+      "status": "Todo",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZq1s",
+      "title": "Reuse: AI assistants and automation",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278506331",
+      "kind": "Shared solution",
+      "status": "Todo",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZq6A",
+      "title": "Reuse: Learning content and onboarding",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278506400",
+      "kind": "Shared solution",
+      "status": "Todo",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZq-c",
+      "title": "Reuse: Hardware, smarthome and simulation",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278506471",
+      "kind": "Shared solution",
+      "status": "Todo",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZrDw",
+      "title": "Standard S1: License and reuse notice",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278506556",
+      "kind": "Standard",
+      "status": "Done",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZrJA",
+      "title": "Standard S2: README + Agency manifest",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278506640",
+      "kind": "Standard",
+      "status": "Todo",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZrOw",
+      "title": "Standard S3: CI and minimal tests",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278506732",
+      "kind": "Standard",
+      "status": "In Progress",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZrUg",
+      "title": "Standard S4: DecentHead + DecentFooter shell",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278506824",
+      "kind": "Standard",
+      "status": "In Progress",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZrbc",
+      "title": "Standard S5: Shared IPFS data layer",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278506935",
+      "kind": "Standard",
+      "status": "In Progress",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZriY",
+      "title": "Standard S6: Wallet and chain config",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278507046",
+      "kind": "Standard",
+      "status": "In Progress",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZros",
+      "title": "Standard S7: Fund and evidence schema",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278507147",
+      "kind": "Standard",
+      "status": "Todo",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZruw",
+      "title": "Standard S8: Security and secrets",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278507244",
+      "kind": "Standard",
+      "status": "Todo",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZr0A",
+      "title": "Standard S9: Linked in DecentCanopy",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278507328",
+      "kind": "Standard",
+      "status": "Todo",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZr6M",
+      "title": "Standard S10: Contributor path",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278507427",
+      "kind": "Standard",
+      "status": "Todo",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZsAM",
+      "title": "Decision: D1 License direction across Decent repos",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278507523",
+      "kind": "Decision",
+      "status": "Done",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZsFw",
+      "title": "Decision: D2 Repository home: personal account vs A-Decent-Agency org",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278507612",
+      "kind": "Decision",
+      "status": "Todo",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZsLk",
+      "title": "Decision: D3 Default chain, ethers version and contract tooling",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278507705",
+      "kind": "Decision",
+      "status": "Todo",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZsQs",
+      "title": "Decision: D4 Canonical payroll and bounty engine",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278507787",
+      "kind": "Decision",
+      "status": "Todo",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZsWg",
+      "title": "Decision: D5 How shared code is distributed",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278507880",
+      "kind": "Decision",
+      "status": "Done",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZsdE",
+      "title": "Decision: D6 Duplicates, lineage and archive candidates",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278507985",
+      "kind": "Decision",
+      "status": "Todo",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZshg",
+      "title": "Decision: D7 Encryption and recoverable keys for private data",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278508056",
+      "kind": "Decision",
+      "status": "Todo",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZsog",
+      "title": "Registry: Contributors and collaborators",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278508168",
+      "kind": "Registry",
+      "status": "Todo",
+      "workstream": "Community and funding",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZsu4",
+      "title": "Registry: Sponsors and fund sources",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278508270",
+      "kind": "Registry",
+      "status": "Todo",
+      "workstream": "Community and funding",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZs1E",
+      "title": "M7 — Standards baseline for the active core (interleaved ~4h/week)",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278508369",
+      "kind": "Milestone",
+      "status": "In Progress",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZs_4",
+      "title": "M8 — Choose canonical shared solutions",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278508542",
+      "kind": "Milestone",
+      "status": "In Progress",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZtME",
+      "title": "M9 — Extract first shared modules with two consumers each",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278508737",
+      "kind": "Milestone",
+      "status": "In Progress",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZtX8",
+      "title": "M10 — Repository home and legacy consolidation",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278508927",
+      "kind": "Milestone",
+      "status": "Todo",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZtig",
+      "title": "M11 — Contributors and sponsors circle",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278509096",
+      "kind": "Milestone",
+      "status": "Todo",
+      "workstream": "Community and funding",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZtu8",
+      "title": "M12 — Revive economic primitives on shared modules",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278509295",
+      "kind": "Milestone",
+      "status": "Todo",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCZt5I",
+      "title": "M13 — Learning and simulation family",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278509458",
+      "kind": "Milestone",
+      "status": "Todo",
+      "workstream": "Learning and simulation",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCatXw",
+      "title": "DecentHead vNext — the Decent boilerplate: IPFS left, wallet right, About title",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278574460",
+      "kind": "Shared solution",
+      "status": "In Progress",
+      "workstream": "Interface",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCatfI",
+      "title": "Sunset: remove web3.storage / w3up from every repo",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278574578",
+      "kind": "Shared solution",
+      "status": "Todo",
+      "workstream": "Storage and recovery",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCatkY",
+      "title": "Standard S11: Release + Supporter DNFT (1,000 × $10 USDC on Base)",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278574662",
+      "kind": "Standard",
+      "status": "In Progress",
+      "workstream": "Community and funding",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCatog",
+      "title": "Standard S12: Widget build",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278574728",
+      "kind": "Standard",
+      "status": "Todo",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCatuM",
+      "title": "M14 — DecentHead vNext release + first Supporter DNFT",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278574819",
+      "kind": "Milestone",
+      "status": "In Progress",
+      "workstream": "Interface",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCat1M",
+      "title": "M15 — Supporter DNFT release wave: Canopy, Busking, BigNuten",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278574931",
+      "kind": "Milestone",
+      "status": "Todo",
+      "workstream": "Community and funding",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCbLKg",
+      "title": "Decent UCAN: in-browser email → UCAN delegation for the shared IPFS layer",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278604968",
+      "kind": "Shared solution",
+      "status": "Todo",
+      "workstream": "Storage and recovery",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCbLUI",
+      "title": "Canopy: show Supporter DNFTs as coins in project and creator sidepanels",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278605122",
+      "kind": "Shared solution",
+      "status": "Done",
+      "workstream": "Community and funding",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCbLag",
+      "title": "Decent Agency Planning Office: 3D landing page mirroring this Project",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=278605224",
+      "kind": "Shared solution",
+      "status": "Done",
+      "workstream": "Interface",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCipoM",
+      "title": "NEXT 1 — DecentMarket: adopt released DecentHead and show live Supporter listings",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=279094915",
+      "kind": "Crossover",
+      "status": "Done",
+      "workstream": "Interface",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCip0Y",
+      "title": "NEXT 2 — DecentMarket remodel, versioned release and Supporter DNFT",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=279095110",
+      "kind": "Milestone",
+      "status": "Done",
+      "workstream": "Community and funding",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCip_I",
+      "title": "NEXT 3 — Activate Decent DNFT Bot and prove future release announcements",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=279095282",
+      "kind": "Standard",
+      "status": "Done",
+      "workstream": "Community and funding",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCiqIE",
+      "title": "NEXT 4 — Weekly alignment and Supporter wave: Canopy → Busking → BigNuten",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=279095425",
+      "kind": "Milestone",
+      "status": "In Progress",
+      "workstream": "Standards and reuse",
+      "repository": ""
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCrQcM",
+      "title": "Scheduled radio playlists: rule-based discovery hours and wallet-curated, jukebox-funded DJ sets",
+      "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/240",
+      "kind": "Issue",
+      "status": "Done",
+      "workstream": "Busking operations",
+      "repository": "TheJollyLaMa/DecentBusking"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCrRBg",
+      "title": "Named, shareable DJuke playlists: up to 10 songs, private playback or radio playback + $5 fund fee",
+      "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/241",
+      "kind": "Issue",
+      "status": "Done",
+      "workstream": "Busking operations",
+      "repository": "TheJollyLaMa/DecentBusking"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCrRMM",
+      "title": "Mint and release DJuke widget Supporter DNFT (100 × 10 USDC on Base)",
+      "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/245",
+      "kind": "Issue",
+      "status": "Done",
+      "workstream": "Community and funding",
+      "repository": "TheJollyLaMa/DecentBusking"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCrRWE",
+      "title": "Mint and release DVert widget Supporter DNFT (100 × 10 USDC on Base)",
+      "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/246",
+      "kind": "Issue",
+      "status": "Done",
+      "workstream": "Community and funding",
+      "repository": "TheJollyLaMa/DecentBusking"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCrRgs",
+      "title": "DBusk radio widget for DecentCanopy: streamer + vote thumbs",
+      "url": "https://github.com/TheJollyLaMa/DecentBusking/issues/247",
+      "kind": "Issue",
+      "status": "Done",
+      "workstream": "Interface",
+      "repository": "TheJollyLaMa/DecentBusking"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCrvU4",
+      "title": "Add owner-confirmed calendar announcements to Discord",
+      "url": "https://github.com/TheJollyLaMa/DecentBusking/pull/248",
+      "kind": "Pull request",
+      "status": "Done",
+      "workstream": "Busking operations",
+      "repository": "TheJollyLaMa/DecentBusking"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCr28A",
+      "title": "Add one-off Songs Awaiting Your Vote radio hours",
+      "url": "https://github.com/TheJollyLaMa/DecentBusking/pull/249",
+      "kind": "Pull request",
+      "status": "Done",
+      "workstream": "Busking operations",
+      "repository": "TheJollyLaMa/DecentBusking"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCr9Ms",
+      "title": "Add Friday Live bookings, earmarked funding and gated escrow claims",
+      "url": "https://github.com/TheJollyLaMa/DecentBusking/pull/250",
+      "kind": "Pull request",
+      "status": "Done",
+      "workstream": "Busking operations",
+      "repository": "TheJollyLaMa/DecentBusking"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCr9WM",
+      "title": "Add configurable live performance escrow (not deployed)",
+      "url": "https://github.com/TheJollyLaMa/DecentMarket/pull/61",
+      "kind": "Pull request",
+      "status": "Done",
+      "workstream": "Busking operations",
+      "repository": "TheJollyLaMa/DecentMarket"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCsPOQ",
+      "title": "DJuke: add named, shareable playlists",
+      "url": "https://github.com/TheJollyLaMa/DecentBusking/pull/252",
+      "kind": "Pull request",
+      "status": "Done",
+      "workstream": "Busking operations",
+      "repository": "TheJollyLaMa/DecentBusking"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCsPZY",
+      "title": "DJuke: add named playlist batch checkout candidate",
+      "url": "https://github.com/TheJollyLaMa/DecentMarket/pull/62",
+      "kind": "Pull request",
+      "status": "Done",
+      "workstream": "Busking operations",
+      "repository": "TheJollyLaMa/DecentMarket"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhCsPj4",
+      "title": "Fix header: pin DecentHead to pre-v2 commit (restores ankh menus)",
+      "url": "https://github.com/TheJollyLaMa/DecentBusking/pull/251",
+      "kind": "Pull request",
+      "status": "Done",
+      "workstream": "Busking operations",
+      "repository": "TheJollyLaMa/DecentBusking"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhDY_XA",
+      "title": "Planning office: artful project campuses and version-backed site plans",
+      "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/issues/8",
+      "kind": "Issue",
+      "status": "Done",
+      "workstream": "Interface",
+      "repository": "A-Decent-Agency/a-decent-agency.github.io"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhD6jHI",
+      "title": "M16 — BigNuten vNext: community commitment on a tested health foundation",
+      "url": "https://github.com/orgs/A-Decent-Agency/projects/3?pane=issue&itemId=284855410",
+      "kind": "Milestone",
+      "status": "Todo",
+      "workstream": "Community and funding",
+      "repository": "TheJollyLaMa/BigNuten_Vanilla"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhELHuo",
+      "title": "DecentCalendar v1 blueprint: paid time, presence and knowledge on Base",
+      "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/issues/15",
+      "kind": "Milestone",
+      "status": "Todo",
+      "workstream": "Coordination",
+      "repository": "A-Decent-Agency/a-decent-agency.github.io"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhELHwU",
+      "title": "SimCity: render the approved DecentCalendar blueprint without reading its private repository",
+      "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/issues/16",
+      "kind": "Issue",
+      "status": "Todo",
+      "workstream": "Coordination",
+      "repository": "A-Decent-Agency/a-decent-agency.github.io"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhELHws",
+      "title": "Planning Office: wire and verify the DecentCalendar v1 public job board and construction provenance",
+      "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/issues/17",
+      "kind": "Issue",
+      "status": "Todo",
+      "workstream": "Coordination",
+      "repository": "A-Decent-Agency/a-decent-agency.github.io"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhELIMo",
+      "title": "v1 release plan: Base paid scheduling, shared DecentHead and Rabbit Hole",
+      "url": "https://github.com/TheJollyLaMa/DecentCalendar/issues/22",
+      "kind": "Milestone",
+      "status": "Todo",
+      "workstream": "Coordination",
+      "repository": "TheJollyLaMa/DecentCalendar"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhELIPk",
+      "title": "v1 agreement model: settlement, cancellations, fee custody and slot ownership",
+      "url": "https://github.com/TheJollyLaMa/DecentCalendar/issues/23",
+      "kind": "Issue",
+      "status": "Todo",
+      "workstream": "Economics",
+      "repository": "TheJollyLaMa/DecentCalendar"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhELIP8",
+      "title": "Adopt current canonical DecentHead: Base session, orbit style and host-owned IPFS controls",
+      "url": "https://github.com/TheJollyLaMa/DecentCalendar/issues/24",
+      "kind": "Issue",
+      "status": "Todo",
+      "workstream": "Standards and reuse",
+      "repository": "TheJollyLaMa/DecentCalendar"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhELIQc",
+      "title": "DCal About and Follow the White Rabbit: explain paid time without taking actions",
+      "url": "https://github.com/TheJollyLaMa/DecentCalendar/issues/25",
+      "kind": "Issue",
+      "status": "Todo",
+      "workstream": "Interface",
+      "repository": "TheJollyLaMa/DecentCalendar"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhELIQ8",
+      "title": "Base wallet identity and shareable public-calendar routing",
+      "url": "https://github.com/TheJollyLaMa/DecentCalendar/issues/3",
+      "kind": "Issue",
+      "status": "Todo",
+      "workstream": "Interface",
+      "repository": "TheJollyLaMa/DecentCalendar"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhELIRc",
+      "title": "DCal visual identity, asset provenance and reduced-motion background",
+      "url": "https://github.com/TheJollyLaMa/DecentCalendar/issues/4",
+      "kind": "Issue",
+      "status": "Todo",
+      "workstream": "Interface",
+      "repository": "TheJollyLaMa/DecentCalendar"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhELISE",
+      "title": "Public availability publication and wallet-to-CID discovery via shared IPFS adapter",
+      "url": "https://github.com/TheJollyLaMa/DecentCalendar/issues/5",
+      "kind": "Issue",
+      "status": "Todo",
+      "workstream": "Storage and recovery",
+      "repository": "TheJollyLaMa/DecentCalendar"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhELIS4",
+      "title": "Own, public and imported calendar layers with conflict-safe toggles",
+      "url": "https://github.com/TheJollyLaMa/DecentCalendar/issues/6",
+      "kind": "Issue",
+      "status": "Todo",
+      "workstream": "Interface",
+      "repository": "TheJollyLaMa/DecentCalendar"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhELIT0",
+      "title": "Read public DCal availability by wallet across independent browsers",
+      "url": "https://github.com/TheJollyLaMa/DecentCalendar/issues/7",
+      "kind": "Issue",
+      "status": "Todo",
+      "workstream": "Interface",
+      "repository": "TheJollyLaMa/DecentCalendar"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhELIUo",
+      "title": "Accessible public, private, imported and booking-state event labels",
+      "url": "https://github.com/TheJollyLaMa/DecentCalendar/issues/8",
+      "kind": "Issue",
+      "status": "Todo",
+      "workstream": "Interface",
+      "repository": "TheJollyLaMa/DecentCalendar"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhELIVM",
+      "title": "iCalendar and Google Calendar bridges: private busy import and booking export",
+      "url": "https://github.com/TheJollyLaMa/DecentCalendar/issues/26",
+      "kind": "Issue",
+      "status": "Todo",
+      "workstream": "Storage and recovery",
+      "repository": "TheJollyLaMa/DecentCalendar"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhELIV0",
+      "title": "Base bookable-slot model and immutable booking terms",
+      "url": "https://github.com/TheJollyLaMa/DecentCalendar/issues/9",
+      "kind": "Issue",
+      "status": "Todo",
+      "workstream": "Economics",
+      "repository": "TheJollyLaMa/DecentCalendar"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhELIWY",
+      "title": "Base ETH and USDC escrow: 3% settled-booking fee, refunds and expiry",
+      "url": "https://github.com/TheJollyLaMa/DecentCalendar/issues/10",
+      "kind": "Issue",
+      "status": "Todo",
+      "workstream": "Economics",
+      "repository": "TheJollyLaMa/DecentCalendar"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhELIXA",
+      "title": "Create a bookable offer with asset, price, cancellation terms and hardline checkbox",
+      "url": "https://github.com/TheJollyLaMa/DecentCalendar/issues/11",
+      "kind": "Issue",
+      "status": "Todo",
+      "workstream": "Interface",
+      "repository": "TheJollyLaMa/DecentCalendar"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhELIXk",
+      "title": "Base canonical booking-state sync and transaction recovery",
+      "url": "https://github.com/TheJollyLaMa/DecentCalendar/issues/12",
+      "kind": "Issue",
+      "status": "Todo",
+      "workstream": "Public evidence",
+      "repository": "TheJollyLaMa/DecentCalendar"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhELIYY",
+      "title": "Base checkout: ETH, USDC and allowlisted ERC-20 with exact 3% disclosure",
+      "url": "https://github.com/TheJollyLaMa/DecentCalendar/issues/13",
+      "kind": "Issue",
+      "status": "Todo",
+      "workstream": "Economics",
+      "repository": "TheJollyLaMa/DecentCalendar"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhELIY8",
+      "title": "Embed wallet-verified Rabbit Hole video, audio and chat in DCal bookings",
+      "url": "https://github.com/TheJollyLaMa/DecentCalendar/issues/14",
+      "kind": "Issue",
+      "status": "Todo",
+      "workstream": "Interface",
+      "repository": "TheJollyLaMa/DecentCalendar"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhELIZQ",
+      "title": "Optional hardline: shared five-minute countdown and scheduled call termination",
+      "url": "https://github.com/TheJollyLaMa/DecentCalendar/issues/27",
+      "kind": "Issue",
+      "status": "Todo",
+      "workstream": "Interface",
+      "repository": "TheJollyLaMa/DecentCalendar"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhELIZs",
+      "title": "Mobile and accessible DCal: calendar, Head, checkout and Rabbit Hole",
+      "url": "https://github.com/TheJollyLaMa/DecentCalendar/issues/15",
+      "kind": "Issue",
+      "status": "Todo",
+      "workstream": "Interface",
+      "repository": "TheJollyLaMa/DecentCalendar"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhELIaI",
+      "title": "v1 release gates: two-party lifecycle, privacy, failure recovery and mainnet rehearsal",
+      "url": "https://github.com/TheJollyLaMa/DecentCalendar/issues/28",
+      "kind": "Issue",
+      "status": "Todo",
+      "workstream": "Public evidence",
+      "repository": "TheJollyLaMa/DecentCalendar"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhELIa0",
+      "title": "v1 Supporter DNFT release workflow after Calendar is supportable",
+      "url": "https://github.com/TheJollyLaMa/DecentCalendar/issues/21",
+      "kind": "Issue",
+      "status": "Todo",
+      "workstream": "Community and funding",
+      "repository": "TheJollyLaMa/DecentCalendar"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhELIbU",
+      "title": "Base v1 deployment, funds operations and honest planning-map release evidence",
+      "url": "https://github.com/TheJollyLaMa/DecentCalendar/issues/29",
+      "kind": "Issue",
+      "status": "Todo",
+      "workstream": "Coordination",
+      "repository": "TheJollyLaMa/DecentCalendar"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhELIb4",
+      "title": "Publication readiness gate before changing DecentCalendar repository visibility",
+      "url": "https://github.com/TheJollyLaMa/DecentCalendar/issues/30",
+      "kind": "Issue",
+      "status": "Done",
+      "workstream": "Standards and reuse",
+      "repository": "TheJollyLaMa/DecentCalendar"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhFMPZg",
+      "title": "V1: version Base contracts with organizer-approved location rewards",
+      "url": "https://github.com/TheJollyLaMa/DecentPilgrimages/issues/2",
+      "kind": "Issue",
+      "status": "In Progress",
+      "workstream": "Economics",
+      "repository": "TheJollyLaMa/DecentPilgrimages"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhFMPbQ",
+      "title": "V1: shared Decent Head, ankhs, journey onboarding and radio",
+      "url": "https://github.com/TheJollyLaMa/DecentPilgrimages/issues/3",
+      "kind": "Issue",
+      "status": "In Progress",
+      "workstream": "Interface",
+      "repository": "TheJollyLaMa/DecentPilgrimages"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhFMPdE",
+      "title": "V1: steward-gated autopayroll, optional helper and contributor instructions",
+      "url": "https://github.com/TheJollyLaMa/DecentPilgrimages/issues/4",
+      "kind": "Issue",
+      "status": "In Progress",
+      "workstream": "Community and funding",
+      "repository": "TheJollyLaMa/DecentPilgrimages"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhFMPew",
+      "title": "V1 overseer: prove newcomer journey and approve Base migration readiness",
+      "url": "https://github.com/TheJollyLaMa/DecentPilgrimages/issues/5",
+      "kind": "Issue",
+      "status": "In Progress",
+      "workstream": "Coordination",
+      "repository": "TheJollyLaMa/DecentPilgrimages"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhFMPf4",
+      "title": "Preparation: update shared Decent experience without building the game",
+      "url": "https://github.com/TheJollyLaMa/BabelBet/issues/2",
+      "kind": "Issue",
+      "status": "In Progress",
+      "workstream": "Interface",
+      "repository": "TheJollyLaMa/BabelBet"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhFMPg0",
+      "title": "Preparation: gated autopayroll and newcomer contribution/provider etiquette",
+      "url": "https://github.com/TheJollyLaMa/BabelBet/issues/3",
+      "kind": "Issue",
+      "status": "In Progress",
+      "workstream": "Community and funding",
+      "repository": "TheJollyLaMa/BabelBet"
+    },
+    {
+      "id": "PVTI_lADODD7ovc4Bn91hzhFMPiM",
+      "title": "Preparation overseer: validate offline boundary and record future build gates",
+      "url": "https://github.com/TheJollyLaMa/BabelBet/issues/4",
+      "kind": "Issue",
+      "status": "In Progress",
+      "workstream": "Coordination",
+      "repository": "TheJollyLaMa/BabelBet"
+    }
+  ],
+  "repositories": [
+    {
+      "repository": "A-Decent-Agency/a-decent-agency.github.io",
+      "sources": [
+        "Agency catalog",
+        "City",
+        "Office recall",
+        "Progress",
+        "Office board"
+      ]
+    },
+    {
+      "repository": "A-Decent-Agency/DBuskRadio",
+      "sources": [
+        "Agency catalog",
+        "City",
+        "Office recall",
+        "Progress",
+        "Contract catalog"
+      ]
+    },
+    {
+      "repository": "A-Decent-Agency/DecentJukebox",
+      "sources": [
+        "Agency catalog",
+        "City",
+        "Office recall",
+        "Progress",
+        "Office board",
+        "Contract catalog"
+      ]
+    },
+    {
+      "repository": "A-Decent-Agency/DHearse",
+      "sources": [
+        "Agency catalog",
+        "City",
+        "Office recall",
+        "Progress",
+        "Contract catalog"
+      ]
+    },
+    {
+      "repository": "A-Decent-Agency/DMTv",
+      "sources": [
+        "Agency catalog",
+        "City",
+        "Office recall",
+        "Progress",
+        "Contract catalog"
+      ]
+    },
+    {
+      "repository": "A-Decent-Agency/DVert",
+      "sources": [
+        "Agency catalog",
+        "City",
+        "Office recall",
+        "Progress",
+        "Contract catalog"
+      ]
+    },
+    {
+      "repository": "bertux/calangohackteam-eth-latam-hackathon-2025",
+      "sources": [
+        "Creator declaration",
+        "City"
+      ]
+    },
+    {
+      "repository": "bertux/cookie-claim",
+      "sources": [
+        "Creator declaration"
+      ]
+    },
+    {
+      "repository": "bertux/good-names",
+      "sources": [
+        "Creator declaration",
+        "City"
+      ]
+    },
+    {
+      "repository": "cadCAD-org/cadCAD",
+      "sources": [
+        "Agency catalog",
+        "City",
+        "Office recall",
+        "Progress",
+        "Office board"
+      ]
+    },
+    {
+      "repository": "calangoflux/calangohackteam-eth-latam-hackathon-2025",
+      "sources": [
+        "Creator declaration"
+      ]
+    },
+    {
+      "repository": "cauetomaz/atlas-vivo",
+      "sources": [
+        "Creator declaration",
+        "City"
+      ]
+    },
+    {
+      "repository": "cauetomaz/capsula",
+      "sources": [
+        "Creator declaration"
+      ]
+    },
+    {
+      "repository": "cauetomaz/exergiasol",
+      "sources": [
+        "Creator declaration"
+      ]
+    },
+    {
+      "repository": "cauetomaz/gpbr-observer",
+      "sources": [
+        "Creator declaration"
+      ]
+    },
+    {
+      "repository": "cauetomaz/gpbr-toolkit-credit-coomitments-sarafu",
+      "sources": [
+        "Creator declaration"
+      ]
+    },
+    {
+      "repository": "cauetomaz/green-goods",
+      "sources": [
+        "Creator declaration"
+      ]
+    },
+    {
+      "repository": "cauetomaz/grow-observer",
+      "sources": [
+        "Creator declaration"
+      ]
+    },
+    {
+      "repository": "cauetomaz/legal-templates",
+      "sources": [
+        "Creator declaration"
+      ]
+    },
+    {
+      "repository": "cauetomaz/leis",
+      "sources": [
+        "Creator declaration"
+      ]
+    },
+    {
+      "repository": "cauetomaz/observatory-unknown",
+      "sources": [
+        "Creator declaration"
+      ]
+    },
+    {
+      "repository": "cauetomaz/onda-jukebox",
+      "sources": [
+        "Creator declaration"
+      ]
+    },
+    {
+      "repository": "cauetomaz/praca-social",
+      "sources": [
+        "Creator declaration"
+      ]
+    },
+    {
+      "repository": "cauetomaz/regen-toolkit-gpbr",
+      "sources": [
+        "Creator declaration"
+      ]
+    },
+    {
+      "repository": "cauetomaz/v0.1-uniquefy",
+      "sources": [
+        "Creator declaration"
+      ]
+    },
+    {
+      "repository": "exergiasol/exergiasol",
+      "sources": [
+        "Creator declaration"
+      ]
+    },
+    {
+      "repository": "sumitrabliss/paradise-n-genesis",
+      "sources": [
+        "Creator declaration"
+      ]
+    },
+    {
+      "repository": "TheJollyLaMa/AJollyDecentCodeCamp",
+      "sources": [
+        "Agency catalog",
+        "City",
+        "Office recall",
+        "Progress",
+        "Office board"
+      ]
+    },
+    {
+      "repository": "TheJollyLaMa/Arduino_Smarthome",
+      "sources": [
+        "Agency catalog",
+        "City",
+        "Office recall",
+        "Progress",
+        "Office board"
+      ]
+    },
+    {
+      "repository": "TheJollyLaMa/ArtFi",
+      "sources": [
+        "Agency catalog",
+        "City",
+        "Office recall",
+        "Progress",
+        "Office board",
+        "Contract catalog"
+      ]
+    },
+    {
+      "repository": "TheJollyLaMa/BabelBet",
+      "sources": [
+        "Agency catalog",
+        "City",
+        "Office recall",
+        "Progress",
+        "Office board"
+      ]
+    },
+    {
+      "repository": "TheJollyLaMa/BigNuten_Vanilla",
+      "sources": [
+        "Agency catalog",
+        "City",
+        "Office recall",
+        "Progress",
+        "Office board",
+        "Contract catalog"
+      ]
+    },
+    {
+      "repository": "TheJollyLaMa/Decent_NDA",
+      "sources": [
+        "Agency catalog",
+        "City",
+        "Office recall",
+        "Progress",
+        "Office board"
+      ]
+    },
+    {
+      "repository": "TheJollyLaMa/Decent_UCAN_Play",
+      "sources": [
+        "Agency catalog",
+        "City",
+        "Office recall",
+        "Progress",
+        "Office board"
+      ]
+    },
+    {
+      "repository": "TheJollyLaMa/DecentAgency",
+      "sources": [
+        "Agency catalog",
+        "City",
+        "Office recall",
+        "Progress",
+        "Office board"
+      ]
+    },
+    {
+      "repository": "TheJollyLaMa/DecentAirdrop",
+      "sources": [
+        "Agency catalog",
+        "City",
+        "Office recall",
+        "Progress",
+        "Office board",
+        "Contract catalog"
+      ]
+    },
+    {
+      "repository": "TheJollyLaMa/DecentBusking",
+      "sources": [
+        "Agency catalog",
+        "Creator declaration",
+        "City",
+        "Office recall",
+        "Progress",
+        "Office board",
+        "Contract catalog"
+      ]
+    },
+    {
+      "repository": "TheJollyLaMa/DecentCalendar",
+      "sources": [
+        "Agency catalog",
+        "City",
+        "Office recall",
+        "Progress",
+        "Office board",
+        "Contract catalog"
+      ]
+    },
+    {
+      "repository": "TheJollyLaMa/DecentCanopy",
+      "sources": [
+        "Agency catalog",
+        "Creator declaration",
+        "City",
+        "Office recall",
+        "Progress",
+        "Office board",
+        "Contract catalog"
+      ]
+    },
+    {
+      "repository": "TheJollyLaMa/DecentCopyRights",
+      "sources": [
+        "Public candidate · not assigned"
+      ]
+    },
+    {
+      "repository": "TheJollyLaMa/DecentEscrow",
+      "sources": [
+        "Agency catalog",
+        "City",
+        "Office recall",
+        "Progress",
+        "Office board",
+        "Contract catalog"
+      ]
+    },
+    {
+      "repository": "TheJollyLaMa/DecentHead",
+      "sources": [
+        "Agency catalog",
+        "City",
+        "Office recall",
+        "Progress",
+        "Office board",
+        "Contract catalog"
+      ]
+    },
+    {
+      "repository": "TheJollyLaMa/DecentInvoice",
+      "sources": [
+        "Agency catalog",
+        "City",
+        "Office recall",
+        "Progress",
+        "Office board"
+      ]
+    },
+    {
+      "repository": "TheJollyLaMa/DecentMarket",
+      "sources": [
+        "Agency catalog",
+        "City",
+        "Office recall",
+        "Progress",
+        "Office board",
+        "Contract catalog"
+      ]
+    },
+    {
+      "repository": "TheJollyLaMa/DecentMentor",
+      "sources": [
+        "Public candidate · not assigned"
+      ]
+    },
+    {
+      "repository": "TheJollyLaMa/DecentPilgrimages",
+      "sources": [
+        "Agency catalog",
+        "City",
+        "Office recall",
+        "Progress",
+        "Office board",
+        "Contract catalog"
+      ]
+    },
+    {
+      "repository": "TheJollyLaMa/DecentReceipt",
+      "sources": [
+        "Public candidate · not assigned"
+      ]
+    },
+    {
+      "repository": "TheJollyLaMa/DecentSubscriptions",
+      "sources": [
+        "Agency catalog",
+        "City",
+        "Office recall",
+        "Progress",
+        "Office board",
+        "Contract catalog"
+      ]
+    },
+    {
+      "repository": "TheJollyLaMa/DecentVoyager",
+      "sources": [
+        "Agency catalog",
+        "City",
+        "Office recall",
+        "Progress",
+        "Contract catalog"
+      ]
+    },
+    {
+      "repository": "TheJollyLaMa/DecentWeighIn",
+      "sources": [
+        "Public candidate · not assigned"
+      ]
+    },
+    {
+      "repository": "TheJollyLaMa/DLang",
+      "sources": [
+        "Agency catalog",
+        "Creator declaration",
+        "City",
+        "Office recall",
+        "Progress",
+        "Contract catalog"
+      ]
+    },
+    {
+      "repository": "TheJollyLaMa/GreenTeaHut_01",
+      "sources": [
+        "Agency catalog",
+        "City",
+        "Office recall",
+        "Progress",
+        "Office board",
+        "Contract catalog"
+      ]
+    },
+    {
+      "repository": "TheJollyLaMa/jolly-sim-siddhi",
+      "sources": [
+        "Agency catalog",
+        "City",
+        "Office recall",
+        "Progress",
+        "Office board"
+      ]
+    },
+    {
+      "repository": "TheJollyLaMa/JollySandbox",
+      "sources": [
+        "Agency catalog",
+        "City",
+        "Office recall",
+        "Progress",
+        "Office board"
+      ]
+    },
+    {
+      "repository": "TheJollyLaMa/MyDecentTimeline",
+      "sources": [
+        "Public candidate · not assigned"
+      ]
+    },
+    {
+      "repository": "TheJollyLaMa/qArt-code",
+      "sources": [
+        "Agency catalog"
+      ]
+    },
+    {
+      "repository": "TheJollyLaMa/TheGreenTeaParty",
+      "sources": [
+        "Agency catalog",
+        "City",
+        "Office recall",
+        "Progress",
+        "Office board"
+      ]
+    },
+    {
+      "repository": "TheJollyLaMa/UmbrellaAcademy",
+      "sources": [
+        "Agency catalog",
+        "City",
+        "Office recall",
+        "Progress",
+        "Office board"
+      ]
+    },
+    {
+      "repository": "withinthevacuum/w8w-mandala-algorithm",
+      "sources": [
+        "Creator declaration",
+        "City"
+      ]
+    }
+  ],
+  "contracts": [
+    {
+      "address": "0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b",
+      "labels": [
+        "supporter-collection.decentmarket",
+        "DecentNFT v0.2",
+        "supporter-collection.decentmarket.decentagency.eth"
+      ],
+      "repositories": [
+        "TheJollyLaMa/BigNuten_Vanilla",
+        "TheJollyLaMa/DecentCanopy",
+        "TheJollyLaMa/DecentMarket",
+        "TheJollyLaMa/DecentBusking",
+        "TheJollyLaMa/DecentVoyager",
+        "TheJollyLaMa/DecentCalendar",
+        "A-Decent-Agency/DBuskRadio",
+        "A-Decent-Agency/DecentJukebox",
+        "A-Decent-Agency/DHearse",
+        "A-Decent-Agency/DMTv",
+        "A-Decent-Agency/DVert",
+        "TheJollyLaMa/DecentHead",
+        "TheJollyLaMa/DecentPilgrimages",
+        "thejollylama/decentmarket",
+        "thejollylama/bignuten_vanilla",
+        "thejollylama/decentcanopy",
+        "thejollylama/decentbusking",
+        "thejollylama/decentvoyager",
+        "thejollylama/decentcalendar",
+        "a-decent-agency/dbuskradio",
+        "a-decent-agency/decentjukebox",
+        "a-decent-agency/dhearse",
+        "a-decent-agency/dmtv",
+        "a-decent-agency/dvert",
+        "thejollylama/decenthead",
+        "thejollylama/decentpilgrimages"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "ENS catalog",
+          "project": "decentmarket.decentagency.eth"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "big-nuten",
+          "role": "BigNuten manifest: decentNft",
+          "evidence": "https://github.com/thejollylama/bignuten_vanilla/blob/f33c4876b9d3ebf6380cc762b666d38e51036aac/deployments/base.json"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "decent-canopy",
+          "role": "Creator Supporter flow configuration",
+          "evidence": "https://github.com/thejollylama/decentcanopy/blob/4c47219b3517bb24a1651c3f1f2045ad6d55c5b0/community-rewards.json"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "market",
+          "role": "Market configuration: DNFT",
+          "evidence": "https://github.com/thejollylama/decentmarket/blob/a617442380f7b8f19ac6f8b6ac8e0890c41c9935/js/config/contracts.js"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "decent-busking",
+          "role": "Legacy song DNFT collection",
+          "evidence": "https://github.com/thejollylama/decentbusking/blob/6f32659beba992c492f6772fac475dd83fec11a3/docs/CONTRACTS.md"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "asteroid",
+          "role": "Edition reserve and listing record",
+          "evidence": "https://github.com/thejollylama/decentvoyager/blob/3324b27fe727e2efd239cf73b601195c67f05b89/contracts/deployments/base-reserves.json"
+        },
+        {
+          "source": "Steward catalog · edition",
+          "project": "asteroid",
+          "role": "Supporter #80 · v1.0.0",
+          "evidence": "https://github.com/thejollylama/decentvoyager/releases/download/v1.0.0/supporter-minted.json"
+        },
+        {
+          "source": "Steward catalog · edition",
+          "project": "big-nuten",
+          "role": "Supporter #76 · v3.3.0",
+          "evidence": "https://github.com/thejollylama/bignuten_vanilla/releases/download/v3.3.0/supporter-evidence.json"
+        },
+        {
+          "source": "Steward catalog · edition",
+          "project": "calendar",
+          "role": "Supporter #77 · v0.1.0",
+          "evidence": "https://github.com/thejollylama/decentcalendar/releases/download/v0.1.0/supporter-evidence.json"
+        },
+        {
+          "source": "Steward catalog · edition",
+          "project": "dbusk-radio",
+          "role": "Supporter #74 · v0.2.0",
+          "evidence": "https://github.com/a-decent-agency/dbuskradio/releases/download/v0.2.0/supporter-evidence.json"
+        },
+        {
+          "source": "Steward catalog · edition",
+          "project": "decent-busking",
+          "role": "Supporter #75 · v1.0.0",
+          "evidence": "https://github.com/thejollylama/decentbusking/releases/download/v1.0.0/supporter-evidence.json"
+        },
+        {
+          "source": "Steward catalog · edition",
+          "project": "decent-canopy",
+          "role": "Supporter #79 · v0.1.0",
+          "evidence": "https://github.com/thejollylama/decentcanopy/releases/download/v0.1.0/supporter-evidence.json"
+        },
+        {
+          "source": "Steward catalog · edition",
+          "project": "decent-jukebox",
+          "role": "Supporter #72 · v0.2.0",
+          "evidence": "https://github.com/a-decent-agency/decentjukebox/releases/download/v0.2.0/supporter-evidence.json"
+        },
+        {
+          "source": "Steward catalog · edition",
+          "project": "dhearse",
+          "role": "Supporter #81 · v0.1.1",
+          "evidence": "https://github.com/a-decent-agency/dhearse/releases/download/v0.1.1/supporter-evidence.json"
+        },
+        {
+          "source": "Steward catalog · edition",
+          "project": "dmtv",
+          "role": "Supporter #82 in dated inventory; not a mint timestamp",
+          "evidence": "https://github.com/thejollylama/decentcanopy/blob/4c47219b3517bb24a1651c3f1f2045ad6d55c5b0/data/supporter-dnfts.json"
+        },
+        {
+          "source": "Steward catalog · edition",
+          "project": "dvert",
+          "role": "Supporter #73 · v0.2.1",
+          "evidence": "https://github.com/a-decent-agency/dvert/releases/download/v0.2.1/supporter-evidence.json"
+        },
+        {
+          "source": "Steward catalog · edition",
+          "project": "head",
+          "role": "Supporter #70 · v2.0.0",
+          "evidence": "https://github.com/thejollylama/decenthead/releases/download/v2.0.0/supporter-evidence.json"
+        },
+        {
+          "source": "Steward catalog · edition",
+          "project": "market",
+          "role": "Supporter #71 · v0.3.1",
+          "evidence": "https://github.com/thejollylama/decentmarket/releases/download/v0.3.1/supporter-evidence.json"
+        },
+        {
+          "source": "Steward catalog · edition",
+          "project": "pilgrimages",
+          "role": "Supporter #78 · v0.1.1",
+          "evidence": "https://github.com/thejollylama/decentpilgrimages/releases/download/v0.1.1/supporter-evidence.json"
+        }
+      ]
+    },
+    {
+      "address": "0x31b07b83e99a9bdf379bf40225b8a80d3804c89d",
+      "labels": [
+        "sales-escrow.decentmarket",
+        "Supporter sales escrow",
+        "sales-escrow.decentmarket.decentagency.eth",
+        "DecentEscrow v0.1"
+      ],
+      "repositories": [
+        "TheJollyLaMa/BigNuten_Vanilla",
+        "TheJollyLaMa/DecentMarket",
+        "TheJollyLaMa/DecentBusking",
+        "TheJollyLaMa/DecentVoyager",
+        "TheJollyLaMa/DecentCalendar",
+        "A-Decent-Agency/DBuskRadio",
+        "TheJollyLaMa/DecentCanopy",
+        "A-Decent-Agency/DecentJukebox",
+        "A-Decent-Agency/DHearse",
+        "A-Decent-Agency/DVert",
+        "TheJollyLaMa/DecentHead",
+        "TheJollyLaMa/DecentPilgrimages",
+        "thejollylama/decentmarket",
+        "thejollylama/bignuten_vanilla",
+        "thejollylama/decentbusking",
+        "thejollylama/decentvoyager",
+        "thejollylama/decentcalendar",
+        "a-decent-agency/dbuskradio",
+        "thejollylama/decentcanopy",
+        "a-decent-agency/decentjukebox",
+        "a-decent-agency/dhearse",
+        "a-decent-agency/dvert",
+        "thejollylama/decenthead",
+        "thejollylama/decentpilgrimages"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "ENS catalog",
+          "project": "decentmarket.decentagency.eth"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "big-nuten",
+          "role": "BigNuten manifest: decentEscrow",
+          "evidence": "https://github.com/thejollylama/bignuten_vanilla/blob/f33c4876b9d3ebf6380cc762b666d38e51036aac/deployments/base.json"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "market",
+          "role": "Market configuration: ESCROW",
+          "evidence": "https://github.com/thejollylama/decentmarket/blob/a617442380f7b8f19ac6f8b6ac8e0890c41c9935/js/config/contracts.js"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "decent-busking",
+          "role": "Supporter DNFT sales (no listings yet)",
+          "evidence": "https://github.com/thejollylama/decentbusking/blob/6f32659beba992c492f6772fac475dd83fec11a3/docs/CONTRACTS.md"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "asteroid",
+          "role": "Edition reserve and listing record",
+          "evidence": "https://github.com/thejollylama/decentvoyager/blob/3324b27fe727e2efd239cf73b601195c67f05b89/contracts/deployments/base-reserves.json"
+        },
+        {
+          "source": "Steward catalog · edition",
+          "project": "asteroid",
+          "role": "Release lists Supporter #80 at listing 10; not live stock",
+          "evidence": "https://github.com/thejollylama/decentvoyager/releases/download/v1.0.0/supporter-minted.json"
+        },
+        {
+          "source": "Steward catalog · edition",
+          "project": "big-nuten",
+          "role": "Release lists Supporter #76 at listing 6; not live stock",
+          "evidence": "https://github.com/thejollylama/bignuten_vanilla/releases/download/v3.3.0/supporter-evidence.json"
+        },
+        {
+          "source": "Steward catalog · edition",
+          "project": "calendar",
+          "role": "Release lists Supporter #77 at listing 7; not live stock",
+          "evidence": "https://github.com/thejollylama/decentcalendar/releases/download/v0.1.0/supporter-evidence.json"
+        },
+        {
+          "source": "Steward catalog · edition",
+          "project": "dbusk-radio",
+          "role": "Release lists Supporter #74 at listing 4; not live stock",
+          "evidence": "https://github.com/a-decent-agency/dbuskradio/releases/download/v0.2.0/supporter-evidence.json"
+        },
+        {
+          "source": "Steward catalog · edition",
+          "project": "decent-busking",
+          "role": "Release lists Supporter #75 at listing 5; not live stock",
+          "evidence": "https://github.com/thejollylama/decentbusking/releases/download/v1.0.0/supporter-evidence.json"
+        },
+        {
+          "source": "Steward catalog · edition",
+          "project": "decent-canopy",
+          "role": "Release lists Supporter #79 at listing 9; not live stock",
+          "evidence": "https://github.com/thejollylama/decentcanopy/releases/download/v0.1.0/supporter-evidence.json"
+        },
+        {
+          "source": "Steward catalog · edition",
+          "project": "decent-jukebox",
+          "role": "Release lists Supporter #72 at listing 2; not live stock",
+          "evidence": "https://github.com/a-decent-agency/decentjukebox/releases/download/v0.2.0/supporter-evidence.json"
+        },
+        {
+          "source": "Steward catalog · edition",
+          "project": "dhearse",
+          "role": "Release lists Supporter #81 at listing 21; not live stock",
+          "evidence": "https://github.com/a-decent-agency/dhearse/releases/download/v0.1.1/supporter-evidence.json"
+        },
+        {
+          "source": "Steward catalog · edition",
+          "project": "dvert",
+          "role": "Release lists Supporter #73 at listing 3; not live stock",
+          "evidence": "https://github.com/a-decent-agency/dvert/releases/download/v0.2.1/supporter-evidence.json"
+        },
+        {
+          "source": "Steward catalog · edition",
+          "project": "head",
+          "role": "Release lists Supporter #70 at listing 0; not live stock",
+          "evidence": "https://github.com/thejollylama/decenthead/releases/download/v2.0.0/supporter-evidence.json"
+        },
+        {
+          "source": "Steward catalog · edition",
+          "project": "market",
+          "role": "Release lists Supporter #71 at listing 1; not live stock",
+          "evidence": "https://github.com/thejollylama/decentmarket/releases/download/v0.3.1/supporter-evidence.json"
+        },
+        {
+          "source": "Steward catalog · edition",
+          "project": "pilgrimages",
+          "role": "Release lists Supporter #78 at listing 8; not live stock",
+          "evidence": "https://github.com/thejollylama/decentpilgrimages/releases/download/v0.1.1/supporter-evidence.json"
+        }
+      ]
+    },
+    {
+      "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "labels": [
+        "USDC"
+      ],
+      "repositories": [
+        "TheJollyLaMa/BigNuten_Vanilla",
+        "TheJollyLaMa/GreenTeaHut_01",
+        "TheJollyLaMa/DecentBusking",
+        "TheJollyLaMa/DecentCanopy",
+        "TheJollyLaMa/DecentMarket",
+        "TheJollyLaMa/DLang",
+        "thejollylama/bignuten_vanilla",
+        "thejollylama/greenteahut_01",
+        "thejollylama/decentbusking",
+        "thejollylama/decentcanopy",
+        "thejollylama/decentmarket",
+        "thejollylama/dlang"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "big-nuten",
+          "role": "Configured payroll asset",
+          "evidence": "https://github.com/thejollylama/bignuten_vanilla/blob/f33c4876b9d3ebf6380cc762b666d38e51036aac/settlement-router.json"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "green-tea-hut",
+          "role": "Storefront currency",
+          "evidence": "https://github.com/thejollylama/greenteahut_01/blob/0308532eadfc48018d78d81df2c698b0a6e45d4a/web/storefront-deployment.json"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "decent-busking",
+          "role": "Configured payroll or campaign asset: USDC",
+          "evidence": "https://github.com/thejollylama/decentbusking/blob/6f32659beba992c492f6772fac475dd83fec11a3/payroll-assets.json"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "decent-canopy",
+          "role": "Configured payroll or campaign asset: USDC",
+          "evidence": "https://github.com/thejollylama/decentcanopy/blob/4c47219b3517bb24a1651c3f1f2045ad6d55c5b0/payroll-assets.json"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "market",
+          "role": "Market configuration: USDC",
+          "evidence": "https://github.com/thejollylama/decentmarket/blob/a617442380f7b8f19ac6f8b6ac8e0890c41c9935/js/config/contracts.js"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "decent-busking",
+          "role": "Payment token",
+          "evidence": "https://github.com/thejollylama/decentbusking/blob/6f32659beba992c492f6772fac475dd83fec11a3/docs/CONTRACTS.md"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "dlang",
+          "role": "Round asset",
+          "evidence": "https://github.com/thejollylama/dlang/blob/279aed357160dbe4a9bbf43022442e8c5fc0aa69/public/dlang/deployment.json"
+        }
+      ]
+    },
+    {
+      "address": "0x44c4516768e47cd97cff2561b81a74699f23f8ec",
+      "labels": [
+        "ART"
+      ],
+      "repositories": [
+        "TheJollyLaMa/BigNuten_Vanilla",
+        "TheJollyLaMa/ArtFi",
+        "TheJollyLaMa/DecentBusking",
+        "TheJollyLaMa/DecentCanopy",
+        "thejollylama/bignuten_vanilla",
+        "thejollylama/artfi",
+        "thejollylama/decentbusking",
+        "thejollylama/decentcanopy"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "big-nuten",
+          "role": "Configured payroll asset",
+          "evidence": "https://github.com/thejollylama/bignuten_vanilla/blob/f33c4876b9d3ebf6380cc762b666d38e51036aac/settlement-router.json"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "artfi",
+          "role": "Settlement asset",
+          "evidence": "https://github.com/thejollylama/artfi/blob/2d98a6f035a9acf0163dca423035bd89e7d11a10/index.html"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "decent-busking",
+          "role": "Configured payroll or campaign asset: ART",
+          "evidence": "https://github.com/thejollylama/decentbusking/blob/6f32659beba992c492f6772fac475dd83fec11a3/payroll-assets.json"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "decent-canopy",
+          "role": "Configured payroll or campaign asset: ART",
+          "evidence": "https://github.com/thejollylama/decentcanopy/blob/4c47219b3517bb24a1651c3f1f2045ad6d55c5b0/payroll-assets.json"
+        }
+      ]
+    },
+    {
+      "address": "0x25acb773159af5a5c672defe31c7fff6a9a93736",
+      "labels": [
+        "BNUT"
+      ],
+      "repositories": [
+        "TheJollyLaMa/BigNuten_Vanilla",
+        "TheJollyLaMa/DecentMarket",
+        "TheJollyLaMa/DecentBusking",
+        "TheJollyLaMa/DecentVoyager",
+        "thejollylama/bignuten_vanilla",
+        "thejollylama/decentmarket",
+        "thejollylama/decentbusking",
+        "thejollylama/decentvoyager"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "big-nuten",
+          "role": "BigNuten manifest: bnut",
+          "evidence": "https://github.com/thejollylama/bignuten_vanilla/blob/f33c4876b9d3ebf6380cc762b666d38e51036aac/deployments/base.json"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "big-nuten",
+          "role": "Configured payroll asset",
+          "evidence": "https://github.com/thejollylama/bignuten_vanilla/blob/f33c4876b9d3ebf6380cc762b666d38e51036aac/settlement-router.json"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "market",
+          "role": "Market configuration: BNUT",
+          "evidence": "https://github.com/thejollylama/decentmarket/blob/a617442380f7b8f19ac6f8b6ac8e0890c41c9935/js/config/contracts.js"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "decent-busking",
+          "role": "Governance and bounty token",
+          "evidence": "https://github.com/thejollylama/decentbusking/blob/6f32659beba992c492f6772fac475dd83fec11a3/docs/CONTRACTS.md"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "asteroid",
+          "role": "Rewards budget asset",
+          "evidence": "https://github.com/thejollylama/decentvoyager/blob/3324b27fe727e2efd239cf73b601195c67f05b89/contracts/deployments/base-rewards.json"
+        }
+      ]
+    },
+    {
+      "address": "0x8ecca903e2a6daa8ccbb933700e4f2c58c44a4b5",
+      "labels": [
+        "Settlements Router",
+        "ArtFi settlement router"
+      ],
+      "repositories": [
+        "TheJollyLaMa/BigNuten_Vanilla",
+        "TheJollyLaMa/ArtFi",
+        "TheJollyLaMa/DecentBusking",
+        "TheJollyLaMa/DecentCanopy",
+        "thejollylama/bignuten_vanilla",
+        "thejollylama/artfi",
+        "thejollylama/decentbusking",
+        "thejollylama/decentcanopy"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "big-nuten",
+          "role": "Repo development: bignuten-repo-dev",
+          "evidence": "https://github.com/thejollylama/bignuten_vanilla/blob/f33c4876b9d3ebf6380cc762b666d38e51036aac/settlement-router.json"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "big-nuten",
+          "role": "Data sharing: bignuten-health-data-rewards",
+          "evidence": "https://github.com/thejollylama/bignuten_vanilla/blob/f33c4876b9d3ebf6380cc762b666d38e51036aac/data-sharing-settlement.json"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "big-nuten",
+          "role": "Node rewards: bignuten-data-rewards",
+          "evidence": "https://github.com/thejollylama/bignuten_vanilla/blob/f33c4876b9d3ebf6380cc762b666d38e51036aac/network-registry.json"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "artfi",
+          "role": "ArtFi treasury interface",
+          "evidence": "https://github.com/thejollylama/artfi/blob/2d98a6f035a9acf0163dca423035bd89e7d11a10/index.html"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "decent-settlements-router",
+          "role": "Shared router identified by the ArtFi interface",
+          "evidence": "https://github.com/thejollylama/artfi/blob/2d98a6f035a9acf0163dca423035bd89e7d11a10/index.html"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "decent-busking",
+          "role": "Payroll fund: dbusk-repo-dev",
+          "evidence": "https://github.com/thejollylama/decentbusking/blob/6f32659beba992c492f6772fac475dd83fec11a3/payroll-assets.json"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "decent-canopy",
+          "role": "Payroll fund: decentcanopy-repo-dev",
+          "evidence": "https://github.com/thejollylama/decentcanopy/blob/4c47219b3517bb24a1651c3f1f2045ad6d55c5b0/payroll-assets.json"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "decent-busking",
+          "role": "Fund accounting: repo-dev, pinner, Top 10 funds and payroll payouts",
+          "evidence": "https://github.com/thejollylama/decentbusking/blob/6f32659beba992c492f6772fac475dd83fec11a3/docs/CONTRACTS.md"
+        }
+      ]
+    },
+    {
+      "address": "0x3e62ef3e204799ffd658b37b32ff8a359c0af4ad",
+      "labels": [
+        "creator-minter.decentmarket",
+        "Creator Supporter Minter",
+        "creator-minter.decentmarket.decentagency.eth"
+      ],
+      "repositories": [
+        "TheJollyLaMa/DecentCanopy",
+        "TheJollyLaMa/DecentMarket",
+        "thejollylama/decentmarket",
+        "thejollylama/decentcanopy"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "ENS catalog",
+          "project": "decentmarket.decentagency.eth"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "decent-canopy",
+          "role": "Creator Supporter flow configuration",
+          "evidence": "https://github.com/thejollylama/decentcanopy/blob/4c47219b3517bb24a1651c3f1f2045ad6d55c5b0/community-rewards.json"
+        },
+        {
+          "source": "Steward catalog · deployment",
+          "project": "market",
+          "role": "CreatorSupporterMinter_v0_1",
+          "evidence": "https://github.com/thejollylama/decentmarket/blob/a617442380f7b8f19ac6f8b6ac8e0890c41c9935/deployments/creator-supporter-base.json"
+        }
+      ]
+    },
+    {
+      "address": "0x64d5adc50e5513975eff7e9ba366b7ee58586fa3",
+      "labels": [
+        "nft-v03.decentmarket",
+        "DecentNFT v0.3",
+        "nft-v03.decentmarket.decentagency.eth"
+      ],
+      "repositories": [
+        "TheJollyLaMa/DecentMarket",
+        "TheJollyLaMa/DecentBusking",
+        "thejollylama/decentmarket",
+        "thejollylama/decentbusking"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "ENS catalog",
+          "project": "decentmarket.decentagency.eth"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "market",
+          "role": "Market configuration: DNFT_BUSKING",
+          "evidence": "https://github.com/thejollylama/decentmarket/blob/a617442380f7b8f19ac6f8b6ac8e0890c41c9935/js/config/contracts.js"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "decent-busking",
+          "role": "Song DNFT collection",
+          "evidence": "https://github.com/thejollylama/decentbusking/blob/6f32659beba992c492f6772fac475dd83fec11a3/docs/CONTRACTS.md"
+        },
+        {
+          "source": "Steward catalog · deployment",
+          "project": "decent-busking",
+          "role": "Busking launch manifest",
+          "evidence": "https://github.com/thejollylama/decentmarket/blob/a617442380f7b8f19ac6f8b6ac8e0890c41c9935/deployments/dbusk-base.json"
+        }
+      ]
+    },
+    {
+      "address": "0xd3244ac3552e983bdf2b9dd5c0fe51410447b778",
+      "labels": [
+        "ommm.decentlanguage",
+        "Ommm",
+        "ommm.decentlanguage.decentagency.eth"
+      ],
+      "repositories": [
+        "TheJollyLaMa/DecentCanopy",
+        "TheJollyLaMa/DLang",
+        "thejollylama/dlang",
+        "thejollylama/decentcanopy"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "ENS catalog",
+          "project": "decentlanguage.decentagency.eth"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "decent-canopy",
+          "role": "Configured payroll or campaign asset: Ommm",
+          "evidence": "https://github.com/thejollylama/decentcanopy/blob/4c47219b3517bb24a1651c3f1f2045ad6d55c5b0/payroll-assets.json"
+        },
+        {
+          "source": "Steward catalog · deployment",
+          "project": "dlang",
+          "role": "Ommm v1 rollout",
+          "evidence": "https://github.com/thejollylama/dlang/blob/279aed357160dbe4a9bbf43022442e8c5fc0aa69/public/dlang/ommm-deployment.json"
+        }
+      ]
+    },
+    {
+      "address": "0xf51d2f7892cf9d49e14df4afdf227a59ee170a51",
+      "labels": [
+        "requests-v05.djuke",
+        "DJuke v0.5",
+        "requests-v05.djuke.decentagency.eth"
+      ],
+      "repositories": [
+        "TheJollyLaMa/DecentBusking",
+        "A-Decent-Agency/DecentJukebox",
+        "thejollylama/decentmarket",
+        "thejollylama/decentbusking",
+        "a-decent-agency/decentjukebox"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "ENS catalog",
+          "project": "djuke.decentagency.eth"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "decent-busking",
+          "role": "Busking configuration: djukeContractAddress",
+          "evidence": "https://github.com/thejollylama/decentbusking/blob/6f32659beba992c492f6772fac475dd83fec11a3/decent.config.js"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "decent-busking",
+          "role": "USDC-only single/playlist purchases; standard Base network gas, no worker surcharge; 90/8/2 song settlement",
+          "evidence": "https://github.com/thejollylama/decentbusking/blob/6f32659beba992c492f6772fac475dd83fec11a3/docs/CONTRACTS.md"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "decent-jukebox",
+          "role": "Widget host configuration, not an independent deployment",
+          "evidence": "https://github.com/a-decent-agency/decentjukebox/blob/3958594ca7f355f412894291cb12de8dd2b12ed1/index.html"
+        },
+        {
+          "source": "Steward catalog · deployment",
+          "project": "decent-busking",
+          "role": "Jukebox host",
+          "evidence": "https://github.com/thejollylama/decentmarket/blob/a617442380f7b8f19ac6f8b6ac8e0890c41c9935/deployments/djuke-v05-base.json"
+        }
+      ]
+    },
+    {
+      "address": "0xca55a59bd2c15d0f11ae5f7e7e96bb58eb0b7de5",
+      "labels": [
+        "rewards.voyager",
+        "Voyager Rewards",
+        "rewards.voyager.decentagency.eth"
+      ],
+      "repositories": [
+        "TheJollyLaMa/DecentVoyager",
+        "A-Decent-Agency/DHearse",
+        "thejollylama/decentvoyager",
+        "a-decent-agency/dhearse"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "ENS catalog",
+          "project": "voyager.decentagency.eth"
+        },
+        {
+          "source": "Steward catalog · deployment",
+          "project": "asteroid",
+          "role": "Funded rewards vault",
+          "evidence": "https://github.com/thejollylama/decentvoyager/blob/3324b27fe727e2efd239cf73b601195c67f05b89/contracts/deployments/base-rewards.json"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "dhearse",
+          "role": "DHearse #81 funded Voyager rewards",
+          "evidence": "https://github.com/thejollylama/decentvoyager/blob/3324b27fe727e2efd239cf73b601195c67f05b89/contracts/deployments/dhearse-v0.1.1.json"
+        }
+      ]
+    },
+    {
+      "address": "0x77a4d39e1926db9870de6172ab8079c2cfa68946",
+      "labels": [
+        "seller-listings.decentmarket",
+        "Supporter Seller Listings",
+        "seller-listings.decentmarket.decentagency.eth"
+      ],
+      "repositories": [
+        "TheJollyLaMa/DecentCanopy",
+        "TheJollyLaMa/DecentMarket",
+        "thejollylama/decentmarket",
+        "thejollylama/decentcanopy"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "ENS catalog",
+          "project": "decentmarket.decentagency.eth"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "decent-canopy",
+          "role": "Creator Supporter flow configuration",
+          "evidence": "https://github.com/thejollylama/decentcanopy/blob/4c47219b3517bb24a1651c3f1f2045ad6d55c5b0/community-rewards.json"
+        },
+        {
+          "source": "Steward catalog · deployment",
+          "project": "market",
+          "role": "DecentSupporterListings_v0_1",
+          "evidence": "https://github.com/thejollylama/decentmarket/blob/a617442380f7b8f19ac6f8b6ac8e0890c41c9935/deployments/creator-supporter-base.json"
+        }
+      ]
+    },
+    {
+      "address": "0xa61869fd9c4376ff1da9e7df48b5ba746d4bd048",
+      "labels": [
+        "appointments.decentcalendar",
+        "DCal Appointments",
+        "appointments.decentcalendar.decentagency.eth"
+      ],
+      "repositories": [
+        "TheJollyLaMa/DecentCalendar",
+        "thejollylama/decentcalendar"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "ENS catalog",
+          "project": "decentcalendar.decentagency.eth"
+        },
+        {
+          "source": "Steward catalog · deployment",
+          "project": "calendar",
+          "role": "Calendar appointments-1",
+          "evidence": "https://github.com/thejollylama/decentcalendar/blob/08e60c4157e294be85d2fc88a5a53b33778d5bd9/docs/deployments/base-dcal-appointments-1.json"
+        }
+      ]
+    },
+    {
+      "address": "0xd7cbf782b95e05b24eb7d90a5ff3dd02b10f4b45",
+      "labels": [
+        "arena.voyager",
+        "VoyagerArena",
+        "arena.voyager.decentagency.eth"
+      ],
+      "repositories": [
+        "TheJollyLaMa/DecentVoyager",
+        "thejollylama/decentvoyager"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "ENS catalog",
+          "project": "voyager.decentagency.eth"
+        },
+        {
+          "source": "Steward catalog · deployment",
+          "project": "asteroid",
+          "role": "Voyager rollout",
+          "evidence": "https://github.com/thejollylama/decentvoyager/blob/3324b27fe727e2efd239cf73b601195c67f05b89/contracts/deployments/base.json"
+        }
+      ]
+    },
+    {
+      "address": "0x4e70ac13ea266d76d872411da8b4e80460af4423",
+      "labels": [
+        "ArtFi Network Registry"
+      ],
+      "repositories": [
+        "TheJollyLaMa/ArtFi",
+        "thejollylama/artfi"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "artfi",
+          "role": "Network registry",
+          "evidence": "https://github.com/thejollylama/artfi/blob/2d98a6f035a9acf0163dca423035bd89e7d11a10/index.html"
+        }
+      ]
+    },
+    {
+      "address": "0xb079b367efa71aa4c9358d4a46d72dfd0af4bc44",
+      "labels": [
+        "booking-rewards.decentcalendar",
+        "DCal Booking Rewards",
+        "booking-rewards.decentcalendar.decentagency.eth"
+      ],
+      "repositories": [
+        "TheJollyLaMa/DecentCalendar",
+        "thejollylama/decentcalendar"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "ENS catalog",
+          "project": "decentcalendar.decentagency.eth"
+        },
+        {
+          "source": "Steward catalog · deployment",
+          "project": "calendar",
+          "role": "Calendar booking-rewards-1",
+          "evidence": "https://github.com/thejollylama/decentcalendar/blob/08e60c4157e294be85d2fc88a5a53b33778d5bd9/docs/deployments/base-dcal-booking-rewards-1.json"
+        }
+      ]
+    },
+    {
+      "address": "0x56844e14d2e29fb8d9df04b1f19fb9d732c5063a",
+      "labels": [
+        "booking.decentcalendar",
+        "DCal Booking",
+        "booking.decentcalendar.decentagency.eth"
+      ],
+      "repositories": [
+        "TheJollyLaMa/DecentCalendar",
+        "thejollylama/decentcalendar"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "ENS catalog",
+          "project": "decentcalendar.decentagency.eth"
+        },
+        {
+          "source": "Steward catalog · deployment",
+          "project": "calendar",
+          "role": "Calendar timebox-1",
+          "evidence": "https://github.com/thejollylama/decentcalendar/blob/08e60c4157e294be85d2fc88a5a53b33778d5bd9/docs/deployments/base-dcal-timebox-1.json"
+        }
+      ]
+    },
+    {
+      "address": "0xc73c9623c6e8e9c43872b1883ae4a290f2badd6f",
+      "labels": [
+        "campaigns.dvert",
+        "DeVert v0.2",
+        "campaigns.dvert.decentagency.eth"
+      ],
+      "repositories": [
+        "TheJollyLaMa/DecentBusking",
+        "thejollylama/decentmarket",
+        "thejollylama/decentbusking"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "ENS catalog",
+          "project": "dvert.decentagency.eth"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "decent-busking",
+          "role": "Busking configuration: devertContractAddress",
+          "evidence": "https://github.com/thejollylama/decentbusking/blob/6f32659beba992c492f6772fac475dd83fec11a3/decent.config.js"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "decent-busking",
+          "role": "USDC-only campaigns, platform-funded worker; unchanged 45/45/8/2 routing",
+          "evidence": "https://github.com/thejollylama/decentbusking/blob/6f32659beba992c492f6772fac475dd83fec11a3/docs/CONTRACTS.md"
+        },
+        {
+          "source": "Steward catalog · deployment",
+          "project": "decent-busking",
+          "role": "Busking campaign and queue rollout",
+          "evidence": "https://github.com/thejollylama/decentmarket/blob/a617442380f7b8f19ac6f8b6ac8e0890c41c9935/deployments/devert-v02-base.json"
+        }
+      ]
+    },
+    {
+      "address": "0x64ace0bdc76c18fa07dbe2cdc8caab510fb71961",
+      "labels": [
+        "distributor.decentairdrop",
+        "DecentAirdropV1",
+        "distributor.decentairdrop.decentagency.eth"
+      ],
+      "repositories": [
+        "TheJollyLaMa/DecentAirdrop",
+        "thejollylama/decentairdrop"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "ENS catalog",
+          "project": "decentairdrop.decentagency.eth"
+        },
+        {
+          "source": "Steward catalog · deployment",
+          "project": "airdrop",
+          "role": "Base deployment manifest",
+          "evidence": "https://github.com/thejollylama/decentairdrop/blob/67d573710830954e01751904eb477d3bef85481e/data/deployment.json"
+        }
+      ]
+    },
+    {
+      "address": "0x82a21d2039c239d141a26fa82999bfc2b295aba6",
+      "labels": [
+        "DMTv video escrow"
+      ],
+      "repositories": [
+        "TheJollyLaMa/DecentBusking",
+        "thejollylama/decentbusking"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "decent-busking",
+          "role": "Busking configuration: dmtvEscrowAddress",
+          "evidence": "https://github.com/thejollylama/decentbusking/blob/6f32659beba992c492f6772fac475dd83fec11a3/decent.config.js"
+        }
+      ]
+    },
+    {
+      "address": "0x9c9ae39400b9c723dd395211ab643eac3dfbfc5a",
+      "labels": [
+        "governance.bignuten",
+        "BigNuten Governance",
+        "governance.bignuten.decentagency.eth"
+      ],
+      "repositories": [
+        "TheJollyLaMa/BigNuten_Vanilla",
+        "thejollylama/bignuten_vanilla"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "ENS catalog",
+          "project": "bignuten.decentagency.eth"
+        },
+        {
+          "source": "Steward catalog · deployment",
+          "project": "big-nuten",
+          "role": "BigNuten manifest: governance",
+          "evidence": "https://github.com/thejollylama/bignuten_vanilla/blob/f33c4876b9d3ebf6380cc762b666d38e51036aac/deployments/base.json"
+        }
+      ]
+    },
+    {
+      "address": "0xde00a0b54fb76dc453b3a68522c592617430556c",
+      "labels": [
+        "invitations.decentcalendar",
+        "DCal Invitations",
+        "invitations.decentcalendar.decentagency.eth"
+      ],
+      "repositories": [
+        "TheJollyLaMa/DecentCalendar",
+        "thejollylama/decentcalendar"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "ENS catalog",
+          "project": "decentcalendar.decentagency.eth"
+        },
+        {
+          "source": "Steward catalog · deployment",
+          "project": "calendar",
+          "role": "Calendar invitations-1",
+          "evidence": "https://github.com/thejollylama/decentcalendar/blob/08e60c4157e294be85d2fc88a5a53b33778d5bd9/docs/deployments/base-dcal-invitations-1.json"
+        }
+      ]
+    },
+    {
+      "address": "0x3b565e005e2d411e252510eaf367cbb1b1fec5fa",
+      "labels": [
+        "learning-pool.decentlanguage",
+        "DLang learning pool",
+        "learning-pool.decentlanguage.decentagency.eth"
+      ],
+      "repositories": [
+        "TheJollyLaMa/DLang",
+        "thejollylama/dlang"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "ENS catalog",
+          "project": "decentlanguage.decentagency.eth"
+        },
+        {
+          "source": "Steward catalog · deployment",
+          "project": "dlang",
+          "role": "Ommm v1 rollout",
+          "evidence": "https://github.com/thejollylama/dlang/blob/279aed357160dbe4a9bbf43022442e8c5fc0aa69/public/dlang/ommm-deployment.json"
+        }
+      ]
+    },
+    {
+      "address": "0x0670b43b689d51fd04741b52507d4f87c24a5e75",
+      "labels": [
+        "network-registry.bignuten",
+        "BigNuten Network Registry",
+        "network-registry.bignuten.decentagency.eth"
+      ],
+      "repositories": [
+        "TheJollyLaMa/BigNuten_Vanilla",
+        "thejollylama/bignuten_vanilla"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "ENS catalog",
+          "project": "bignuten.decentagency.eth"
+        },
+        {
+          "source": "Steward catalog · deployment",
+          "project": "big-nuten",
+          "role": "BigNuten manifest: networkRegistry",
+          "evidence": "https://github.com/thejollylama/bignuten_vanilla/blob/f33c4876b9d3ebf6380cc762b666d38e51036aac/deployments/base.json"
+        }
+      ]
+    },
+    {
+      "address": "0x3a771295af7f15b68c53251683916b65440ed8d3",
+      "labels": [
+        "paid-queue.dvert",
+        "DVert paid queue",
+        "paid-queue.dvert.decentagency.eth",
+        "DVert paid queue v0.2"
+      ],
+      "repositories": [
+        "TheJollyLaMa/DecentBusking",
+        "thejollylama/decentmarket",
+        "thejollylama/decentbusking"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "ENS catalog",
+          "project": "dvert.decentagency.eth"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "decent-busking",
+          "role": "Busking configuration: devertQueueContractAddress",
+          "evidence": "https://github.com/thejollylama/decentbusking/blob/6f32659beba992c492f6772fac475dd83fec11a3/decent.config.js"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "decent-busking",
+          "role": "Two-tier priority for v0.2 campaigns",
+          "evidence": "https://github.com/thejollylama/decentbusking/blob/6f32659beba992c492f6772fac475dd83fec11a3/docs/CONTRACTS.md"
+        },
+        {
+          "source": "Steward catalog · deployment",
+          "project": "decent-busking",
+          "role": "Busking campaign and queue rollout",
+          "evidence": "https://github.com/thejollylama/decentmarket/blob/a617442380f7b8f19ac6f8b6ac8e0890c41c9935/deployments/devert-v02-base.json"
+        }
+      ]
+    },
+    {
+      "address": "0x64a5ce57c5da4c35688b72366ec505e020ec9ce8",
+      "labels": [
+        "performance-assets.decentbusking",
+        "Live Performance Assets Escrow",
+        "performance-assets.decentbusking.decentagency.eth"
+      ],
+      "repositories": [
+        "TheJollyLaMa/DecentBusking",
+        "thejollylama/decentmarket",
+        "thejollylama/decentbusking"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "ENS catalog",
+          "project": "decentbusking.decentagency.eth"
+        },
+        {
+          "source": "Steward catalog · deployment",
+          "project": "decent-busking",
+          "role": "Market deployment record for Busking: Live Performance Assets Escrow",
+          "evidence": "https://github.com/thejollylama/decentmarket/blob/a617442380f7b8f19ac6f8b6ac8e0890c41c9935/deployments/live-performance-assets-escrow-base.json"
+        }
+      ]
+    },
+    {
+      "address": "0x20c08f2e877389d68cfbcf49664211e8ce9554ec",
+      "labels": [
+        "performance-escrow.decentbusking",
+        "LivePerformanceEscrow",
+        "performance-escrow.decentbusking.decentagency.eth",
+        "Live Performance Escrow"
+      ],
+      "repositories": [
+        "TheJollyLaMa/DecentBusking",
+        "thejollylama/decentmarket",
+        "thejollylama/decentbusking"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "ENS catalog",
+          "project": "decentbusking.decentagency.eth"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "decent-busking",
+          "role": "Per-booking Friday Live escrow (Phase 1); no admin withdrawal, performer claim / funder refund only. Deployed 2026-10-22, block 52942855, Sourcify exact match",
+          "evidence": "https://github.com/thejollylama/decentbusking/blob/6f32659beba992c492f6772fac475dd83fec11a3/docs/CONTRACTS.md"
+        },
+        {
+          "source": "Steward catalog · deployment",
+          "project": "decent-busking",
+          "role": "Market deployment record for Busking: Live Performance Escrow",
+          "evidence": "https://github.com/thejollylama/decentmarket/blob/a617442380f7b8f19ac6f8b6ac8e0890c41c9935/deployments/live-performance-escrow-base.json"
+        }
+      ]
+    },
+    {
+      "address": "0xa2e9d9773d924f09460bb427cc959413e7fc0719",
+      "labels": [
+        "pilots.voyager",
+        "VoyagerPilots",
+        "pilots.voyager.decentagency.eth"
+      ],
+      "repositories": [
+        "TheJollyLaMa/DecentVoyager",
+        "thejollylama/decentvoyager"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "ENS catalog",
+          "project": "voyager.decentagency.eth"
+        },
+        {
+          "source": "Steward catalog · deployment",
+          "project": "asteroid",
+          "role": "Voyager rollout",
+          "evidence": "https://github.com/thejollylama/decentvoyager/blob/3324b27fe727e2efd239cf73b601195c67f05b89/contracts/deployments/base.json"
+        }
+      ]
+    },
+    {
+      "address": "0x4584c9d9b7c2bfc13b2c762d3ecd2a068d2bed1a",
+      "labels": [
+        "prizes.voyager",
+        "VoyagerPrizes",
+        "prizes.voyager.decentagency.eth"
+      ],
+      "repositories": [
+        "TheJollyLaMa/DecentVoyager",
+        "thejollylama/decentvoyager"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "ENS catalog",
+          "project": "voyager.decentagency.eth"
+        },
+        {
+          "source": "Steward catalog · deployment",
+          "project": "asteroid",
+          "role": "Voyager rollout",
+          "evidence": "https://github.com/thejollylama/decentvoyager/blob/3324b27fe727e2efd239cf73b601195c67f05b89/contracts/deployments/base.json"
+        }
+      ]
+    },
+    {
+      "address": "0xf75d1688d01fe29235b3bde450b615e4f3d2254a",
+      "labels": [
+        "ProjectTreasuryV2"
+      ],
+      "repositories": [
+        "TheJollyLaMa/GreenTeaHut_01",
+        "thejollylama/greenteahut_01"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "Steward catalog · deployment",
+          "project": "green-tea-hut",
+          "role": "Base treasury V2",
+          "evidence": "https://github.com/thejollylama/greenteahut_01/blob/0308532eadfc48018d78d81df2c698b0a6e45d4a/web/base-deployment.json"
+        }
+      ]
+    },
+    {
+      "address": "0x7a3c23dcaaa4cf3e87a41bef113acfb490e86b91",
+      "labels": [
+        "RewardNftEscrow"
+      ],
+      "repositories": [
+        "TheJollyLaMa/ArtFi",
+        "thejollylama/artfi"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "Steward catalog · deployment",
+          "project": "artfi",
+          "role": "Base deployment manifest",
+          "evidence": "https://github.com/thejollylama/artfi/blob/2d98a6f035a9acf0163dca423035bd89e7d11a10/deployments/base-reward-nft-escrow.json"
+        }
+      ]
+    },
+    {
+      "address": "0xd0f666df2dd23437f5e4d7eb975295b5885ee15e",
+      "labels": [
+        "rounds.decentlanguage",
+        "DLang round contract",
+        "rounds.decentlanguage.decentagency.eth"
+      ],
+      "repositories": [
+        "TheJollyLaMa/DLang",
+        "thejollylama/dlang"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "ENS catalog",
+          "project": "decentlanguage.decentagency.eth"
+        },
+        {
+          "source": "Steward catalog · deployment",
+          "project": "dlang",
+          "role": "Round contract (deployment is not a funded round)",
+          "evidence": "https://github.com/thejollylama/dlang/blob/279aed357160dbe4a9bbf43022442e8c5fc0aa69/public/dlang/deployment.json"
+        }
+      ]
+    },
+    {
+      "address": "0xf774e24cda0732fa57b167a57d30204842df30dd",
+      "labels": [
+        "split-tip-router.decentbusking",
+        "Busking Split Tip Router",
+        "split-tip-router.decentbusking.decentagency.eth"
+      ],
+      "repositories": [
+        "TheJollyLaMa/DecentBusking",
+        "thejollylama/decentmarket",
+        "thejollylama/decentbusking"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "ENS catalog",
+          "project": "decentbusking.decentagency.eth"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "decent-busking",
+          "role": "Busking configuration: tipSplitRouterAddress",
+          "evidence": "https://github.com/thejollylama/decentbusking/blob/6f32659beba992c492f6772fac475dd83fec11a3/decent.config.js"
+        },
+        {
+          "source": "Steward catalog · deployment",
+          "project": "decent-busking",
+          "role": "Market deployment record for Busking: Busking Split Tip Router",
+          "evidence": "https://github.com/thejollylama/decentmarket/blob/a617442380f7b8f19ac6f8b6ac8e0890c41c9935/deployments/busking-tip-router-v02-base.json"
+        }
+      ]
+    },
+    {
+      "address": "0x05d1151d75b4369343f983f5f0233bdcec5ba84a",
+      "labels": [
+        "split-wallet-factory.decentbusking",
+        "Song Split Wallet Factory",
+        "split-wallet-factory.decentbusking.decentagency.eth"
+      ],
+      "repositories": [
+        "TheJollyLaMa/DecentBusking",
+        "thejollylama/decentmarket",
+        "thejollylama/decentbusking"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "ENS catalog",
+          "project": "decentbusking.decentagency.eth"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "decent-busking",
+          "role": "Busking configuration: songSplitWalletFactory",
+          "evidence": "https://github.com/thejollylama/decentbusking/blob/6f32659beba992c492f6772fac475dd83fec11a3/decent.config.js"
+        },
+        {
+          "source": "Steward catalog · deployment",
+          "project": "decent-busking",
+          "role": "Market deployment record for Busking: Song Split Wallet Factory",
+          "evidence": "https://github.com/thejollylama/decentmarket/blob/a617442380f7b8f19ac6f8b6ac8e0890c41c9935/deployments/song-split-wallets-v01-base.json"
+        }
+      ]
+    },
+    {
+      "address": "0xc42d8aae0ef078cae573824ca784da2e9743da6d",
+      "labels": [
+        "split-wallet-implementation.decentbusking",
+        "Song Split Wallet implementation",
+        "split-wallet-implementation.decentbusking.decentagency.eth"
+      ],
+      "repositories": [
+        "TheJollyLaMa/DecentBusking",
+        "thejollylama/decentmarket",
+        "thejollylama/decentbusking"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "ENS catalog",
+          "project": "decentbusking.decentagency.eth"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "decent-busking",
+          "role": "Busking configuration: songSplitWalletImplementation",
+          "evidence": "https://github.com/thejollylama/decentbusking/blob/6f32659beba992c492f6772fac475dd83fec11a3/decent.config.js"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "decent-busking",
+          "role": "Implementation recorded by factory rollout",
+          "evidence": "https://github.com/thejollylama/decentmarket/blob/a617442380f7b8f19ac6f8b6ac8e0890c41c9935/deployments/song-split-wallets-v01-base.json"
+        }
+      ]
+    },
+    {
+      "address": "0x093d2dbccba612d2b2ad9b620ca4d0a03d98fe11",
+      "labels": [
+        "sponsored-playlist.djuke",
+        "DJuke sponsored playlist module",
+        "sponsored-playlist.djuke.decentagency.eth"
+      ],
+      "repositories": [
+        "TheJollyLaMa/DecentBusking",
+        "thejollylama/decentmarket",
+        "thejollylama/decentbusking"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "ENS catalog",
+          "project": "djuke.decentagency.eth"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "decent-busking",
+          "role": "Immutable v0.5 module; $1 fee release per fourth delivery, unreleased-fee refunds",
+          "evidence": "https://github.com/thejollylama/decentbusking/blob/6f32659beba992c492f6772fac475dd83fec11a3/docs/CONTRACTS.md"
+        },
+        {
+          "source": "Steward catalog · deployment",
+          "project": "decent-busking",
+          "role": "Sponsored playlist module",
+          "evidence": "https://github.com/thejollylama/decentmarket/blob/a617442380f7b8f19ac6f8b6ac8e0890c41c9935/deployments/djuke-v05-base.json"
+        }
+      ]
+    },
+    {
+      "address": "0x66e8db66f074d2eb8910160f374d74958436ce4f",
+      "labels": [
+        "stamps.voyager",
+        "VoyagerStamps",
+        "stamps.voyager.decentagency.eth"
+      ],
+      "repositories": [
+        "TheJollyLaMa/DecentVoyager",
+        "thejollylama/decentvoyager"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "ENS catalog",
+          "project": "voyager.decentagency.eth"
+        },
+        {
+          "source": "Steward catalog · deployment",
+          "project": "asteroid",
+          "role": "Voyager rollout",
+          "evidence": "https://github.com/thejollylama/decentvoyager/blob/3324b27fe727e2efd239cf73b601195c67f05b89/contracts/deployments/base.json"
+        }
+      ]
+    },
+    {
+      "address": "0xffd8453ee3b2ff62dc2132dd59a42f9f50447c95",
+      "labels": [
+        "streak-bet.bignuten",
+        "StreakBet Escrow",
+        "streak-bet.bignuten.decentagency.eth"
+      ],
+      "repositories": [
+        "TheJollyLaMa/BigNuten_Vanilla",
+        "thejollylama/bignuten_vanilla"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "ENS catalog",
+          "project": "bignuten.decentagency.eth"
+        },
+        {
+          "source": "Steward catalog · deployment",
+          "project": "big-nuten",
+          "role": "Replacement challenge escrow",
+          "evidence": "https://github.com/thejollylama/bignuten_vanilla/blob/f33c4876b9d3ebf6380cc762b666d38e51036aac/deployments/base.json"
+        }
+      ]
+    },
+    {
+      "address": "0x71b6d4e7d6f71a50d7c1638058a13c5655dcaeae",
+      "labels": [
+        "subscriptions.decentsubscriptions",
+        "DecentSubscriptionsV1",
+        "subscriptions.decentsubscriptions.decentagency.eth"
+      ],
+      "repositories": [
+        "TheJollyLaMa/DecentSubscriptions",
+        "thejollylama/decentsubscriptions"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "ENS catalog",
+          "project": "decentsubscriptions.decentagency.eth"
+        },
+        {
+          "source": "Steward catalog · deployment",
+          "project": "subscriptions",
+          "role": "Base deployment manifest",
+          "evidence": "https://github.com/thejollylama/decentsubscriptions/blob/03aaa1752a575cfb62fa17a9a86928d0d1e61d0a/default/deployment.json"
+        }
+      ]
+    },
+    {
+      "address": "0xaa0207731e9f836273634f7b08ce87ffaa125183",
+      "labels": [
+        "tip-router-v01.decentbusking",
+        "Busking Tip Router",
+        "tip-router-v01.decentbusking.decentagency.eth"
+      ],
+      "repositories": [
+        "TheJollyLaMa/DecentBusking",
+        "thejollylama/decentmarket",
+        "thejollylama/decentbusking"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "ENS catalog",
+          "project": "decentbusking.decentagency.eth"
+        },
+        {
+          "source": "Steward catalog · use",
+          "project": "decent-busking",
+          "role": "Busking configuration: tipRouterAddress",
+          "evidence": "https://github.com/thejollylama/decentbusking/blob/6f32659beba992c492f6772fac475dd83fec11a3/decent.config.js"
+        },
+        {
+          "source": "Steward catalog · deployment",
+          "project": "decent-busking",
+          "role": "Market deployment record for Busking: Busking Tip Router",
+          "evidence": "https://github.com/thejollylama/decentmarket/blob/a617442380f7b8f19ac6f8b6ac8e0890c41c9935/deployments/busking-tip-router-base.json"
+        }
+      ]
+    },
+    {
+      "address": "0x9ac977ed07953b97575cde424c9bb67b53d9d09e",
+      "labels": [
+        "treasury.bignuten",
+        "BigNuten Treasury",
+        "treasury.bignuten.decentagency.eth"
+      ],
+      "repositories": [
+        "TheJollyLaMa/BigNuten_Vanilla",
+        "thejollylama/bignuten_vanilla"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "ENS catalog",
+          "project": "bignuten.decentagency.eth"
+        },
+        {
+          "source": "Steward catalog · deployment",
+          "project": "big-nuten",
+          "role": "BigNuten manifest: treasury",
+          "evidence": "https://github.com/thejollylama/bignuten_vanilla/blob/f33c4876b9d3ebf6380cc762b666d38e51036aac/deployments/base.json"
+        }
+      ]
+    },
+    {
+      "address": "0xe693df57df02a037ed462bf6d3cc225067235ed7",
+      "labels": [
+        "vault.decentescrow",
+        "DecentEscrowV1",
+        "vault.decentescrow.decentagency.eth"
+      ],
+      "repositories": [
+        "TheJollyLaMa/DecentEscrow",
+        "thejollylama/decentescrow"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "ENS catalog",
+          "project": "decentescrow.decentagency.eth"
+        },
+        {
+          "source": "Steward catalog · deployment",
+          "project": "escrow",
+          "role": "Base deployment manifest",
+          "evidence": "https://github.com/thejollylama/decentescrow/blob/8d2b712ca9c98be0fd01be35dc6011fb2e493729/default/deployment.json"
+        }
+      ]
+    },
+    {
+      "address": "0x9c700ad2bda94f7a604cd93fec179088259547c8",
+      "labels": [
+        "voice-pool.decentlanguage",
+        "DLang voice pool",
+        "voice-pool.decentlanguage.decentagency.eth"
+      ],
+      "repositories": [
+        "TheJollyLaMa/DLang",
+        "thejollylama/dlang"
+      ],
+      "references": [
+        {
+          "source": "City"
+        },
+        {
+          "source": "ENS catalog",
+          "project": "decentlanguage.decentagency.eth"
+        },
+        {
+          "source": "Steward catalog · deployment",
+          "project": "dlang",
+          "role": "Ommm v1 rollout",
+          "evidence": "https://github.com/thejollylama/dlang/blob/279aed357160dbe4a9bbf43022442e8c5fc0aa69/public/dlang/ommm-deployment.json"
+        }
+      ]
+    },
+    {
+      "address": "0xb3dcff996eb00e0b59b05d9748e75a7b6cd4b90e",
+      "labels": [
+        "watch-party-escrow.dmtv.decentagency.eth",
+        "Watch-party escrow"
+      ],
+      "repositories": [
+        "thejollylama/decentmarket"
+      ],
+      "references": [
+        {
+          "source": "ENS catalog",
+          "project": "dmtv.decentagency.eth"
+        }
+      ]
+    },
+    {
+      "address": "0x3465fd98c2572febdc0c4eaf9ad0f9878349a2d1",
+      "labels": [
+        "longform-escrow.djuke.decentagency.eth",
+        "DJuke long-form escrow"
+      ],
+      "repositories": [
+        "thejollylama/decentmarket"
+      ],
+      "references": [
+        {
+          "source": "ENS catalog",
+          "project": "djuke.decentagency.eth"
+        }
+      ]
+    },
+    {
+      "address": "0x53cef3c2511bd648dc104af8e593b01895a35614",
+      "labels": [
+        "StreakBet Escrow (previous)"
+      ],
+      "repositories": [
+        "thejollylama/bignuten_vanilla"
+      ],
+      "references": [
+        {
+          "source": "Steward catalog · historical",
+          "project": "big-nuten",
+          "role": "Replaced challenge escrow",
+          "evidence": "https://github.com/thejollylama/bignuten_vanilla/blob/f33c4876b9d3ebf6380cc762b666d38e51036aac/deployments/base.json"
+        }
+      ]
+    },
+    {
+      "address": "0x757b1f856f2faea5a661820f9da56af032b1f9a1",
+      "labels": [
+        "ProjectTreasuryLedger"
+      ],
+      "repositories": [
+        "thejollylama/greenteahut_01"
+      ],
+      "references": [
+        {
+          "source": "Steward catalog · historical",
+          "project": "green-tea-hut",
+          "role": "Retired Base treasury V1",
+          "evidence": "https://github.com/thejollylama/greenteahut_01/blob/0308532eadfc48018d78d81df2c698b0a6e45d4a/web/base-deployment.json"
+        }
+      ]
+    },
+    {
+      "address": "0xbbcb7f7369978cbdc32c6719b1d24b07f3d55619",
+      "labels": [
+        "DJuke v0.4"
+      ],
+      "repositories": [
+        "thejollylama/decentbusking"
+      ],
+      "references": [
+        {
+          "source": "Steward catalog · historical",
+          "project": "decent-busking",
+          "role": "Drained before v0.5 migration; historical receipts retain their original refund terms",
+          "evidence": "https://github.com/thejollylama/decentbusking/blob/6f32659beba992c492f6772fac475dd83fec11a3/docs/CONTRACTS.md"
+        }
+      ]
+    },
+    {
+      "address": "0x5d07489163febcdb39c9f579ccc36dff5a067ff9",
+      "labels": [
+        "DJuke v0.3"
+      ],
+      "repositories": [
+        "thejollylama/decentbusking"
+      ],
+      "references": [
+        {
+          "source": "Steward catalog · historical",
+          "project": "decent-busking",
+          "role": "Legacy song requests and listen purchases",
+          "evidence": "https://github.com/thejollylama/decentbusking/blob/6f32659beba992c492f6772fac475dd83fec11a3/docs/CONTRACTS.md"
+        }
+      ]
+    },
+    {
+      "address": "0x135cbc573f87637158eb3186c87c584fb0b34cd9",
+      "labels": [
+        "DeVert v0.1"
+      ],
+      "repositories": [
+        "thejollylama/decentbusking"
+      ],
+      "references": [
+        {
+          "source": "Steward catalog · historical",
+          "project": "decent-busking",
+          "role": "Historical campaign purchases (45/45/8/2); original ETH contribution retained in old receipts",
+          "evidence": "https://github.com/thejollylama/decentbusking/blob/6f32659beba992c492f6772fac475dd83fec11a3/docs/CONTRACTS.md"
+        },
+        {
+          "source": "Steward catalog · historical",
+          "project": "decent-busking",
+          "role": "Market deployment record for Busking: DeVert v0.1",
+          "evidence": "https://github.com/thejollylama/decentmarket/blob/a617442380f7b8f19ac6f8b6ac8e0890c41c9935/deployments/devert-v01-base.json"
+        }
+      ]
+    },
+    {
+      "address": "0xe54609f022a8d760417e7cc0eea6360b6e1d11bb",
+      "labels": [
+        "DVert paid queue v0.2",
+        "DVert previous paid queue"
+      ],
+      "repositories": [
+        "thejollylama/decentbusking"
+      ],
+      "references": [
+        {
+          "source": "Steward catalog · historical",
+          "project": "decent-busking",
+          "role": "Drained prior to campaign-contract replacement; retain historical receipts",
+          "evidence": "https://github.com/thejollylama/decentbusking/blob/6f32659beba992c492f6772fac475dd83fec11a3/docs/CONTRACTS.md"
+        },
+        {
+          "source": "Steward catalog · historical",
+          "project": "decent-busking",
+          "role": "Market deployment record for Busking: DVert previous paid queue",
+          "evidence": "https://github.com/thejollylama/decentmarket/blob/a617442380f7b8f19ac6f8b6ac8e0890c41c9935/deployments/devert-queue-v02-base.json"
+        }
+      ]
+    },
+    {
+      "address": "0x333aa353d6fc70ae79cf91ce090645cd740fef59",
+      "labels": [
+        "DJuke v0.2"
+      ],
+      "repositories": [
+        "thejollylama/decentbusking"
+      ],
+      "references": [
+        {
+          "source": "Steward catalog · historical",
+          "project": "decent-busking",
+          "role": "Superseded by v0.3",
+          "evidence": "https://github.com/thejollylama/decentbusking/blob/6f32659beba992c492f6772fac475dd83fec11a3/docs/CONTRACTS.md"
+        },
+        {
+          "source": "Steward catalog · historical",
+          "project": "decent-busking",
+          "role": "Market deployment record for Busking: DJuke v0.2",
+          "evidence": "https://github.com/thejollylama/decentmarket/blob/a617442380f7b8f19ac6f8b6ac8e0890c41c9935/deployments/djuke-v02-base.json"
+        }
+      ]
+    },
+    {
+      "address": "0x9ebf98367319e6c8b15b5517d808ccfeb3ddda61",
+      "labels": [
+        "DVert original queue"
+      ],
+      "repositories": [
+        "thejollylama/decentbusking"
+      ],
+      "references": [
+        {
+          "source": "Steward catalog · historical",
+          "project": "decent-busking",
+          "role": "Market deployment record for Busking: DVert original queue",
+          "evidence": "https://github.com/thejollylama/decentmarket/blob/a617442380f7b8f19ac6f8b6ac8e0890c41c9935/deployments/devert-queue-base.json"
+        }
+      ]
+    },
+    {
+      "address": "0x153ef59a57c9a88cbb7822252b5d9d0b11e48f0e",
+      "labels": [
+        "DJuke v0.1"
+      ],
+      "repositories": [
+        "thejollylama/decentbusking"
+      ],
+      "references": [
+        {
+          "source": "Steward catalog · historical",
+          "project": "decent-busking",
+          "role": "Busking launch manifest",
+          "evidence": "https://github.com/thejollylama/decentmarket/blob/a617442380f7b8f19ac6f8b6ac8e0890c41c9935/deployments/dbusk-base.json"
+        }
+      ]
+    },
+    {
+      "address": "0xd5062a20a9ec942322fb63407dc5b327cf9aa8b6",
+      "labels": [
+        "DLang reserve (retired)"
+      ],
+      "repositories": [
+        "thejollylama/dlang"
+      ],
+      "references": [
+        {
+          "source": "Steward catalog · historical",
+          "project": "dlang",
+          "role": "awards paused; no recovery function, 0.44 USDC remains locked, no outside holders",
+          "evidence": "https://github.com/thejollylama/dlang/blob/279aed357160dbe4a9bbf43022442e8c5fc0aa69/public/dlang/ommm-deployment.json"
+        }
+      ]
+    },
+    {
+      "address": "0xfeee3beba3e897f3db00d45ccf4ed6927e0e301f",
+      "labels": [
+        "DLang staircase (retired)"
+      ],
+      "repositories": [
+        "thejollylama/dlang"
+      ],
+      "references": [
+        {
+          "source": "Steward catalog · historical",
+          "project": "dlang",
+          "role": "prototype recovered to steward",
+          "evidence": "https://github.com/thejollylama/dlang/blob/279aed357160dbe4a9bbf43022442e8c5fc0aa69/public/dlang/ommm-deployment.json"
+        }
+      ]
+    },
+    {
+      "address": "0x8fff93a94ede08c462c2e6d1a61fe64fb2f3adb1",
+      "labels": [
+        "DLang voicePilot (retired)"
+      ],
+      "repositories": [
+        "thejollylama/dlang"
+      ],
+      "references": [
+        {
+          "source": "Steward catalog · historical",
+          "project": "dlang",
+          "role": "prototype recovered to steward; week Nov 16–23 had zero plays",
+          "evidence": "https://github.com/thejollylama/dlang/blob/279aed357160dbe4a9bbf43022442e8c5fc0aa69/public/dlang/ommm-deployment.json"
+        }
+      ]
+    },
+    {
+      "address": "0xa5fcf326042362998096b8965d2fb849a07c713a",
+      "labels": [
+        "growecosystems · Project ledger"
+      ],
+      "repositories": [],
+      "references": [
+        {
+          "source": "Profile declaration",
+          "project": "decent-project:0xacd59e854adf632d2322404198624f757c868c97:56212490-7750-4e24-b4e2-183b2eff4541"
+        }
+      ]
+    },
+    {
+      "address": "0x66fd19ff700e4bf51e63633268544ea3ad109cd3",
+      "labels": [
+        "growecosystems · Project ledger"
+      ],
+      "repositories": [],
+      "references": [
+        {
+          "source": "Profile declaration",
+          "project": "decent-project:0xacd59e854adf632d2322404198624f757c868c97:56212490-7750-4e24-b4e2-183b2eff4541"
+        }
+      ]
+    },
+    {
+      "address": "0x6114ce7621893cd0de1e8118db5951ab7035dacc",
+      "labels": [
+        "growecosystems · Project ledger"
+      ],
+      "repositories": [],
+      "references": [
+        {
+          "source": "Profile declaration",
+          "project": "decent-project:0xacd59e854adf632d2322404198624f757c868c97:56212490-7750-4e24-b4e2-183b2eff4541"
+        }
+      ]
+    },
+    {
+      "address": "0xb8baa793ad82c7b6c9cbb662598392a8e11c9117",
+      "labels": [
+        "growecosystems · Project ledger"
+      ],
+      "repositories": [],
+      "references": [
+        {
+          "source": "Profile declaration",
+          "project": "decent-project:0xacd59e854adf632d2322404198624f757c868c97:56212490-7750-4e24-b4e2-183b2eff4541"
+        }
+      ]
+    },
+    {
+      "address": "0x367445cbae91cf402308c19f17991dc8772ecb29",
+      "labels": [
+        "growecosystems · Project ledger"
+      ],
+      "repositories": [],
+      "references": [
+        {
+          "source": "Profile declaration",
+          "project": "decent-project:0xacd59e854adf632d2322404198624f757c868c97:56212490-7750-4e24-b4e2-183b2eff4541"
+        }
+      ]
+    },
+    {
+      "address": "0x9c9df8150f9b014f287ac3263a6e650dba453c89",
+      "labels": [
+        "growecosystems · Project ledger"
+      ],
+      "repositories": [],
+      "references": [
+        {
+          "source": "Profile declaration",
+          "project": "decent-project:0xacd59e854adf632d2322404198624f757c868c97:56212490-7750-4e24-b4e2-183b2eff4541"
+        }
+      ]
+    },
+    {
+      "address": "0x12bf6eb348566f2ae2c90dd919025520856236bc",
+      "labels": [
+        "growecosystems · Project ledger"
+      ],
+      "repositories": [],
+      "references": [
+        {
+          "source": "Profile declaration",
+          "project": "decent-project:0xacd59e854adf632d2322404198624f757c868c97:56212490-7750-4e24-b4e2-183b2eff4541"
+        }
+      ]
+    },
+    {
+      "address": "0xfe635634a0093bc6e0c8fc02424aba04e8cb9267",
+      "labels": [
+        "growecosystems · Project ledger"
+      ],
+      "repositories": [],
+      "references": [
+        {
+          "source": "Profile declaration",
+          "project": "decent-project:0xacd59e854adf632d2322404198624f757c868c97:56212490-7750-4e24-b4e2-183b2eff4541"
+        }
+      ]
+    },
+    {
+      "address": "0x7d2d8890d598afcf3351781df844091a08715fc5",
+      "labels": [
+        "GreenPill Brasil · Project ledger"
+      ],
+      "repositories": [],
+      "references": [
+        {
+          "source": "Profile declaration",
+          "project": "decent-project:0xacd59e854adf632d2322404198624f757c868c97:4e9fc44a-4d12-4149-ab78-9da01d8d7f63"
+        }
+      ]
+    }
+  ],
+  "editions": [
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:70",
+      "parent": "office-project:head",
+      "slug": "thejollylama/decenthead/supporter/70",
+      "name": "DecentHead #70",
+      "source": "Agency emblem or OutReach session",
+      "proposedENS": "70.supporter.decenthead.thejollylama.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/70",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:70&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:71",
+      "parent": "office-project:market",
+      "slug": "thejollylama/decentmarket/supporter/71",
+      "name": "DecentMarket #71",
+      "source": "Agency emblem or OutReach session",
+      "proposedENS": "71.supporter.decentmarket.thejollylama.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/71",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:71&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:72",
+      "parent": "office-project:decent-jukebox",
+      "slug": "thejollylama/djuke/supporter/72",
+      "name": "DecentJukebox #72",
+      "source": "Agency emblem or OutReach session",
+      "proposedENS": "72.supporter.djuke.thejollylama.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/72",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:72&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:73",
+      "parent": "office-project:dvert",
+      "slug": "thejollylama/dvert/supporter/73",
+      "name": "DVert widget #73",
+      "source": "Agency emblem or OutReach session",
+      "proposedENS": "73.supporter.dvert.thejollylama.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/73",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:73&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:74",
+      "parent": "office-project:dbusk-radio",
+      "slug": "thejollylama/dbusk/supporter/74",
+      "name": "DBuskRadio widget #74",
+      "source": "Agency emblem or OutReach session",
+      "proposedENS": "74.supporter.dbusk.thejollylama.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/74",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:74&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:75",
+      "parent": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:cd695985-650e-472e-8f3b-64cbb9a7f682",
+      "slug": "thejollylama/decentbusking/supporter/75",
+      "name": "DecentBusking #75",
+      "source": "Agency emblem or OutReach session",
+      "proposedENS": "75.supporter.decentbusking.thejollylama.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/75",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:75&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:76",
+      "parent": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:b5053fb2-dfa8-4716-a53f-d7c8376daf6b",
+      "slug": "thejollylama/bignuten/supporter/76",
+      "name": "BigNuten_Vanilla #76",
+      "source": "Agency emblem or OutReach session",
+      "proposedENS": "76.supporter.bignuten.thejollylama.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/76",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:76&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:77",
+      "parent": "office-project:calendar",
+      "slug": "thejollylama/decentcalendar/supporter/77",
+      "name": "DecentCalendar #77",
+      "source": "Agency emblem or OutReach session",
+      "proposedENS": "77.supporter.decentcalendar.thejollylama.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/77",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:77&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:78",
+      "parent": "office-project:pilgrimages",
+      "slug": "thejollylama/decentpilgrimages/supporter/78",
+      "name": "DecentPilgrimages #78",
+      "source": "Agency emblem or OutReach session",
+      "proposedENS": "78.supporter.decentpilgrimages.thejollylama.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/78",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:78&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:79",
+      "parent": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:0e78af11-6bb7-4907-aeb4-23f6ce3ed0e6",
+      "slug": "thejollylama/decentcanopy/supporter/79",
+      "name": "DecentCanopy #79",
+      "source": "Agency emblem or OutReach session",
+      "proposedENS": "79.supporter.decentcanopy.thejollylama.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/79",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:79&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:80",
+      "parent": "office-project:asteroid",
+      "slug": "thejollylama/voyager/supporter/80",
+      "name": "Decent Voyager #80",
+      "source": "Agency emblem or OutReach session",
+      "proposedENS": "80.supporter.voyager.thejollylama.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/80",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:80&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:81",
+      "parent": "office-project:dhearse",
+      "slug": "thejollylama/dhearse/supporter/81",
+      "name": "DHearse #81",
+      "source": "Agency emblem or OutReach session",
+      "proposedENS": "81.supporter.dhearse.thejollylama.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/81",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:81&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:82",
+      "parent": "office-project:dmtv",
+      "slug": "thejollylama/dmtv/supporter/82",
+      "name": "DMTv #82",
+      "source": "Agency emblem or OutReach session",
+      "proposedENS": "82.supporter.dmtv.thejollylama.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/82",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:82&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:83",
+      "parent": "office-project:decent-outreach",
+      "slug": "thejollylama/decentoutreach/supporter/83",
+      "name": "DecentOutReach #83",
+      "source": "Agency emblem or OutReach session",
+      "proposedENS": "83.supporter.decentoutreach.thejollylama.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/83",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:83&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:84",
+      "parent": "office-project:decent-outreach",
+      "slug": "thejollylama/decentoutreach/supporter/84",
+      "name": "DecentOutReach #84",
+      "source": "Agency emblem or OutReach session",
+      "proposedENS": "84.supporter.decentoutreach.thejollylama.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/84",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:84&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:85",
+      "parent": "decent-project:0x405bb3cdf23833bb27bad6629b7cd4f01688235f:c3ca1e7b-28e0-4a72-be70-10e04a5354ec",
+      "slug": "withinthevacuum/w8w-mandala-algorithm/supporter/85",
+      "name": "W8W Mandala Algorithm #85",
+      "source": "Creator minter",
+      "proposedENS": "85.supporter.w8w-mandala-algorithm.withinthevacuum.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/85",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:85&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:86",
+      "parent": "decent-project:0xe4fa0660aa101c000afd65fec97aa7ec7a544533:2a3501b7-4f19-4b34-8442-73dfd1e952ee",
+      "slug": "joseph-goats/impact-concerts/supporter/86",
+      "name": "Impact Concerts #86",
+      "source": "Creator minter",
+      "proposedENS": "86.supporter.impact-concerts.joseph-goats.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/86",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:86&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:87",
+      "parent": "decent-project:0x476e2651bf97de8a26e4a05a9c8e00a6efa1390c:aebefcea-6bfd-41b1-8d8e-6c0a033f0c23",
+      "slug": "bertux/good-name-service/supporter/87",
+      "name": "Good Name Service #87",
+      "source": "Creator minter",
+      "proposedENS": "87.supporter.good-name-service.bertux.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/87",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:87&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:88",
+      "parent": "decent-project:0xacd59e854adf632d2322404198624f757c868c97:56212490-7750-4e24-b4e2-183b2eff4541",
+      "slug": "coi/growecosystems/supporter/88",
+      "name": "growecosystems #88",
+      "source": "Creator minter",
+      "proposedENS": "88.supporter.growecosystems.coi.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/88",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:88&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:89",
+      "parent": "decent-project:0xacd59e854adf632d2322404198624f757c868c97:4e9fc44a-4d12-4149-ab78-9da01d8d7f63",
+      "slug": "coi/greenpill-brasil/supporter/89",
+      "name": "GreenPill Brasil #89",
+      "source": "Creator minter",
+      "proposedENS": "89.supporter.greenpill-brasil.coi.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/89",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:89&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:90",
+      "parent": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:606f2aed-eb5b-40bb-841f-1abadca8f811",
+      "slug": "thejollylama/qart-code/supporter/90",
+      "name": "qArt-code #90",
+      "source": "Creator minter",
+      "proposedENS": "90.supporter.qart-code.thejollylama.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/90",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:90&details=1&focus=1"
+    }
+  ],
+  "publicationBlock": 26575293,
+  "basketPlan": {
+    "standard": "eip155:8453/erc721",
+    "canonical": "<creator>/<project>/supporter/basket/<collection>/<id>",
+    "alias": "decentcanopy/decentbaskets/<collection>/<id>",
+    "status": "Reserved only · no deployed collection"
+  }
+}

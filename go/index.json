@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T16:49:43.258Z",
+  "generatedAt": "2027-01-01T18:00:07.988Z",
   "links": [
     {
       "slug": "thejollylama",
@@ -296,5 +296,268 @@
         ]
       }
     }
-  ]
+  ],
+  "catalog": [
+    {
+      "entity": "office-project:dbusk-radio",
+      "slug": "thejollylama/dbusk"
+    },
+    {
+      "entity": "office-project:dvert",
+      "slug": "thejollylama/dvert"
+    },
+    {
+      "entity": "office-project:dhearse",
+      "slug": "thejollylama/dhearse"
+    },
+    {
+      "entity": "office-project:decent-jukebox",
+      "slug": "thejollylama/djuke"
+    },
+    {
+      "entity": "office-project:pilgrimages",
+      "slug": "thejollylama/decentpilgrimages"
+    },
+    {
+      "entity": "office-project:head",
+      "slug": "thejollylama/decenthead"
+    },
+    {
+      "entity": "office-project:market",
+      "slug": "thejollylama/decentmarket"
+    },
+    {
+      "entity": "office-project:decent-baskets",
+      "slug": "decentcanopy/decentbaskets"
+    },
+    {
+      "entity": "office-project:calendar",
+      "slug": "thejollylama/decentcalendar"
+    },
+    {
+      "entity": "office-project:asteroid",
+      "slug": "thejollylama/voyager"
+    },
+    {
+      "entity": "office-project:dmtv",
+      "slug": "thejollylama/dmtv"
+    },
+    {
+      "entity": "office-project:decent-outreach",
+      "slug": "thejollylama/decentoutreach"
+    }
+  ],
+  "editions": [
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:70",
+      "parent": "office-project:head",
+      "slug": "thejollylama/decenthead/supporter/70",
+      "name": "DecentHead #70",
+      "source": "Agency emblem or OutReach session",
+      "proposedENS": "70.supporter.decenthead.thejollylama.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/70",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:70&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:71",
+      "parent": "office-project:market",
+      "slug": "thejollylama/decentmarket/supporter/71",
+      "name": "DecentMarket #71",
+      "source": "Agency emblem or OutReach session",
+      "proposedENS": "71.supporter.decentmarket.thejollylama.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/71",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:71&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:72",
+      "parent": "office-project:decent-jukebox",
+      "slug": "thejollylama/djuke/supporter/72",
+      "name": "DecentJukebox #72",
+      "source": "Agency emblem or OutReach session",
+      "proposedENS": "72.supporter.djuke.thejollylama.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/72",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:72&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:73",
+      "parent": "office-project:dvert",
+      "slug": "thejollylama/dvert/supporter/73",
+      "name": "DVert widget #73",
+      "source": "Agency emblem or OutReach session",
+      "proposedENS": "73.supporter.dvert.thejollylama.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/73",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:73&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:74",
+      "parent": "office-project:dbusk-radio",
+      "slug": "thejollylama/dbusk/supporter/74",
+      "name": "DBuskRadio widget #74",
+      "source": "Agency emblem or OutReach session",
+      "proposedENS": "74.supporter.dbusk.thejollylama.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/74",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:74&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:75",
+      "parent": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:cd695985-650e-472e-8f3b-64cbb9a7f682",
+      "slug": "thejollylama/decentbusking/supporter/75",
+      "name": "DecentBusking #75",
+      "source": "Agency emblem or OutReach session",
+      "proposedENS": "75.supporter.decentbusking.thejollylama.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/75",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:75&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:76",
+      "parent": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:b5053fb2-dfa8-4716-a53f-d7c8376daf6b",
+      "slug": "thejollylama/bignuten/supporter/76",
+      "name": "BigNuten_Vanilla #76",
+      "source": "Agency emblem or OutReach session",
+      "proposedENS": "76.supporter.bignuten.thejollylama.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/76",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:76&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:77",
+      "parent": "office-project:calendar",
+      "slug": "thejollylama/decentcalendar/supporter/77",
+      "name": "DecentCalendar #77",
+      "source": "Agency emblem or OutReach session",
+      "proposedENS": "77.supporter.decentcalendar.thejollylama.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/77",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:77&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:78",
+      "parent": "office-project:pilgrimages",
+      "slug": "thejollylama/decentpilgrimages/supporter/78",
+      "name": "DecentPilgrimages #78",
+      "source": "Agency emblem or OutReach session",
+      "proposedENS": "78.supporter.decentpilgrimages.thejollylama.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/78",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:78&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:79",
+      "parent": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:0e78af11-6bb7-4907-aeb4-23f6ce3ed0e6",
+      "slug": "thejollylama/decentcanopy/supporter/79",
+      "name": "DecentCanopy #79",
+      "source": "Agency emblem or OutReach session",
+      "proposedENS": "79.supporter.decentcanopy.thejollylama.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/79",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:79&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:80",
+      "parent": "office-project:asteroid",
+      "slug": "thejollylama/voyager/supporter/80",
+      "name": "Decent Voyager #80",
+      "source": "Agency emblem or OutReach session",
+      "proposedENS": "80.supporter.voyager.thejollylama.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/80",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:80&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:81",
+      "parent": "office-project:dhearse",
+      "slug": "thejollylama/dhearse/supporter/81",
+      "name": "DHearse #81",
+      "source": "Agency emblem or OutReach session",
+      "proposedENS": "81.supporter.dhearse.thejollylama.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/81",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:81&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:82",
+      "parent": "office-project:dmtv",
+      "slug": "thejollylama/dmtv/supporter/82",
+      "name": "DMTv #82",
+      "source": "Agency emblem or OutReach session",
+      "proposedENS": "82.supporter.dmtv.thejollylama.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/82",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:82&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:83",
+      "parent": "office-project:decent-outreach",
+      "slug": "thejollylama/decentoutreach/supporter/83",
+      "name": "DecentOutReach #83",
+      "source": "Agency emblem or OutReach session",
+      "proposedENS": "83.supporter.decentoutreach.thejollylama.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/83",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:83&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:84",
+      "parent": "office-project:decent-outreach",
+      "slug": "thejollylama/decentoutreach/supporter/84",
+      "name": "DecentOutReach #84",
+      "source": "Agency emblem or OutReach session",
+      "proposedENS": "84.supporter.decentoutreach.thejollylama.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/84",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:84&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:85",
+      "parent": "decent-project:0x405bb3cdf23833bb27bad6629b7cd4f01688235f:c3ca1e7b-28e0-4a72-be70-10e04a5354ec",
+      "slug": "withinthevacuum/w8w-mandala-algorithm/supporter/85",
+      "name": "W8W Mandala Algorithm #85",
+      "source": "Creator minter",
+      "proposedENS": "85.supporter.w8w-mandala-algorithm.withinthevacuum.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/85",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:85&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:86",
+      "parent": "decent-project:0xe4fa0660aa101c000afd65fec97aa7ec7a544533:2a3501b7-4f19-4b34-8442-73dfd1e952ee",
+      "slug": "joseph-goats/impact-concerts/supporter/86",
+      "name": "Impact Concerts #86",
+      "source": "Creator minter",
+      "proposedENS": "86.supporter.impact-concerts.joseph-goats.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/86",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:86&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:87",
+      "parent": "decent-project:0x476e2651bf97de8a26e4a05a9c8e00a6efa1390c:aebefcea-6bfd-41b1-8d8e-6c0a033f0c23",
+      "slug": "bertux/good-name-service/supporter/87",
+      "name": "Good Name Service #87",
+      "source": "Creator minter",
+      "proposedENS": "87.supporter.good-name-service.bertux.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/87",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:87&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:88",
+      "parent": "decent-project:0xacd59e854adf632d2322404198624f757c868c97:56212490-7750-4e24-b4e2-183b2eff4541",
+      "slug": "coi/growecosystems/supporter/88",
+      "name": "growecosystems #88",
+      "source": "Creator minter",
+      "proposedENS": "88.supporter.growecosystems.coi.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/88",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:88&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:89",
+      "parent": "decent-project:0xacd59e854adf632d2322404198624f757c868c97:4e9fc44a-4d12-4149-ab78-9da01d8d7f63",
+      "slug": "coi/greenpill-brasil/supporter/89",
+      "name": "GreenPill Brasil #89",
+      "source": "Creator minter",
+      "proposedENS": "89.supporter.greenpill-brasil.coi.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/89",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:89&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:90",
+      "parent": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:606f2aed-eb5b-40bb-841f-1abadca8f811",
+      "slug": "thejollylama/qart-code/supporter/90",
+      "name": "qArt-code #90",
+      "source": "Creator minter",
+      "proposedENS": "90.supporter.qart-code.thejollylama.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/90",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:90&details=1&focus=1"
+    }
+  ],
+  "discovered": []
 }

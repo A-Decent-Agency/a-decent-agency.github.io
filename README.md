@@ -601,8 +601,9 @@ Without the secret (and for fork PRs, which receive no secrets) the notifier log
 
 `https://decentagency.space/go/<creator>/` and `/go/<creator>/<project>/` open that creator or project on the Canopy
 (`?view=1&entity=decent-creator:<wallet>` or `decent-project:<wallet>:<key>`). The creator QR codes encode them, so a
-printed code keeps working when the destination moves. `go/index.json` lists every link as
-`{version: 1, generatedAt, links: [{slug, kind, name, entity, target, declared?}]}`; Pages serves it with `access-control-allow-origin: *`.
+printed code keeps working when the destination moves. `go/index.json` preserves version 1 `links` for
+signed profiles; `catalog` records separate planning paths, `editions` lists exact Base assets and
+`discovered` retains later minter bindings. Pages serves it with `access-control-allow-origin: *`.
 The directory and City link to these same routes. Optional `declared` fields are public signed profile
 data: `ens`, `website`, `repositories` and Base `ledgers` (chain ID, address, label). They are not redirect
 targets, resolver readbacks, verified deployments or permissions. The redirect keeps wallet storage and
@@ -613,11 +614,31 @@ Good Name Service resolution should preserve the source and verification time se
 prediction needs chain, factory, salt and init-code hash; it is not a deployed contract or proof of a
 creator's authority. Neither integration is enabled by publishing this directory.
 
+The searchable [tree](https://decentagency.space/go/tree.json) reconciles public Agency and ENS catalogs,
+Office work, progress, recall, City, signed ledgers and signed creators. Counts overlap. A project can lack
+a repository or share one. External references, unassigned public candidates and historical contracts are
+not current Agency deployments. The job does not crawl personal or private repositories.
+
+`/go/<creator>/<project>/supporter/<id>/` opens the exact Base edition, even without a sale. The
+project's proposed Agency name is `<project>.<creator>.decentagency.eth`, with `supporter` and numeric
+edition children. These are proposals, not resolver readbacks or changes to existing release-version names.
+`/go/decentcanopy/decentbaskets/` is the unsigned planning branch. Future ERC-721 baskets require a
+reviewed collection, verified custody and a purchase panel before issuing the two aliases in `basketPlan`.
+Neither asset approvals nor ENS writes are part of generation.
+
+Reuse: DecentCanopy `409d0d34` `office-projects.mjs` and `creator-mint-proof.mjs` supply the identity
+rules; the Base ledger verifier is vendored unchanged. Agency emblems and the two OutReach sessions
+cover #70–84, then confirmed creator-minter project hashes at Base block 78178712 cover #85–90.
+The daily build reads later registrations at one confirmed Base height. A missing signed parent or
+lost issued edition fails the refresh rather than relabeling a printed link. A local build with an
+explicit creator file uses sibling Canopy data and the last discovered bindings, without live chain reads.
+Check with `node --test tests/go-links.test.js`.
+
 - `scripts/build-go-links.mjs` reads Canopy's `data/decent-creators.json` at the current Canopy `main` commit, verifies every
   wallet signature with the vendored Canopy records and rewrites `go/`. Pass a file or URL to use another copy. Pure rules
   live in `scripts/go-links.mjs`.
 - Slug: the name lowercased, accents dropped, everything else collapsed to `-`. An earlier-published creator keeps a contested
-  slug; later ones get `-2`, `-3`. An issued slug stays with its creator or project while its name still matches.
+  slug; later ones get `-2`, `-3`. An issued slug stays with its creator or project through renames.
 - Each page redirects at once with `location.replace`, keeping the visitor's query (for example `?ref=alice`) and hash; the
   link's own `view` and `entity` win. Without JavaScript a `<noscript>` meta refresh opens the plain target. Targets must be
   https under `https://thejollylama.github.io/DecentCanopy/`.
