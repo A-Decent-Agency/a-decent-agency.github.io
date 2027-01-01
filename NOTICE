@@ -39,6 +39,10 @@ Decent City creator-record verifier (build time only, not served):
   DecentCanopy revision 2d598650734d153a2b368c235d5c6de14bd2a9aa,
   scripts/creator-records.js. Copyright The Jolly LaMa / A Decent Agency.
   Apache-2.0. https://github.com/TheJollyLaMa/DecentCanopy
+- scripts/vendor/canopy/base-inventory.cjs, copied unmodified from
+  DecentCanopy revision 409d0d3452a05490dbc72185032809ea6b42499f,
+  scripts/base-inventory.js. Copyright The Jolly LaMa / A Decent Agency.
+  Apache-2.0. https://github.com/TheJollyLaMa/DecentCanopy
 - ethers.js 6.13.4 (development dependency for signature checks).
   Copyright Richard Moore. MIT License.
 

@@ -4,6 +4,7 @@ import { readFileSync } from 'node:fs';
 import vm from 'node:vm';
 import { buildGoLinks, goTarget, renderDirectory, renderPage, slugify } from '../scripts/go-links.mjs';
 import { canopyURL } from '../js/streets.js';
+import { renderTree } from '../scripts/agency-tree.mjs';
 
 const wallet = digit => `0x${digit.repeat(40)}`;
 const creator = (digit, name, projects = []) => ({ record: { wallet: wallet(digit), name, projects }, publishedAt: `2026-12-0${digit}T00:00:00.000Z` });
@@ -25,6 +26,7 @@ test('slugs lowercase names, collapse everything else to hyphens and resolve col
   const sticky = buildGoLinks({ creators: joes, previous }).manifest.links;
   assert.deepEqual(sticky.slice(0, 2).map(link => [link.slug, link.entity]),
     [['joe-2', `decent-creator:${wallet('1')}`], ['joe', `decent-creator:${wallet('2')}`]]);
+  assert.equal(buildGoLinks({creators:[creator('2','Renamed')],previous}).manifest.links[0].slug,'joe');
 });
 
 test('redirects merge the visitor query and hash and stay inside the Canopy', () => {
@@ -65,8 +67,9 @@ test('the manifest has the shared shape and every committed link has its page', 
 
   const committed = JSON.parse(readFileSync(new URL('../go/index.json', import.meta.url), 'utf8'));
   const directory = readFileSync(new URL('../go/index.html', import.meta.url), 'utf8');
-  assert.equal(renderDirectory(committed), directory);
-  assert.deepEqual(Object.keys(committed), ['version', 'generatedAt', 'links']);
+  const tree = JSON.parse(readFileSync(new URL('../go/tree.json', import.meta.url), 'utf8'));
+  assert.equal(renderDirectory(committed,renderTree(tree)), directory);
+  assert.deepEqual(Object.keys(committed), ['version', 'generatedAt', 'links', 'catalog', 'editions', 'discovered']);
   assert.equal(committed.version, 1);
   assert.ok(Number.isFinite(Date.parse(committed.generatedAt)));
   assert.equal(new Set(committed.links.map(link => link.slug)).size, committed.links.length);
@@ -79,6 +82,29 @@ test('the manifest has the shared shape and every committed link has its page', 
     assert.equal(link.target, `https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=${link.entity}&details=1`);
     assert.ok(readFileSync(new URL(`../go/${link.slug}/index.html`, import.meta.url), 'utf8').includes(JSON.stringify(link.target)), link.slug);
   }
+});
+
+test('each exact Base edition keeps its own entity, referral and seller pin across the issued route', () => {
+  const {editions} = JSON.parse(readFileSync(new URL('../go/index.json', import.meta.url),'utf8'));
+  assert.equal(new Set(editions.map(e => e.slug)).size, editions.length);
+  assert.ok(editions.length>=21);
+  for (const [i, edition] of editions.entries()) {
+    const token = edition.entity.split(':').at(-1);
+    if (i < 21) assert.equal(token,String(70+i));
+    assert.match(edition.slug,new RegExp(`^[a-z0-9-]+/[a-z0-9-]+/supporter/${token}$`));
+    assert.equal(edition.proposedENS,`${edition.slug.split('/').reverse().join('.')}.decentagency.eth`);
+    const html = readFileSync(new URL(`../go/${edition.slug}/index.html`,import.meta.url),'utf8');
+    const shelf = readFileSync(new URL(`../go/${edition.slug}/../index.html`,import.meta.url),'utf8');
+    assert.ok(shelf.includes(`href="https://decentagency.space/go/${edition.slug}/"`));
+    let url;
+    vm.runInNewContext(/<script>([\s\S]*?)<\/script>/.exec(html)[1],{URL,URLSearchParams,location:{
+      search:'?ref=alice&entity=other&holderOffer=0&offerMarket=market&focus=0',replace:value=>{url=new URL(value);}}});
+    assert.equal(url.origin,'https://thejollylama.github.io');
+    assert.equal(url.searchParams.get('entity'),`supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:${token}`);
+    assert.deepEqual(['ref','holderOffer','offerMarket','focus'].map(k=>url.searchParams.get(k)),['alice','0','market','1']);
+  }
+  assert.equal(editions[18].slug,'coi/growecosystems/supporter/88');
+  assert.equal(editions[20].slug,'thejollylama/qart-code/supporter/90');
 });
 
 test('signed names and repositories stay under their own project; redirect destinations never use them', () => {

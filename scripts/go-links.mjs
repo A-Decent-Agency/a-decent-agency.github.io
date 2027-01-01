@@ -17,7 +17,7 @@ export function assignSlugs(items, previous = new Map()) {
   const taken = new Set(), slugs = new Map();
   for (const { entity, base } of items) {
     const kept = previous.get(entity);
-    if (kept && !taken.has(kept) && (kept === base || new RegExp(`^${base}-[1-9][0-9]*$`).test(kept))) {
+    if (kept && !taken.has(kept) && /^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$/.test(kept)) {
       taken.add(kept);
       slugs.set(entity, kept);
     }
@@ -25,7 +25,7 @@ export function assignSlugs(items, previous = new Map()) {
   for (const { entity, base } of items) {
     if (slugs.has(entity)) continue;
     let slug = base;
-    for (let n = 2; taken.has(slug); n++) slug = `${base}-${n}`;
+    for (let n = 2; taken.has(slug); n++) slug = `${base.slice(0,62-String(n).length)}-${n}`;
     taken.add(slug);
     slugs.set(entity, slug);
   }
@@ -60,19 +60,21 @@ function declarations(record, project) {
   return Object.keys(declared).length ? { declared } : {};
 }
 
-export function renderDirectory({ links }) {
-  const rows = links.map(({ kind, name, slug, declared = {} }) => {
+export function renderDirectory({ links, editions = [] }, tree = '') {
+  const rows = links.map(({ kind, name, slug, declared = {}, entity }) => {
     const { ens, website, repositories = [], ledgers = [] } = declared;
     const tag = kind === 'creator' ? 'h2' : 'h3';
     const site = website && new URL(website);
     if (site && (site.protocol !== 'https:' || site.username || site.password)) throw Error('Invalid public website.');
     const refs = [
+      editions.some(e => e.parent===entity) && `<a href="${GO_BASE}${slug}/supporter/">Supporters →</a>`,
       ens && `<a href="https://app.ens.domains/${encodeURIComponent(ens)}">${escapeHTML(ens)}</a>`,
       site && `<a href="${escapeHTML(site.href)}">${escapeHTML(site.hostname)} ↗</a>`,
       ...repositories.map(repo => `<a href="${escapeHTML(records.repository(repo))}">${escapeHTML(repo.slice(19))} ↗</a>`),
       ...ledgers.map(l => `<a href="https://basescan.org/address/${encodeURIComponent(l.address)}">Base · ${escapeHTML(l.label)} ↗</a>`)
     ].filter(Boolean);
-    return `<article class="${kind}"><${tag}><a href="${GO_BASE}${slug}/">${escapeHTML(name)} <small>/go/${slug}/</small></a></${tag}>${refs.join(' ')}</article>`;
+    const proposed = `${slug.split('/').reverse().join('.')}.decentagency.eth`;
+    return `<article class="${kind}"><${tag}><a href="${GO_BASE}${slug}/">${escapeHTML(name)} <small>/go/${slug}/</small></a></${tag}><small>Proposed: ${escapeHTML(proposed)}</small>${refs.join(' ')}</article>`;
   });
   return `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -83,7 +85,11 @@ a{display:inline-block;color:#aff3cf;text-underline-offset:.22em;padding:.35rem 
 a:hover,a:focus-visible{color:#fff;outline:2px solid #fde68a}h2,h3{margin:0}h2 a,h3 a{color:#ffe7a0;text-decoration:none}
 small{display:block;font:normal .9rem/1.6 monospace;color:#d1e4d9}article{padding:.6rem 1rem}
 .creator{margin-top:2rem;background:#183d31;border-radius:1rem}.project{margin-left:1rem;border-left:2px solid #477868}
+input{display:block;box-sizing:border-box;width:100%;padding:.8rem;font:inherit;background:#f2fff5;color:#081f19;border-radius:.7rem}
+section{margin:2rem 0}section h2{color:#ffe7a0;margin-bottom:1rem}nav{margin-bottom:1rem}
 </style></head><body><main><a href="../">← A Decent Agency</a><h1>Canopy directory</h1>
+${tree}
+<h2 id="people">Signed creators & projects</h2>
 <p>Choose a creator or project to open its Canopy panel. Names, sites, repositories and Base contracts are declared by creators, not proof of ownership.</p>
 ${rows.join('\n')}
 <a href="./index.json">Directory JSON ↗</a></main></body></html>
