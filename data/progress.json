@@ -1,15 +1,27 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2027-01-02T01:14:42.049Z",
+  "checkedAt": "2027-01-02T07:51:25.819Z",
   "repositories": [
     {
       "repository": "A-Decent-Agency/a-decent-agency.github.io",
       "state": "available",
-      "checkedAt": "2027-01-02T01:14:42.049Z",
+      "checkedAt": "2027-01-02T07:51:25.819Z",
       "error": "",
-      "pushedAt": "2027-01-01T20:51:06Z",
+      "pushedAt": "2027-01-02T06:49:24Z",
       "release": null,
       "mergedPulls": [
+        {
+          "number": 69,
+          "title": "Open the DecentBaskets app from its building",
+          "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/pull/69",
+          "mergedAt": "2027-01-02T06:47:24Z"
+        },
+        {
+          "number": 68,
+          "title": "City: DecentBaskets and DecentAirdrop buildings and panels",
+          "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/pull/68",
+          "mergedAt": "2027-01-02T06:20:43Z"
+        },
         {
           "number": 67,
           "title": "Add brand folders (/go/brand/, /go/<slug>/brand/) to the Agency directory",
@@ -27,22 +39,10 @@
           "title": "Publish the Canopy directory and use Agency routes in City",
           "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/pull/65",
           "mergedAt": "2027-01-01T16:52:44Z"
-        },
-        {
-          "number": 64,
-          "title": "Open the creator/project panel from /go short links",
-          "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/pull/64",
-          "mergedAt": "2026-12-31T11:56:13Z"
-        },
-        {
-          "number": 63,
-          "title": "Retry the Pages deploy when the artifact list lags",
-          "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/pull/63",
-          "mergedAt": "2026-12-31T11:07:55Z"
         }
       ],
       "issues": null,
-      "codeBytes": 1486792,
+      "codeBytes": 1515825,
       "versions": [],
       "versionsTruncated": false,
       "structures": [
@@ -66,7 +66,7 @@
     {
       "repository": "A-Decent-Agency/DBuskRadio",
       "state": "available",
-      "checkedAt": "2027-01-02T01:14:42.049Z",
+      "checkedAt": "2027-01-02T07:51:25.819Z",
       "error": "",
       "pushedAt": "2026-12-31T11:05:41Z",
       "release": {
@@ -138,7 +138,7 @@
     {
       "repository": "A-Decent-Agency/DVert",
       "state": "available",
-      "checkedAt": "2027-01-02T01:14:42.049Z",
+      "checkedAt": "2027-01-02T07:51:25.819Z",
       "error": "",
       "pushedAt": "2026-12-31T11:05:37Z",
       "release": {
@@ -210,7 +210,7 @@
     {
       "repository": "A-Decent-Agency/DHearse",
       "state": "available",
-      "checkedAt": "2027-01-02T01:14:42.049Z",
+      "checkedAt": "2027-01-02T07:51:25.819Z",
       "error": "",
       "pushedAt": "2026-12-31T11:05:57Z",
       "release": {
@@ -264,7 +264,7 @@
     {
       "repository": "TheJollyLaMa/DecentAgency",
       "state": "available",
-      "checkedAt": "2027-01-02T01:14:42.049Z",
+      "checkedAt": "2027-01-02T07:51:25.819Z",
       "error": "",
       "pushedAt": "2026-10-27T18:02:26Z",
       "release": null,
@@ -294,9 +294,9 @@
     {
       "repository": "TheJollyLaMa/DecentCanopy",
       "state": "available",
-      "checkedAt": "2027-01-02T01:14:42.049Z",
+      "checkedAt": "2027-01-02T07:51:25.819Z",
       "error": "",
-      "pushedAt": "2027-01-02T01:14:41Z",
+      "pushedAt": "2027-01-02T07:41:16Z",
       "release": {
         "tag": "v0.1.0",
         "url": "https://github.com/TheJollyLaMa/DecentCanopy/releases/tag/v0.1.0",
@@ -304,38 +304,38 @@
       },
       "mergedPulls": [
         {
-          "number": 276,
-          "title": "Drag and drop images into every Canopy upload",
-          "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/276",
-          "mergedAt": "2027-01-02T01:04:42Z"
+          "number": 288,
+          "title": "Wait for basket token art in the browser test",
+          "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/288",
+          "mergedAt": "2027-01-02T06:52:04Z"
         },
         {
-          "number": 274,
-          "title": "Celebrate finished editor flows and land on the new blip",
-          "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/274",
-          "mergedAt": "2027-01-02T00:03:08Z"
+          "number": 287,
+          "title": "Baskets deep link (?open=baskets) and DecentBaskets repo/contract source",
+          "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/287",
+          "mergedAt": "2027-01-02T06:44:57Z"
         },
         {
-          "number": 273,
-          "title": "Let creators upload animated GIF banners",
-          "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/273",
-          "mergedAt": "2027-01-01T21:51:37Z"
+          "number": 286,
+          "title": "Basket value card: whole cents, rounded seller-safe (break-even 120 USDC)",
+          "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/286",
+          "mergedAt": "2027-01-02T06:22:18Z"
         },
         {
-          "number": 272,
-          "title": "Widen Airdrop/Baskets dialog; add DecentBaskets neon artwork",
-          "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/272",
-          "mergedAt": "2027-01-01T21:04:55Z"
+          "number": 285,
+          "title": "Fix Supporter token art: shared resolver, no borrowed logos, keep sidecar mints",
+          "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/285",
+          "mergedAt": "2027-01-02T06:20:52Z"
         },
         {
-          "number": 271,
-          "title": "Suggest project identities and launch Airdrop from its neon wheel",
-          "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/271",
-          "mergedAt": "2027-01-01T20:14:05Z"
+          "number": 284,
+          "title": "Baskets on the map: post-mint fly-to-blip, woven basket coins and a value card",
+          "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/284",
+          "mergedAt": "2027-01-02T06:17:53Z"
         }
       ],
       "issues": null,
-      "codeBytes": 4335262,
+      "codeBytes": 4535832,
       "versions": [
         {
           "tag": "v0.1.0",
@@ -442,15 +442,21 @@
     {
       "repository": "TheJollyLaMa/DecentBusking",
       "state": "available",
-      "checkedAt": "2027-01-02T01:14:42.049Z",
+      "checkedAt": "2027-01-02T07:51:25.819Z",
       "error": "",
-      "pushedAt": "2027-01-01T22:33:15Z",
+      "pushedAt": "2027-01-02T03:12:03Z",
       "release": {
         "tag": "v1.0.0",
         "url": "https://github.com/TheJollyLaMa/DecentBusking/releases/tag/v1.0.0",
         "publishedAt": "2026-10-26T00:12:09Z"
       },
       "mergedPulls": [
+        {
+          "number": 751,
+          "title": "Let Purana drain a block backlog in one tick",
+          "url": "https://github.com/TheJollyLaMa/DecentBusking/pull/751",
+          "mergedAt": "2027-01-02T03:12:01Z"
+        },
         {
           "number": 750,
           "title": "Give Purana his own Discord bot login",
@@ -474,16 +480,10 @@
           "title": "Feature Coi’s two editions on the New Year poster [skip render]",
           "url": "https://github.com/TheJollyLaMa/DecentBusking/pull/747",
           "mergedAt": "2027-01-01T01:02:31Z"
-        },
-        {
-          "number": 746,
-          "title": "Referrals: tolerate a fast creator device clock in first-project checks",
-          "url": "https://github.com/TheJollyLaMa/DecentBusking/pull/746",
-          "mergedAt": "2026-12-31T15:02:53Z"
         }
       ],
       "issues": null,
-      "codeBytes": 11230098,
+      "codeBytes": 11230716,
       "versions": [
         {
           "tag": "v1.0.0",
@@ -560,7 +560,7 @@
     {
       "repository": "TheJollyLaMa/BigNuten_Vanilla",
       "state": "available",
-      "checkedAt": "2027-01-02T01:14:42.049Z",
+      "checkedAt": "2027-01-02T07:51:25.819Z",
       "error": "",
       "pushedAt": "2026-12-30T01:29:51Z",
       "release": {
@@ -768,7 +768,7 @@
     {
       "repository": "A-Decent-Agency/DecentJukebox",
       "state": "available",
-      "checkedAt": "2027-01-02T01:14:42.049Z",
+      "checkedAt": "2027-01-02T07:51:25.819Z",
       "error": "",
       "pushedAt": "2026-12-31T11:05:46Z",
       "release": {
@@ -871,7 +871,7 @@
     {
       "repository": "TheJollyLaMa/TheGreenTeaParty",
       "state": "available",
-      "checkedAt": "2027-01-02T01:14:42.049Z",
+      "checkedAt": "2027-01-02T07:51:25.819Z",
       "error": "",
       "pushedAt": "2026-12-07T10:18:56Z",
       "release": null,
@@ -916,7 +916,7 @@
     {
       "repository": "TheJollyLaMa/GreenTeaHut_01",
       "state": "available",
-      "checkedAt": "2027-01-02T01:14:42.049Z",
+      "checkedAt": "2027-01-02T07:51:25.819Z",
       "error": "",
       "pushedAt": "2026-12-30T01:19:15Z",
       "release": null,
@@ -961,7 +961,7 @@
     {
       "repository": "TheJollyLaMa/ArtFi",
       "state": "available",
-      "checkedAt": "2027-01-02T01:14:42.049Z",
+      "checkedAt": "2027-01-02T07:51:25.819Z",
       "error": "",
       "pushedAt": "2026-12-31T14:00:46Z",
       "release": null,
@@ -1006,7 +1006,7 @@
     {
       "repository": "TheJollyLaMa/jolly-sim-siddhi",
       "state": "available",
-      "checkedAt": "2027-01-02T01:14:42.049Z",
+      "checkedAt": "2027-01-02T07:51:25.819Z",
       "error": "",
       "pushedAt": "2026-10-21T13:13:02Z",
       "release": null,
@@ -1020,7 +1020,7 @@
     {
       "repository": "TheJollyLaMa/Arduino_Smarthome",
       "state": "available",
-      "checkedAt": "2027-01-02T01:14:42.049Z",
+      "checkedAt": "2027-01-02T07:51:25.819Z",
       "error": "",
       "pushedAt": "2026-12-07T10:17:55Z",
       "release": null,
@@ -1041,7 +1041,7 @@
     {
       "repository": "cadCAD-org/cadCAD",
       "state": "available",
-      "checkedAt": "2027-01-02T01:14:42.049Z",
+      "checkedAt": "2027-01-02T07:51:25.819Z",
       "error": "",
       "pushedAt": "2024-04-19T13:58:36Z",
       "release": {
@@ -1090,7 +1090,7 @@
     {
       "repository": "TheJollyLaMa/UmbrellaAcademy",
       "state": "available",
-      "checkedAt": "2027-01-02T01:14:42.049Z",
+      "checkedAt": "2027-01-02T07:51:25.819Z",
       "error": "",
       "pushedAt": "2026-11-09T00:31:54Z",
       "release": null,
@@ -1104,7 +1104,7 @@
     {
       "repository": "TheJollyLaMa/AJollyDecentCodeCamp",
       "state": "available",
-      "checkedAt": "2027-01-02T01:14:42.049Z",
+      "checkedAt": "2027-01-02T07:51:25.819Z",
       "error": "",
       "pushedAt": "2026-11-09T00:31:53Z",
       "release": null,
@@ -1118,7 +1118,7 @@
     {
       "repository": "TheJollyLaMa/JollySandbox",
       "state": "available",
-      "checkedAt": "2027-01-02T01:14:42.049Z",
+      "checkedAt": "2027-01-02T07:51:25.819Z",
       "error": "",
       "pushedAt": "2026-12-07T10:18:53Z",
       "release": null,
@@ -1139,7 +1139,7 @@
     {
       "repository": "TheJollyLaMa/DecentSubscriptions",
       "state": "available",
-      "checkedAt": "2027-01-02T01:14:42.049Z",
+      "checkedAt": "2027-01-02T07:51:25.819Z",
       "error": "",
       "pushedAt": "2026-12-07T10:18:41Z",
       "release": null,
@@ -1194,7 +1194,7 @@
     {
       "repository": "TheJollyLaMa/DecentPilgrimages",
       "state": "available",
-      "checkedAt": "2027-01-02T01:14:42.049Z",
+      "checkedAt": "2027-01-02T07:51:25.819Z",
       "error": "",
       "pushedAt": "2026-12-30T01:19:18Z",
       "release": {
@@ -1336,15 +1336,21 @@
     {
       "repository": "TheJollyLaMa/DecentHead",
       "state": "available",
-      "checkedAt": "2027-01-02T01:14:42.049Z",
+      "checkedAt": "2027-01-02T07:51:25.819Z",
       "error": "",
-      "pushedAt": "2026-12-07T10:18:31Z",
+      "pushedAt": "2027-01-02T06:25:32Z",
       "release": {
         "tag": "v2.0.0",
         "url": "https://github.com/TheJollyLaMa/DecentHead/releases/tag/v2.0.0",
         "publishedAt": "2026-10-21T21:28:52Z"
       },
       "mergedPulls": [
+        {
+          "number": 42,
+          "title": "About: Supporter token in the header, one-press purchase (v2.1.0)",
+          "url": "https://github.com/TheJollyLaMa/DecentHead/pull/42",
+          "mergedAt": "2027-01-02T06:25:30Z"
+        },
         {
           "number": 38,
           "title": "Point docs at Base; mark other-chain records retired",
@@ -1368,16 +1374,10 @@
           "title": "Verify provider connectivity before reporting IPFS ready",
           "url": "https://github.com/TheJollyLaMa/DecentHead/pull/35",
           "mergedAt": "2026-11-08T23:44:34Z"
-        },
-        {
-          "number": 34,
-          "title": "Avoid rate-limited RPC polling in historical Supporter checkout",
-          "url": "https://github.com/TheJollyLaMa/DecentHead/pull/34",
-          "mergedAt": "2026-11-05T23:05:38Z"
         }
       ],
       "issues": null,
-      "codeBytes": 2888924,
+      "codeBytes": 2949875,
       "versions": [
         {
           "tag": "v2.0.0",
@@ -1424,7 +1424,7 @@
     {
       "repository": "TheJollyLaMa/DecentMarket",
       "state": "available",
-      "checkedAt": "2027-01-02T01:14:42.049Z",
+      "checkedAt": "2027-01-02T07:51:25.819Z",
       "error": "",
       "pushedAt": "2027-01-01T23:14:35Z",
       "release": {
@@ -1512,7 +1512,7 @@
     {
       "repository": "TheJollyLaMa/DecentEscrow",
       "state": "available",
-      "checkedAt": "2027-01-02T01:14:42.049Z",
+      "checkedAt": "2027-01-02T07:51:25.819Z",
       "error": "",
       "pushedAt": "2026-12-07T10:18:28Z",
       "release": null,
@@ -1567,7 +1567,7 @@
     {
       "repository": "TheJollyLaMa/DecentInvoice",
       "state": "available",
-      "checkedAt": "2027-01-02T01:14:42.049Z",
+      "checkedAt": "2027-01-02T07:51:25.819Z",
       "error": "",
       "pushedAt": "2026-12-07T10:18:33Z",
       "release": null,
@@ -1610,11 +1610,23 @@
     {
       "repository": "TheJollyLaMa/DecentBaskets",
       "state": "available",
-      "checkedAt": "2027-01-02T06:05:13.666Z",
+      "checkedAt": "2027-01-02T07:51:25.819Z",
       "error": "",
-      "pushedAt": "2027-01-02T05:03:44Z",
+      "pushedAt": "2027-01-02T06:49:22Z",
       "release": null,
       "mergedPulls": [
+        {
+          "number": 4,
+          "title": "Open Canopy's Baskets tab directly",
+          "url": "https://github.com/TheJollyLaMa/DecentBaskets/pull/4",
+          "mergedAt": "2027-01-02T06:47:13Z"
+        },
+        {
+          "number": 3,
+          "title": "Site: Decent Head landing with About and Supporter token #91",
+          "url": "https://github.com/TheJollyLaMa/DecentBaskets/pull/3",
+          "mergedAt": "2027-01-02T06:30:19Z"
+        },
         {
           "number": 2,
           "title": "Upgrade README with the mint roadmap and Canopy studio guide",
@@ -1623,7 +1635,7 @@
         }
       ],
       "issues": null,
-      "codeBytes": 0,
+      "codeBytes": 24521,
       "versions": [],
       "versionsTruncated": false,
       "structures": []
@@ -1631,11 +1643,17 @@
     {
       "repository": "TheJollyLaMa/DecentAirdrop",
       "state": "available",
-      "checkedAt": "2027-01-02T01:14:42.049Z",
+      "checkedAt": "2027-01-02T07:51:25.819Z",
       "error": "",
-      "pushedAt": "2027-01-01T21:15:31Z",
+      "pushedAt": "2027-01-02T06:32:34Z",
       "release": null,
       "mergedPulls": [
+        {
+          "number": 12,
+          "title": "About: Decent Head 2.1.0 steps and Supporter coming-soon slot",
+          "url": "https://github.com/TheJollyLaMa/DecentAirdrop/pull/12",
+          "mergedAt": "2027-01-02T06:32:33Z"
+        },
         {
           "number": 10,
           "title": "Refresh the airdrop history snapshot daily from public RPCs",
@@ -1659,16 +1677,10 @@
           "title": "Deploy Airdrop V1 on Base and make the app Base-only",
           "url": "https://github.com/TheJollyLaMa/DecentAirdrop/pull/7",
           "mergedAt": "2026-11-28T17:09:43Z"
-        },
-        {
-          "number": 6,
-          "title": "Point Ommm at shared Base v1",
-          "url": "https://github.com/TheJollyLaMa/DecentAirdrop/pull/6",
-          "mergedAt": "2026-11-28T16:26:21Z"
         }
       ],
       "issues": null,
-      "codeBytes": 170084,
+      "codeBytes": 173820,
       "versions": [],
       "versionsTruncated": false,
       "structures": [
@@ -1707,7 +1719,7 @@
     {
       "repository": "TheJollyLaMa/DecentCalendar",
       "state": "available",
-      "checkedAt": "2027-01-02T01:14:42.049Z",
+      "checkedAt": "2027-01-02T07:51:25.819Z",
       "error": "",
       "pushedAt": "2026-12-31T11:06:10Z",
       "release": {
@@ -1885,7 +1897,7 @@
     {
       "repository": "TheJollyLaMa/Decent_NDA",
       "state": "available",
-      "checkedAt": "2027-01-02T01:14:42.049Z",
+      "checkedAt": "2027-01-02T07:51:25.819Z",
       "error": "",
       "pushedAt": "2026-12-07T10:18:03Z",
       "release": null,
@@ -1928,7 +1940,7 @@
     {
       "repository": "TheJollyLaMa/Decent_UCAN_Play",
       "state": "available",
-      "checkedAt": "2027-01-02T01:14:42.049Z",
+      "checkedAt": "2027-01-02T07:51:25.819Z",
       "error": "",
       "pushedAt": "2026-12-07T10:18:07Z",
       "release": null,
@@ -1977,7 +1989,7 @@
     {
       "repository": "TheJollyLaMa/DLang",
       "state": "available",
-      "checkedAt": "2027-01-02T01:14:42.049Z",
+      "checkedAt": "2027-01-02T07:51:25.819Z",
       "error": "",
       "pushedAt": "2026-12-28T14:24:44Z",
       "release": null,
@@ -2022,7 +2034,7 @@
     {
       "repository": "TheJollyLaMa/BabelBet",
       "state": "available",
-      "checkedAt": "2027-01-02T01:14:42.049Z",
+      "checkedAt": "2027-01-02T07:51:25.819Z",
       "error": "",
       "pushedAt": "2026-11-09T00:31:48Z",
       "release": null,
@@ -2082,7 +2094,7 @@
     {
       "repository": "TheJollyLaMa/DecentVoyager",
       "state": "available",
-      "checkedAt": "2027-01-02T01:14:42.049Z",
+      "checkedAt": "2027-01-02T07:51:25.819Z",
       "error": "",
       "pushedAt": "2026-12-30T22:00:10Z",
       "release": {
@@ -2154,7 +2166,7 @@
     {
       "repository": "A-Decent-Agency/DMTv",
       "state": "available",
-      "checkedAt": "2027-01-02T01:14:42.049Z",
+      "checkedAt": "2027-01-02T07:51:25.819Z",
       "error": "",
       "pushedAt": "2026-12-31T11:05:51Z",
       "release": {
