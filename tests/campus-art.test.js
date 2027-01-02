@@ -65,7 +65,7 @@ test('DecentBaskets and DecentAirdrop campuses show their brief, links and Suppo
   assert.match(basketHtml, /Basket market/);
   assert.match(basketHtml, /basescan\.org\/address\/0x435a9c0dB7234E31AF25cA4aDbEa86366C202E0b#code/);
   assert.match(basketHtml, /github\.com\/TheJollyLaMa\/DecentBaskets"/);
-  assert.match(basketHtml, /entity=decent-project:0x807061df657a7697c04045da7d16d941861caabc:office-decent-baskets/);
+  assert.match(basketHtml, /href="https:\/\/thejollylama\.github\.io\/DecentBaskets\/"[^>]*>[^<]*<span aria-hidden="true">▶<\/span> Open app/);
   assert.match(basketHtml, /SUPPORTER #91/);
   assert.match(basketHtml, /data-creator-support="office-decent-baskets"[^>]*data-creator-seller="0x807061df657a7697c04045da7d16d941861caabc"/);
   assert.match(basketHtml, /decent-baskets\.webp/);

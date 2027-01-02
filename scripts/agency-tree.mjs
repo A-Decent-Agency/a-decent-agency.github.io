@@ -127,7 +127,7 @@ export function buildTree({ links, map, publication, directory, inventory, board
     baskets.slug = 'decentcanopy/decentbaskets';
     page(baskets.slug, baskets.name, baskets.entity);
     baskets.proposedENS = proposal(baskets.slug);
-    baskets.status = 'Prototype · not deployed';
+    baskets.status = 'v0.1 live on Base';
   }
   const brand = buildBrand({ links, projects:[...projects.values()], publication, records:signedRecords, curated, proposal, claim });
   pages.push(...brand.files);
@@ -150,7 +150,7 @@ ${children.map(e=>`<p><a href="${GO_BASE}${e.slug}/">${esc(e.name)} →</a></p>`
     repositories:[...repos.values()].sort((a,b) => a.repository.localeCompare(b.repository, 'en')),
     contracts:[...contracts.values()], editions, publicationBlock:publication.verifiedBlock, ...(brand.agency && { brand:brand.agency }),
     basketPlan:{ standard:'eip155:8453/erc721', canonical:'<creator>/<project>/supporter/basket/<collection>/<id>',
-      alias:'decentcanopy/decentbaskets/<collection>/<id>', status:'Reserved only · no deployed collection' } } };
+      alias:'decentcanopy/decentbaskets/<collection>/<id>', status:'Alias reserved only · DecentBaskets v0.1 is live on Base' } } };
 }
 
 export function renderTree(tree) {
