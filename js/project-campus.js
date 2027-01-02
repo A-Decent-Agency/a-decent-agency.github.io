@@ -33,6 +33,12 @@ export const LANDMARKS = [
   { repository: 'TheJollyLaMa/DecentVoyager', name: 'Decent Voyager', form: 'tower', color: '#68d9e8',
     milestone: 'v1.0.0 / cosmic flight launch tower',
     basis: 'Launch-tower art direction; only the version-matched mint receipt creates a delivered floor. Office game widget remains proposed in issue #20.' },
+  { repository: 'TheJollyLaMa/DecentBaskets', name: 'DecentBaskets', form: 'blueprint', color: '#85e8b2',
+    milestone: 'v0.1 on Base / Supporter basket market',
+    basis: 'Basket-market art direction; the verified contract and Supporter #91 listing are linked, not sales or resale volume.' },
+  { repository: 'TheJollyLaMa/DecentAirdrop', name: 'DecentAirdrop', form: 'blueprint', color: '#6fe3f0',
+    milestone: 'V1 on Base / neon umbrella drop station',
+    basis: 'Drop-station art direction; falling crates are symbolic, not observed distributions or recipients.' },
 ];
 
 export function publicRepository(item) {

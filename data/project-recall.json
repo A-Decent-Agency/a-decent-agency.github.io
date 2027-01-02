@@ -4,7 +4,7 @@
   "recentStart": "2026-12-26T01:15:09.807Z",
   "periodStart": "2026-10-01T00:00:00Z",
   "periodEndExclusive": "2026-11-01T00:00:00Z",
-  "scope": "32 public repositories from the pinned Canopy inventory. Recent evidence covers the seven days before this observation, with October activity retained separately. Curated project descriptions keep their own review dates. Not the whole library; GitHub state is not deployment, payment or product acceptance.",
+  "scope": "33 public repositories from the pinned Canopy inventory. Recent evidence covers the seven days before this observation, with October activity retained separately. Curated project descriptions keep their own review dates. Not the whole library; GitHub state is not deployment, payment or product acceptance.",
   "projects": [
     {
       "repository": "A-Decent-Agency/a-decent-agency.github.io",
@@ -1698,6 +1698,33 @@
           "title": "Adopt standard Supporter DNFT release workflows",
           "url": "https://github.com/TheJollyLaMa/DecentInvoice/issues/1",
           "at": "2026-10-27T15:59:58Z"
+        }
+      ],
+      "omittedOpen": 0,
+      "openPullCount": 0,
+      "openPulls": [],
+      "releases": []
+    },
+    {
+      "repository": "TheJollyLaMa/DecentBaskets",
+      "name": "DecentBaskets",
+      "focus": "DecentBaskets v0.1 is deployed and verified on Base. The Canopy creator toolbar packs held tokens into a basket with one Mint press and lists it at an optional USDC price. Packed resales pay 10% to the Agency.",
+      "reviewedAt": "2027-01-01",
+      "observedAt": "2027-01-02T01:15:09.807Z",
+      "partial": false,
+      "octoberMergedCount": 0,
+      "octoberClosedCount": 0,
+      "openIssueCount": 1,
+      "merged": [],
+      "closed": [],
+      "recentMerged": [],
+      "recentClosed": [],
+      "open": [
+        {
+          "number": 1,
+          "title": "v0.2: share basket resale royalties with the creators whose tokens are inside",
+          "url": "https://github.com/TheJollyLaMa/DecentBaskets/issues/1",
+          "at": "2027-01-02T00:19:44Z"
         }
       ],
       "omittedOpen": 0,

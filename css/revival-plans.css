@@ -33,3 +33,14 @@
 .support-callout img { width: 100%; max-width: 260px; border-radius: 8px; border: 1px solid #71e6d066; }
 .support-callout .mint-buy { justify-self: stretch; padding: 12px; border-radius: 6px; background: #28453e; color: #b8f3e6; font-size: 14px; font-weight: 700; }
 .support-callout small { color: #b8aecb; }
+.project-brief .eyebrow { color: #85e8b2; font-size: 13px; letter-spacing: .06em; }
+.project-brief .brief-purpose { margin: 8px 0 4px; color: #f3ecff; font-size: 14px; line-height: 1.5; }
+.project-brief .city-info { padding: 2px 7px; font-size: 14px; vertical-align: baseline; }
+.project-brief .brief-state { margin: 4px 0 10px; color: #9ee7d6; font-size: 12px; font-weight: 700; }
+.project-brief .brief-state span { color: #64efac; }
+.project-brief .brief-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 6px; }
+.project-brief .brief-link { display: inline-flex; gap: 4px; align-items: center; padding: 6px 11px; border-radius: 999px; border: 1px solid #ffe36b88; background: #2b2440; color: #ffe9a3; font-size: 12px; font-weight: 700; text-decoration: none; }
+.project-brief .brief-link:hover, .project-brief .brief-link:focus-visible { background: #ffe36b; color: #1b1528; outline: none; }
+.project-brief .support-callout { border-bottom: 0; padding-bottom: 0; }
+.project-brief .brief-soon { padding: 12px; border: 1px dashed #bca3ee88; border-radius: 8px; opacity: .92; }
+.project-brief .brief-soon p { margin: 0; color: #cfc3dd; font-size: 13px; }

@@ -141,6 +141,23 @@ export function mountCityLayer({ flight, notify, session }) {
   const sales = new Map();
   const checkout = mountCreatorCheckout({ dialog: $('#city-supporter-dialog'), session, notify,
     onBought: street => supporters(street, true) });
+  // Highway side-panel Supporter cards (js/project-briefs.js) use the same live Base read and checkout.
+  $('#campus-details')?.addEventListener('click', async event => {
+    const button = event.target.closest('[data-creator-support]');
+    if (!button || button.disabled) return;
+    const { creatorSupport: key, creatorSeller: seller, creatorSellerName: sellerName, creatorName: name } = button.dataset;
+    const street = { id: `decent-creator:${seller}`, name: sellerName, projects: [{ key }] };
+    const buttons = [...(button.closest('.support-callout') ?? button).querySelectorAll('[data-creator-support]'), button];
+    buttons.forEach(item => { item.disabled = true; });
+    try {
+      const offer = (await readWorld(street, { fresh: true })).get(key);
+      if (offer) checkout.choose({ place: { name, key, street }, offer, street });
+      else notify(`◇ No ${name} Supporter edition is on sale right now.`);
+    } catch (error) {
+      console.warn('[Decent City] Supporter offer unavailable', name, error);
+      notify('Base could not be reached just now. Try the Supporter button again in a moment.');
+    } finally { buttons.forEach(item => { item.disabled = false; }); }
+  });
   function supporters(street, fresh = false) {
     if (!layer || (!fresh && sales.has(street.id))) return sales.get(street.id)?.read;
     const read = readWorld(street, { fresh }).then(offers => {

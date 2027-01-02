@@ -1608,6 +1608,27 @@
       ]
     },
     {
+      "repository": "TheJollyLaMa/DecentBaskets",
+      "state": "available",
+      "checkedAt": "2027-01-02T06:05:13.666Z",
+      "error": "",
+      "pushedAt": "2027-01-02T05:03:44Z",
+      "release": null,
+      "mergedPulls": [
+        {
+          "number": 2,
+          "title": "Upgrade README with the mint roadmap and Canopy studio guide",
+          "url": "https://github.com/TheJollyLaMa/DecentBaskets/pull/2",
+          "mergedAt": "2027-01-02T05:03:43Z"
+        }
+      ],
+      "issues": null,
+      "codeBytes": 0,
+      "versions": [],
+      "versionsTruncated": false,
+      "structures": []
+    },
+    {
       "repository": "TheJollyLaMa/DecentAirdrop",
       "state": "available",
       "checkedAt": "2027-01-02T01:14:42.049Z",

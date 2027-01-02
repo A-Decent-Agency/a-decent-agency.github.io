@@ -7,6 +7,9 @@ const checkout = process.argv[2];
 if (!checkout) throw new Error('Pass the reviewed Canopy checkout path.');
 const revision = execFileSync('git', ['-C', checkout, 'rev-parse', `${process.argv[3] || 'origin/main'}^{commit}`], { encoding: 'utf8' }).trim();
 const map = JSON.parse(execFileSync('git', ['-C', checkout, 'show', `${revision}:data/agency-map.json`], { encoding: 'utf8' }));
+// Reviewed repo and entry date for Canopy projects recorded before their public repo existed; Canopy's own values win once set.
+const REVIEWED = new Map([['decent-baskets', { repo: 'TheJollyLaMa/DecentBaskets', reviewedAt: '2027-01-01' }]]);
+for (const project of map.projects) if (!project.repo && REVIEWED.has(project.id)) Object.assign(project, { ...REVIEWED.get(project.id), ...project });
 const projects = map.projects.filter(project => /^[\w.-]+\/[\w.-]+$/.test(project.repo || ''));
 const byId = new Map(projects.map(project => [project.id, project]));
 const connections = map.relationships.filter(link => byId.has(link.source) && byId.has(link.target)).map(link => ({

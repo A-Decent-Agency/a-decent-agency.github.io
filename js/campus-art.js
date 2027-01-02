@@ -12,6 +12,8 @@ const ART = [
   ['TheJollyLaMa/DecentHead', 'Shared gateway', 'An entrance pavilion for the reusable application header.'],
   ['A-Decent-Agency/DBuskRadio', 'Radio listening station', 'A broadcast-style booth and listening courtyard for the opt-in radio widget.'],
   ['A-Decent-Agency/DVert', 'Advertising design studio', 'A modular media studio with exhibition panels for the reusable advertising widget.'],
+  ['TheJollyLaMa/DecentBaskets', 'Basket market', 'A woven neon basket overflowing with Supporter tokens, a handle arch and a gold Supporter stand.'],
+  ['TheJollyLaMa/DecentAirdrop', 'Neon umbrella drop station', 'An open umbrella-wheel canopy over a drop pad, with crates floating down under little umbrellas.'],
   ['TheJollyLaMa/DecentVoyager', 'Voyager launch tower & battle spaceport', 'Silver runway, lit approach lanes, fighter hangars and a radar control tower beside the rocket crown and Supporter billboard. Incoming ships mark newly observed public reward requests; departures mark confirmed Base stamp/prize transfers. Mandelblum rocks, fragments and stray lasers are decorative. The end-of-track playable widget remains planned in Office issue #20.']
 ];
 
