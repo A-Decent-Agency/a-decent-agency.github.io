@@ -9,17 +9,17 @@
   "proposedENS": "brand.decentagency.eth",
   "status": "Proposal only · no ENS record written",
   "counts": {
-    "assets": 117,
+    "assets": 119,
     "byRole": {
       "avatar": 44,
       "header": 43,
-      "banner": 3,
-      "image": 13,
+      "banner": 4,
+      "image": 14,
       "icon": 14
     },
     "creators": 6,
-    "projects": 39,
-    "pages": 31
+    "projects": 40,
+    "pages": 33
   },
   "groups": [
     {
@@ -210,6 +210,18 @@
         "ens:decentairdrop.decentagency.eth:avatar",
         "ens:decentairdrop.decentagency.eth:header",
         "catalog:airdrop-wheel"
+      ]
+    },
+    {
+      "scope": "project",
+      "name": "DecentBaskets",
+      "slug": "thejollylama/decentbaskets",
+      "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:office-decent-baskets",
+      "url": "https://decentagency.space/go/thejollylama/decentbaskets/brand/",
+      "count": 2,
+      "assets": [
+        "signed:decent-project:0x807061df657a7697c04045da7d16d941861caabc:office-decent-baskets:banner",
+        "signed:decent-project:0x807061df657a7697c04045da7d16d941861caabc:office-decent-baskets:image"
       ]
     },
     {
@@ -1841,6 +1853,15 @@
       "source": "Signed creator record"
     },
     {
+      "id": "signed:decent-project:0x807061df657a7697c04045da7d16d941861caabc:office-decent-baskets:banner",
+      "role": "banner",
+      "title": "DecentBaskets banner",
+      "project": "decent-baskets",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/creator-canopy/logos/decent-baskets-banner.gif",
+      "format": "gif",
+      "source": "Signed creator record"
+    },
+    {
       "id": "signed:decent-project:0xacd59e854adf632d2322404198624f757c868c97:4e9fc44a-4d12-4149-ab78-9da01d8d7f63:banner",
       "role": "banner",
       "title": "GreenPill Brasil banner",
@@ -1882,6 +1903,15 @@
       "project": "big-nuten",
       "preview": "https://thejollylama.github.io/BigNuten_Vanilla/img/BigNuten.png",
       "format": "png",
+      "source": "Signed creator record"
+    },
+    {
+      "id": "signed:decent-project:0x807061df657a7697c04045da7d16d941861caabc:office-decent-baskets:image",
+      "role": "image",
+      "title": "DecentBaskets image",
+      "project": "decent-baskets",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/creator-canopy/logos/decent-baskets.webp",
+      "format": "webp",
       "source": "Signed creator record"
     },
     {

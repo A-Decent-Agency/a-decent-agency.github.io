@@ -123,7 +123,13 @@
       "slug": "thejollylama/decentbaskets",
       "name": "DecentBaskets",
       "kind": "project",
-      "proposedENS": "decentbaskets.thejollylama.decentagency.eth"
+      "proposedENS": "decentbaskets.thejollylama.decentagency.eth",
+      "brand": {
+        "url": "https://decentagency.space/go/thejollylama/decentbaskets/brand/",
+        "manifest": "https://decentagency.space/go/thejollylama/decentbaskets/brand/index.json",
+        "proposedENS": "brand.decentbaskets.thejollylama.decentagency.eth",
+        "assets": 2
+      }
     },
     {
       "entity": "decent-creator:0x405bb3cdf23833bb27bad6629b7cd4f01688235f",
@@ -634,11 +640,18 @@
     {
       "id": "decent-baskets",
       "name": "DecentBaskets",
-      "status": "Prototype · not deployed",
+      "repository": "TheJollyLaMa/DecentBaskets",
+      "status": "v0.1 live on Base",
       "names": [],
       "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:office-decent-baskets",
       "slug": "decentcanopy/decentbaskets",
-      "proposedENS": "decentbaskets.decentcanopy.decentagency.eth"
+      "proposedENS": "decentbaskets.decentcanopy.decentagency.eth",
+      "brand": {
+        "url": "https://decentagency.space/go/decentcanopy/decentbaskets/brand/",
+        "manifest": "https://decentagency.space/go/decentcanopy/decentbaskets/brand/index.json",
+        "proposedENS": "brand.decentbaskets.decentcanopy.decentagency.eth",
+        "assets": 2
+      }
     },
     {
       "id": "airdrop",
@@ -2831,6 +2844,14 @@
       ]
     },
     {
+      "repository": "TheJollyLaMa/DecentBaskets",
+      "sources": [
+        "Agency catalog",
+        "Office recall",
+        "Progress"
+      ]
+    },
+    {
       "repository": "TheJollyLaMa/DecentBusking",
       "sources": [
         "Agency catalog",
@@ -3052,7 +3073,8 @@
       "labels": [
         "supporter-collection.decentmarket",
         "DecentNFT v0.2",
-        "supporter-collection.decentmarket.decentagency.eth"
+        "supporter-collection.decentmarket.decentagency.eth",
+        "DecentBaskets · Supporter tokens"
       ],
       "repositories": [
         "TheJollyLaMa/BigNuten_Vanilla",
@@ -3197,6 +3219,10 @@
           "project": "pilgrimages",
           "role": "Supporter #78 · v0.1.1",
           "evidence": "https://github.com/thejollylama/decentpilgrimages/releases/download/v0.1.1/supporter-evidence.json"
+        },
+        {
+          "source": "Profile declaration",
+          "project": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:office-decent-baskets"
         }
       ]
     },
@@ -4942,6 +4968,19 @@
       ]
     },
     {
+      "address": "0x435a9c0db7234e31af25ca4adbea86366c202e0b",
+      "labels": [
+        "DecentBaskets · Baskets"
+      ],
+      "repositories": [],
+      "references": [
+        {
+          "source": "Profile declaration",
+          "project": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:office-decent-baskets"
+        }
+      ]
+    },
+    {
       "address": "0xa5fcf326042362998096b8965d2fb849a07c713a",
       "labels": [
         "growecosystems · Project ledger"
@@ -5269,6 +5308,16 @@
       "proposedENS": "90.supporter.qart-code.thejollylama.decentagency.eth",
       "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/90",
       "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:90&details=1&focus=1"
+    },
+    {
+      "entity": "supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:91",
+      "parent": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:office-decent-baskets",
+      "slug": "thejollylama/decentbaskets/supporter/91",
+      "name": "DecentBaskets #91",
+      "source": "Creator minter",
+      "proposedENS": "91.supporter.decentbaskets.thejollylama.decentagency.eth",
+      "asset": "eip155:8453/erc1155:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b/91",
+      "target": "https://thejollylama.github.io/DecentCanopy/?canopy=creators&view=1&entity=supporter-edition:8453:0xe63ec9f8228720baac2fd528c0a6d06b3dc5439b:91&details=1&focus=1"
     }
   ],
   "publicationBlock": 26575293,
@@ -5276,14 +5325,14 @@
     "url": "https://decentagency.space/go/brand/",
     "manifest": "https://decentagency.space/go/brand/index.json",
     "proposedENS": "brand.decentagency.eth",
-    "assets": 117,
+    "assets": 119,
     "creators": 6,
-    "projects": 39
+    "projects": 40
   },
   "basketPlan": {
     "standard": "eip155:8453/erc721",
     "canonical": "<creator>/<project>/supporter/basket/<collection>/<id>",
     "alias": "decentcanopy/decentbaskets/<collection>/<id>",
-    "status": "Reserved only · no deployed collection"
+    "status": "Alias reserved only · DecentBaskets v0.1 is live on Base"
   }
 }

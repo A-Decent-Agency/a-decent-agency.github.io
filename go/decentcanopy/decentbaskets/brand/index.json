@@ -1,0 +1,32 @@
+{
+  "format": "decent-brand-v1",
+  "scope": "project",
+  "name": "DecentBaskets",
+  "slug": "decentcanopy/decentbaskets",
+  "entity": "decent-project:0x807061df657a7697c04045da7d16d941861caabc:office-decent-baskets",
+  "url": "https://decentagency.space/go/decentcanopy/decentbaskets/brand/",
+  "manifest": "https://decentagency.space/go/decentcanopy/decentbaskets/brand/index.json",
+  "proposedENS": "brand.decentbaskets.decentcanopy.decentagency.eth",
+  "status": "Proposal only · no ENS record written",
+  "agency": "https://decentagency.space/go/brand/",
+  "assets": [
+    {
+      "id": "signed:decent-project:0x807061df657a7697c04045da7d16d941861caabc:office-decent-baskets:banner",
+      "role": "banner",
+      "title": "DecentBaskets banner",
+      "project": "decent-baskets",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/creator-canopy/logos/decent-baskets-banner.gif",
+      "format": "gif",
+      "source": "Signed creator record"
+    },
+    {
+      "id": "signed:decent-project:0x807061df657a7697c04045da7d16d941861caabc:office-decent-baskets:image",
+      "role": "image",
+      "title": "DecentBaskets image",
+      "project": "decent-baskets",
+      "preview": "https://thejollylama.github.io/DecentCanopy/assets/creator-canopy/logos/decent-baskets.webp",
+      "format": "webp",
+      "source": "Signed creator record"
+    }
+  ]
+}
