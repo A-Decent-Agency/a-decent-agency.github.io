@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "observedAt": "2027-01-01T19:58:06.035Z",
-  "recentStart": "2026-12-25T19:58:06.035Z",
+  "observedAt": "2027-01-02T01:15:09.807Z",
+  "recentStart": "2026-12-26T01:15:09.807Z",
   "periodStart": "2026-10-01T00:00:00Z",
   "periodEndExclusive": "2026-11-01T00:00:00Z",
   "scope": "32 public repositories from the pinned Canopy inventory. Recent evidence covers the seven days before this observation, with October activity retained separately. Curated project descriptions keep their own review dates. Not the whole library; GitHub state is not deployment, payment or product acceptance.",
@@ -11,7 +11,7 @@
       "name": "Agency Planning Office",
       "focus": "Published Office includes issue-driven tower levels and grounds, fractal streets, Canopy roof city, stable site/card links, historical map viewing and a local-file diagram studio. planningoffice.decentagency.eth now serves the reviewed 6f142bd public build, including checksum-verified Supporter billboard artwork, with project avatar/banner records. ENS records and receipts were independently checked on November 5. This is a fixed IPFS snapshot, not automatic synchronization. Steward proposal levels remain distinct from receipt-backed releases and actual board jobs.",
       "reviewedAt": "2026-11-05",
-      "observedAt": "2027-01-01T19:58:08.875Z",
+      "observedAt": "2027-01-02T01:15:12.657Z",
       "partial": false,
       "octoberMergedCount": 13,
       "octoberClosedCount": 1,
@@ -57,6 +57,13 @@
       ],
       "recentMerged": [
         {
+          "number": 67,
+          "title": "Add brand folders (/go/brand/, /go/<slug>/brand/) to the Agency directory",
+          "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/pull/67",
+          "at": "2027-01-01T20:48:52Z",
+          "stateReason": "unknown"
+        },
+        {
           "number": 66,
           "title": "Index the public pipeline and issue exact Base Supporter links",
           "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/pull/66",
@@ -82,13 +89,6 @@
           "title": "Retry the Pages deploy when the artifact list lags",
           "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/pull/63",
           "at": "2026-12-31T11:07:55Z",
-          "stateReason": "unknown"
-        },
-        {
-          "number": 62,
-          "title": "Point links at decentagency.space",
-          "url": "https://github.com/A-Decent-Agency/a-decent-agency.github.io/pull/62",
-          "at": "2026-12-31T11:06:00Z",
           "stateReason": "unknown"
         }
       ],
@@ -135,7 +135,7 @@
       "name": "DBuskRadio widget",
       "focus": "Independent reusable radio repository, recorded dbusk.decentagency.eth identity and existing Base v0.2.0 Supporter token 74 / listing 4. October 24 release snapshots record ENS/mint/listing configuration, not current live resolution, stock or price. Pinned radio integration is present in Canopy. Pilgrimages #6 and BabelBet #5 propose consent and mount/destroy integration; those PRs remain open.",
       "reviewedAt": "2026-11-03",
-      "observedAt": "2027-01-01T19:58:11.092Z",
+      "observedAt": "2027-01-02T01:15:14.708Z",
       "partial": false,
       "octoberMergedCount": 5,
       "octoberClosedCount": 3,
@@ -225,7 +225,7 @@
       "name": "DVert widget",
       "focus": "Independent advertising-widget repository, recorded dvert.decentagency.eth identity and existing Base v0.2.1 Supporter token 73 / listing 3. October 24 release snapshots record ENS/mint/listing configuration, not current live resolution, stock or price. Busking merged expired-impression scheduling fix #307; a host fix does not redeploy every widget.",
       "reviewedAt": "2026-11-03",
-      "observedAt": "2027-01-01T19:58:13.336Z",
+      "observedAt": "2027-01-02T01:15:16.708Z",
       "partial": false,
       "octoberMergedCount": 5,
       "octoberClosedCount": 3,
@@ -322,7 +322,7 @@
       "name": "DHearse",
       "focus": "Standalone widget and worker source, the Office Supporter campus, and Voyager's level 9–10-only token 81 catalog are deployed. The live referee issued a token 81 plan at level 10; this is not a live capture or redemption claim. Real microphone/two-device/network acceptance, musician validation, and a tested second host remain outstanding. Pages/IPFS display the prototype UI; live audio requires a configured worker. Private practice does not create an official show, soundcheck, booking, eligibility, or payment.",
       "reviewedAt": "2026-11-17",
-      "observedAt": "2027-01-01T19:58:15.608Z",
+      "observedAt": "2027-01-02T01:15:18.791Z",
       "partial": false,
       "octoberMergedCount": 0,
       "octoberClosedCount": 0,
@@ -363,7 +363,7 @@
       "name": "DecentAgency",
       "focus": "Legacy Express/Angular/web3 application shell with route modules and an agency/mentor-facing frontend.",
       "reviewedAt": "2026-10-22",
-      "observedAt": "2027-01-01T19:58:17.545Z",
+      "observedAt": "2027-01-02T01:15:20.577Z",
       "partial": false,
       "octoberMergedCount": 0,
       "octoberClosedCount": 0,
@@ -390,11 +390,11 @@
       "name": "DecentCanopy",
       "focus": "Public-only GitHub OAuth browsing and signed repository links are delivered, with no durable wallet/GitHub ownership proof or private-repository access. The provider-neutral schema, qualified Busking fund/payroll adapter and onboarding guides passed their bounded acceptance review; #11/#14/#16/#17 are completed. Creator trees and native Supporter cards shipped in #95; the community pinner rollout uses campaign rewards rather than the retired legacy weekly pool. PR #100 refreshes project and creator ENS artwork from a dated published readback. Supporter token 79 remains the recorded Canopy edition; its original mint and listing 9 observation below is historical, not current stock.",
       "reviewedAt": "2026-12-07",
-      "observedAt": "2027-01-01T19:58:22.538Z",
+      "observedAt": "2027-01-02T01:15:25.611Z",
       "partial": false,
       "octoberMergedCount": 28,
       "octoberClosedCount": 0,
-      "openIssueCount": 42,
+      "openIssueCount": 43,
       "merged": [
         {
           "number": 40,
@@ -428,38 +428,38 @@
       "closed": [],
       "recentMerged": [
         {
-          "number": 270,
-          "title": "Save project edits together with one final publication signature",
-          "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/270",
-          "at": "2027-01-01T19:53:51Z",
+          "number": 276,
+          "title": "Drag and drop images into every Canopy upload",
+          "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/276",
+          "at": "2027-01-02T01:04:42Z",
           "stateReason": "unknown"
         },
         {
-          "number": 269,
-          "title": "Guide mint and listing together and page project editors",
-          "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/269",
-          "at": "2027-01-01T19:11:37Z",
+          "number": 274,
+          "title": "Celebrate finished editor flows and land on the new blip",
+          "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/274",
+          "at": "2027-01-02T00:03:08Z",
           "stateReason": "unknown"
         },
         {
-          "number": 268,
-          "title": "Automate Supporter fees and add creator basket drafts",
-          "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/268",
-          "at": "2027-01-01T18:07:10Z",
+          "number": 273,
+          "title": "Let creators upload animated GIF banners",
+          "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/273",
+          "at": "2027-01-01T21:51:37Z",
           "stateReason": "unknown"
         },
         {
-          "number": 267,
-          "title": "Use Agency links, frame creator artwork and resume saved editions",
-          "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/267",
-          "at": "2027-01-01T17:03:06Z",
+          "number": 272,
+          "title": "Widen Airdrop/Baskets dialog; add DecentBaskets neon artwork",
+          "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/272",
+          "at": "2027-01-01T21:04:55Z",
           "stateReason": "unknown"
         },
         {
-          "number": 266,
-          "title": "Explain Supporter proceeds, keep GIF faces and light up About",
-          "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/266",
-          "at": "2027-01-01T15:46:45Z",
+          "number": 271,
+          "title": "Suggest project identities and launch Airdrop from its neon wheel",
+          "url": "https://github.com/TheJollyLaMa/DecentCanopy/pull/271",
+          "at": "2027-01-01T20:14:05Z",
           "stateReason": "unknown"
         }
       ],
@@ -502,6 +502,12 @@
       ],
       "open": [
         {
+          "number": 275,
+          "title": "BigNuten widget: Supporter-gated move & water break buddy in a left side tab",
+          "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/275",
+          "at": "2027-01-02T00:08:18Z"
+        },
+        {
           "number": 261,
           "title": "Praça ↔ Canopy: connect grant leads beside Outreach and offer a map of the Mural",
           "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/261",
@@ -524,15 +530,9 @@
           "title": "Contributor request: responsive layout and regression checks for the About dialog",
           "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/252",
           "at": "2026-12-31T12:42:54Z"
-        },
-        {
-          "number": 236,
-          "title": "Contributor request: mixed batch settlement tests for #226",
-          "url": "https://github.com/TheJollyLaMa/DecentCanopy/issues/236",
-          "at": "2026-12-31T01:24:32Z"
         }
       ],
-      "omittedOpen": 37,
+      "omittedOpen": 38,
       "openPullCount": 3,
       "openPulls": [
         {
@@ -567,7 +567,7 @@
       "name": "DecentBusking",
       "focus": "Busking v1.0.0 is released and in observation mode. The steward reports the first schedule/payroll completed; historical public-ledger reconciliation remains source-reported, not an independent chain audit. November 2 merged PRs #307/#308 fix expired advertising impressions and show recipient names in payroll confirmations. Promotions #302 and disabled-checkout explanation #306 remain open PRs.",
       "reviewedAt": "2026-11-03",
-      "observedAt": "2027-01-01T19:58:28.076Z",
+      "observedAt": "2027-01-02T01:15:30.826Z",
       "partial": true,
       "octoberMergedCount": 3,
       "octoberClosedCount": 0,
@@ -598,6 +598,20 @@
       "closed": [],
       "recentMerged": [
         {
+          "number": 750,
+          "title": "Give Purana his own Discord bot login",
+          "url": "https://github.com/TheJollyLaMa/DecentBusking/pull/750",
+          "at": "2027-01-01T22:33:14Z",
+          "stateReason": "unknown"
+        },
+        {
+          "number": 749,
+          "title": "Introduce Purana for confirmed Canopy mints, sales and resales",
+          "url": "https://github.com/TheJollyLaMa/DecentBusking/pull/749",
+          "at": "2027-01-01T21:55:21Z",
+          "stateReason": "unknown"
+        },
+        {
           "number": 748,
           "title": "Feature qArt-code #90 on the New Year poster [skip render]",
           "url": "https://github.com/TheJollyLaMa/DecentBusking/pull/748",
@@ -616,20 +630,6 @@
           "title": "Referrals: tolerate a fast creator device clock in first-project checks",
           "url": "https://github.com/TheJollyLaMa/DecentBusking/pull/746",
           "at": "2026-12-31T15:02:53Z",
-          "stateReason": "unknown"
-        },
-        {
-          "number": 745,
-          "title": "Promotions: one person, one referral on split Canopy offers",
-          "url": "https://github.com/TheJollyLaMa/DecentBusking/pull/745",
-          "at": "2026-12-31T13:54:15Z",
-          "stateReason": "unknown"
-        },
-        {
-          "number": 741,
-          "title": "Accept DBusker project links from the old Agency host",
-          "url": "https://github.com/TheJollyLaMa/DecentBusking/pull/741",
-          "at": "2026-12-31T11:14:04Z",
           "stateReason": "unknown"
         }
       ],
@@ -675,14 +675,8 @@
         }
       ],
       "omittedOpen": 36,
-      "openPullCount": 3,
+      "openPullCount": 2,
       "openPulls": [
-        {
-          "number": 749,
-          "title": "Introduce Purana for confirmed Canopy mints, sales and resales",
-          "url": "https://github.com/TheJollyLaMa/DecentBusking/pull/749",
-          "at": "2027-01-01T19:06:20Z"
-        },
         {
           "number": 306,
           "title": "Explain why DJuke checkout is disabled beside Queue Song",
@@ -709,7 +703,7 @@
       "name": "BigNuten_Vanilla",
       "focus": "v3.3.0 \"Personal health foundation\" released 2026-11-03 and its Supporter DNFT is live on Base: DecentNFT token 76, DecentEscrow listing 6, 10 USDC, buyable from BigNuten's About card and DecentHead checkout (#416, release evidence). bignuten.decentagency.eth serves the exact v3.3.0 site CID. The front art was re-rendered without the IPFS overlay or personal data; bundled art covers gateway failures (#417). November 2 merges add nutrition auto-fill (#404), local research experiments (#408), gut tracking (#410) and local wallet-profile continuity (#411; it does not provide automatic cross-browser sync). Hosted research endpoints still need separate deployment validation. A Supporter sale funds the project; it is not a share, yield or health claim. Financial requirements are consolidated in open epic #412; Aave/Base financial activation remains gated.",
       "reviewedAt": "2026-11-03",
-      "observedAt": "2027-01-01T19:58:32.250Z",
+      "observedAt": "2027-01-02T01:15:35.108Z",
       "partial": false,
       "octoberMergedCount": 28,
       "octoberClosedCount": 44,
@@ -825,7 +819,7 @@
       "name": "DecentJukebox",
       "focus": "Standalone widget repository and recorded djuke.decentagency.eth identity, with existing Base v0.2.0 Supporter token 72 / listing 2. October 24 public release snapshots record ENS/mint/listing configuration, not current resolution, stock or price. The clone/adaptation guide is now published. Earlier payroll/ABI capability notes below remain scoped to their historical source inspection.",
       "reviewedAt": "2026-11-03",
-      "observedAt": "2027-01-01T19:58:34.494Z",
+      "observedAt": "2027-01-02T01:15:37.270Z",
       "partial": false,
       "octoberMergedCount": 4,
       "octoberClosedCount": 2,
@@ -928,7 +922,7 @@
       "name": "TheGreenTeaParty",
       "focus": "Agency-first stewardship dashboard with prototype and app modes, shared data adapters, and an on-chain registry integration scaffold.",
       "reviewedAt": "2026-10-22",
-      "observedAt": "2027-01-01T19:58:36.824Z",
+      "observedAt": "2027-01-02T01:15:39.421Z",
       "partial": false,
       "octoberMergedCount": 0,
       "octoberClosedCount": 0,
@@ -962,7 +956,7 @@
       "name": "GreenTeaHut_01",
       "focus": "Base-based public project ledger and treasury with imported-history controls, contributor payroll, and a storefront/escrow path.",
       "reviewedAt": "2026-10-22",
-      "observedAt": "2027-01-01T19:58:39.081Z",
+      "observedAt": "2027-01-02T01:15:41.534Z",
       "partial": false,
       "octoberMergedCount": 3,
       "octoberClosedCount": 0,
@@ -1025,7 +1019,7 @@
       "name": "DecentLending / DLend (ArtFi)",
       "focus": "DLend is the proposed lending-product name over the ArtFi source repository, not a rename or migration. Its advance/repayment lifecycle is distinct from the independent DecentSettlementsRouter entity. Existing router v2.1.0 source and historical consumer configuration are discovery evidence, not reconciled balances or proof of current deployed authority.",
       "reviewedAt": "2026-11-03",
-      "observedAt": "2027-01-01T19:58:41.592Z",
+      "observedAt": "2027-01-02T01:15:43.866Z",
       "partial": false,
       "octoberMergedCount": 0,
       "octoberClosedCount": 0,
@@ -1100,7 +1094,7 @@
       "name": "Jolly Sim Siddhi",
       "focus": "One planned homestead product: Jolly Sim Siddhi, with Arduino Smarthome as its efficient-home and sensor-data backbone and the Jolly Sim Siddhi source as its home-to-world HUD/simulation lineage. Existing React/Express code was inspected as Decent Smarthome 4.0 with wallet, IPFS and assistant routes; it is not a tested current home-data deployment. GreenTeaHut currently supplies a ledger, not the future full resource dataset. Sensor sharing, real-world simulations and homestead accountability remain separate acceptance work.",
       "reviewedAt": "2026-11-08",
-      "observedAt": "2027-01-01T19:58:43.650Z",
+      "observedAt": "2027-01-02T01:15:45.751Z",
       "partial": false,
       "octoberMergedCount": 0,
       "octoberClosedCount": 0,
@@ -1133,7 +1127,7 @@
       "name": "Arduino Smarthome",
       "focus": "Legacy 2021 greenhouse prototype: Arduino Yun/Mega sketches, Morningstar TriStar power data, AngularJS dashboard.",
       "reviewedAt": "2026-11-08",
-      "observedAt": "2027-01-01T19:58:45.778Z",
+      "observedAt": "2027-01-02T01:15:47.622Z",
       "partial": false,
       "octoberMergedCount": 0,
       "octoberClosedCount": 0,
@@ -1160,7 +1154,7 @@
       "name": "cadCAD",
       "focus": "No implementation brief reviewed; public source observations are separate.",
       "reviewedAt": "2026-10-22",
-      "observedAt": "2027-01-01T19:58:49.517Z",
+      "observedAt": "2027-01-02T01:15:51.123Z",
       "partial": false,
       "octoberMergedCount": 0,
       "octoberClosedCount": 0,
@@ -1229,7 +1223,7 @@
       "name": "TheUmbrellaAcademy",
       "focus": "Sparse repository containing an experimental flash-loan contract and a placeholder browser interaction.",
       "reviewedAt": "2026-10-22",
-      "observedAt": "2027-01-01T19:58:51.586Z",
+      "observedAt": "2027-01-02T01:15:53.217Z",
       "partial": false,
       "octoberMergedCount": 0,
       "octoberClosedCount": 0,
@@ -1263,7 +1257,7 @@
       "name": "AJollyDecentCodeCamp",
       "focus": "Instructional full-stack code-camp repository organized as beginner Python lessons and snippets.",
       "reviewedAt": "2026-10-22",
-      "observedAt": "2027-01-01T19:58:53.896Z",
+      "observedAt": "2027-01-02T01:15:55.311Z",
       "partial": false,
       "octoberMergedCount": 0,
       "octoberClosedCount": 0,
@@ -1290,7 +1284,7 @@
       "name": "JollySandbox",
       "focus": "Interactive Polygon producer-payout demonstration with an ERC-20 reward contract and event timeline.",
       "reviewedAt": "2026-10-22",
-      "observedAt": "2027-01-01T19:58:56.002Z",
+      "observedAt": "2027-01-02T01:15:57.444Z",
       "partial": false,
       "octoberMergedCount": 0,
       "octoberClosedCount": 0,
@@ -1317,7 +1311,7 @@
       "name": "DecentSubscriptions",
       "focus": "Marathon PR #3 adds tested generalized prepaid native/ERC20 V1 plans and explicit wallet/provider/About controls. Existing Polygon behavior remains with chain/code/current-owner gates. Historical 2026-10-20 source caveats below do not describe the new V1 test coverage. No new contracts deployed; production access, refunds, recurring debit and independent audit are not claimed.",
       "reviewedAt": "2026-11-08",
-      "observedAt": "2027-01-01T19:58:58.069Z",
+      "observedAt": "2027-01-02T01:15:59.345Z",
       "partial": false,
       "octoberMergedCount": 0,
       "octoberClosedCount": 0,
@@ -1344,7 +1338,7 @@
       "name": "DecentPilgrimages",
       "focus": "Base V1 PR #6 is merged; corrected v0.1.1 at a2f5930 has reviewed whole-word website/header and single-line NFT title. Its Supporter token 78 is minted and escrowed in listing 8 at 10 USDC, with public receipt/stock evidence verified at block 53547399. decentpilgrimages.decentagency.eth serves the dated pre-mint public build with project avatar/banner records; current Pages adds verified purchase links. Frozen v0.1.0 is superseded and must not be minted. Development support does not activate Base journey contracts, legacy migration, reward payments, payroll or assistant services.",
       "reviewedAt": "2026-11-05",
-      "observedAt": "2027-01-01T19:59:00.279Z",
+      "observedAt": "2027-01-02T01:16:01.441Z",
       "partial": false,
       "octoberMergedCount": 0,
       "octoberClosedCount": 0,
@@ -1414,7 +1408,7 @@
       "name": "DecentHead",
       "focus": "Head v2.0.0 is released with configurable branding, shared wallet/IPFS sessions and capability-driven host adapters. Its Supporter DNFT is minted/listed and Discord delivery plus duplicate suppression are proven. Market consumes the pinned Header release. Canopy PR #26 reuses its frozen storage session/host modules without replacing the forest renderer; this is not a second complete Header adoption.",
       "reviewedAt": "2026-11-08",
-      "observedAt": "2027-01-01T19:59:02.483Z",
+      "observedAt": "2027-01-02T01:16:03.512Z",
       "partial": false,
       "octoberMergedCount": 9,
       "octoberClosedCount": 1,
@@ -1502,7 +1496,7 @@
       "name": "DecentMarket",
       "focus": "Market v0.3.1 is deployed on Base with pinned Head v2.0.0, sale-first verified discovery, two-sided star DNFTs, purchase cards and Regular/Supporter/Music lanes. Its Supporter token 71 / listing 1 was minted with 1,000 editions at 10 USDC, and its real Discord announcement and duplicate suppression are verified. This is not a new contract deployment or proof that every repository is integrated.",
       "reviewedAt": "2026-10-22",
-      "observedAt": "2027-01-01T19:59:05.455Z",
+      "observedAt": "2027-01-02T01:16:06.294Z",
       "partial": false,
       "octoberMergedCount": 21,
       "octoberClosedCount": 1,
@@ -1548,6 +1542,13 @@
       ],
       "recentMerged": [
         {
+          "number": 114,
+          "title": "Prototype transferable DecentBaskets with redemption and resale",
+          "url": "https://github.com/TheJollyLaMa/DecentMarket/pull/114",
+          "at": "2027-01-01T23:14:34Z",
+          "stateReason": "unknown"
+        },
+        {
           "number": 113,
           "title": "Point links at decentagency.space",
           "url": "https://github.com/TheJollyLaMa/DecentMarket/pull/113",
@@ -1573,13 +1574,6 @@
           "title": "Show 🎒 how many of each edition you already hold",
           "url": "https://github.com/TheJollyLaMa/DecentMarket/pull/110",
           "at": "2026-12-29T19:08:50Z",
-          "stateReason": "unknown"
-        },
-        {
-          "number": 109,
-          "title": "Show a one-press 💰 Collect for waiting sales money",
-          "url": "https://github.com/TheJollyLaMa/DecentMarket/pull/109",
-          "at": "2026-12-29T18:28:30Z",
           "stateReason": "unknown"
         }
       ],
@@ -1617,14 +1611,8 @@
         }
       ],
       "omittedOpen": 4,
-      "openPullCount": 5,
+      "openPullCount": 4,
       "openPulls": [
-        {
-          "number": 114,
-          "title": "Prototype transferable DecentBaskets with redemption and resale",
-          "url": "https://github.com/TheJollyLaMa/DecentMarket/pull/114",
-          "at": "2027-01-01T18:03:25Z"
-        },
         {
           "number": 96,
           "title": "Prototype BuskingCollectiveMinter sidecar (DecentBusking #404)",
@@ -1668,7 +1656,7 @@
       "name": "DecentEscrow",
       "focus": "Marathon PR #2 adds generalized native/ERC20 escrow V1 source, 25 verified tests and explicit contextual headers. Legacy work-order operations retain chain/code checks. Earlier October source caveats are historical; source publication and synthetic tests do not establish an audited or deployed V1 contract.",
       "reviewedAt": "2026-11-08",
-      "observedAt": "2027-01-01T19:59:07.526Z",
+      "observedAt": "2027-01-02T01:16:08.458Z",
       "partial": false,
       "octoberMergedCount": 0,
       "octoberClosedCount": 0,
@@ -1695,7 +1683,7 @@
       "name": "DecentInvoice",
       "focus": "Marathon PR #2 publishes additive V1 Solidity source and a native/ERC20 invoice workspace with 24 verified tests and contextual headers. The missing-source statements below refer to the old October commit. Legacy writes remain unavailable without a verified deployment chain; no new on-chain deployment or legal debt enforcement is claimed.",
       "reviewedAt": "2026-11-08",
-      "observedAt": "2027-01-01T19:59:09.613Z",
+      "observedAt": "2027-01-02T01:16:10.453Z",
       "partial": false,
       "octoberMergedCount": 0,
       "octoberClosedCount": 0,
@@ -1722,14 +1710,36 @@
       "name": "DecentAirdrop",
       "focus": "Marathon PR #4 publishes precision-safe preparation, explicitly gated sending and contextual header/provider controls with 31 verified tests. Historical 18-decimal/placeholder caveats below refer to October source, not the new parser. Matching deployed Solidity/bytecode review remains outstanding; no new contract or fund movement is claimed.",
       "reviewedAt": "2026-11-08",
-      "observedAt": "2027-01-01T19:59:11.821Z",
+      "observedAt": "2027-01-02T01:16:12.550Z",
       "partial": false,
       "octoberMergedCount": 0,
       "octoberClosedCount": 0,
       "openIssueCount": 3,
       "merged": [],
       "closed": [],
-      "recentMerged": [],
+      "recentMerged": [
+        {
+          "number": 10,
+          "title": "Refresh the airdrop history snapshot daily from public RPCs",
+          "url": "https://github.com/TheJollyLaMa/DecentAirdrop/pull/10",
+          "at": "2027-01-01T21:14:41Z",
+          "stateReason": "unknown"
+        },
+        {
+          "number": 9,
+          "title": "Airdrop: ENS recipients, auto-connect, history, wider layout",
+          "url": "https://github.com/TheJollyLaMa/DecentAirdrop/pull/9",
+          "at": "2027-01-01T20:56:35Z",
+          "stateReason": "unknown"
+        },
+        {
+          "number": 8,
+          "title": "Restore the neon umbrella and in-panel Base airdrop review",
+          "url": "https://github.com/TheJollyLaMa/DecentAirdrop/pull/8",
+          "at": "2027-01-01T20:08:40Z",
+          "stateReason": "unknown"
+        }
+      ],
       "recentClosed": [],
       "open": [
         {
@@ -1761,7 +1771,7 @@
       "name": "DecentCalendar",
       "focus": "v0.1.0 public beta is archived from 27dbbec. Its Supporter token 77 is minted and stocked in Base community escrow listing 7 at 10 USDC each. The shared Head verifier checked the exact frozen metadata, 1,000 minted editions, at least 12 confirmations, active price and escrow stock at block 53545009 on November 5; 1,000 were available then, not a live stock guarantee. decentcalendar.decentagency.eth now serves reviewed post-mint build 357d77d with working support links and independent project avatar/banner records. This does not verify booking settlement or production maturity.",
       "reviewedAt": "2026-11-05",
-      "observedAt": "2027-01-01T19:59:14.283Z",
+      "observedAt": "2027-01-02T01:16:14.903Z",
       "partial": false,
       "octoberMergedCount": 2,
       "octoberClosedCount": 1,
@@ -1849,7 +1859,7 @@
       "name": "Decent_NDA",
       "focus": "Marathon PR #2 replaces the insecure historical prototype with local encrypted agreement packages, separate passphrase delivery and 21 verified tests. Header upload/pin actions and legacy signing remain unavailable. Historical offers below are not current integrations; no production confidentiality/key-management or legal assurance is claimed.",
       "reviewedAt": "2026-11-08",
-      "observedAt": "2027-01-01T19:59:16.265Z",
+      "observedAt": "2027-01-02T01:16:16.956Z",
       "partial": false,
       "octoberMergedCount": 0,
       "octoberClosedCount": 0,
@@ -1876,7 +1886,7 @@
       "name": "Decent_UCANN_Play",
       "focus": "Marathon PR #3 integrates a public-only Pinata BYOK modern path, browser-local DID/delegation learning and explicit header probes. Both entries are built with Vite; raw source hosting cannot serve modern imports. Earlier October w3up offers are historical. Local sessions are not provider-enforced capabilities and the app is not confidential storage.",
       "reviewedAt": "2026-11-08",
-      "observedAt": "2027-01-01T19:59:18.531Z",
+      "observedAt": "2027-01-02T01:16:19.036Z",
       "partial": false,
       "octoberMergedCount": 0,
       "octoberClosedCount": 0,
@@ -1903,16 +1913,34 @@
       "name": "DLang",
       "focus": "Independent public source: three flexible free practices per local day, 1,095 reproducible original SVG compositions, 36 seed concepts in five languages, spaced self-review, ENS avatar/banner with local overrides and actual browser-local statistics. 36 receiving tests and 13 local escrow tests pass. Tap-to-hear device speech; explicit local microphone drafts and public IPFS submission with steward approval before rotating community voices. No reviewed recordings bundled. Shared IPFS health/origin and live ENS artwork passed; signed production upload not performed. Personal Pinata/Kubo and byte-checked backup recovery have receiving fixtures. Separate seven-scene weekly preview unchanged. Empty Base escrow 0xD0F666DF2dD23437F5e4d7eB975295b5885ee15E deployed at block 55825011; Sourcify exactly matched creation/runtime. Actual fee 0.000013675070117090 ETH within cap. No funded round or payments enabled. No Supporter token minted, fluent review or measured learning benefit claimed.",
       "reviewedAt": "2026-11-11",
-      "observedAt": "2027-01-01T19:59:21.144Z",
+      "observedAt": "2027-01-02T01:16:21.147Z",
       "partial": false,
       "octoberMergedCount": 0,
       "octoberClosedCount": 0,
-      "openIssueCount": 7,
+      "openIssueCount": 10,
       "merged": [],
       "closed": [],
       "recentMerged": [],
       "recentClosed": [],
       "open": [
+        {
+          "number": 20,
+          "title": "🎵 Songs sidepanel: translate DecentBusking song lyrics, credit artists, native voices earn per play",
+          "url": "https://github.com/TheJollyLaMa/DLang/issues/20",
+          "at": "2027-01-01T22:59:16Z"
+        },
+        {
+          "number": 19,
+          "title": "🐇 Funnies rabbit bot: catch #funnies into a DLang translation sidepanel; language requesters become paid first reviewers",
+          "url": "https://github.com/TheJollyLaMa/DLang/issues/19",
+          "at": "2027-01-01T22:29:53Z"
+        },
+        {
+          "number": 18,
+          "title": "🌐 DVert practice sidepanel: learn from translated ads, credit makers, native voice reviews that earn per play",
+          "url": "https://github.com/TheJollyLaMa/DLang/issues/18",
+          "at": "2027-01-01T22:29:41Z"
+        },
         {
           "number": 9,
           "title": "Consolidate Base Ommm into one shared token with per-app reward pools",
@@ -1924,27 +1952,9 @@
           "title": "Monthly Runway artwork: 12 reviewed, recognizable scene and object variants",
           "url": "https://github.com/TheJollyLaMa/DLang/issues/6",
           "at": "2026-11-13T12:32:49Z"
-        },
-        {
-          "number": 5,
-          "title": "Explore a DecentSubscription wrapper to fund DLang native-speaker playback and rewards",
-          "url": "https://github.com/TheJollyLaMa/DLang/issues/5",
-          "at": "2026-11-12T10:55:40Z"
-        },
-        {
-          "number": 4,
-          "title": "Add DVERT sponsor ad purchases to fund DLang playback and steward rewards",
-          "url": "https://github.com/TheJollyLaMa/DLang/issues/4",
-          "at": "2026-11-12T10:55:40Z"
-        },
-        {
-          "number": 3,
-          "title": "Steward economy: native-speaker narration, 2-of-3 review, per-play earnings, Ommm gems and DNFT awards",
-          "url": "https://github.com/TheJollyLaMa/DLang/issues/3",
-          "at": "2026-11-14T05:30:44Z"
         }
       ],
-      "omittedOpen": 2,
+      "omittedOpen": 5,
       "openPullCount": 0,
       "openPulls": [],
       "releases": []
@@ -1954,7 +1964,7 @@
       "name": "BabelBet",
       "focus": "Open PR #5 is preparation only: shared Head, guided bridge/ankhs, local recovery, consent-only radio and gated contributor workflow, with 16 reported receiving tests. Legacy source remains historical; the preparation branch quarantines official/unofficial Duolingo and watcher entrypoints. PR #5 is unmerged. No new game, oracle, wager, payout, provider or AI activation is claimed.",
       "reviewedAt": "2026-11-10",
-      "observedAt": "2027-01-01T19:59:23.261Z",
+      "observedAt": "2027-01-02T01:16:23.366Z",
       "partial": false,
       "octoberMergedCount": 0,
       "octoberClosedCount": 0,
@@ -2006,7 +2016,7 @@
       "name": "Decent Voyager",
       "focus": "Decent Voyager is playable on Pages, with 10 guest sectors and whitelisted Pilot/Ace future sectors. Mobile touch/opt-in tilt, sharper rendering, responsive steering, weapon cycling and marathon receipts are delivered in PR #6. VoyagerRewards holds 710 Supporter NFTs plus 10,000 BNut for atomic Perfect Pilot awards. Token 80 has corrected Voyager metadata and 900 sale editions in listing 19 at 10 USDC. Referee uses GitHub-backed queues; physical MetaMask-device acceptance and a real winning-flight claim remain open.",
       "reviewedAt": "2026-11-05",
-      "observedAt": "2027-01-01T19:59:25.664Z",
+      "observedAt": "2027-01-02T01:16:25.674Z",
       "partial": false,
       "octoberMergedCount": 0,
       "octoberClosedCount": 0,
@@ -2066,7 +2076,7 @@
       "name": "DMTv",
       "focus": "Published ENS namespace, artwork and repository reference. Source activity and delivered editions require their own observations.",
       "reviewedAt": "2026-12-07",
-      "observedAt": "2027-01-01T19:59:27.948Z",
+      "observedAt": "2027-01-02T01:16:27.573Z",
       "partial": false,
       "octoberMergedCount": 0,
       "octoberClosedCount": 0,
