@@ -5,6 +5,7 @@ import { buildWidgetLandmark, widgetLandmarkKind } from '../js/widget-landmarks.
 import { renderCampusDetails } from '../js/campus-details.js';
 import { constructionSites } from '../js/construction-model.js';
 import { widgetProject, renderWidgetProject } from '../js/widget-projects.js';
+import { renderProjectBrief } from '../js/project-briefs.js';
 import { readFile } from 'node:fs/promises';
 
 test('public artistic identities never infer title-based or independent-entity delivery', () => {
@@ -53,6 +54,30 @@ test('DHearse shows its verified prototype identity and purchase evidence withou
   assert.match(html, /supporter-minted\.json/);
   assert.match(html, /live audio requires a configured service/);
   assert.doesNotMatch(html, /data-mint-checkout=/);
+});
+
+test('DecentBaskets and DecentAirdrop campuses show their brief, links and Supporter slot', () => {
+  const sites = constructionSites([], { includeContext: true });
+  const baskets = sites.find(site => site.project?.repository === 'TheJollyLaMa/DecentBaskets');
+  const airdrop = sites.find(site => site.project?.repository === 'TheJollyLaMa/DecentAirdrop');
+  assert.ok(baskets && airdrop, 'the reviewed registry creates both campuses');
+  const basketHtml = renderCampusDetails(baskets, null);
+  assert.match(basketHtml, /Basket market/);
+  assert.match(basketHtml, /basescan\.org\/address\/0x435a9c0dB7234E31AF25cA4aDbEa86366C202E0b#code/);
+  assert.match(basketHtml, /github\.com\/TheJollyLaMa\/DecentBaskets"/);
+  assert.match(basketHtml, /entity=decent-project:0x807061df657a7697c04045da7d16d941861caabc:office-decent-baskets/);
+  assert.match(basketHtml, /SUPPORTER #91/);
+  assert.match(basketHtml, /data-creator-support="office-decent-baskets"[^>]*data-creator-seller="0x807061df657a7697c04045da7d16d941861caabc"/);
+  assert.match(basketHtml, /decent-baskets\.webp/);
+  assert.match(basketHtml, /popovertarget="brief-about-decentbaskets"/);
+  const airdropHtml = renderCampusDetails(airdrop, null);
+  assert.match(airdropHtml, /Neon umbrella drop station/);
+  assert.match(airdropHtml, /thejollylama\.github\.io\/DecentAirdrop\//);
+  assert.match(airdropHtml, /Coming soon/);
+  assert.match(airdropHtml, /DecentAirdrop\/issues\/11/);
+  assert.doesNotMatch(airdropHtml, /data-creator-support=/);
+  assert.equal(renderProjectBrief({ project: { repository: 'TheJollyLaMa/DecentBaskets', entityId: 'other' } }), '');
+  assert.equal(renderProjectBrief({ project: { repository: 'TheJollyLaMa/DecentMarket' } }), '');
 });
 
 test('both widget studios emit bounded finite instanced-box plans without inventing releases', () => {

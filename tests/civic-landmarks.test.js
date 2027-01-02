@@ -12,6 +12,8 @@ const identities = [
   ['TheJollyLaMa/Decent_NDA', 'nda-office'],
   ['TheJollyLaMa/DecentMarket', 'market'],
   ['TheJollyLaMa/DecentHead', 'gateway'],
+  ['TheJollyLaMa/DecentBaskets', 'basket-market'],
+  ['TheJollyLaMa/DecentAirdrop', 'airdrop-station'],
 ];
 const site = repository => ({ project: { repository } });
 

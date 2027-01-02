@@ -74,6 +74,25 @@ for (const project of PUBLISHED_PROJECTS) {
     source: `${donor}/${profile.artwork.header.local}`, license: artwork.provenance.licenseUrl, modified: true,
   };
 }
+// DecentBaskets has no ENS publication yet; its artwork is the Canopy project front (Supporter #91), pinned where it was added.
+const BASKETS_ART = '70147c454b5703d0de9f8fd450db5b490ee66ab5';
+const basketsSource = `https://github.com/TheJollyLaMa/DecentCanopy/blob/${BASKETS_ART}`;
+identities.push({
+  id: 'baskets', name: 'DecentBaskets', repository: 'TheJollyLaMa/DecentBaskets',
+  repositoryUrl: 'https://github.com/TheJollyLaMa/DecentBaskets', portfolioId: '',
+  fallback: { monogram: 'DB', color: '#85e8b2', description: 'Local wayfinding badge, not an official logo' },
+  artwork: {
+    url: `https://raw.githubusercontent.com/TheJollyLaMa/DecentCanopy/${BASKETS_ART}/assets/creator-canopy/logos/decent-baskets.webp`,
+    alt: 'DecentBaskets: a neon umbrella basket of Agency icons', description: 'Canopy project front and Supporter #91 artwork',
+    provenance: {
+      sourceUrl: `${basketsSource}/assets/creator-canopy/logos/decent-baskets.webp`,
+      evidenceUrl: `${basketsSource}/assets/creator-canopy/logos/art-credits.txt`,
+      revision: BASKETS_ART, verifiedAt: '2027-01-02', visibility: 'public',
+      attribution: 'The Jolly LaMa / A Decent Agency', license: 'CC-BY-4.0',
+      licenseUrl: `${basketsSource}/LICENSES/CC-BY-4.0.txt`, modified: false,
+    },
+  },
+});
 
 export function publishedENS(project) {
   if (!project || project.entityId || privateItem(project)) return null;

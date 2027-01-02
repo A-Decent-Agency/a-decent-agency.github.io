@@ -211,6 +211,24 @@ rewriting historical board evidence. Run `node --test` for model checks and
 real 3D raycast, artwork and sidepanel checkout acceptance test
 (`OFFICE_URL` optionally selects another served deployment).
 
+## DecentBaskets and DecentAirdrop campuses (2027-01-02)
+
+**DecentBaskets** joins the highway through the reviewed Canopy import
+(`decent-baskets`, with a dated repository supplement in
+`scripts/import-canopy-map.mjs` until Canopy records the repo). Its frontage is a
+woven basket under a neon upside-down umbrella rim, with Supporter tokens inside,
+a gold Supporter stand and a basket stall. **DecentAirdrop** gets a neon umbrella
+wheel high over a drop pad, with crates floating down under small umbrellas.
+
+Both side panels open with a compact brief from `js/project-briefs.js`: one-line
+purpose with an ⓘ popover, current state, high-contrast links (app, repo,
+BaseScan) and a Supporter slot. Baskets shows Supporter **#91** (listing **#8**);
+its art or button opens the city's existing creator checkout after a fresh Base
+read of price and stock. Airdrop shows **Supporter token coming soon**, linked to
+[DecentAirdrop#11](https://github.com/TheJollyLaMa/DecentAirdrop/issues/11).
+The Baskets app link is Canopy's Baskets project card until a DecentBaskets site
+is published. Facts are a dated snapshot; stock is read at checkout.
+
 ## ENS website
 
 [planningoffice.decentagency.eth](https://planningoffice.decentagency.eth.limo)
@@ -537,7 +555,7 @@ For desktop/3D and mobile/2D browser acceptance, serve the site and run
 `OFFICE_URL=http://127.0.0.1:8000/ node scripts/verify-site-links.mjs` with
 Playwright available (`PLAYWRIGHT_MODULE` may point to an existing installation).
 
-The public Canopy map is imported from `data/agency-map.json` at `b181f641ae778a4abe59df352fb17ab88b9168ec`, with 31 public project references and all 30 public-endpoint relationships, their independent entity IDs, types/evidence/caveats and dated briefs preserved. The four approved ENS websites have public transaction/artwork evidence. Calendar v0.1.0 has token 77 / listing 7, corrected Pilgrimages v0.1.1 token 78 / listing 8, and Canopy v0.1.0 token 79 / listing 9, each independently verified and published at 10 USDC with 1,000 initial editions. The Office reuses its existing generic edition galleries, checksum-verified art cache and 3D billboards; checkout accepts both legacy implicit 10-USDC URLs and matching explicit prices, rejecting mismatches and duplicate parameters. Optional development support does not certify booking settlement, journey activation or production readiness. Stock is a dated observation, rechecked at checkout. Frozen art/metadata and existing pre-mint ENS snapshots remain unchanged. Proposed links are dashed; observed/reported history is not upgraded into a tested integration. The unfiltered route includes contextual public project sites so these endpoints remain visible; they do not create synthetic board tasks. Filtered routes include only actual matching cards. Private graph endpoints are not reconstructed. To deliberately review/import a newer public registry, run `node scripts/import-canopy-map.mjs /path/to/reviewed/Canopy-checkout`; this is not an automatic whole-library scan.
+The public Canopy map is imported from `data/agency-map.json` at `d7d087e4bca04803b93a0335b9a9ca0144b1953b`, with 35 public project references and all 34 public-endpoint relationships, their independent entity IDs, types/evidence/caveats and dated briefs preserved. The four approved ENS websites have public transaction/artwork evidence. Calendar v0.1.0 has token 77 / listing 7, corrected Pilgrimages v0.1.1 token 78 / listing 8, and Canopy v0.1.0 token 79 / listing 9, each independently verified and published at 10 USDC with 1,000 initial editions. The Office reuses its existing generic edition galleries, checksum-verified art cache and 3D billboards; checkout accepts both legacy implicit 10-USDC URLs and matching explicit prices, rejecting mismatches and duplicate parameters. Optional development support does not certify booking settlement, journey activation or production readiness. Stock is a dated observation, rechecked at checkout. Frozen art/metadata and existing pre-mint ENS snapshots remain unchanged. Proposed links are dashed; observed/reported history is not upgraded into a tested integration. The unfiltered route includes contextual public project sites so these endpoints remain visible; they do not create synthetic board tasks. Filtered routes include only actual matching cards. Private graph endpoints are not reconstructed. To deliberately review/import a newer public registry, run `node scripts/import-canopy-map.mjs /path/to/reviewed/Canopy-checkout`; this is not an automatic whole-library scan.
 
 Sidepanels show approved local ENS previews with source/license credit and resized-WebP attribution. The December 7 readback replaces the old October avatar-service observations for the explicitly matched projects. Original IPFS image URIs and public transaction evidence remain inspectable. The Office neither follows arbitrary mutable artwork URLs nor writes ENS records.
 
@@ -1080,6 +1098,7 @@ The helper exercises each real-data 3D/2D view; hover/click; filters/pagination;
 - `js/scene.js` — pinned Three.js scene, controls, spatial views, picking and dragging.
 - `js/construction-scene.js`, `js/construction-model.js` — bounded ship flight, source-derived construction sites and crane/workload rules.
 - `js/project-campus.js`, `js/campus-details.js`, `js/campus-buildings.js` — explicit public repository grouping, receipt-backed version floors, distinctive architecture and source-backed disclosures.
+- `js/project-briefs.js` — compact side-panel briefs (purpose, state, links, Supporter slot) for DecentBaskets and DecentAirdrop.
 - `js/canopy-city.js` — data-driven top-down city of an agency-map registry, shown on DecentCanopy's roof.
 - `js/campus-graph.js`, `js/campus-plan.js`, `js/canopy-registry.js` — typed Canopy/board connections and the same-data 2D site/job plan.
 - `js/progress-feed.js`, `scripts/sync-progress.mjs`, `data/progress.json` — bounded public GitHub observation, validation and approved integration paths.

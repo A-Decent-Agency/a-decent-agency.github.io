@@ -9,6 +9,8 @@ const CIVIC_IDENTITIES = new Map([
   ['thejollylama/decent_nda', 'nda-office'],
   ['thejollylama/decentmarket', 'market'],
   ['thejollylama/decenthead', 'gateway'],
+  ['thejollylama/decentbaskets', 'basket-market'],
+  ['thejollylama/decentairdrop', 'airdrop-station'],
 ]);
 
 export function civicLandmarkKind(site) {
@@ -164,6 +166,65 @@ export function buildCivicLandmark(group, site, model, { block, tree }) {
     b(0, 7.5, 22, 24, .9, 5, '#8ddbea');
     for (const x of [-16, 16]) { t(x, 27); bench(x, 31); }
     for (const z of [26, 28, 30]) b(0, 1.3, z, 12, .15, .6, stone);
+  } else if (kind === 'basket-market') {
+    // A woven basket whose rim is the upside-down neon umbrella from the DecentBaskets art.
+    const weave = ['#c99a5b', '#9c6a3a'], neon = ['#5ee7f0', '#f58fd0', '#ffd166', '#7ef0a0'];
+    for (let level = 0; level < 5; level++) {
+      const w = 11 + level, d = 7 + level * .5, y = 1.25 + level * 1.5, front = 24.5 + d / 2;
+      for (let i = 0; i < 3; i++) b(-w / 3 + i * w / 3, y, front, w / 3, 1.5, .6, weave[(i + level) % 2]);
+      b(0, y, 24.5 - d / 2, w, 1.5, .6, weave[level % 2]);
+      for (const side of [-1, 1]) {
+        b(side * w / 2, y, 24.5, .6, 1.5, d, weave[(level + 1) % 2]);
+        b(side * w / 4, y + .2, front + .35, .3, 1.1, .1, neon[(level + (side > 0 ? 2 : 0)) % 4], true);
+      }
+    }
+    b(0, 8.75, 29, 15.6, .4, .5, neon[0], true);
+    b(0, 8.75, 20, 15.6, .4, .5, neon[1], true);
+    for (const [side, color] of [[-1, neon[2]], [1, neon[3]]]) b(side * 7.5, 8.75, 24.5, .5, .4, 9.5, color, true);
+    for (const side of [-1, 1]) {
+      b(side * 7.2, 9.15, 24.5, .6, 4, .6, gold);
+      b(side * 6.2, 13.15, 24.5, 1.5, 1.5, .6, gold);
+      b(side * 4.4, 14.65, 24.5, 2.2, 1, .6, gold);
+    }
+    b(0, 15.65, 24.5, 6.6, .6, .6, gold);
+    const tokens = ['#f0bd70', '#8ddbea', '#cfaaef', '#f3ce76', '#74dfb4', '#f58fd0', '#e6ae83', '#68d9e8'];
+    tokens.forEach((color, i) => b(-5.25 + i * 1.5, 9.15 + (i % 3) * .6, 22.5 + (i % 2) * 4, 1.2, 1.2, 1.2, color, i % 2 === 0));
+    for (const [x, z, color] of [[-2.5, 30.6, tokens[1]], [1, 30.8, tokens[2]], [3.6, 30.4, tokens[4]]]) b(x, 1.25, z, 1, .6, 1, color);
+    // Gold Supporter stand for token #91 and a small stall selling packed baskets.
+    b(11.5, 1.25, 27, 3, 3, 2.4, dark);
+    b(11.5, 4.25, 27, 2.6, 4, .3, gold);
+    b(11.5, 4.65, 27.2, 2, 3.2, .12, '#85e8b2', true);
+    b(-15.5, 1.25, 25, 7, 2, 3.5, '#aa815d');
+    for (const dx of [-3.2, 3.2]) b(-15.5 + dx, 3.25, 25, .3, 2.6, .3, dark);
+    for (let i = 0; i < 5; i++) b(-18.3 + i * 1.4, 5.85, 25, 1.4, .4, 4.2, i % 2 ? stone : '#85e8b2');
+    for (const dx of [-2, 0, 2]) b(-15.5 + dx, 3.25, 25, 1.3, .8, 1.3, weave[dx ? 0 : 1]);
+    bench(-9, 30.5); bench(16, 30.5); t(19, 20);
+  } else if (kind === 'airdrop-station') {
+    // The DecentAirdrop neon umbrella wheel opens high over a drop pad; crates float down under small umbrellas.
+    const wheel = ['#5ee7f0', '#ffd166', '#f7a8d8', '#7ef0a0'], crate = '#c99a5b';
+    b(0, 1.25, 24.5, 15, .2, 11, '#27424f');
+    for (const [w, d, color] of [[11, 8, '#5ee7f0'], [7, 5, '#ffd166'], [3, 2, '#f7a8d8']]) b(0, 1.45, 24.5, w, .06, d, color, true);
+    b(0, 1.45, 24.5, .5, 18.5, .5, '#d9f7fb');
+    b(.9, 1.45, 24.5, 1.3, .5, .5, '#d9f7fb');
+    b(1.4, 1.95, 24.5, .5, .8, .5, '#d9f7fb');
+    for (let tier = 0; tier < 5; tier++) {
+      const w = 19 - tier * 3.4, d = 13 - tier * 2.4, y = 18.2 + tier * .6;
+      for (const [q, [sx, sz]] of [[-1, -1], [1, -1], [1, 1], [-1, 1]].entries())
+        b(sx * w / 4, y, 24.5 + sz * d / 4, w / 2, .6, d / 2, wheel[(q + tier) % 4], tier === 0);
+    }
+    for (const x of [-9.3, 9.3]) b(x, 17.2, 24.5, .3, 1, .3, wheel[x < 0 ? 0 : 1], true);
+    for (const z of [18.4, 30.6]) b(0, 17.2, z, .3, 1, .3, wheel[z < 24 ? 2 : 3], true);
+    for (const [x, y, z, color] of [[-15, 14, 21, wheel[0]], [-11, 10, 29, wheel[2]], [12, 13, 21.5, wheel[1]], [16, 8.5, 28.5, wheel[3]]]) {
+      b(x, y, z, 1.3, 1.1, 1.3, crate);
+      b(x, y + 1.1, z, .1, 1.4, .1, '#d9f7fb');
+      b(x, y + 2.5, z, 3, .3, 2.4, color, true);
+      b(x, y + 2.8, z, 1.6, .3, 1.3, color);
+    }
+    for (const [x, z] of [[-3.5, 28], [3, 27.2], [4.6, 21.5]]) b(x, 1.45, z, 1.3, 1.1, 1.3, crate);
+    b(-17, 1.25, 25, 4, 3.2, 3, dark);
+    b(-17, 2.6, 26.55, 3, 1.5, .1, '#8ddbea', true);
+    b(-17, 4.45, 25, 4.6, .4, 3.6, wheel[0]);
+    bench(9, 31); t(19, 20); t(-19, 30);
   }
   return true;
 }
